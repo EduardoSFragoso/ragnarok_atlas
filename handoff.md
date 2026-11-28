@@ -158,7 +158,7 @@ para ninguém ficar com arquivo velho em cache.
 | `npm run format` / `format:check`                      | Prettier (4 espaços, 120 colunas, aspas duplas, LF)       | `format` antes de commitar                       |
 | `npm run validar:dados`                                | valida o esquema de todos os JSONs de `data/` e os ícones | sempre que mexer em `data/`                      |
 | `npm test`                                             | testes do validador (16) e do site no jsdom (48)          | sempre                                           |
-| `py -m unittest discover -s tools -p "test_*.py"`      | testes das ferramentas Python (12)                        | ao mexer em `tools/*.py` ou workflows            |
+| `py -m unittest discover -s tools -p "test_*.py"`      | testes das ferramentas Python (13)                        | ao mexer em `tools/*.py` ou workflows            |
 | `npm run snapshot -- --base`                           | grava a base do snapshot de renderização                  | **antes** de refatorar código                    |
 | `npm run snapshot`                                     | gera o snapshot e compara com a base                      | **depois** de refatorar                          |
 | `npm run snapshot -- --verificar`                      | só confere erros de renderização (a CI usa)               | sempre                                           |
@@ -175,7 +175,10 @@ afetados mudam — isso é esperado; confira que só mudou o que devia e regrave
 
 Em ordem: `npm ci` → `npm run check` → `versao:verificar` → `lint` → `format:check` → `validar:dados` → `npm test` →
 `snapshot --verificar` → testes Python → validação de JSON. Qualquer falha deixa o push vermelho. A CI roda com `permissions: contents: read` (menor privilégio: ela só lê o
-repositório; o fluxo manual abaixo declara as próprias permissões).
+repositório; os outros workflows declaram as próprias permissões).
+O workflow `deploy-pages.yml` publica a raiz do repositório no ambiente `github-pages` após cada push em `main` e
+aceita execução manual. Ele envia a pasta raiz como artefato e usa somente `contents: read`, `pages: write` e
+`id-token: write`; valide o deploy pela URL na execução e confira o conteúdo público após o merge.
 Há também um fluxo **manual** (`puxar-efeitos-divine-pride.yml`) que consulta a API do Divine Pride com o segredo
 `DP_API_KEY` e abre um PR; a chave só existe como variável de ambiente/segredo — **nunca** a coloque em arquivo, log
 ou linha de comando. Por abrir PR, esse workflow precisa de `contents: write` + `pull-requests: write` — o mínimo
