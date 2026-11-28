@@ -7,7 +7,20 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 
 
-class TestWorkflowDivinePride(unittest.TestCase):
+class TestWorkflowsGitHub(unittest.TestCase):
+    def test_pages_tem_workflow_deploy_automatico_e_manual(self):
+        caminho = RAIZ / ".github/workflows/deploy-pages.yml"
+        self.assertTrue(caminho.exists(), "workflow de deploy do Pages ausente")
+        workflow = caminho.read_text(encoding="utf-8")
+
+        self.assertRegex(workflow, r"(?ms)^on:\s*\n\s+push:\s*\n\s+branches:\s*\[main\]")
+        self.assertRegex(workflow, r"(?m)^\s+workflow_dispatch:\s*$")
+        self.assertIn("if: github.ref == 'refs/heads/main'", workflow)
+        self.assertIn("pages: write", workflow)
+        self.assertIn("id-token: write", workflow)
+        self.assertIn("actions/upload-pages-artifact@", workflow)
+        self.assertIn("actions/deploy-pages@", workflow)
+
     def test_delay_do_dispatch_nao_e_interpolado_no_comando_shell(self):
         workflow = (RAIZ / ".github/workflows/puxar-efeitos-divine-pride.yml").read_text(encoding="utf-8")
         passo = workflow.split("- name: Rodar o script", maxsplit=1)[1].split("- name:", maxsplit=1)[0]
