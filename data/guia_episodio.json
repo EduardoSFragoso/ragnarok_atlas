@@ -3948,8 +3948,12 @@
         "recompensa": "2 Pétalas · 5 Rep.",
         "passos": [
           {
-            "texto": "Fale com Horuru no Castelo de Gelo e depois fora dele (icecastle 27/124) para pegar 10 Antenas.",
+            "texto": "Fale com Horuru no Castelo de Gelo.",
             "navi": "/navi icas_in 32/184"
+          },
+          {
+            "texto": "Fale com Horuru do lado de fora do Castelo de Gelo para pegar 10 Antenas.",
+            "navi": "/navi icecastle 27/124"
           },
           {
             "texto": "Enterre as 10 antenas nos pontos marcados no minimapa em jor_back2 (5 pontos) e jor_back3 (5 pontos) e volte a Horuru (icecastle 27/126).",
