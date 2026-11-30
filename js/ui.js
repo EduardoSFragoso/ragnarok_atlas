@@ -40,7 +40,7 @@ function setMenu(abrir) {
     document.body.classList.toggle("menu-aberto", aberto);
     if (scrim) scrim.hidden = !aberto;
     $("#menuToggle")?.setAttribute("aria-expanded", aberto ? "true" : "false");
-    $("#menuToggle")?.setAttribute("aria-label", aberto ? "Fechar menu" : "Abrir menu");
+    $("#menuToggle")?.setAttribute("aria-label", t(aberto ? "topbar.fecharMenu" : "topbar.abrirMenu"));
 }
 
 $("#menuToggle").addEventListener("click", () => setMenu());
@@ -61,15 +61,22 @@ function setTheme(theme) {
     document.body.dataset.theme = theme;
     const dark = theme === "dark";
     document.querySelector('meta[name="theme-color"]')?.setAttribute("content", dark ? "#101923" : "#f4f6f7");
-    $("#themeToggle").replaceChildren(dark ? "☼ " : "☾ ", el("span", {}, dark ? "Modo claro" : "Modo escuro"));
-    $("#themeToggle").setAttribute("aria-label", dark ? "Ativar modo claro" : "Ativar modo escuro");
-    $("#themeToggle").title = dark ? "Ativar modo claro" : "Ativar modo escuro";
+    $("#themeToggle").replaceChildren(
+        dark ? "☼ " : "☾ ",
+        el("span", {}, t(dark ? "topbar.modoClaro" : "topbar.modoEscuro"))
+    );
+    $("#themeToggle").setAttribute("aria-label", t(dark ? "topbar.modoClaro" : "topbar.modoEscuro"));
+    $("#themeToggle").title = t(dark ? "topbar.modoClaro" : "topbar.modoEscuro");
     try {
         localStorage.setItem("ro-atlas-theme", theme);
     } catch {}
 }
 
 $("#themeToggle").addEventListener("click", () => setTheme(document.body.dataset.theme === "dark" ? "light" : "dark"));
+
+/* Idioma (js/i18n.js): alterna pt ↔ en; setLang reaplica rótulos, recarrega os
+   dados (data/en/ com fallback) e re-renderiza. */
+$("#langToggle")?.addEventListener("click", () => setLang(lang === "en" ? "pt" : "en"));
 
 try {
     const savedTheme = localStorage.getItem("ro-atlas-theme");
@@ -78,3 +85,6 @@ try {
 } catch {
     setTheme("light");
 }
+/* Rótulos da casca no idioma salvo (nav, busca, topbar); i18n.js já carregou. */
+aplicarLangDocumento();
+aplicarRotulosTopbar();

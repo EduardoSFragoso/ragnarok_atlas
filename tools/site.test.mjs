@@ -244,6 +244,33 @@ describe("subpassos no guia", () => {
     });
 });
 
+describe("botão de idioma (js/i18n.js)", () => {
+    test("clique alterna a casca para EN, persiste e volta para PT", async () => {
+        const s = await abrir({ acelerarTempo: 20 });
+        await esperar(50);
+        const doc = s.w.document;
+        const langBtn = doc.querySelector("#langToggle");
+        assert.ok(langBtn, "botão de idioma ausente no topbar");
+        /* Estado inicial: pt. */
+        assert.match(doc.querySelector('[data-i18n="nav.inicio"]').textContent, /Visão geral/);
+        /* EN: nav traduzida, <html lang> atualizado, persistido no localStorage. */
+        langBtn.click();
+        await esperar(80);
+        assert.equal(doc.querySelector('[data-i18n="nav.inicio"]').textContent, "Overview");
+        assert.equal(doc.documentElement.lang, "en");
+        assert.equal(s.w.localStorage.getItem("ro-atlas-lang"), "en");
+        /* Conteúdo sem tradução (data/en/ inexistente) cai no pt-BR por arquivo. */
+        s.ev("setView('guia')");
+        await esperar(50);
+        assert.match(doc.querySelector("#content").textContent, /Banquete Real/);
+        /* Volta para pt. */
+        langBtn.click();
+        await esperar(80);
+        assert.equal(doc.querySelector('[data-i18n="nav.inicio"]').textContent, "Visão geral");
+        assert.equal(doc.documentElement.lang, "pt-BR");
+    });
+});
+
 describe("guarda de carga (app.js)", () => {
     test("site completo: sem caixa de erro e com conteúdo", async () => {
         const s = await abrir();
@@ -252,7 +279,7 @@ describe("guarda de carga (app.js)", () => {
         assert.deepEqual(s.excecoes, []);
     });
 
-    for (const arquivo of ["base", "dados", "guia", "tabelas", "telas", "ui", "calculadoras"]) {
+    for (const arquivo of ["base", "i18n", "dados", "guia", "tabelas", "telas", "ui", "calculadoras"]) {
         test(`sem js/${arquivo}.js: mostra caixa de erro apontando "${arquivo}"`, async () => {
             const s = await abrir({ semScripts: [`js/${arquivo}.js`] });
             const caixa = s.w.document.querySelector("#content .error-box");

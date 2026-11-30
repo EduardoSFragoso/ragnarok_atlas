@@ -120,6 +120,20 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   ausentes. Ao **renomear ou mover** uma função de topo, atualize essa lista; ao **criar um script**, acrescente a
   entrada dele. O `npm run check` falha se a lista e os `js/*.js` do `index.html` divergirem.
 
+### 3.5 Idioma (pt/en) — js/i18n.js
+
+- Estado: `lang` (`"pt"` padrão, `"en"`), persistido cru no `localStorage` sob `ro-atlas-lang`. Botão 🌐 no topbar
+  (`#langToggle`, `js/ui.js`) alterna e chama `setLang()`.
+- **Interface** vem do dicionário `UI` em `js/i18n.js` via `t(chave)`: pt é a fonte da verdade (chave ausente em `en`
+  cai no pt). Rótulos estáticos do `index.html` usam `data-i18n` (texto), `data-i18n-placeholder` e
+  `data-i18n-aria`, aplicados por `aplicarLangDocumento()`. Traduzido hoje: nav, topbar, visão geral e fontes.
+  **Pendência: as demais views** (guia, diárias, tabelas, calculadoras etc.) ainda têm strings fixas em pt-BR.
+- **Conteúdo** não passa pelo dicionário: em `lang === "en"`, `loadData()` (`js/dados.js`, `carregarJson`) tenta
+  `data/en/<arquivo>` e, sem o arquivo, usa o de `data/` (fallback por arquivo, sem banner falso). A tradução dos
+  JSONs para `data/en/` é pendência documentada; `colunas.json` em EN troca os cabeçalhos das tabelas.
+- `fmt()` formata números com o locale do idioma (`en-US`/`pt-BR`). Novos textos de interface devem usar `t()`,
+  nunca string fixa em pt-BR.
+
 ### 3.6 Injeção de HTML e API de DOM
 
 - **Todo HTML gerado entra no site por `defineHTML(alvo, html)` (`js/base.js`)**: parseia via `<template>`, **saneia**
@@ -144,7 +158,7 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
 - As views grandes continuam no padrão existente: strings-HTML em template literal entregues por `defineHTML`.
   O snapshot (`npm run snapshot`) garante que nenhum desses refactors muda o DOM renderizado.
 
-### 3.5 Versão de cache
+### 3.7 Versão de cache
 
 O `index.html` referencia cada `.js` e o `styles.css` com `?v=<hash do conteúdo>`. **Depois de editar qualquer `js/*.js`,
 `app.js` ou `styles.css`, rode `npm run versao` e inclua o `index.html` no commit.** Sem isso a CI falha, de propósito,

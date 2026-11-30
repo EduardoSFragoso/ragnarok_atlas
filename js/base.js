@@ -49,9 +49,9 @@ function escapeEntities(s) {
     );
 }
 
-/** Formata um número no padrão pt-BR (até 1 casa decimal). */
+/** Formata um número no padrão do idioma atual (até 1 casa decimal). */
 function fmt(n) {
-    return new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 1 }).format(n);
+    return new Intl.NumberFormat(lang === "en" ? "en-US" : "pt-BR", { maximumFractionDigits: 1 }).format(n);
 }
 
 /** Extrai a versão numérica do episódio de um rótulo ("Ep. 19", "Episódio 16.2"…). */
