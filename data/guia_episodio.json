@@ -3887,8 +3887,16 @@
             "navi": "/navi prt_cas 20/32"
           },
           {
-            "texto": "Volte a Aldebaran, fale com Hellock para retornar a Issgard e leve Friederike ao quarto dela (icecastle 59/212 -> icas_in 32/123) e fale com Lehar (icas_in 35/118).",
+            "texto": "Volte a Aldebaran e fale com Hellock para retornar a Issgard.",
             "navi": "/navi aldebaran 102/103"
+          },
+          {
+            "texto": "Leve Friederike ao quarto dela no Castelo de Gelo.",
+            "navi": "/navi icecastle 59/212"
+          },
+          {
+            "texto": "Fale com Friederike e depois com Lehar (35/118).",
+            "navi": "/navi icas_in 35/118"
           }
         ],
         "itens": [
@@ -3907,7 +3915,24 @@
             "navi": "/navi icas_in 27/116"
           },
           {
-            "texto": "Investigue as armadilhas em jor_back1 (300/272) e jor_back2 (346/203 e 260/294), depois fale com o Mergulhador Iwin.",
+            "texto": "Investigue as armadilhas nos campos ao sul de Issgard.",
+            "subpassos": [
+              {
+                "texto": "Armadilha em jor_back1 (300/272).",
+                "navi": "/navi jor_back1 300/272"
+              },
+              {
+                "texto": "Armadilha em jor_back2 (346/203).",
+                "navi": "/navi jor_back2 346/203"
+              },
+              {
+                "texto": "Armadilha em jor_back2 (260/294).",
+                "navi": "/navi jor_back2 260/294"
+              }
+            ]
+          },
+          {
+            "texto": "Fale com o Mergulhador Iwin.",
             "navi": "/navi jor_back2 255/312"
           },
           {
@@ -3915,8 +3940,12 @@
             "navi": "/navi icas_in 32/123"
           },
           {
-            "texto": "Entre no Fosso Abandonado, derrote monstros para coletar 7x Carne Congelada no total (jor_back2, jor_ab01 e jor_ab02), investigue o fim do fosso (jor_ab02 28/254) e relate a Friederike.",
-            "navi": "/navi jor_back2 258/315"
+            "texto": "Entre no Fosso Abandonado, derrote monstros para coletar 7x Carne Congelada no total (jor_back2, jor_ab01 e jor_ab02) e investigue o fim do fosso.",
+            "navi": "/navi jor_ab02 28/254"
+          },
+          {
+            "texto": "Relate o que encontrou a Friederike no quarto dela.",
+            "navi": "/navi icas_in 32/123"
           }
         ],
         "itens": [
