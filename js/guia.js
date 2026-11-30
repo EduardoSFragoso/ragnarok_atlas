@@ -82,11 +82,18 @@ function epSwitcher() {
 
 function stepList(list) {
     return list
-        .map(
-            (p, i) =>
+        .map((p, i) => {
+            /* Subpassos são itens de segundo nível, cada um com seu botão de navi. */
+            const subs = p.subpassos?.length
+                ? `<ul class="step-sublist">${p.subpassos
+                      .map((s) => `<li><span class="step-text">${esc(s.texto)}</span>${naviBtn(s.navi)}</li>`)
+                      .join("")}</ul>`
+                : "";
+            return (
                 `<li class="guide-step"><span class="step-num">${i + 1}.</span> <span class="step-text">` +
-                `${esc(p.texto)}</span>${naviBtn(p.navi)}</li>`
-        )
+                `${esc(p.texto)}</span>${naviBtn(p.navi)}${subs}</li>`
+            );
+        })
         .join("");
 }
 

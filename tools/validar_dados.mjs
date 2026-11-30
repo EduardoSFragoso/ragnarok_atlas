@@ -117,7 +117,9 @@ const tabela = (extras = {}, { comTitulo = true } = {}) => {
 };
 
 /* ===== Esquemas ===== */
-const passo = objeto({ texto }, { navi: texto });
+/* Subpassos têm um só nível (um subpasso não contém outros subpassos). */
+const subpasso = objeto({ texto }, { navi: texto });
+const passo = objeto({ texto }, { navi: texto, subpassos: lista(subpasso, { min: 1 }) });
 const comum = { passos: lista(passo, { min: 1 }) };
 const opcionaisQuest = { recompensa: texto, desbloqueia: texto, itens: lista(texto), nota: texto, aviso: texto };
 

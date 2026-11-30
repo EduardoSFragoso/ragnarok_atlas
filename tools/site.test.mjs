@@ -200,6 +200,50 @@ describe("sanitizador de HTML (defineHTML)", async () => {
     });
 });
 
+describe("subpassos no guia", () => {
+    const prepararEp19Secundarias = async () => {
+        const s = await abrir({ acelerarTempo: 20 });
+        s.ev("setView('guia')");
+        await esperar(50);
+        const doc = s.w.document;
+        const sel = doc.querySelector("#epSelect");
+        sel.value = "ep19";
+        sel.dispatchEvent(new s.w.Event("change", { bubbles: true }));
+        await esperar(50);
+        doc.querySelector('[data-guide-tab="secundarias"]').click();
+        await esperar(50);
+        /* Compara o h3 da seção: o texto corrido da S1 cita "Mar Congelado" no desbloqueio. */
+        const secPorTitulo = (titulo) =>
+            [...doc.querySelectorAll("section[id^='ep19-sec']")].find((sec) =>
+                sec.querySelector("h3").textContent.includes(titulo)
+            );
+        return { s, doc, secPorTitulo };
+    };
+
+    test("passo com subpassos renderiza lista aninhada, cada subitem com seu navi copiável", async () => {
+        const { secPorTitulo } = await prepararEp19Secundarias();
+        const s2 = secPorTitulo("Mar Congelado");
+        assert.ok(s2, "seção S2 não encontrada");
+        const subitens = [...s2.querySelectorAll(".step-sublist li")];
+        assert.equal(subitens.length, 3);
+        assert.match(subitens[0].textContent, /jor_back1 \(300\/272\)/);
+        assert.ok(subitens[0].querySelector('button[data-copy-navi="/navi jor_back1 300/272"]'));
+        assert.ok(subitens[1].querySelector('button[data-copy-navi="/navi jor_back2 346/203"]'));
+        assert.ok(subitens[2].querySelector('button[data-copy-navi="/navi jor_back2 260/294"]'));
+        /* Contagem do cabeçalho reflete os passos de nível superior (6). */
+        assert.match(s2.querySelector(".guide-section-head span").textContent, /6 passos/);
+        assert.equal(s2.querySelectorAll(".guide-steps > .guide-step").length, 6);
+    });
+
+    test("passo sem subpassos não renderiza sublista (S1 com 8 passos)", async () => {
+        const { secPorTitulo } = await prepararEp19Secundarias();
+        const s1 = secPorTitulo("Santa da Purificação");
+        assert.ok(s1, "seção S1 não encontrada");
+        assert.equal(s1.querySelectorAll(".guide-steps > .guide-step").length, 8);
+        assert.equal(s1.querySelectorAll(".step-sublist").length, 0);
+    });
+});
+
 describe("guarda de carga (app.js)", () => {
     test("site completo: sem caixa de erro e com conteúdo", async () => {
         const s = await abrir();

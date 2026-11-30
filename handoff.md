@@ -89,6 +89,10 @@ clicar, o rótulo vira "Copiado ✓" por 2 s (classe `.copied`, cor `--ok`).
 **Campo novo no guia** exige três mudanças juntas: o validador (`tools/validar_dados.mjs`, esquema `guiaEpisodio` /
 `opcionaisQuest`), o renderizador (`js/guia.js`) e, se for visual, o `styles.css`.
 
+Um passo do guia pode ter `subpassos` (lista opcional, um só nível — subpasso não contém subpasso): cada subpasso é
+`{texto, navi?}` e vira uma sublista (`ul.step-sublist`) dentro do `<li>` do passo, com botão de `/navi` próprio.
+Suportado pelo validador (`subpasso`/`passo` em `validar_dados.mjs`) e pelo `stepList()` em `js/guia.js`.
+
 Na tabela de `servicos` (e nas demais linhas de tabela do guia), o renderizador usa `linhasNomeadas(t)`
 (`js/guia.js`): cada linha vira um objeto lido pelos **nomes** de `colunas` (`r["Serviço"]`, `r["NPC"]`,
 `r["Onde (/navi)"]`, `r["Custos"]`, `r["Observação"]`) — nunca por índice. Novas tabelas de linhas do guia
