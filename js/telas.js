@@ -42,7 +42,7 @@ function landing() {
 
 function sourceView() {
     const categories = [...new Set(BROWIKI.map(([categoria]) => categoria))].sort(
-        (a, b) => episodeRank(b) - episodeRank(a) || a.localeCompare(b, "pt-BR")
+        (a, b) => episodeRank(b) - episodeRank(a) || a.localeCompare(b, localeAtual())
     );
     return (
         `<div class="page-head"><div><div class="eyebrow">${esc(t("fontes.eyebrow"))}</div>` +
@@ -186,7 +186,7 @@ function bindContent() {
             })
     );
     const filtrarReceitas = debounce((valor) => {
-        const termo = valor.toLocaleLowerCase("pt-BR");
+        const termo = valor.toLocaleLowerCase(localeAtual());
         $$("#recipeRows [data-recipe-row]").forEach((r) => (r.hidden = !r.dataset.search.includes(termo)));
     }, 150);
     $("#recipeSearch")?.addEventListener("input", (e) => filtrarReceitas(e.target.value));

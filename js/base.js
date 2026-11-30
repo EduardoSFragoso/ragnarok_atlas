@@ -65,7 +65,7 @@ function sortEpisodes(groups, epCol) {
     return groups.sort(
         (a, b) =>
             episodeRank(b[0][epCol]) - episodeRank(a[0][epCol]) ||
-            String(a[0][epCol]).localeCompare(String(b[0][epCol]), "pt-BR")
+            String(a[0][epCol]).localeCompare(String(b[0][epCol]), localeAtual())
     );
 }
 
@@ -86,7 +86,7 @@ const rowSearchCache = new WeakMap();
 function rowText(r) {
     let t = rowSearchCache.get(r);
     if (t === undefined) {
-        t = r.join(" ").toLocaleLowerCase("pt-BR");
+        t = r.join(" ").toLocaleLowerCase(localeAtual());
         rowSearchCache.set(r, t);
     }
     return t;

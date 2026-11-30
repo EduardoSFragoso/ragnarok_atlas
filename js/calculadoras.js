@@ -355,7 +355,7 @@ function recipeCatalog(id) {
         `<th>Materiais por receita</th></tr></thead><tbody id="recipeRows">${recipes
             .map(
                 (r) =>
-                    `<tr data-recipe-row data-search="${esc([r.name, ...r.materials.map((m) => m.name)].join(" ").toLocaleLowerCase("pt-BR"))}` +
+                    `<tr data-recipe-row data-search="${esc([r.name, ...r.materials.map((m) => m.name)].join(" ").toLocaleLowerCase(localeAtual()))}` +
                     `">` +
                     `<td><div class="recipe-product"><a class="recipe-select item-label" href="` +
                     `${itemHref(r.name)}" target="_blank" ` +
