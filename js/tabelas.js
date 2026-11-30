@@ -1,56 +1,57 @@
 /* ===== Ragnarök Atlas — js/tabelas.js =====
-   Tabelas de dados: equipamentos, encantamentos, custos e reformas (montagem por view). */
+   Tabelas de dados: equipamentos, encantamentos, custos e reformas (montagem por view).
+   Rótulos via t() (js/i18n.js): as chaves estão no dicionário UI. */
 
 const TABLES = {
     equipamentos: {
         key: "equips",
-        title: "Equipamentos de episódio",
-        desc: "Peças disponíveis, NPCs, materiais de troca e observações.",
+        title: "tabelas.equip.title",
+        desc: "tabelas.equip.desc",
         cols: [
-            ["ep", "Episódio"],
-            ["cat", "Categoria"],
-            ["equip", "Equipamento"],
-            ["npc", "NPC"],
+            ["ep", "tabelas.col.ep"],
+            ["cat", "tabelas.col.cat"],
+            ["equip", "tabelas.col.equip"],
+            ["npc", "tabelas.col.npc"],
             ["navi", "/navi"],
-            ["mat1", "Material"],
-            ["qtd1", "Qtd."],
-            ["mat2", "Material 2"],
-            ["qtd2", "Qtd. 2"],
-            ["obs", "Observação"],
+            ["mat1", "tabelas.col.mat1"],
+            ["qtd1", "tabelas.col.qtd1"],
+            ["mat2", "tabelas.col.mat2"],
+            ["qtd2", "tabelas.col.qtd2"],
+            ["obs", "tabelas.col.obs"],
         ],
         filters: ["ep", "cat"],
     },
     encantamentos: {
         key: "encantos",
-        title: "Encantamentos disponíveis",
-        desc: "Efeitos listados por episódio, equipamento-alvo e slot.",
+        title: "tabelas.enc.title",
+        desc: "tabelas.enc.desc",
         cols: [
-            ["ep", "Episódio"],
-            ["alvo", "Equipamento-alvo"],
-            ["slot", "Slot"],
-            ["efeito", "Tipo de efeito"],
-            ["encanto", "Encantamento"],
-            ["valor", "Efeito"],
-            ["consumido", "Item consumido"],
-            ["chance", "Chance (%)"],
-            ["obs", "Observação"],
+            ["ep", "tabelas.col.ep"],
+            ["alvo", "tabelas.col.alvo"],
+            ["slot", "tabelas.col.slot"],
+            ["efeito", "tabelas.col.efeito"],
+            ["encanto", "tabelas.col.encanto"],
+            ["valor", "tabelas.col.valor"],
+            ["consumido", "tabelas.col.consumido"],
+            ["chance", "tabelas.col.chance"],
+            ["obs", "tabelas.col.obs"],
         ],
         filters: ["ep", "alvo", "slot"],
     },
     custos: {
         key: "custo",
-        title: "Custos de encantamento",
-        desc: "Materiais, quantidades, NPCs e observações para preparar cada encantamento.",
+        title: "tabelas.custos.title",
+        desc: "tabelas.custos.desc",
         cols: [
-            ["ep", "Episódio"],
-            ["alvo", "Equipamento-alvo"],
-            ["slot", "Slot"],
-            ["efeito", "Tipo de efeito"],
-            ["material", "Material"],
-            ["qtd", "Qtd."],
-            ["npc", "NPC / origem"],
+            ["ep", "tabelas.col.ep"],
+            ["alvo", "tabelas.col.alvo"],
+            ["slot", "tabelas.col.slot"],
+            ["efeito", "tabelas.col.efeito"],
+            ["material", "tabelas.col.mat1"],
+            ["qtd", "tabelas.col.qtd1"],
+            ["npc", "tabelas.col.npcOrigem"],
             ["navi", "/navi"],
-            ["obs", "Observação"],
+            ["obs", "tabelas.col.obs"],
         ],
         filters: ["ep", "alvo", "slot"],
     },
@@ -62,14 +63,18 @@ function tableView(view) {
         (a, b) => episodeRank(b) - episodeRank(a)
     );
     return (
-        `<div class="page-head"><div><div class="eyebrow">BIBLIOTECA DE DADOS</div><h1 class="page-title">` +
-        `${config.title}</h1><p class="page-subtitle">${config.desc}</p></div><span class="count-pill">` +
-        `${rows.length} REGISTROS</span></div>${avisoSeFalha(config.key)}<div class="toolbar">` +
-        `<input id="tableSearch" type="search" aria-label="Filtrar a tabela" placeholder="Filtrar por nome, material ` +
-        `ou observação…" value="${esc(globalTerm)}">` +
-        `<select id="episodeFilter" aria-label="Filtrar por episódio"><option value="">Todos os episódios</option>` +
-        `${eps.map((e) => `<option>${esc(e)}</option>`).join("")}</select><button class="button" id="clearFilters">Limpar ` +
-        `filtros</button>` +
+        `<div class="page-head"><div><div class="eyebrow">${esc(t("tabelas.eyebrow"))}</div><h1 class="page-title">` +
+        `${esc(t(config.title))}</h1><p class="page-subtitle">${esc(t(config.desc))}</p></div><span class="count-pill">` +
+        `${rows.length} ${esc(t("tabelas.registros"))}</span></div>${avisoSeFalha(config.key)}<div class="toolbar">` +
+        `<input id="tableSearch" type="search" aria-label="${esc(t("tabelas.filtrarAria"))}" placeholder="${esc(
+            t("tabelas.filtrarPlaceholder")
+        )}" value="${esc(globalTerm)}">` +
+        `<select id="episodeFilter" aria-label="${esc(t("tabelas.filtrarEpAria"))}"><option value="">${esc(
+            t("tabelas.todosEp")
+        )}</option>` +
+        `${eps.map((e) => `<option>${esc(e)}</option>`).join("")}</select><button class="button" id="clearFilters">${esc(
+            t("tabelas.limpar")
+        )}</button>` +
         `</div><div id="tableMount"></div>`
     );
 }
@@ -77,7 +82,7 @@ function tableView(view) {
 function filteredRows(view) {
     const cfg = TABLES[view],
         rows = (db[cfg.key] || []).slice(1).filter((r) => r.some(Boolean));
-    const term = globalTerm.trim().toLocaleLowerCase("pt-BR"),
+    const term = globalTerm.trim().toLocaleLowerCase(localeAtual()),
         ep = $("#episodeFilter")?.value || "";
     return rows.filter((r) => (!term || rowText(r).includes(term)) && (!ep || r[COL[cfg.key].ep] === ep));
 }
@@ -86,7 +91,7 @@ function tableFrame(headers, body, extra = "") {
     return (
         `<div class="table-wrap"><table class="data-table ${extra}"><thead><tr>` +
         `${headers.map((h) => `<th>${h}</th>`).join("")}` +
-        `</tr></thead><tbody>${body || `<tr><td class="empty" colspan="${headers.length}">Nenhum resultado para esse filtro.</td></tr>`}` +
+        `</tr></thead><tbody>${body || `<tr><td class="empty" colspan="${headers.length}">${esc(t("tabelas.vazio"))}</td></tr>`}` +
         `</tbody></table></div>`
     );
 }
@@ -163,8 +168,12 @@ function renderEquipmentTable(rows) {
             return (
                 `<section class="table-section"><div class="table-section-head"><h2>${esc(section[0][K.ep])}` +
                 ` · ${esc(section[0][K.cat])}` +
-                `</h2><span>${new Set(section.map((r) => r[K.equip])).size} equipamentos</span></div>` +
-                `${tableFrame([`Equipamentos · ${esc(section[0][K.cat])}`, "Preço por equipamento"], rowsHtml, "grouped-table")}` +
+                `</h2><span>${new Set(section.map((r) => r[K.equip])).size} ${esc(t("tabelas.equip.contagem"))}</span></div>` +
+                `${tableFrame(
+                    [`${esc(t("tabelas.equip.coluna"))} · ${esc(section[0][K.cat])}`, esc(t("tabelas.equip.custo"))],
+                    rowsHtml,
+                    "grouped-table"
+                )}` +
                 `</section>`
             );
         })
@@ -175,17 +184,25 @@ function renderEquipmentTable(rows) {
     return (
         equipment +
             (showRefiner
-                ? `<section class="table-section"><div class="table-section-head"><h2>Automatron · refinamento</h2>` +
-                  `<span>1 refinador</span></div>${tableFrame(
-                      ["Item", "Refino exigido", "Resultado", "Custo", "Equipamentos compatíveis"],
-                      `<tr><td>${itemLink("Refinador de Automatron")}</td><td>+4 a +6</td><td>+7</td>` +
-                          `<td>30.000.000 Zeny</td>` +
-                          `<td>Colete, Perna e Motor Automatron A/B</td></tr>`,
+                ? `<section class="table-section"><div class="table-section-head"><h2>${esc(t("tabelas.equip.refino.h"))}</h2>` +
+                  `<span>${esc(t("tabelas.equip.refino.contagem"))}</span></div>${tableFrame(
+                      [
+                          esc(t("tabelas.equip.refino.item")),
+                          esc(t("tabelas.equip.refino.exigido")),
+                          esc(t("tabelas.equip.refino.resultado")),
+                          esc(t("tabelas.equip.refino.custo")),
+                          esc(t("tabelas.equip.refino.compativeis")),
+                      ],
+                      `<tr><td>${itemLink("Refinador de Automatron")}</td><td>${esc(t("tabelas.equip.refino.de4a6"))}</td><td>${esc(
+                          t("tabelas.equip.refino.para7")
+                      )}</td>` +
+                          `<td>${esc(t("tabelas.equip.refino.zeny"))}</td>` +
+                          `<td>${esc(t("tabelas.equip.refino.compativeisLista"))}</td></tr>`,
                       "grouped-table"
                   )}` +
                   `</section>`
                 : "") ||
-        `<div class="table-wrap"><table class="data-table"><tbody><tr><td class="empty">Nenhum resultado para esse filtro.</td>` +
+        `<div class="table-wrap"><table class="data-table"><tbody><tr><td class="empty">${esc(t("tabelas.vazio"))}</td>` +
             `</tr></tbody></table></div>`
     );
 }
@@ -208,17 +225,22 @@ function renderEnchantTable(rows) {
                     ).values(),
                 ];
                 const cols = [
-                    [K.slot, "Slot(s)"],
-                    [K.efeito, "Tipo de efeito"],
-                    [K.encanto, "Encantamento", (r) => `<span class="item-label">${itemLink(r[K.encanto])}</span>`],
-                    [K.valor, "Efeito (+11 quando aplicável)", (r) => esc(r[K.valor] || "—")],
+                    [K.slot, t("tabelas.enc.slots")],
+                    [K.efeito, t("tabelas.col.efeito")],
+                    [
+                        K.encanto,
+                        t("tabelas.col.encanto"),
+                        (r) => `<span class="item-label">${itemLink(r[K.encanto])}</span>`,
+                    ],
+                    [K.valor, t("tabelas.enc.valor11"), (r) => esc(r[K.valor] || "—")],
                 ];
                 const body = rowspanBody(dedup, cols, [0, 1]);
                 return (
                     `<section class="table-section"><div class="table-section-head"><h2>${esc(section[0][K.ep])}` +
                     ` · ${esc(section[0][K.alvo])}` +
-                    `</h2><span>${dedup.length} opções</span></div><p class="table-search-note">Os valores são os publicados ` +
-                    `para o equipamento em +11 quando aplicável; nos acessórios, mantive o efeito normal indicado pela referência.</p>` +
+                    `</h2><span>${dedup.length} ${esc(t("tabelas.enc.opcoes"))}</span></div><p class="table-search-note">${esc(
+                        t("tabelas.enc.nota")
+                    )}</p>` +
                     `${tableFrame(
                         cols.map((c) => esc(c[K.alvo])),
                         body,
@@ -228,7 +250,7 @@ function renderEnchantTable(rows) {
                 );
             })
             .join("") ||
-        `<div class="table-wrap"><table class="data-table"><tbody><tr><td class="empty">Nenhum resultado para esse filtro.</td>` +
+        `<div class="table-wrap"><table class="data-table"><tbody><tr><td class="empty">${esc(t("tabelas.vazio"))}</td>` +
             `</tr></tbody></table></div>`
     );
 }
@@ -247,7 +269,7 @@ function renderCostTable(rows) {
                     : renderStandardCostTable(episode, K)
             )
             .join("") ||
-        `<div class="table-wrap"><table class="data-table"><tbody><tr><td class="empty">Nenhum resultado para esse filtro.</td>` +
+        `<div class="table-wrap"><table class="data-table"><tbody><tr><td class="empty">${esc(t("tabelas.vazio"))}</td>` +
             `</tr></tbody></table></div>`
     );
 }
@@ -291,8 +313,10 @@ function renderEpisode19CostTable(episode, K) {
                         : [...uniq.values()]
                               .map(
                                   (g) =>
-                                      `<span class="table-meta">Encantamento ${esc(g[0][K.slot] || "")} · ${esc(g[0][K.efeito] || "")}` +
-                                      `</span>${mats(g)}`
+                                      `<span class="table-meta">${tf("tabelas.custos.encSlot", {
+                                          slot: g[0][K.slot] || "",
+                                          efeito: g[0][K.efeito] || "",
+                                      })}</span>${mats(g)}`
                               )
                               .join("");
                 return (
@@ -303,22 +327,27 @@ function renderEpisode19CostTable(episode, K) {
             .join(""),
         navis = [...new Set(all.map((r) => r[K.navi]).filter(Boolean))],
         tabelaCusto = tableFrame(
-            ["Equipamento", "Slot(s)", "Tipo de efeito", "Materiais por tentativa"],
+            [
+                esc(t("tabelas.col.equip")),
+                esc(t("tabelas.enc.slots")),
+                esc(t("tabelas.col.efeito")),
+                esc(t("tabelas.custos.materiais")),
+            ],
             body,
             "grouped-table align-top"
         );
     return (
         `<section class="table-section"><div class="table-section-head"><h2>${esc(episode[0][K.ep])}` +
-        ` · custo de encantamento</h2>` +
-        `<span>${targets.length} equipamentos</span></div><div class="panel-note cost-summary">` +
-        `<b>Armaduras e acessórios:</b> 35 × ${itemLink("Pétala de Flor Invernal")}` +
-        ` em Vellgunde (${esc(navis[0] || "")}). ` +
-        `A troca entrega <b>1 Peça de Flor Invernal aleatória</b>. Os custos dos encantamentos de armas variam ` +
-        `por slot e estão na tabela.</div>` +
+        ` · ${esc(t("tabelas.custos.custoEnc"))}</h2>` +
+        `<span>${targets.length} ${esc(t("tabelas.equip.contagem"))}</span></div><div class="panel-note cost-summary">` +
+        tf("tabelas.custos.armaduras", {
+            petala: itemLink("Pétala de Flor Invernal"),
+            navi: naviBtn(navis[0] || ""),
+        }) +
+        `</div>` +
         `${
             all.some((r) => /\*/.test(r[K.efeito] || ""))
-                ? '<p class="table-search-note" style="margin:6px 0 10px">* Encantamentos de habilidade de classe 3: valores ' +
-                  "confirmados somente no Hazy Forest (kRO); não constam na bROWiki ou iROWiki.</p>"
+                ? `<p class="table-search-note" style="margin:6px 0 10px">${esc(t("tabelas.custos.classe3"))}</p>`
                 : ""
         }${tabelaCusto}` +
         `</section>`
@@ -376,14 +405,19 @@ function renderStandardCostTable(episode, K) {
                     )
                     .join("");
             const tabelaCusto = tableFrame(
-                ["Equipamento", "Slot(s)", "Tipo de efeito", "Materiais por tentativa"],
+                [
+                    esc(t("tabelas.col.equip")),
+                    esc(t("tabelas.enc.slots")),
+                    esc(t("tabelas.col.efeito")),
+                    esc(t("tabelas.custos.materiais")),
+                ],
                 body,
                 "grouped-table align-top"
             );
             return (
                 `<section class="table-section"><div class="table-section-head"><h2>${esc(episode[0][K.ep])}` +
-                ` · custo por encantamento</h2>` +
-                `<span>${targets.length} peças com o mesmo custo</span></div>${tabelaCusto}` +
+                ` · ${esc(t("tabelas.custos.custoPor"))}</h2>` +
+                `<span>${targets.length} ${esc(t("tabelas.custos.mesmoCusto"))}</span></div>${tabelaCusto}` +
                 `</section>`
             );
         })
@@ -404,7 +438,7 @@ function renderDataTable(view) {
         return;
     }
     const cfg = TABLES[view],
-        cols = cfg.cols.map(([campo, rotulo]) => [COL[cfg.key][campo], rotulo]),
+        cols = cfg.cols.map(([campo, chave]) => [COL[cfg.key][campo], t(chave)]),
         body = rowspanBody(found, cols, cfg.mergeCols || []);
     defineHTML(
         $("#tableMount"),
@@ -417,23 +451,24 @@ function renderDataTable(view) {
 
 function renderReformTable() {
     const f = db.fides || {},
-        term = globalTerm.toLocaleLowerCase("pt-BR");
+        term = globalTerm.toLocaleLowerCase(localeAtual());
     defineHTML(
         $("#reformNote"),
-        `<p class="table-search-note">Armas Adulter Fides (+9 ou mais) viram Vivatus Fides com o ` +
-            `${esc(f.npc?.nome || "Bamdatt")} ${naviBtn("/navi " + (f.npc?.navi || "wolfvill 170/131"))}` +
-            `. ` +
-            `Os três métodos têm o mesmo custo fixo para todas as classes e armas; o Esboço de Arma deve corresponder ` +
-            `à arma desejada.</p>`
+        `<p class="table-search-note">${tf("reforma.nota", {
+            npc: f.npc?.nome || "Bamdatt",
+            navi: naviBtn("/navi " + (f.npc?.navi || "wolfvill 170/131")),
+        })}</p>`
     );
     const classes = (f.classes || []).filter(
         (cl) =>
             !term ||
-            `${cl.classe} ${cl.armas.map((a) => `${a.o} ${a.r}`).join(" ")}`.toLocaleLowerCase("pt-BR").includes(term)
+            `${cl.classe} ${cl.armas.map((a) => `${a.o} ${a.r}`).join(" ")}`
+                .toLocaleLowerCase(localeAtual())
+                .includes(term)
     );
     const ritual = f.metodos?.length
-        ? `<div class="ritual-card"><div class="ritual-head"><h2>Materiais dos rituais</h2>` +
-          `<span class="ritual-note">Iguais para todas as classes e armas · dropam no modo difícil da Mansão da Desilusão</span>` +
+        ? `<div class="ritual-card"><div class="ritual-head"><h2>${esc(t("reforma.rituais.h"))}</h2>` +
+          `<span class="ritual-note">${esc(t("reforma.rituais.nota"))}</span>` +
           `</div><div class="ritual-grid">${f.metodos
               .map(
                   (m) =>
@@ -447,7 +482,7 @@ function renderReformTable() {
         $("#reformConversionMount"),
         ritual +
             tableFrame(
-                ["Classe", "Adulter \u2192 Vivatus"],
+                [esc(t("reforma.col.classe")), esc(t("reforma.col.aderivatus"))],
                 classes
                     .map(
                         (cl) =>
