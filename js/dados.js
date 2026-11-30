@@ -90,12 +90,25 @@ function avisoSeFalha(chave) {
         : "";
 }
 
+/* Busca um JSON no idioma atual: em "en", tenta primeiro data/en/<arquivo> e cai
+   para o caminho original quando não existe (tradução ainda pendente) — um arquivo
+   não traduzido aparece em pt-BR em vez de virar banner de falha. */
+async function carregarJson(path) {
+    if (lang !== "en") return fetch(path);
+    const enPath = path.replace(/^data\//, "data/en/");
+    try {
+        const resposta = await fetch(enPath);
+        if (resposta.ok) return resposta;
+    } catch {}
+    return fetch(path);
+}
+
 /* Carrega cada arquivo JSON separadamente: um erro não derruba o site. */
 async function loadData() {
     const entries = Object.entries(DATA_FILES);
     const resultado = await Promise.allSettled(
         entries.map(async ([key, path]) => {
-            const response = await fetch(path);
+            const response = await carregarJson(path);
             if (!response.ok) throw new Error(`HTTP ${response.status} em ${path}`);
             db[key] = JSON.parse(await response.text());
         })

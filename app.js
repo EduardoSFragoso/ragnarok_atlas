@@ -16,6 +16,7 @@
    acessor lança ReferenceError e cai no catch mostrando o nome do script. */
 const ARQUIVOS_DA_CARGA = [
     ["base", () => [$, $$, esc, itemLink, caixaErroHtml, seguro, defineHTML, el, fmt, debounce]],
+    ["i18n", () => [t, setLang, aplicarLangDocumento, aplicarRotulosTopbar]],
     ["ui", () => [setTheme, setMenu, aplicarBuscaGlobal]],
     ["dados", () => [loadData, resolverColunas]],
     ["tabelas", () => [renderDataTable, renderReformTable, tableView]],

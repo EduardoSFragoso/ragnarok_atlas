@@ -9,48 +9,31 @@ function setView(view) {
         if (on) b.setAttribute("aria-current", "page");
         else b.removeAttribute("aria-current");
     });
-    const names = {
-        inicio: "VISÃO GERAL",
-        guia: "GUIA DE EPISÓDIO",
-        diarias: "MISSÕES DIÁRIAS DE EPISÓDIO",
-        equipamentos: "EQUIPAMENTOS",
-        encantamentos: "ENCANTAMENTOS",
-        custos: "CUSTOS & MATERIAIS",
-        reformas: "REFORMA DE ARMAS",
-        grau: "GRAU & REFINAMENTO",
-        reciclagem: "RECICLAGEM (EP. 19)",
-        calculadoras: "CALCULADORAS",
-        fontes: "FONTES & REFERÊNCIAS",
-    };
-    $("#crumb").textContent = names[view] || "VISÃO GERAL";
+    const crumb = t(`crumb.${view}`);
+    $("#crumb").textContent = crumb || t("crumb.inicio");
     render();
 }
 function landing() {
     return (
-        `<div class="eyebrow">Guia comunitário · Ragnarok Online LATAM</div>
+        `<div class="eyebrow">${esc(t("inicio.eyebrow"))}</div>
 <div class="section-heading">` +
-        `<div><h2>O que você procura?</h2><p>Acesse uma seção ou use a busca no topo para encontrar qualquer dado.</p>` +
+        `<div><h2>${esc(t("inicio.titulo"))}</h2><p>${esc(t("inicio.subtitulo"))}</p>` +
         `</div></div><div class="quick-grid">${[
-            ["guia", "❖", "Guia de Episódio", "Passo a passo da história e secundárias com /navi copiável."],
-            ["diarias", "⟳", "Missões diárias", "Tarefas diárias do episódio com itens e recompensas."],
-            ["equipamentos", "◈", "Equipamentos", "Veja peças por episódio, categoria e NPC."],
-            ["encantamentos", "✳", "Encantamentos", "Compare efeitos disponíveis por slot."],
-            ["custos", "◇", "Custos & materiais", "Veja requisitos, NPCs e materiais de encanto."],
-            ["reformas", "↗", "Reforma de armas", "Consulte conversões, materiais e perda de refino."],
-            ["grau", "⬆", "Grau & Refinamento", "Consulte regras, chances e materiais de melhoria."],
-            [
-                "reciclagem",
-                "♻",
-                "Reciclagem e Globos",
-                "O que o Incinerador devolve pelas armas Vil Invernais e as trocas de Globos do Hoyoyo.",
-            ],
-            ["calculadoras", "∑", "Calculadoras", "Estime chances e resultados de criação."],
-            ["fontes", "↗", "Fontes e referências", "Consulte as páginas de apoio e as observações dos dados."],
+            ["guia", "❖", "inicio.card.guia.t", "inicio.card.guia.d"],
+            ["diarias", "⟳", "inicio.card.diarias.t", "inicio.card.diarias.d"],
+            ["equipamentos", "◈", "inicio.card.equipamentos.t", "inicio.card.equipamentos.d"],
+            ["encantamentos", "✳", "inicio.card.encantamentos.t", "inicio.card.encantamentos.d"],
+            ["custos", "◇", "inicio.card.custos.t", "inicio.card.custos.d"],
+            ["reformas", "↗", "inicio.card.reformas.t", "inicio.card.reformas.d"],
+            ["grau", "⬆", "inicio.card.grau.t", "inicio.card.grau.d"],
+            ["reciclagem", "♻", "inicio.card.reciclagem.t", "inicio.card.reciclagem.d"],
+            ["calculadoras", "∑", "inicio.card.calculadoras.t", "inicio.card.calculadoras.d"],
+            ["fontes", "↗", "inicio.card.fontes.t", "inicio.card.fontes.d"],
         ]
             .map(
-                ([vista, icone, titulo, texto]) =>
+                ([vista, icone, chaveTitulo, chaveTexto]) =>
                     `<button class="quick-card card" data-go="${vista}"><span class="quick-icon">${icone}` +
-                    `</span><h3>${titulo}</h3><p>${texto}</p></button>`
+                    `</span><h3>${esc(t(chaveTitulo))}</h3><p>${esc(t(chaveTexto))}</p></button>`
             )
             .join("")}` +
         `</div>`
@@ -62,38 +45,31 @@ function sourceView() {
         (a, b) => episodeRank(b) - episodeRank(a) || a.localeCompare(b, "pt-BR")
     );
     return (
-        `<div class="page-head"><div><div class="eyebrow">CONSULTA E RASTREABILIDADE</div>` +
-        `<h1 class="page-title">Fontes & referências</h1><p class="page-subtitle">Páginas consultadas como apoio ` +
-        `e referências indicadas para expandir a base.</p>` +
+        `<div class="page-head"><div><div class="eyebrow">${esc(t("fontes.eyebrow"))}</div>` +
+        `<h1 class="page-title">${esc(t("fontes.titulo"))}</h1><p class="page-subtitle">${esc(t("fontes.subtitulo"))}` +
+        `</p>` +
         `</div><span class="count-pill">${BROWIKI.length + HAZY_EP.length + IROWIKI.length + 4}` +
-        ` LINKS</span>` +
-        `</div>${avisoSeFalha("referencias")}<div class="panel-note">Os dados estruturados ficam em arquivos ` +
-        `JSON na pasta <code>data/</code>, reunindo informações da bROWiki e da API do Divine Pride, com apoio ` +
-        `do Hazy Forest e do iRO Wiki como fontes complementares. A permissão para redistribuir os dados e textos ` +
-        `do Divine Pride foi confirmada pelo mantenedor. <br>` +
-        `<b>Aviso:</b> os links de itens abrem no Divine Pride, que mostra o servidor escolhido no próprio site. ` +
-        `Para ver os dados do LATAM, selecione LATAM no seletor de servidor do Divine Pride (a escolha fica salva).<br>` +
-        `<i>Ragnarök Online © Gravity Co., Ltd. Projeto de fãs, sem afiliação com a Gravity Co., Ltd. ou com ` +
-        `seus publicadores; todas as marcas pertencem aos respectivos detentores.</i>` +
-        `</div><div class="section-heading"><div><h2>Bases de dados e licenças</h2></div>` +
-        `</div><div class="source-grid"><article class="card source-card"><h3>API do Divine Pride</h3>` +
-        `<a href="https://www.divine-pride.net/tools/api-doc" target="_blank" rel="noopener noreferrer">Documentação da API ↗</a>` +
-        `<p>Fonte consultada para IDs, ícones e parte dos dados dos itens catalogados.</p>` +
-        `</article><article class="card source-card"><h3>Termos de uso do Divine</h3>` +
+        ` ${esc(t("fontes.links"))}</span>` +
+        `</div>${avisoSeFalha("referencias")}<div class="panel-note">${t("fontes.nota")} <br>` +
+        `${t("fontes.aviso")}<br>` +
+        `${t("fontes.fan")}` +
+        `</div><div class="section-heading"><div><h2>${esc(t("fontes.bases.h"))}</h2></div>` +
+        `</div><div class="source-grid"><article class="card source-card"><h3>${esc(t("fontes.divine.h"))}</h3>` +
+        `<a href="https://www.divine-pride.net/tools/api-doc" target="_blank" rel="noopener noreferrer">${esc(t("fontes.divine.doc"))}</a>` +
+        `<p>${esc(t("fontes.divine.d"))}</p>` +
+        `</article><article class="card source-card"><h3>${esc(t("fontes.termos.h"))}</h3>` +
         `<a href="https://divine.inc/terms" ` +
-        `target="_blank" rel="noopener noreferrer">Ler os termos ↗</a>` +
-        `<p>Dados, textos e ícones da API são conteúdo de terceiros, fora da licença do código do projeto.</p>` +
-        `</article></div><div class="section-heading"><div><h2>Fontes de refino Automatron</h2>` +
-        `<p>Referências do refinador +7 utilizado na seção de equipamentos.</p></div></div>` +
-        `<div class="source-grid"><article class="card source-card"><h3>Refinador de Automatron</h3>` +
+        `target="_blank" rel="noopener noreferrer">${esc(t("fontes.termos.ler"))}</a>` +
+        `<p>${esc(t("fontes.termos.d"))}</p>` +
+        `</article></div><div class="section-heading"><div><h2>${esc(t("fontes.automatron.h"))}</h2>` +
+        `<p>${esc(t("fontes.automatron.p"))}</p></div></div>` +
+        `<div class="source-grid"><article class="card source-card"><h3>${esc(t("fontes.autoRef.h"))}</h3>` +
         `<a href="https://ragnaplace.com/pt/laro-pt/item/100252/refinador-de-automatron" target="_blank" rel="noopener ` +
-        `noreferrer">RagnaPlace · registro LATAM ↗</a>` +
-        `<p>Dados de refino e equipamentos compatíveis.</p></article><article class="card source-card">` +
-        `<h3>Hazy Forest · Enchants: Glacier Weapons</h3><a href="https://hazyforest.com/enchants:glacier_weapons" ` +
-        `target="_blank" rel="noopener noreferrer">Hazy Forest (wiki do kRO) ↗</a>` +
-        `<p>Detalhamento dos encantos de habilidade de classe 3 das Armas Invernais (custos e drops não confirmados ` +
-        `na bROWiki/iROWiki). Os rótulos entre parênteses, como <code>Cristal Invernal (Kagerou)</code>, seguem ` +
-        `os nomes oficiais das pedras de encantamento no LATAM.</p>` +
+        `noreferrer">${esc(t("fontes.autoRef.l"))}</a>` +
+        `<p>${esc(t("fontes.autoRef.d"))}</p></article><article class="card source-card">` +
+        `<h3>${esc(t("fontes.hazyGlacier.h"))}</h3><a href="https://hazyforest.com/enchants:glacier_weapons" ` +
+        `target="_blank" rel="noopener noreferrer">${esc(t("fontes.hazyGlacier.l"))}</a>` +
+        `<p>${esc(t("fontes.hazyGlacier.d"))}</p>` +
         `</article></div>${categories
             .map(
                 (cat) =>
@@ -103,45 +79,36 @@ function sourceView() {
                             ([, nome, url]) =>
                                 `<article class="card source-card"><h3>${esc(nome)}</h3><a href="${esc(url)}` +
                                 `" target="_blank" rel="noopener ` +
-                                `noreferrer">Abrir página no bROWiki ↗</a>` +
+                                `noreferrer">${esc(t("fontes.browiki.l"))}</a>` +
                                 `</article>`
                         )
                         .join("")}` +
                     `</div>`
             )
             .join("")}` +
-        `<div class="section-heading"><div><h2>Hazy Forest (fonte complementar)</h2>` +
-        `<p>Páginas dos episódios ` +
-        `usadas nas missões diárias e nos consumos (wiki do kRO).</p>` +
+        `<div class="section-heading"><div><h2>${esc(t("fontes.hazy.h"))}</h2>` +
+        `<p>${esc(t("fontes.hazy.p"))}` +
         `</div></div><div class="source-grid">${HAZY_EP.map(
             ([, nome, url]) =>
                 `<article class="card source-card"><h3>${esc(nome)}</h3><a href="${esc(url)}` +
                 `" target="_blank" rel="noopener ` +
-                `noreferrer">Abrir página no Hazy Forest ↗</a>` +
+                `noreferrer">${esc(t("fontes.hazy.l"))}</a>` +
                 `</article>`
         ).join("")}` +
-        `</div><div class="section-heading"><div><h2>iRO Wiki (fonte complementar)</h2>` +
-        `<p>Conferência dos passos ` +
-        `dos episódios 19, 18, 17.2 e 17.1 e das missões diárias.</p>` +
+        `</div><div class="section-heading"><div><h2>${esc(t("fontes.irowiki.h"))}</h2>` +
+        `<p>${esc(t("fontes.irowiki.p"))}` +
         `</div></div><div class="source-grid">${IROWIKI.map(
             ([, nome, url]) =>
                 `<article class="card source-card"><h3>${esc(nome)}</h3><a href="${esc(url)}` +
                 `" target="_blank" rel="noopener ` +
-                `noreferrer">Abrir página no iRO Wiki ↗</a>` +
+                `noreferrer">${esc(t("fontes.irowiki.l"))}</a>` +
                 `</article>`
         ).join("")}` +
-        `</div><div class="section-heading"><div><h2>Notas da base</h2><p>Os arquivos de dados em JSON podem ` +
-        `ser editados para manter o conteúdo atualizado.</p>` +
-        `</div></div><div class="card source-card"><p><b>Dados estruturados:</b> equipamentos, custos de encantamento, ` +
-        `encantamentos disponíveis, fontes de obtenção e reformas de armas.</p>` +
-        `<p><b>Receitas e calculadoras:</b> oito arquivos por habilidade na pasta <code>data/</code>. O site ` +
-        `lê esses JSONs diretamente, sem etapa de build.</p>` +
-        `<p><b>Mapas de IDs (referência de busca):</b> <code>tools/itens_hazy_kr.json</code> (drops do Hazy Forest: ` +
-        `kRO → id/nome PT), <code>tools/skills_hazy_ids.json</code> (habilidades e pedras de encantamento do ` +
-        `Hazy Forest: kRO → id/handle/PT) e <code>tools/skills_pt_ids.json</code> (nome PT → id) registram os ` +
-        `IDs já consultados no Divine Pride para evitar buscas repetidas.</p>` +
-        `<p><b>Licenças:</b> a página arquivada “bROWiki” declara CC BY 3.0 para contribuições; o código original ` +
-        `está sob MIT; conteúdos de terceiros são regidos por seus respectivos direitos.</p>` +
+        `</div><div class="section-heading"><div><h2>${esc(t("fontes.notas.h"))}</h2><p>${esc(t("fontes.notas.p"))}</p>` +
+        `</div></div><div class="card source-card"><p>${t("fontes.notas.estruturados")}</p>` +
+        `<p>${t("fontes.notas.receitas")}</p>` +
+        `<p>${t("fontes.notas.mapas")}</p>` +
+        `<p>${t("fontes.notas.licencas")}</p>` +
         `</div>`
     );
 }
