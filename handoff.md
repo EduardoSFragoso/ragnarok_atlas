@@ -140,15 +140,27 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   de `data/colunas.json`, e o fallback carrega os dados pt sem quebrar. Já traduzidos (partes 1 e 2): flechas, toxina,
   veneno, runas, preparar, manipular, farmacia, culinaria, reforma + `reforma_fides.json`; equips, custo, encantos,
   fontes, `recompensas_episodio.json` e `referencias.json` (aqui, só prosa visível: links browiki/hazy/irowiki e
-  itens_conhecidos/ep19_ids ficam pt). Pendentes: `guia_episodio.json`, `reforma_pagina.json`;
-  `itens_divine_pride.json` não precisa de EN (só mapeia nome→ID).
+  itens_conhecidos/ep19_ids ficam pt). **Parte 3 (concluída)**: `guia_episodio.json` e `reforma_pagina.json`
+  (nesta, só `notas`/`nota` e os nomes de método "Reforma Comum/Incomum/Inferior"; itens/NPCs/`o`/`r`/`mats`
+  ficam pt). Pendente: nenhum — `itens_divine_pride.json` não precisa de EN (só mapeia nome→ID).
+  **Contrato do guia**: os valores dos arrays `colunas` dentro de `data/guia_episodio.json` são chaves de
+  contrato em pt (`linhasNomeadas()` em `js/guia.js` indexa as linhas por eles, ex. `r["Serviço"]`) —
+  **ficam pt também em `data/en/guia_episodio.json`**; o rótulo exibido vem de `colLabel()` → chaves
+  `guia.col.*` do dicionário (todas as 24 colunas têm chave pt e en). As tabelas de embarque/grupos usam
+  `colLabel()` desde a parte 3 (antes usavam `esc()` direto). "Legado do Sábio": nome do **episódio** 17.2 é
+  "Sage's Legacy" (iRO); "Legacy of the Wise One" é a quest principal — não trocar um pelo outro.
   **Terminologia EN segue o iRO/irowiki** (Flee, HIT, After-cast delay, ATK/MATK, MDEF, CRIT, STR/DEX/LUK).
   **Não traduzir**: nomes de item/produto/material (identificadores de link via
   `itemLink()` → `itens_divine_pride.json`), NPC, `/navi`, mapas e classes.
 - **Sentinelas bilíngues no código**: onde o JS compara valores de `data/`, aceitar pt e en — `calculadoras.js`
   (`/não indicada|not listed/i` na dificuldade de Preparar Poção) e `diarias.js` (`/^(sim|yes)$/i` na coluna Incluir
   e `/^(missão diária|daily quest)$/i` nos tipos). O teste do botão de idioma (`tools/site.test.mjs`) cobre os
-  totais de diárias em EN e falha se o sentinela regredir ao pt-only.
+  totais de diárias em EN e falha se o sentinela regredir ao pt-only. O mesmo teste cobre o guia em EN
+  ("The Royal Banquet") e a volta ao pt ("Banquete Real").
+- **Chrome da view Reforma**: `js/reforma.js` usava strings fixas em pt no `reformView()`/`fidesBonus()`/
+  `refMulti()`; desde a parte 3 tudo passa por `t()`/`tf()` (chaves `reforma.*` novas). Correção de bug
+  embutida: o painel de Minerais imprimia o literal `${naviBtn(...)}` (string entre aspas simples) —
+  agora interpola via `tf("reforma.mineraisP", { navi })`; base do snapshot regravada por causa disso.
 - **Validação**: `npm run validar:en` (`node tools/validar_dados.mjs --sub en --opcional`) valida `data/en/` contra
   o `colunas.json` EN; arquivo ausente vira **aviso** ("tradução pendente"), não erro. `validar(dir, { sub, opcional })`
   também é exportado para os testes (`tools/validar_dados.test.mjs` cobre os dois modos). Ícones são compartilhados
