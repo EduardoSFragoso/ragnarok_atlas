@@ -216,16 +216,23 @@ const reformaPagina = objeto({
 });
 
 /* ===== Verificações por arquivo ===== */
-function lerJson(dir, arquivo, c) {
-    const caminho = path.join(dir, "data", arquivo);
+/* `sub` valida um subdiretório de idioma (ex.: "en" -> data/en/); em modo
+   `opcional`, arquivo ausente é aviso (tradução incremental), não erro. */
+function lerJson(dir, arquivo, c, { sub = "", opcional = false } = {}) {
+    const caminho = path.join(dir, "data", sub, arquivo);
+    const rotulo = sub ? `data/${sub}/${arquivo}` : `data/${arquivo}`;
     if (!existsSync(caminho)) {
-        c.erro(`data/${arquivo}`, "arquivo ausente");
+        if (opcional) {
+            c.aviso(rotulo, "arquivo ausente (tradução pendente)");
+            return undefined;
+        }
+        c.erro(rotulo, "arquivo ausente");
         return undefined;
     }
     try {
         return JSON.parse(readFileSync(caminho, "utf8"));
     } catch (e) {
-        c.erro(`data/${arquivo}`, `JSON inválido (${e.message})`);
+        c.erro(rotulo, `JSON inválido (${e.message})`);
         return undefined;
     }
 }
@@ -233,8 +240,8 @@ function lerJson(dir, arquivo, c) {
 /* data/colunas.json: por tabela, "arquivo" (JSON em data/), "colunas" (layout lido pelo
    app) e "campos" (nome lógico -> nome da coluna: COL.<tabela>.<campo> no site e
    registros("<tabela>") nas ferramentas Python). */
-function validarContrato(colunas, c) {
-    const p = "data/colunas.json";
+function validarContrato(colunas, c, sub = "") {
+    const p = sub ? `data/${sub}/colunas.json` : "data/colunas.json";
     dicionario(objeto({ arquivo: texto, colunas: lista(texto, { min: 1 }), campos: dicionario(texto) }))(colunas, p, c);
     for (const [tabela, def] of Object.entries(colunas)) {
         if (tipo(def) !== "objeto" || !Array.isArray(def.colunas)) continue;
@@ -253,8 +260,8 @@ function validarContrato(colunas, c) {
     }
 }
 
-function validarTabela(arquivo, dados, esperado, c) {
-    const p = `data/${arquivo}`;
+function validarTabela(arquivo, dados, esperado, c, sub = "") {
+    const p = sub ? `data/${sub}/${arquivo}` : `data/${arquivo}`;
     if (!Array.isArray(dados) || dados.length === 0) return c.erro(p, "esperava lista não vazia de linhas");
     const atual = Object.keys(dados[0] ?? {});
     const faltam = esperado.filter((k) => !atual.includes(k));
@@ -281,8 +288,8 @@ function validarTabela(arquivo, dados, esperado, c) {
     });
 }
 
-function validarGuia(dados, c) {
-    const p = "data/guia_episodio.json";
+function validarGuia(dados, c, sub = "") {
+    const p = sub ? `data/${sub}/guia_episodio.json` : "data/guia_episodio.json";
     lista(guiaEpisodio, { min: 1 })(dados, p, c);
     if (!Array.isArray(dados)) return;
     const ids = new Set();
@@ -301,8 +308,8 @@ function validarGuia(dados, c) {
     });
 }
 
-function validarRecompensas(dados, c) {
-    const p = "data/recompensas_episodio.json";
+function validarRecompensas(dados, c, sub = "") {
+    const p = sub ? `data/${sub}/recompensas_episodio.json` : "data/recompensas_episodio.json";
     objeto(
         {
             episodios: (v, q, cc) => {
@@ -335,36 +342,48 @@ function validarIcones(dir, itens, refs, c) {
 }
 
 /* ===== Entrada principal ===== */
-export function validar(dir) {
+export function validar(dir, { sub = "", opcional = false } = {}) {
     const c = contexto();
-    const colunas = lerJson(dir, "colunas.json", c);
-    if (colunas !== undefined) validarContrato(colunas, c);
+    const opts = { sub, opcional };
+    const rotulo = (arquivo) => (sub ? `data/${sub}/${arquivo}` : `data/${arquivo}`);
+    const colunas = lerJson(dir, "colunas.json", c, opts);
+    if (colunas !== undefined) validarContrato(colunas, c, sub);
     for (const [arquivo, chave] of Object.entries(TABELAS)) {
-        const d = lerJson(dir, arquivo, c);
+        const d = lerJson(dir, arquivo, c, opts);
         const esperado = colunas?.[chave]?.colunas;
-        if (colunas !== undefined && !Array.isArray(esperado)) c.erro("data/colunas.json", `falta a tabela "${chave}"`);
-        else if (d !== undefined && Array.isArray(esperado)) validarTabela(arquivo, d, esperado, c);
+        if (colunas !== undefined && !Array.isArray(esperado))
+            c.erro(rotulo("colunas.json"), `falta a tabela "${chave}"`);
+        else if (d !== undefined && Array.isArray(esperado)) validarTabela(arquivo, d, esperado, c, sub);
     }
 
-    const guia = lerJson(dir, "guia_episodio.json", c);
-    if (guia !== undefined) validarGuia(guia, c);
-    const rec = lerJson(dir, "recompensas_episodio.json", c);
-    if (rec !== undefined) validarRecompensas(rec, c);
-    const refs = lerJson(dir, "referencias.json", c);
-    if (refs !== undefined) referencias(refs, "data/referencias.json", c);
-    const fides = lerJson(dir, "reforma_fides.json", c);
-    if (fides !== undefined) reformaFides(fides, "data/reforma_fides.json", c);
-    const pagina = lerJson(dir, "reforma_pagina.json", c);
-    if (pagina !== undefined) reformaPagina(pagina, "data/reforma_pagina.json", c);
-    const itens = lerJson(dir, "itens_divine_pride.json", c);
-    if (itens !== undefined) dicionario(inteiro)(itens, "data/itens_divine_pride.json", c);
+    const guia = lerJson(dir, "guia_episodio.json", c, opts);
+    if (guia !== undefined) validarGuia(guia, c, sub);
+    const rec = lerJson(dir, "recompensas_episodio.json", c, opts);
+    if (rec !== undefined) validarRecompensas(rec, c, sub);
+    const refs = lerJson(dir, "referencias.json", c, opts);
+    if (refs !== undefined) referencias(refs, rotulo("referencias.json"), c);
+    const fides = lerJson(dir, "reforma_fides.json", c, opts);
+    if (fides !== undefined) reformaFides(fides, rotulo("reforma_fides.json"), c);
+    const pagina = lerJson(dir, "reforma_pagina.json", c, opts);
+    if (pagina !== undefined) reformaPagina(pagina, rotulo("reforma_pagina.json"), c);
+    const itens = lerJson(dir, "itens_divine_pride.json", c, opts);
+    if (itens !== undefined) dicionario(inteiro)(itens, rotulo("itens_divine_pride.json"), c);
     validarIcones(dir, itens, refs, c);
     return { erros: c.erros, avisos: c.avisos };
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-    const raiz = path.resolve(process.argv[2] ?? path.join(path.dirname(fileURLToPath(import.meta.url)), ".."));
-    const { erros, avisos } = validar(raiz);
+    const args = process.argv.slice(2);
+    let sub = "";
+    let opcional = false;
+    const posicionais = [];
+    for (let i = 0; i < args.length; i++) {
+        if (args[i] === "--sub") sub = args[++i] ?? "";
+        else if (args[i] === "--opcional") opcional = true;
+        else posicionais.push(args[i]);
+    }
+    const raiz = path.resolve(posicionais[0] ?? path.join(path.dirname(fileURLToPath(import.meta.url)), ".."));
+    const { erros, avisos } = validar(raiz, { sub, opcional });
     for (const a of avisos) console.warn(`⚠ ${a}`);
     for (const e of erros) console.error(`✖ ${e}`);
     if (erros.length) {

@@ -408,14 +408,16 @@ function syncRecipeChoice() {
                 const nums = [...text.matchAll(/[+−-]?\d+(?:[,.]\d+)?/g)].map((x) =>
                     Number(x[0].replace("−", "-").replace(",", "."))
                 );
+                /* A dificuldade pode estar em pt ("Não indicada") ou en ("Not listed"),
+                   conforme o idioma dos dados carregados. */
                 if (nums.length) field.value = nums[0];
-                else if (text.toLowerCase().includes("não indicada")) field.value = 0;
+                else if (/não indicada|not listed/i.test(text)) field.value = 0;
                 const note = section.querySelector("[data-difficulty-range]");
                 if (note) {
                     note.textContent =
                         nums.length > 1
                             ? tf("calc.dificuldadeVariavel", { texto: text, menor: fmt(nums[0]) })
-                            : text.toLowerCase().includes("não indicada")
+                            : /não indicada|not listed/i.test(text)
                               ? t("calc.dificuldadeAusente")
                               : tf("calc.dificuldadeReceita", { texto: text });
                     note.hidden = false;
