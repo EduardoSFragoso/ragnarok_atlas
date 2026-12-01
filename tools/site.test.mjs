@@ -269,6 +269,26 @@ describe("botão de idioma (js/i18n.js)", () => {
         assert.equal(doc.querySelector('[data-i18n="nav.inicio"]').textContent, "Visão geral");
         assert.equal(doc.documentElement.lang, "pt-BR");
     });
+
+    test('diárias em EN usam os dados traduzidos (fontes com "Yes" entram nos totais)', async () => {
+        const s = await abrir({ acelerarTempo: 20 });
+        await esperar(50);
+        const doc = s.w.document;
+        doc.querySelector("#langToggle").click();
+        await esperar(80);
+        s.ev("setView('diarias')");
+        await esperar(80);
+        const texto = doc.querySelector("#content").textContent;
+        /* Episódios vêm de data/en/fontes_de_obtencao.json (label EN no select). */
+        assert.match(doc.querySelector("#diaSelect").textContent, /Path of Prayer \(Ep\. 18 – Gray Wolf\)/);
+        /* Linhas "Yes" somam nos totais (o sentinela antigo só entendia "sim" e
+           deixaria o ganho do dia vazio). */
+        assert.match(texto, /Daily earnings: Pétala de Flor Invernal: \d+/);
+        /* Plural EN correto na contagem das seções do guia. */
+        assert.match(texto, /dailies/);
+        doc.querySelector("#langToggle").click(); // deixa o estado pt para os testes seguintes
+        await esperar(80);
+    });
 });
 
 describe("guarda de carga (app.js)", () => {
