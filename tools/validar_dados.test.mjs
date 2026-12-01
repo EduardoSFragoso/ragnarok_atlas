@@ -195,3 +195,37 @@ test("pega arquivo errado ou ausente no contrato colunas.json", () => {
     assert.match(m, /colunas\.json\.custo\.arquivo: esperava "custo_de_encantamento\.json"/);
     assert.match(m, /colunas\.json\.runas: campo obrigatório ausente: "arquivo"/);
 });
+
+test("subdiretório de idioma: ausente vira aviso em modo opcional e erro fora dele", () => {
+    const dir = copiaComMutacao(({ dir }) => {
+        rmSync(path.join(dir, "data", "en"), { recursive: true, force: true }); // data/ sem data/en/
+    });
+    /* Sem --opcional: data/en/colunas.json ausente é erro, como na raiz. */
+    const r = validar(dir, { sub: "en" });
+    assert.match(mensagens(r), /data\/en\/colunas\.json: arquivo ausente/);
+    /* Com opcional: só avisos de tradução pendente, nenhum erro. */
+    const r2 = validar(dir, { sub: "en", opcional: true });
+    assert.deepEqual(r2.erros, []);
+    assert.match(r2.avisos.join("\n"), /data\/en\/colunas\.json: arquivo ausente \(tradução pendente\)/);
+});
+
+test("subdiretório de idioma: valida schema do data/en real contra o colunas.json EN", () => {
+    const { erros, avisos } = validar(RAIZ, { sub: "en", opcional: true });
+    assert.deepEqual(erros, []);
+    /* Avisos só podem ser arquivos pendentes, nunca contrato quebrado. */
+    for (const a of avisos) assert.match(a, /tradução pendente|ícone/);
+});
+
+test("subdiretório de idioma: pega contrato quebrado dentro de data/en", () => {
+    const dir = copiaComMutacao(({ dir }) => {
+        const pasta = path.join(dir, "data", "en");
+        mkdirSync(pasta, { recursive: true });
+        const colunas = JSON.parse(readFileSync(path.join(RAIZ, "data", "en", "colunas.json"), "utf8"));
+        colunas.flechas.campos.produto = "Coluna que não existe";
+        writeFileSync(path.join(pasta, "colunas.json"), JSON.stringify(colunas));
+    });
+    assert.match(
+        mensagens(validar(dir, { sub: "en", opcional: true })),
+        /data\/en\/colunas\.json\.flechas\.campos\.produto/
+    );
+});

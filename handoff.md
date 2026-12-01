@@ -133,8 +133,22 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   passam por `itemLink()`/colunas e ficam como estão. `tools/` tem checagens ad hoc de cobertura de chaves; o teste
   do botão de idioma (`tools/site.test.mjs`) cobre o toggle e o fallback de conteúdo.
 - **Conteúdo** não passa pelo dicionário: em `lang === "en"`, `loadData()` (`js/dados.js`, `carregarJson`) tenta
-  `data/en/<arquivo>` e, sem o arquivo, usa o de `data/` (fallback por arquivo, sem banner falso). A tradução dos
-  JSONs para `data/en/` é pendência documentada; `colunas.json` em EN troca os cabeçalhos das tabelas.
+  `data/en/<arquivo>` e, sem o arquivo, usa o de `data/` (fallback por arquivo, sem banner falso). A tradução é
+  **incremental, por arquivo**: existir `data/en/<arquivo>` vira conteúdo EN; senão, pt-BR.
+- **`data/en/colunas.json`** traduz `colunas`/`campos` de cada tabela JUNTO com o arquivo EN correspondente
+  (o app lê colunas por nome): tabela com dados ainda pendentes mantém os **nomes de coluna em pt** idênticos aos
+  de `data/colunas.json`, e o fallback carrega os dados pt sem quebrar. Já traduzidos (parte 1): flechas, toxina,
+  veneno, runas, preparar, manipular, farmacia, culinaria, reforma + `reforma_fides.json`. Pendentes: equips, custo,
+  encantos, fontes, `guia_episodio.json`, `recompensas_episodio.json`, `referencias.json`, `reforma_pagina.json`,
+  `itens_divine_pride.json`. **Não traduzir**: nomes de item/produto/material (identificadores de link via
+  `itemLink()` → `itens_divine_pride.json`), NPC, `/navi`, mapas e classes.
+- **Sentinelas bilíngues no código**: onde o JS compara valores de `data/`, aceitar pt e en — `calculadoras.js`
+  (`/não indicada|not listed/i` na dificuldade de Preparar Poção) e, quando `fontes_de_obtencao.json` for
+  traduzido, `diarias.js` (`=== "sim"` e tipos `"Missão diária"`/`"Instância diária"`).
+- **Validação**: `npm run validar:en` (`node tools/validar_dados.mjs --sub en --opcional`) valida `data/en/` contra
+  o `colunas.json` EN; arquivo ausente vira **aviso** ("tradução pendente"), não erro. `validar(dir, { sub, opcional })`
+  também é exportado para os testes (`tools/validar_dados.test.mjs` cobre os dois modos). Ícones são compartilhados
+  (validados por ID na raiz, não no sub).
 - `fmt()` formata números com o locale do idioma (`en-US`/`pt-BR`). Novos textos de interface devem usar `t()`,
   nunca string fixa em pt-BR.
 

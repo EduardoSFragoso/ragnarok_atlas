@@ -1,0 +1,528 @@
+{
+    "gerado": "2026-11-18",
+    "fonte": "https://browiki.org/wiki/Aldeia_do_Lobo_Cinzento",
+    "npc": {
+        "nome": "Bamdatt",
+        "navi": "wolfvill 170/131"
+    },
+    "requisitos": [
+        "Minimum refine to reform: +9.",
+        "The Weapon Sketch must match the desired weapon."
+    ],
+    "metodos": [
+        {
+            "nome": "Basic Ritual",
+            "nota": "Loses 5 refine levels",
+            "mats": [
+                [
+                    200,
+                    "Fragmento de Ametista"
+                ],
+                [
+                    50,
+                    "Óleo Ungido"
+                ],
+                [
+                    50,
+                    "Água Ungida"
+                ],
+                [
+                    50,
+                    "Sudário Santo"
+                ],
+                [
+                    10,
+                    "Esboço de Arma"
+                ]
+            ]
+        },
+        {
+            "nome": "Advanced Ritual",
+            "nota": "Loses 1 refine level",
+            "mats": [
+                [
+                    400,
+                    "Fragmento de Ametista"
+                ],
+                [
+                    200,
+                    "Óleo Ungido"
+                ],
+                [
+                    200,
+                    "Água Ungida"
+                ],
+                [
+                    200,
+                    "Sudário Santo"
+                ],
+                [
+                    30,
+                    "Esboço de Arma"
+                ]
+            ]
+        },
+        {
+            "nome": "Fides Reformer",
+            "nota": "Keeps refine and cards",
+            "mats": [
+                [
+                    400,
+                    "Fragmento de Ametista"
+                ]
+            ]
+        }
+    ],
+    "classes": [
+        {
+            "classe": "Cavaleiros Draconianos",
+            "armas": [
+                {
+                    "o": "Arpão Adulter Fides",
+                    "r": "Arpão Vivatus Fides"
+                },
+                {
+                    "o": "Bastarda Adulter Fides",
+                    "r": "Bastarda Vivatus Fides"
+                }
+            ]
+        },
+        {
+            "classe": "Guardiões Imperiais",
+            "armas": [
+                {
+                    "o": "Espada Adulter Fides",
+                    "r": "Espada Vivatus Fides"
+                },
+                {
+                    "o": "Lança Adulter Fides",
+                    "r": "Lança Vivatus Fides"
+                }
+            ]
+        },
+        {
+            "classe": "Magus",
+            "armas": [
+                {
+                    "o": "Bastão Adulter Fides",
+                    "r": "Bastão Vivatus Fides"
+                },
+                {
+                    "o": "Báculo Adulter Fides",
+                    "r": "Báculo Vivatus Fides"
+                }
+            ]
+        },
+        {
+            "classe": "Elementalistas",
+            "armas": [
+                {
+                    "o": "Grimório Adulter Fides",
+                    "r": "Grimório Vivatus Fides"
+                },
+                {
+                    "o": "Livro Adulter Fides",
+                    "r": "Livro Vivatus Fides"
+                }
+            ]
+        },
+        {
+            "classe": "Falcões do Vento",
+            "armas": [
+                {
+                    "o": "Arco Adulter Fides",
+                    "r": "Arco Vivatus Fides"
+                },
+                {
+                    "o": "Balista Adulter Fides",
+                    "r": "Balista Vivatus Fides"
+                }
+            ]
+        },
+        {
+            "classe": "Maestros",
+            "armas": [
+                {
+                    "o": "Harpa Adulter Fides",
+                    "r": "Harpa Vivatus Fides"
+                },
+                {
+                    "o": "Violino Adulter Fides",
+                    "r": "Violino Vivatus Fides"
+                }
+            ]
+        },
+        {
+            "classe": "Divas",
+            "armas": [
+                {
+                    "o": "Açoite Adulter Fides",
+                    "r": "Açoite Vivatus Fides"
+                },
+                {
+                    "o": "Chicote Adulter Fides",
+                    "r": "Chicote Vivatus Fides"
+                }
+            ]
+        },
+        {
+            "classe": "Engenheiros",
+            "armas": [
+                {
+                    "o": "Clava Adulter Fides",
+                    "r": "Clava Vivatus Fides"
+                },
+                {
+                    "o": "Lábris Adulter Fides",
+                    "r": "Lábris Vivatus Fides"
+                }
+            ]
+        },
+        {
+            "classe": "Cientistas",
+            "armas": [
+                {
+                    "o": "Maça Adulter Fides",
+                    "r": "Maça Vivatus Fides"
+                },
+                {
+                    "o": "Rapieira Adulter Fides",
+                    "r": "Rapieira Vivatus Fides"
+                }
+            ]
+        },
+        {
+            "classe": "Executores",
+            "armas": [
+                {
+                    "o": "Chakram Adulter Fides",
+                    "r": "Chakram Vivatus Fides"
+                },
+                {
+                    "o": "Katar Adulter Fides",
+                    "r": "Katar Vivatus Fides"
+                }
+            ]
+        },
+        {
+            "classe": "Mandraques",
+            "armas": [
+                {
+                    "o": "Adaga Adulter Fides",
+                    "r": "Adaga Vivatus Fides"
+                },
+                {
+                    "o": "Besta Adulter Fides",
+                    "r": "Besta Vivatus Fides"
+                }
+            ]
+        },
+        {
+            "classe": "Cardeais",
+            "armas": [
+                {
+                    "o": "Bíblia Adulter Fides",
+                    "r": "Bíblia Vivatus Fides"
+                },
+                {
+                    "o": "Cetro Adulter Fides",
+                    "r": "Cetro Vivatus Fides"
+                }
+            ]
+        },
+        {
+            "classe": "Inquisidores",
+            "armas": [
+                {
+                    "o": "Garra Adulter Fides",
+                    "r": "Garra Vivatus Fides"
+                },
+                {
+                    "o": "Manopla Adulter Fides",
+                    "r": "Manopla Vivatus Fides"
+                }
+            ]
+        },
+        {
+            "classe": "Shinkiro e Shiranui",
+            "armas": [
+                {
+                    "o": "Huuma Adulter Fides",
+                    "r": "Huuma Vivatus Fides"
+                },
+                {
+                    "o": "Shuriken Adulter Fides",
+                    "r": "Shuriken Vivatus Fides"
+                }
+            ]
+        },
+        {
+            "classe": "Animistas",
+            "armas": [
+                {
+                    "o": "Cauda de Gato Adulter Fides",
+                    "r": "Cauda de Gato Vivatus Fides"
+                },
+                {
+                    "o": "Rabo-de-Gato Adulter Fides",
+                    "r": "Rabo-de-Gato Vivatus Fides"
+                }
+            ]
+        },
+        {
+            "classe": "Mestres Celestiais",
+            "armas": [
+                {
+                    "o": "Manual Adulter Fides",
+                    "r": "Manual Vivatus Fides"
+                },
+                {
+                    "o": "Compêndio Adulter Fides",
+                    "r": "Compêndio Vivatus Fides"
+                }
+            ]
+        },
+        {
+            "classe": "Ascetas das Almas",
+            "armas": [
+                {
+                    "o": "Cajado Adulter Fides",
+                    "r": "Cajado Vivatus Fides"
+                },
+                {
+                    "o": "Varinha Adulter Fides",
+                    "r": "Varinha Vivatus Fides"
+                }
+            ]
+        },
+        {
+            "classe": "Guerrilheiros",
+            "armas": [
+                {
+                    "o": "Espingarda Adulter Fides",
+                    "r": "Espingarda Vivatus Fides"
+                },
+                {
+                    "o": "Granadeira Adulter Fides",
+                    "r": "Granadeira Vivatus Fides"
+                },
+                {
+                    "o": "Metralhadora Adulter Fides",
+                    "r": "Metralhadora Vivatus Fides"
+                },
+                {
+                    "o": "Revólver Adulter Fides",
+                    "r": "Revólver Vivatus Fides"
+                },
+                {
+                    "o": "Rifle Adulter Fides",
+                    "r": "Rifle Vivatus Fides"
+                }
+            ]
+        }
+    ],
+    "bonus": {
+        "regras": [
+            "No refine or card loss when adding random bonuses.",
+            "Weapons get up to 2 random bonuses at once and can be reset as many times as you want.",
+            "Adulter bonus values are lower than Vivatus's (weaker version) and roll within the ranges below."
+        ],
+        "variaveis": [
+            {
+                "nome": "[PROPERTY]",
+                "opcoes": "Water, Fire, Earth, Wind, Poison, Holy, Shadow, Ghost, Undead or Neutral"
+            },
+            {
+                "nome": "[RACE]",
+                "opcoes": "Fish, Demon, Plant, Insect, Formless, Angel, Undead, Demihuman, Brute or Dragon"
+            },
+            {
+                "nome": "[SIZE]",
+                "opcoes": "Small, Medium and Large"
+            }
+        ],
+        "combinadores": {
+            "adulter": [
+                "Pontifex da Coragem",
+                "Pontifex da Sabedoria"
+            ],
+            "vivatus": [
+                "Pontifex da Tenacidade",
+                "Pontifex da Crença"
+            ],
+            "nota": "The combinators drop only from monsters in the Mansion of Disillusion, on the instance's hard mode."
+        },
+        "fisicos": {
+            "primeiro": [
+                {
+                    "efeito": "Critical damage",
+                    "adulter": "+2 ~ 10%",
+                    "vivatus": "+2 ~ 10%"
+                },
+                {
+                    "efeito": "Ranged physical damage",
+                    "adulter": "+2 ~ 10%",
+                    "vivatus": "+2 ~ 10%"
+                },
+                {
+                    "efeito": "Melee physical damage",
+                    "adulter": "+2 ~ 10%",
+                    "vivatus": "+2 ~ 10%"
+                },
+                {
+                    "efeito": "After-cast delay",
+                    "adulter": "-1 ~ 3%",
+                    "vivatus": "-1 ~ 5%"
+                },
+                {
+                    "efeito": "Physical damage against [RACE]",
+                    "adulter": "+3 ~ 15%",
+                    "vivatus": "+4 ~ 20%"
+                },
+                {
+                    "efeito": "ATK",
+                    "adulter": "+10 ~ 50",
+                    "vivatus": "+12 ~ 60"
+                },
+                {
+                    "efeito": "DEF",
+                    "adulter": "+10 ~ 50",
+                    "vivatus": "+12 ~ 60"
+                },
+                {
+                    "efeito": "Flee",
+                    "adulter": "+5 ~ 25",
+                    "vivatus": "+6 ~ 30"
+                },
+                {
+                    "efeito": "HIT",
+                    "adulter": "+5 ~ 25",
+                    "vivatus": "+6 ~ 30"
+                },
+                {
+                    "efeito": "Physical damage",
+                    "adulter": "+1 ~ 5%",
+                    "vivatus": "+2 ~ 10%"
+                },
+                {
+                    "efeito": "Max HP",
+                    "adulter": "+200 ~ 1,000",
+                    "vivatus": "+250 ~ 1,250"
+                },
+                {
+                    "efeito": "Max SP",
+                    "adulter": "+50 ~ 250",
+                    "vivatus": "+75 ~ 375"
+                }
+            ],
+            "segundo": [
+                {
+                    "efeito": "Critical damage",
+                    "adulter": "+2 ~ 10%",
+                    "vivatus": "+2 ~ 10%"
+                },
+                {
+                    "efeito": "Ranged physical damage",
+                    "adulter": "+2 ~ 10%",
+                    "vivatus": "+2 ~ 10%"
+                },
+                {
+                    "efeito": "Melee physical damage",
+                    "adulter": "+2 ~ 10%",
+                    "vivatus": "+2 ~ 10%"
+                },
+                {
+                    "efeito": "After-cast delay",
+                    "adulter": "-1 ~ 3%",
+                    "vivatus": "-1 ~ 5%"
+                },
+                {
+                    "efeito": "Physical damage against [PROPERTY]",
+                    "adulter": "+2 ~ 10%",
+                    "vivatus": "+3 ~ 15%"
+                },
+                {
+                    "efeito": "Physical damage against [SIZE]",
+                    "adulter": "+2 ~ 10%",
+                    "vivatus": "+3 ~ 15%"
+                }
+            ]
+        },
+        "magicos": {
+            "primeiro": [
+                {
+                    "efeito": "After-cast delay",
+                    "adulter": "-1 ~ 3%",
+                    "vivatus": "-1 ~ 5%"
+                },
+                {
+                    "efeito": "Magical damage against [RACE]",
+                    "adulter": "+3 ~ 15%",
+                    "vivatus": "+4 ~ 20%"
+                },
+                {
+                    "efeito": "Magical damage of [PROPERTY] property",
+                    "adulter": "+2 ~ 10%",
+                    "vivatus": "+3 ~ 15%"
+                },
+                {
+                    "efeito": "MATK",
+                    "adulter": "+10 ~ 50",
+                    "vivatus": "+12 ~ 60"
+                },
+                {
+                    "efeito": "DEF",
+                    "adulter": "+10 ~ 50",
+                    "vivatus": "+12 ~ 60"
+                },
+                {
+                    "efeito": "Flee",
+                    "adulter": "+5 ~ 25",
+                    "vivatus": "+6 ~ 30"
+                },
+                {
+                    "efeito": "Variable cast time",
+                    "adulter": "-2 ~ 10%",
+                    "vivatus": "+3 ~ 15%"
+                },
+                {
+                    "efeito": "Magical damage",
+                    "adulter": "+1 ~ 5%",
+                    "vivatus": "+2 ~ 10%"
+                },
+                {
+                    "efeito": "Max HP",
+                    "adulter": "+200 ~ 1,000",
+                    "vivatus": "+250 ~ 1,250"
+                },
+                {
+                    "efeito": "Max SP",
+                    "adulter": "+50 ~ 250",
+                    "vivatus": "+75 ~ 375"
+                }
+            ],
+            "segundo": [
+                {
+                    "efeito": "After-cast delay",
+                    "adulter": "-1 ~ 3%",
+                    "vivatus": "-1 ~ 5%"
+                },
+                {
+                    "efeito": "Physical damage against [PROPERTY]",
+                    "adulter": "+2 ~ 10%",
+                    "vivatus": "+3 ~ 15%"
+                },
+                {
+                    "efeito": "Magical damage of [PROPERTY] property",
+                    "adulter": "+2 ~ 10%",
+                    "vivatus": "+3 ~ 15%"
+                },
+                {
+                    "efeito": "Magical damage against [SIZE]",
+                    "adulter": "+2 ~ 10%",
+                    "vivatus": "+3 ~ 15%"
+                }
+            ]
+        }
+    }
+}
