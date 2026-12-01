@@ -2,110 +2,110 @@
     "equips": {
         "arquivo": "equips_de_episodio.json",
         "colunas": [
-            "Episódio",
-            "Categoria",
+            "Episode",
+            "Category",
             "col3",
-            "Equipamento",
-            "Onde adquirir (NPC)",
+            "Equipment",
+            "Where to get (NPC)",
             "/navi",
             "col7",
             "Material 1",
-            "Qtd 1",
+            "Qty 1",
             "col10",
             "Material 2",
-            "Qtd 2",
-            "Observação"
+            "Qty 2",
+            "Notes"
         ],
         "campos": {
-            "ep": "Episódio",
-            "cat": "Categoria",
-            "equip": "Equipamento",
-            "npc": "Onde adquirir (NPC)",
+            "ep": "Episode",
+            "cat": "Category",
+            "equip": "Equipment",
+            "npc": "Where to get (NPC)",
             "navi": "/navi",
             "mat1": "Material 1",
-            "qtd1": "Qtd 1",
+            "qtd1": "Qty 1",
             "mat2": "Material 2",
-            "qtd2": "Qtd 2",
-            "obs": "Observação"
+            "qtd2": "Qty 2",
+            "obs": "Notes"
         }
     },
     "custo": {
         "arquivo": "custo_de_encantamento.json",
         "colunas": [
-            "Episódio",
-            "Equipamento-alvo",
+            "Episode",
+            "Target equipment",
             "Slot",
-            "Tipo de efeito",
+            "Effect type",
             "col5",
             "Material",
-            "Qtd",
-            "Onde encantar / obter (NPC)",
+            "Qty",
+            "Where to enchant / get (NPC)",
             "/navi",
-            "Observação"
+            "Notes"
         ],
         "campos": {
-            "ep": "Episódio",
-            "alvo": "Equipamento-alvo",
+            "ep": "Episode",
+            "alvo": "Target equipment",
             "slot": "Slot",
-            "efeito": "Tipo de efeito",
+            "efeito": "Effect type",
             "material": "Material",
-            "qtd": "Qtd",
-            "npc": "Onde encantar / obter (NPC)",
+            "qtd": "Qty",
+            "npc": "Where to enchant / get (NPC)",
             "navi": "/navi",
-            "obs": "Observação"
+            "obs": "Notes"
         }
     },
     "encantos": {
         "arquivo": "encantamentos_disponiveis.json",
         "colunas": [
-            "Episódio",
-            "Equipamento-alvo",
+            "Episode",
+            "Target equipment",
             "Slot",
-            "Tipo de efeito",
+            "Effect type",
             "col5",
-            "Encantamento",
-            "Efeito (+11)",
+            "Enchantment",
+            "Effect (+11)",
             "col8",
-            "Item consumido",
+            "Consumed item",
             "Chance (%)",
-            "Observação"
+            "Notes"
         ],
         "campos": {
-            "ep": "Episódio",
-            "alvo": "Equipamento-alvo",
+            "ep": "Episode",
+            "alvo": "Target equipment",
             "slot": "Slot",
-            "efeito": "Tipo de efeito",
-            "encanto": "Encantamento",
-            "valor": "Efeito (+11)",
-            "consumido": "Item consumido",
+            "efeito": "Effect type",
+            "encanto": "Enchantment",
+            "valor": "Effect (+11)",
+            "consumido": "Consumed item",
             "chance": "Chance (%)",
-            "obs": "Observação"
+            "obs": "Notes"
         }
     },
     "fontes": {
         "arquivo": "fontes_de_obtencao.json",
         "colunas": [
-            "Episódio",
-            "Atividade",
-            "Tipo",
+            "Episode",
+            "Activity",
+            "Type",
             "col4",
             "Item",
-            "Qtd por execução",
-            "Bônus por Reputação",
-            "Incluir? (Sim/Não)",
-            "Incluir bônus? (Sim/Não)",
-            "Observação",
-            "Por dia (se incluído)"
+            "Qty per run",
+            "Reputation bonus",
+            "Include? (Yes/No)",
+            "Include bonus? (Yes/No)",
+            "Notes",
+            "Per day (if included)"
         ],
         "campos": {
-            "ep": "Episódio",
-            "atividade": "Atividade",
-            "tipo": "Tipo",
+            "ep": "Episode",
+            "atividade": "Activity",
+            "tipo": "Type",
             "item": "Item",
-            "qtd": "Qtd por execução",
-            "bonus": "Bônus por Reputação",
-            "incluir": "Incluir? (Sim/Não)",
-            "obs": "Observação"
+            "qtd": "Qty per run",
+            "bonus": "Reputation bonus",
+            "incluir": "Include? (Yes/No)",
+            "obs": "Notes"
         }
     },
     "reforma": {

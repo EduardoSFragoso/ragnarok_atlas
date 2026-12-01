@@ -31,7 +31,8 @@ function diaTotals(rows, bonus) {
     const K = COL.fontes;
     const m = new Map();
     rows.forEach((r) => {
-        const incl = String(r[K.incluir] || "").toLowerCase() === "sim",
+        /* "Sim"/"Yes": os dados podem estar em pt ou en conforme o idioma carregado. */
+        const incl = /^(sim|yes)$/i.test(String(r[K.incluir] || "")),
             base = incl ? Number(r[K.qtd]) || 0 : 0,
             extra = bonus && incl && Number(r[K.bonus]) > 0 ? Number(r[K.bonus]) : 0,
             q = base + extra;
@@ -73,16 +74,15 @@ function diaTablesTsv(rows) {
         .map((tp) => {
             const rs = rows.filter((r) => (r[K.tipo] || "—") === tp),
                 n = new Set(rs.map((r) => r[K.atividade])).size,
-                title =
-                    tp === "Missão diária"
-                        ? esc(t("diarias.tipo.missao"))
-                        : tp === "Instância diária"
-                          ? esc(t("diarias.tipo.instancia"))
-                          : esc(tp),
+                title = /^(missão diária|daily quest)$/i.test(tp)
+                    ? esc(t("diarias.tipo.missao"))
+                    : /^(instância diária|daily instance)$/i.test(tp)
+                      ? esc(t("diarias.tipo.instancia"))
+                      : esc(tp),
                 body = rowspanBody(rs, cols, merge);
             return (
                 `<section class="table-section"><div class="table-section-head"><h2>${title}</h2>` +
-                `<span>${n} ${esc(t("diarias.atividade"))}${n > 1 ? "s" : ""}</span></div>${tableFrame(
+                `<span>${n} ${esc(t(n > 1 ? "diarias.atividades" : "diarias.atividade"))}</span></div>${tableFrame(
                     cols.map(([, rotulo]) => esc(rotulo)),
                     body,
                     "grouped-table align-top"
@@ -145,7 +145,7 @@ function diariasView() {
                       .join("");
                   return (
                       `<section class="table-section"><div class="table-section-head"><h2>${esc(gr.nome)}` +
-                      `</h2><span>${gr.diarias.length} ${esc(t("diarias.diaria"))}${gr.diarias.length > 1 ? "s" : ""}</span>` +
+                      `</h2><span>${gr.diarias.length} ${esc(t(gr.diarias.length > 1 ? "diarias.diarias" : "diarias.diaria"))}</span>` +
                       `</div>${tableFrame(
                           [
                               esc(t("diarias.col.diaria")),

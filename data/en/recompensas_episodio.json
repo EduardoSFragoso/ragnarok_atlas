@@ -1,0 +1,550 @@
+{
+    "gerado": "2026-11-19",
+    "episodios": {
+        "ep19": {
+            "nome": "Ep. 19 — Issgard, the Frozen Lands of the North",
+            "moedas": [
+                "Pétala de Flor Invernal"
+            ],
+            "fontes": [
+                "https://browiki.org/wiki/Issgard",
+                "https://irowiki.org/wiki/Issgard_Land_of_Snow_Flowers",
+                "https://hazyforest.com/episodes:19_issgard_land_of_snow_flower"
+            ],
+            "questPrincipal": [
+                {
+                    "nome": "Guest of the North Wind",
+                    "pétalas": 40,
+                    "rep": 50
+                },
+                {
+                    "nome": "Eagle Patrol (instance, 1st run)",
+                    "pétalas": 2,
+                    "rep": 5
+                },
+                {
+                    "nome": "Reconnaissance and Rgan Transformation",
+                    "pétalas": 27,
+                    "rep": 30,
+                    "extra": "+1 Disfarce de Rgan (1st and 2nd steps combined)"
+                },
+                {
+                    "nome": "Infiltration of the Serpent Nest",
+                    "pétalas": 25,
+                    "rep": 30,
+                    "extra": "4 rewards in steps"
+                },
+                {
+                    "nome": "Infiltration Mission Report",
+                    "pétalas": 50,
+                    "rep": 60,
+                    "extra": "granted in 2 steps"
+                },
+                {
+                    "nome": "The Chaotic Serpent Nest",
+                    "pétalas": 50,
+                    "rep": 25
+                },
+                {
+                    "nome": "Those Who Vanished",
+                    "pétalas": 50,
+                    "rep": 50,
+                    "extra": "granted in 2 steps"
+                }
+            ],
+            "questSecundarias": [
+                {
+                    "nome": "Saint of Purification",
+                    "pétalas": 30,
+                    "rep": 50
+                },
+                {
+                    "nome": "Tracking the Underground Hideout (introductory)",
+                    "pétalas": 2,
+                    "rep": 5
+                },
+                {
+                    "nome": "Frozen Sea",
+                    "pétalas": 10,
+                    "rep": 10,
+                    "extra": "2 rewards in steps"
+                },
+                {
+                    "nome": "Help Wanted",
+                    "pétalas": 0,
+                    "rep": 0,
+                    "obs": "unlocks the Search for the Missing (Miriam) daily, the purification of Núcleos de Baixa Qualidade, and the Friederike's Day daily"
+                },
+                {
+                    "nome": "Serpent Nest ×4 (A Unique Way to Survive, The Old Serpent, Doctrine and Sermon, Something Curious)",
+                    "pétalas": 40,
+                    "rep": 0,
+                    "obs": "10 Pétalas each; Reputation not stated"
+                }
+            ],
+            "somas": {
+                "principal": {
+                    "pétalas": 244,
+                    "rep": 250
+                },
+                "secundarias": {
+                    "pétalas": 82,
+                    "rep": 65
+                },
+                "total": {
+                    "pétalas": 326,
+                    "rep": 315
+                }
+            },
+            "total_moedas": {
+                "Pétala de Flor Invernal": 326
+            }
+        },
+        "ep18": {
+            "nome": "Ep. 18 — Path of Prayer",
+            "moedas": [
+                "Fragmento de Ametista"
+            ],
+            "fontes": [
+                "https://browiki.org/wiki/Caminho_da_Ora%C3%A7%C3%A3o",
+                "https://hazyforest.com/episodes:18_direction_of_prayer",
+                "https://irowiki.org/wiki/Direction_of_Prayer"
+            ],
+            "questPrincipal": [
+                {
+                    "nome": "Nervous Priest (1st conversation)",
+                    "ame": 20
+                },
+                {
+                    "nome": "Nervous Priest (Sanctuary gardens)",
+                    "ame": 30
+                },
+                {
+                    "nome": "Gray Children (Imril)",
+                    "ame": 50
+                },
+                {
+                    "nome": "Taking Part in the Assembly (Miriam)",
+                    "ame": 40
+                },
+                {
+                    "nome": "Volcano Base Instance",
+                    "ame": 50
+                },
+                {
+                    "nome": "Taking Part in the Assembly (Suad)"
+                },
+                {
+                    "nome": "Taking Part in the Assembly (Aldeão Armado)",
+                    "ame": 30
+                },
+                {
+                    "nome": "Wolf in Sheep's Clothing (Niren)",
+                    "ame": 60
+                },
+                {
+                    "nome": "Wolf in Sheep's Clothing (Elly)",
+                    "ame": 180,
+                    "extra": "+1 (Visual) Mini Elly"
+                }
+            ],
+            "questSecundarias": [
+                {
+                    "nome": "The Labyrinth and the Merchant",
+                    "ame": 20,
+                    "rep": 100,
+                    "obs": "unlocks Imril's dailies"
+                },
+                {
+                    "nome": "This Is Not That Place",
+                    "ame": 20,
+                    "rep": 100
+                },
+                {
+                    "nome": "Gathering Stories",
+                    "ame": 20,
+                    "rep": 100,
+                    "obs": "unlocks the Folklorist's dailies"
+                },
+                {
+                    "nome": "Where Is My Home",
+                    "ame": 20,
+                    "rep": 100,
+                    "obs": "consumes 3 Aço"
+                },
+                {
+                    "nome": "Water Supply",
+                    "ame": 20,
+                    "rep": 100,
+                    "obs": "consumes 550 zenys (Relíquia Sagrada)"
+                },
+                {
+                    "nome": "There Are No Evil Beasts in the World",
+                    "ame": 20,
+                    "rep": 100,
+                    "obs": "2 deliveries (10 Frag each), consumes 1 Carne"
+                },
+                {
+                    "nome": "I Can't Sleep",
+                    "ame": 20,
+                    "rep": 100,
+                    "obs": "30 Gavião Ardente"
+                },
+                {
+                    "nome": "A Friend's Well-Being",
+                    "ame": 20,
+                    "rep": 100
+                },
+                {
+                    "nome": "Our Daily Bread",
+                    "ame": 20,
+                    "rep": 100
+                },
+                {
+                    "nome": "Troubles of the Merchant Caravan",
+                    "ame": 40,
+                    "rep": 100,
+                    "obs": "3 rewards along the quest + 1 Palha"
+                },
+                {
+                    "nome": "Helping the Children",
+                    "ame": 10,
+                    "obs": "Individual quest in Rachel; without Reputation"
+                },
+                {
+                    "nome": "The Price of Work",
+                    "ame": 10,
+                    "obs": "Individual quest in Rachel; without Reputation"
+                },
+                {
+                    "nome": "Gathering Opinions",
+                    "ame": 3,
+                    "obs": "Unlocks the Watching the Situation daily; without Reputation"
+                },
+                {
+                    "nome": "Half-Flower Seller",
+                    "ame": 10,
+                    "obs": "Unlocks the Two-Tone Flower Collection daily; without Reputation"
+                }
+            ],
+            "somas": {
+                "principal": {
+                    "ame": 460
+                },
+                "secundarias": {
+                    "rep": 1000,
+                    "ame": 253
+                },
+                "total": {
+                    "rep": 1000,
+                    "ame": 713
+                }
+            },
+            "total_moedas": {
+                "Fragmento de Ametista": 713
+            }
+        },
+        "ep17.2": {
+            "nome": "Ep. 17.2 — Legacy of the Wise One",
+            "moedas": [
+                "Vale Varmida"
+            ],
+            "fontes": [
+                "https://browiki.org/wiki/Legado_do_S%C3%A1bio",
+                "https://irowiki.org/wiki/Legacy_of_the_Wise_One"
+            ],
+            "questPrincipal": [
+                {
+                    "nome": "Tamarin",
+                    "varmida": 5,
+                    "obs": "at the end of the prologue, at the Mansion entrance (ba_maison 70/145)"
+                },
+                {
+                    "nome": "Mazang",
+                    "varmida": 5,
+                    "obs": "consumes 1 Comunicador de Autômato (dropped by Betas Quebradas)"
+                },
+                {
+                    "nome": "Transmitter",
+                    "varmida": 5
+                },
+                {
+                    "nome": "Gaduri",
+                    "varmida": 5
+                },
+                {
+                    "nome": "Gerente Alpha (registration completed)",
+                    "varmida": 15,
+                    "obs": "unlocks the Transmitter with No Signal daily"
+                },
+                {
+                    "nome": "Kaya Toss",
+                    "varmida": 15
+                },
+                {
+                    "nome": "Tatio",
+                    "varmida": 20
+                },
+                {
+                    "nome": "Elena Bolkova (5 Núcleos de Autômata)",
+                    "varmida": 10
+                },
+                {
+                    "nome": "Elyumina (10 Espadas Chanfradas + 10 Líquido Fluorescente)",
+                    "varmida": 10,
+                    "obs": "+1 Radar da Elyumina"
+                },
+                {
+                    "nome": "Elly (after the Garden at Dusk instance)",
+                    "varmida": 15,
+                    "obs": "unlocks the Duel with Sweety instance"
+                }
+            ],
+            "questSecundarias": [
+                {
+                    "nome": "Silence in the Library",
+                    "varmida": 5,
+                    "obs": "unlocks the 3 Library dailies"
+                },
+                {
+                    "nome": "Access Permission to the Flower Garden",
+                    "varmida": 20,
+                    "obs": "unlocks the Zona Restrita 1 and 2 daily instances"
+                },
+                {
+                    "nome": "Armazém Tártaro 2",
+                    "varmida": 15,
+                    "obs": "3+3+3+6 Vales; unlocks the 2 Warehouse cleaning dailies"
+                },
+                {
+                    "nome": "Floating Garden",
+                    "varmida": 20,
+                    "obs": "unlocks the Floating Garden dailies and instance"
+                },
+                {
+                    "nome": "Searching in the Bath",
+                    "varmida": 30,
+                    "obs": "7+7+16 Vales; unlocks the 2 Bath dailies"
+                },
+                {
+                    "nome": "Farm Guide",
+                    "varmida": 0,
+                    "obs": "unlocks the Playing with Pitayas daily and the Farm Forgotten by Time instance"
+                },
+                {
+                    "nome": "Gerente Eorpa of the Magic Power Plant 2",
+                    "varmida": 0,
+                    "obs": "unlocks Eorpa's daily"
+                },
+                {
+                    "nome": "Talk to Doçura",
+                    "varmida": 0,
+                    "obs": "unlocks the Hey, Doçura! instance and the Collecting Cores daily"
+                },
+                {
+                    "nome": "Omega Cleaning Robot",
+                    "varmida": 0,
+                    "obs": "unlocks the Sewer Station and Magic Power Plant 1 dailies"
+                }
+            ],
+            "somas": {
+                "principal": {
+                    "varmida": 105
+                },
+                "total": {
+                    "varmida": 195
+                },
+                "secundarias": {
+                    "varmida": 90
+                }
+            },
+            "total_moedas": {
+                "Vale Varmida": 195
+            }
+        },
+        "ep17.1": {
+            "nome": "Ep. 17.1 — Ilusión",
+            "moedas": [
+                "Núcleo COR",
+                "Chip Misterioso"
+            ],
+            "fontes": [
+                "https://browiki.org/wiki/Ilusi%C3%B3n",
+                "https://irowiki.org/wiki/Illusion"
+            ],
+            "questPrincipal": [
+                {
+                    "nome": "Investigating Rudus (Elena Bolkova)",
+                    "cor": 15
+                },
+                {
+                    "nome": "Invasion of the Regenschirm (Tess)",
+                    "chip": 25,
+                    "obs": "500.000×2 base, 400.000×2 class, +200.000 base and class when talking again"
+                },
+                {
+                    "nome": "Crisis at Rekenber (Nalandro, pub)"
+                },
+                {
+                    "nome": "Crisis at Rekenber (slum)"
+                },
+                {
+                    "nome": "Crisis at Rekenber (Kaya Toss)",
+                    "cor": 20
+                },
+                {
+                    "nome": "Like in the Old Days (Rebellion Member)"
+                },
+                {
+                    "nome": "Restricted OS (Dien)",
+                    "chip": 25
+                },
+                {
+                    "nome": "Delivering Dien's Envelope"
+                },
+                {
+                    "nome": "Capturing Elyumina (Elena Bolkova)",
+                    "cor": 5,
+                    "extra": "+1 Arma Danificada"
+                },
+                {
+                    "nome": "Capturing Elyumina (Lukie)",
+                    "obs": "unlocks the COR Memorial instance, Ilusión equips and OS Weapons"
+                }
+            ],
+            "questSecundarias": [
+                {
+                    "nome": "Laboratory Data",
+                    "cor": 0,
+                    "obs": "Regenschirm guards' documents → Tes (Miado de Bala)"
+                },
+                {
+                    "nome": "The Friendship with Morning (4 letters)",
+                    "cor": 18,
+                    "obs": "Eggs of Poring, Rocker, Picky and Lunatic; the letters unlock over a few days of feeding"
+                },
+                {
+                    "nome": "Procurando Patrick",
+                    "cor": 20,
+                    "obs": "Kaya Toss: 600k/600k (EXP not recorded) + 20 Núcleos COR; triggered with Ace/Aas (sp_cor 135/147) in chapter 6"
+                },
+                {
+                    "nome": "For Rudus",
+                    "cor": 1,
+                    "obs": "20 Dolor + 10 Cartões de Cobaia; +5 Componentes de Máquina; unlocks the daily"
+                },
+                {
+                    "nome": "OS Occupation (instance)",
+                    "cor": 5,
+                    "extra": "+1 Arma Danificada",
+                    "obs": "unlocks the 2nd OS District Search daily"
+                }
+            ],
+            "somas": {
+                "principal": {
+                    "cor": 40,
+                    "chip": 50
+                },
+                "secundarias": {
+                    "cor": 44,
+                    "chip": 0,
+                    "armaDanificada": 1
+                },
+                "total": {
+                    "cor": 84,
+                    "chip": 50,
+                    "armaDanificada": 2
+                }
+            },
+            "total_moedas": {
+                "Núcleo COR": 84,
+                "Chip Misterioso": 50,
+                "Arma Danificada": 2
+            }
+        },
+        "ep16.2": {
+            "nome": "Ep. 16.2 — Terra Gloria",
+            "moedas": [
+                "Brasão de Honra"
+            ],
+            "total_moedas": {
+                "Brasão de Honra": 48
+            },
+            "questPrincipal": null,
+            "questSecundarias": null,
+            "obs": "16 daily quests pay 3 Brasões each (48 per day); the 1st run of 3 Clana Nemieri quests pays 10 Brasões each. See the full list in Items › Obtainment sources."
+        },
+        "ep16.1": {
+            "nome": "Ep. 16.1 — The Royal Banquet",
+            "moedas": [
+                "Marca de Honra"
+            ],
+            "total_moedas": {
+                "Marca de Honra": 120
+            },
+            "questPrincipal": [
+                {
+                    "nome": "Ch. 1 — The royal families",
+                    "marcas": 10
+                },
+                {
+                    "nome": "Ch. 4 — The Memorial and the past",
+                    "marcas": 20
+                },
+                {
+                    "nome": "Ch. 5 — Coronation Ritual",
+                    "marcas": 30,
+                    "extra": "libera Prontera Destruída"
+                }
+            ],
+            "questSecundarias": [
+                {
+                    "nome": "Culinary Emergency",
+                    "marcas": 10,
+                    "obs": "Base Lv. 100; unlocks Kitchen Adventures"
+                },
+                {
+                    "nome": "Sentimental Value",
+                    "marcas": 14,
+                    "obs": "10 on delivery to Jurgen + 4 at the end; unlocks the Wigners' daily"
+                },
+                {
+                    "nome": "Os Gaebolg",
+                    "marcas": 10
+                },
+                {
+                    "nome": "Os Walther",
+                    "marcas": 10,
+                    "obs": "consome 1 Salada Verde + 3 Pão de Carne Picante"
+                },
+                {
+                    "nome": "Family Conflict",
+                    "marcas": 14,
+                    "obs": "10 with Maximilian + 4 with Agnes; consumes 3 Pérola + 50 Pluma; unlocks Agnes's daily"
+                },
+                {
+                    "nome": "Prison Patrol",
+                    "marcas": 2,
+                    "obs": "Base Lv. 140; unlocks Prison Adventures"
+                }
+            ],
+            "obs": "14 daily quests pay 4 Marcas each (56 per day) + Ymir's Room on repeat pays 10 Marcas (16 h cooldown). See the full list in Items › Obtainment sources.",
+            "somas": {
+                "principal": {
+                    "marcas": 60
+                },
+                "secundarias": {
+                    "marcas": 60
+                },
+                "total": {
+                    "marcas": 120
+                }
+            }
+        }
+    },
+    "observacoes": [
+        "XP shown are the base values listed on the browiki pages (without server/event bonuses).",
+        "Ep. 19: browiki sums differ from the totals decoded from the guide PDF (173 Pétalas / 176 Rep / 842,524,725 base / 72,000,000 class; secondaries 93/76) — confirm with the PDF author before treating as absolute.",
+        "Ep. 17.2: the quests unlocked in the Mansion (Silence in the Library, Secret in the Warehouse, etc.) have their own pages and are NOT summed here."
+    ]
+}
