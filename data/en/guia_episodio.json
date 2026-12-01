@@ -2028,7 +2028,7 @@
                         "navi": "/navi prt_cas 320/267"
                     }
                 ],
-                "desbloqueia": "Continues in Episode 18 — Path of Prayer."
+                "desbloqueia": "Continues in Episode 18 — Direction of Prayer."
             }
         ],
         "secundarias": [
@@ -2466,7 +2466,7 @@
     },
     {
         "id": "ep18",
-        "titulo": "Ep. 18: Path of Prayer",
+        "titulo": "Ep. 18: Direction of Prayer",
         "requisitos": "Base Level 170 · Previous quest: Sage's Legacy (Ep. 17.2) · Rachel Sanctuary up to step 5",
         "recompensaTotal": "713 Fragmentos de Ametista · 1,000 Reputation (Gray Wolf Village) · (Visual) Mini Elly — 460 from the main story + 220 from the Village quests + 33 from the Rachel quests",
         "avisos": [
@@ -2705,7 +2705,7 @@
             {
                 "codigo": "S1",
                 "titulo": "Sanctuary Purification (Daily instance)",
-                "prerequisito": "Complete Path of Prayer · 1 or more people · resets at 4 a.m.",
+                "prerequisito": "Complete Direction of Prayer · 1 or more people · resets at 4 a.m.",
                 "recompensa": "8 Fragmentos de Ametista",
                 "passos": [
                     {
@@ -2732,7 +2732,7 @@
             {
                 "codigo": "S2",
                 "titulo": "Mansion of Disillusion (Daily instance)",
-                "prerequisito": "Complete Path of Prayer · party of 2+ people · resets at 4 a.m. (Hard Lv. 200: each member needs 1 Chave da Mansão da Desilusão, which drops as a prize at the end of the instance)",
+                "prerequisito": "Complete Direction of Prayer · party of 2+ people · resets at 4 a.m. (Hard Lv. 200: each member needs 1 Chave da Mansão da Desilusão, which drops as a prize at the end of the instance)",
                 "recompensa": "Normal: 8 Fragmentos de Ametista (10 with Reputation lv. 5+) · Hard: 10 (13 with Reputation lv. 5+) · Armas Adulter Fides · Key: only drops on Normal (10%)",
                 "passos": [
                     {
@@ -3445,7 +3445,7 @@
     {
         "id": "ep19",
         "titulo": "Ep. 19: Issgard — The Land of Snow and Legends",
-        "requisitos": "Base Level 200 · Previous quest: Path of Prayer (Ep. 18)",
+        "requisitos": "Base Level 200 · Previous quest: Direction of Prayer (Ep. 18)",
         "recompensaTotal": "326 Pétala de Flor Invernal · 315 Ice Castle Rep.",
         "principal": [
             {

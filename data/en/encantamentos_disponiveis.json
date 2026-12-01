@@ -786,7 +786,7 @@
         "Effect type": "Stat / Defense",
         "col5": "",
         "Enchantment": "Flor Invernal (DEF)",
-        "Effect (+11)": "DEF +525. TEN +80.",
+        "Effect (+11)": "DEF +525. RES +80.",
         "col8": "",
         "Consumed item": "Peça de Flor Invernal (DEF)",
         "Chance (%)": "",
@@ -799,7 +799,7 @@
         "Effect type": "Stat / Defense",
         "col5": "",
         "Enchantment": "Flor Invernal (DEFM)",
-        "Effect (+11)": "MDEF +52. TENM +40.",
+        "Effect (+11)": "MDEF +52. MRES +40.",
         "col8": "",
         "Consumed item": "Peça de Flor Invernal (DEFM)",
         "Chance (%)": "",
@@ -903,7 +903,7 @@
         "Effect type": "Stat / Defense",
         "col5": "",
         "Enchantment": "Flor Invernal (DEF)",
-        "Effect (+11)": "DEF +525. TEN +80.",
+        "Effect (+11)": "DEF +525. RES +80.",
         "col8": "",
         "Consumed item": "Peça de Flor Invernal (DEF)",
         "Chance (%)": "",
@@ -916,7 +916,7 @@
         "Effect type": "Stat / Defense",
         "col5": "",
         "Enchantment": "Flor Invernal (DEFM)",
-        "Effect (+11)": "MDEF +52. TENM +40.",
+        "Effect (+11)": "MDEF +52. MRES +40.",
         "col8": "",
         "Consumed item": "Peça de Flor Invernal (DEFM)",
         "Chance (%)": "",
@@ -929,7 +929,7 @@
         "Effect type": "Stat / Defense",
         "col5": "",
         "Enchantment": "Flor Invernal (SOR)",
-        "Effect (+11)": "LUK +5. CRV +1. Critical damage +3%.",
+        "Effect (+11)": "LUK +5. CRT +1. Critical damage +3%.",
         "col8": "",
         "Consumed item": "Peça de Flor Invernal (SOR)",
         "Chance (%)": "",
@@ -942,7 +942,7 @@
         "Effect type": "Stat / Defense",
         "col5": "",
         "Enchantment": "Flor Invernal (FOR)",
-        "Effect (+11)": "STR +5. POD +1. Melee physical damage +3%.",
+        "Effect (+11)": "STR +5. POW +1. Melee physical damage +3%.",
         "col8": "",
         "Consumed item": "Peça de Flor Invernal (FOR)",
         "Chance (%)": "",
@@ -968,7 +968,7 @@
         "Effect type": "Stat / Defense",
         "col5": "",
         "Enchantment": "Flor Invernal (INT)",
-        "Effect (+11)": "INT +5. FEI +1. Magic damage of all elements +3%.",
+        "Effect (+11)": "INT +5. SPL +1. Magic damage of all elements +3%.",
         "col8": "",
         "Consumed item": "Peça de Flor Invernal (INT)",
         "Chance (%)": "",
@@ -994,7 +994,7 @@
         "Effect type": "Stat / Defense",
         "col5": "",
         "Enchantment": "Flor Invernal (AGI)",
-        "Effect (+11)": "AGI +5. SAB +1. Perfect accuracy +3.",
+        "Effect (+11)": "AGI +5. WIS +1. Perfect accuracy +3.",
         "col8": "",
         "Consumed item": "Peça de Flor Invernal (AGI)",
         "Chance (%)": "",
@@ -1124,7 +1124,7 @@
         "Effect type": "Stat / Defense",
         "col5": "",
         "Enchantment": "Flor Invernal (DEF)",
-        "Effect (+11)": "DEF +525. TEN +80.",
+        "Effect (+11)": "DEF +525. RES +80.",
         "col8": "",
         "Consumed item": "Peça de Flor Invernal (DEF)",
         "Chance (%)": "",
@@ -1137,7 +1137,7 @@
         "Effect type": "Stat / Defense",
         "col5": "",
         "Enchantment": "Flor Invernal (DEFM)",
-        "Effect (+11)": "MDEF +52. TENM +40.",
+        "Effect (+11)": "MDEF +52. MRES +40.",
         "col8": "",
         "Consumed item": "Peça de Flor Invernal (DEFM)",
         "Chance (%)": "",
@@ -1319,7 +1319,7 @@
         "Effect type": "Stat / Defense",
         "col5": "",
         "Enchantment": "Flor Invernal (FOR)",
-        "Effect (+11)": "STR +5. POD +1. Melee physical damage +3%.",
+        "Effect (+11)": "STR +5. POW +1. Melee physical damage +3%.",
         "col8": "",
         "Consumed item": "Peça de Flor Invernal (FOR)",
         "Chance (%)": "",
@@ -1345,7 +1345,7 @@
         "Effect type": "Stat / Defense",
         "col5": "",
         "Enchantment": "Flor Invernal (INT)",
-        "Effect (+11)": "INT +5. FEI +1. Magic damage of all elements +3%.",
+        "Effect (+11)": "INT +5. SPL +1. Magic damage of all elements +3%.",
         "col8": "",
         "Consumed item": "Peça de Flor Invernal (INT)",
         "Chance (%)": "",
@@ -1475,7 +1475,7 @@
         "Effect type": "Stat / Defense",
         "col5": "",
         "Enchantment": "Flor Invernal (SOR)",
-        "Effect (+11)": "LUK +5. CRV +1. Critical damage +3%.",
+        "Effect (+11)": "LUK +5. CRT +1. Critical damage +3%.",
         "col8": "",
         "Consumed item": "Peça de Flor Invernal (SOR)",
         "Chance (%)": "",
@@ -1501,7 +1501,7 @@
         "Effect type": "Stat / Defense",
         "col5": "",
         "Enchantment": "Flor Invernal (AGI)",
-        "Effect (+11)": "AGI +5. SAB +1. Perfect accuracy +3.",
+        "Effect (+11)": "AGI +5. WIS +1. Perfect accuracy +3.",
         "col8": "",
         "Consumed item": "Peça de Flor Invernal (AGI)",
         "Chance (%)": "",
@@ -3698,7 +3698,7 @@
         "Effect type": "Grade (Physical or Magic) – Evolve Lv. 4 → 5",
         "col5": "",
         "Enchantment": "Magic Grade Lv. 5",
-        "Effect (+11)": "MATK +75; magic damage of all elements +15%; refine +7: attack speed +15%; refine +9: variable cast and after-cast delay -15%. Per equipment grade: [D] MATK +5% and +75; [C] S.MATK +4 every 3 refines; [B] FEI and CON +1 every 2 refines; [A] magic damage against all elements +18% and, at refine +11, against all sizes +18%",
+        "Effect (+11)": "MATK +75; magic damage of all elements +15%; refine +7: attack speed +15%; refine +9: variable cast and after-cast delay -15%. Per equipment grade: [D] MATK +5% and +75; [C] S.MATK +4 every 3 refines; [B] SPL and CON +1 every 2 refines; [A] magic damage against all elements +18% and, at refine +11, against all sizes +18%",
         "col8": "",
         "Consumed item": "",
         "Chance (%)": "",
@@ -6695,7 +6695,7 @@
         "Notes": "Class: Invocadores. Total at +11: 20% base + 3×10% (every 3 refines) + 20% at +9 + 20% at +11."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -6708,7 +6708,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -6721,7 +6721,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -6734,7 +6734,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -6747,7 +6747,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -6760,7 +6760,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -6773,7 +6773,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -6786,7 +6786,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -6799,7 +6799,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -6812,7 +6812,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -6825,7 +6825,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -6838,7 +6838,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -6851,7 +6851,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -6864,7 +6864,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -6877,7 +6877,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -6890,7 +6890,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -6903,7 +6903,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -6916,7 +6916,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -6929,7 +6929,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -6942,7 +6942,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -6955,7 +6955,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -6968,7 +6968,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -6981,7 +6981,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -6994,7 +6994,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7007,7 +7007,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7020,7 +7020,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7033,7 +7033,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7046,7 +7046,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7059,7 +7059,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7072,7 +7072,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7085,7 +7085,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7098,7 +7098,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7111,7 +7111,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7124,7 +7124,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7137,7 +7137,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7150,7 +7150,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7163,7 +7163,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7176,7 +7176,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7189,7 +7189,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7202,7 +7202,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7215,7 +7215,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7228,7 +7228,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7241,7 +7241,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7254,7 +7254,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7267,7 +7267,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7280,7 +7280,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7293,7 +7293,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7306,7 +7306,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7319,7 +7319,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7332,7 +7332,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7345,7 +7345,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7358,7 +7358,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7371,7 +7371,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7384,7 +7384,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 2",
         "Effect type": "Random enchant",
@@ -7397,7 +7397,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 2",
         "Effect type": "Random enchant",
@@ -7410,7 +7410,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 2",
         "Effect type": "Random enchant",
@@ -7423,7 +7423,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 2",
         "Effect type": "Random enchant",
@@ -7436,7 +7436,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 2",
         "Effect type": "Random enchant",
@@ -7449,7 +7449,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 2",
         "Effect type": "Random enchant",
@@ -7462,7 +7462,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 2",
         "Effect type": "Random enchant",
@@ -7475,7 +7475,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 2",
         "Effect type": "Random enchant",
@@ -7488,7 +7488,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 2",
         "Effect type": "Random enchant",
@@ -7501,7 +7501,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 2",
         "Effect type": "Random enchant",
@@ -7514,7 +7514,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 2",
         "Effect type": "Random enchant",
@@ -7527,7 +7527,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 2",
         "Effect type": "Random enchant",
@@ -7540,7 +7540,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 3",
         "Effect type": "Random enchant",
@@ -7553,7 +7553,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 3",
         "Effect type": "Random enchant",
@@ -7566,7 +7566,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 3",
         "Effect type": "Random enchant",
@@ -7579,7 +7579,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 3",
         "Effect type": "Random enchant",
@@ -7592,7 +7592,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 3",
         "Effect type": "Random enchant",
@@ -7605,7 +7605,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 3",
         "Effect type": "Random enchant",
@@ -7618,7 +7618,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 3",
         "Effect type": "Random enchant",
@@ -7631,7 +7631,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 3",
         "Effect type": "Random enchant",
@@ -7644,7 +7644,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 3",
         "Effect type": "Random enchant",
@@ -7657,7 +7657,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 3",
         "Effect type": "Random enchant",
@@ -7670,7 +7670,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Costume / Garb",
         "Slot": "Slot 3",
         "Effect type": "Random enchant",
@@ -7683,7 +7683,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Cape / Surcoat",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7696,7 +7696,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Cape / Surcoat",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7709,7 +7709,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Cape / Surcoat",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7722,7 +7722,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Cape / Surcoat",
         "Slot": "Slot 2",
         "Effect type": "Random enchant",
@@ -7735,7 +7735,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Cape / Surcoat",
         "Slot": "Slot 2",
         "Effect type": "Random enchant",
@@ -7748,7 +7748,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Cape / Surcoat",
         "Slot": "Slot 2",
         "Effect type": "Random enchant",
@@ -7761,7 +7761,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Cape / Surcoat",
         "Slot": "Slot 2",
         "Effect type": "Random enchant",
@@ -7774,7 +7774,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Cape / Surcoat",
         "Slot": "Slot 3",
         "Effect type": "Random enchant",
@@ -7787,7 +7787,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Cape / Surcoat",
         "Slot": "Slot 3",
         "Effect type": "Random enchant",
@@ -7800,7 +7800,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Cape / Surcoat",
         "Slot": "Slot 3",
         "Effect type": "Random enchant",
@@ -7813,7 +7813,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Cape / Surcoat",
         "Slot": "Slot 3",
         "Effect type": "Random enchant",
@@ -7826,7 +7826,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Cape / Surcoat",
         "Slot": "Slot 3",
         "Effect type": "Random enchant",
@@ -7839,7 +7839,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Cape / Surcoat",
         "Slot": "Slot 3",
         "Effect type": "Random enchant",
@@ -7852,7 +7852,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Boots / Shoes",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7865,7 +7865,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Boots / Shoes",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7878,7 +7878,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Boots / Shoes",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7891,7 +7891,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Boots / Shoes",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7904,7 +7904,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Boots / Shoes",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7917,7 +7917,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Boots / Shoes",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -7930,7 +7930,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Boots / Shoes",
         "Slot": "Slot 2",
         "Effect type": "Random enchant",
@@ -7943,7 +7943,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Boots / Shoes",
         "Slot": "Slot 2",
         "Effect type": "Random enchant",
@@ -7956,7 +7956,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Boots / Shoes",
         "Slot": "Slot 2",
         "Effect type": "Random enchant",
@@ -7969,7 +7969,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Boots / Shoes",
         "Slot": "Slot 3",
         "Effect type": "Random enchant",
@@ -7982,7 +7982,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Boots / Shoes",
         "Slot": "Slot 3",
         "Effect type": "Random enchant",
@@ -7995,7 +7995,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Boots / Shoes",
         "Slot": "Slot 3",
         "Effect type": "Random enchant",
@@ -8008,7 +8008,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Boots / Shoes",
         "Slot": "Slot 3",
         "Effect type": "Random enchant",
@@ -8021,7 +8021,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Pendant / Ring / Earrings / Necklace",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -8034,7 +8034,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Pendant / Ring / Earrings / Necklace",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -8047,7 +8047,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Pendant / Ring / Earrings / Necklace",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -8060,7 +8060,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Pendant / Ring / Earrings / Necklace",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -8073,7 +8073,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Pendant / Ring / Earrings / Necklace",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -8086,7 +8086,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Pendant / Ring / Earrings / Necklace",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -8099,7 +8099,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Pendant / Ring / Earrings / Necklace",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -8112,7 +8112,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Pendant / Ring / Earrings / Necklace",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -8125,7 +8125,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Pendant / Ring / Earrings / Necklace",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -8138,7 +8138,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Pendant / Ring / Earrings / Necklace",
         "Slot": "Slot 1",
         "Effect type": "Random enchant",
@@ -8151,7 +8151,7 @@
         "Notes": "Rolled among the slot's orbs. A chosen enchant (guaranteed) is available in Slot 1."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Pendant / Ring / Earrings / Necklace",
         "Slot": "Slot 2",
         "Effect type": "Random enchant",
@@ -8164,7 +8164,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Pendant / Ring / Earrings / Necklace",
         "Slot": "Slot 2",
         "Effect type": "Random enchant",
@@ -8177,7 +8177,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Pendant / Ring / Earrings / Necklace",
         "Slot": "Slot 2",
         "Effect type": "Random enchant",
@@ -8190,7 +8190,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Pendant / Ring / Earrings / Necklace",
         "Slot": "Slot 2",
         "Effect type": "Random enchant",
@@ -8203,7 +8203,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Pendant / Ring / Earrings / Necklace",
         "Slot": "Slot 2",
         "Effect type": "Random enchant",
@@ -8216,7 +8216,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Pendant / Ring / Earrings / Necklace",
         "Slot": "Slot 2",
         "Effect type": "Random enchant",
@@ -8229,7 +8229,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Pendant / Ring / Earrings / Necklace",
         "Slot": "Slot 2",
         "Effect type": "Random enchant",
@@ -8242,7 +8242,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Pendant / Ring / Earrings / Necklace",
         "Slot": "Slot 3",
         "Effect type": "Random enchant",
@@ -8255,7 +8255,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Pendant / Ring / Earrings / Necklace",
         "Slot": "Slot 3",
         "Effect type": "Random enchant",
@@ -8268,7 +8268,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Pendant / Ring / Earrings / Necklace",
         "Slot": "Slot 3",
         "Effect type": "Random enchant",
@@ -8281,7 +8281,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Pendant / Ring / Earrings / Necklace",
         "Slot": "Slot 3",
         "Effect type": "Random enchant",
@@ -8294,7 +8294,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Pendant / Ring / Earrings / Necklace",
         "Slot": "Slot 3",
         "Effect type": "Random enchant",
@@ -8307,7 +8307,7 @@
         "Notes": "Rolled among the slot's orbs."
     },
     {
-        "Episode": "Path of Prayer (Ep. 18 – Gray Wolf)",
+        "Episode": "Direction of Prayer (Ep. 18 – Gray Wolf)",
         "Target equipment": "Gray Wolf Pendant / Ring / Earrings / Necklace",
         "Slot": "Slot 3",
         "Effect type": "Random enchant",

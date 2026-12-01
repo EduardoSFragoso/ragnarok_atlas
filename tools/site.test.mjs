@@ -282,7 +282,7 @@ describe("botão de idioma (js/i18n.js)", () => {
         await esperar(80);
         const texto = doc.querySelector("#content").textContent;
         /* Episódios vêm de data/en/fontes_de_obtencao.json (label EN no select). */
-        assert.match(doc.querySelector("#diaSelect").textContent, /Path of Prayer \(Ep\. 18 – Gray Wolf\)/);
+        assert.match(doc.querySelector("#diaSelect").textContent, /Direction of Prayer \(Ep\. 18 – Gray Wolf\)/);
         /* Linhas "Yes" somam nos totais (o sentinela antigo só entendia "sim" e
            deixaria o ganho do dia vazio). */
         assert.match(texto, /Daily earnings: Pétala de Flor Invernal: \d+/);

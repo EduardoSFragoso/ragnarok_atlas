@@ -148,8 +148,14 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   **ficam pt também em `data/en/guia_episodio.json`**; o rótulo exibido vem de `colLabel()` → chaves
   `guia.col.*` do dicionário (todas as 24 colunas têm chave pt e en). As tabelas de embarque/grupos usam
   `colLabel()` desde a parte 3 (antes usavam `esc()` direto). "Legado do Sábio": nome do **episódio** 17.2 é
-  "Sage's Legacy" (iRO); "Legacy of the Wise One" é a quest principal — não trocar um pelo outro.
+  "Sage's Legacy" (URL da página do 17.2 no irowiki); "Legacy of the Wise One" é a quest principal — não trocar
+  um pelo outro. "Caminho da Oração" (Ep. 18) é **"Direction of Prayer"** no irowiki — a parte 3 corrigiu as
+  210 ocorrências que diziam "Path of Prayer". Ep. 19: recompensas/fontes usam "Issgard, Land of Snow Flowers"
+  (nome do episódio no irowiki); o guia mantém o subtítulo "The Land of Snow and Legends" (usado nas páginas
+  de enchants do irowiki), espelhando o próprio pt.
   **Terminologia EN segue o iRO/irowiki** (Flee, HIT, After-cast delay, ATK/MATK, MDEF, CRIT, STR/DEX/LUK).
+  **Atributos de talento (4th jobs)**, pt → iRO (`irowiki.org/wiki/Stats`): POD→POW, SAB→WIS, FEI→SPL,
+  CRV→CRT, TEN→RES, TENM→MRES (confirmado no Divine Pride: "DEF+250, RES+50"); STA e CON são iguais.
   **Não traduzir**: nomes de item/produto/material (identificadores de link via
   `itemLink()` → `itens_divine_pride.json`), NPC, `/navi`, mapas e classes.
 - **Sentinelas bilíngues no código**: onde o JS compara valores de `data/`, aceitar pt e en — `calculadoras.js`
