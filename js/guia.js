@@ -13,9 +13,9 @@ function naviBtn(cmd) {
     if (!cmd) return "";
     const full = cmd.startsWith("/navi") ? cmd : `/navi ${cmd}`;
     return (
-        `<button type="button" class="navi-chip" data-copy-navi="${esc(full)}" title="Clique para copiar ` +
-        `${esc(full)}">` +
-        `<code>${esc(full)}</code></button>`
+        `<button type="button" class="navi-chip" data-copy-navi="${esc(full)}" title="${esc(
+            tf("guia.copiar", { cmd: full })
+        )}">` + `<code>${esc(full)}</code></button>`
     );
 }
 
@@ -69,7 +69,7 @@ function pickEp() {
 
 function epSwitcher() {
     return (
-        `<div class="toolbar" style="margin-bottom:14px"><label for="epSelect" style="font-size:14px">Episódio:</label>` +
+        `<div class="toolbar" style="margin-bottom:14px"><label for="epSelect" style="font-size:14px">${esc(t("guia.ep"))}</label>` +
         `<select id="epSelect">${guideEps()
             .map(
                 (e) =>
@@ -101,17 +101,23 @@ function itensEtapa(list) {
     /* Defesa: dado malformado (string em vez de lista) não derruba a aba. */
     if (typeof list === "string") list = [list];
     if (!Array.isArray(list)) return "";
-    return list?.length ? `<p class="gift-line"><b>Itens desta etapa:</b> ${list.map(richText).join(" · ")}</p>` : "";
+    return list?.length
+        ? `<p class="gift-line"><b>${esc(t("guia.itensEtapa"))}</b> ${list.map(richText).join(" · ")}</p>`
+        : "";
 }
 
 function itensNecessariosHtml(ep) {
     const it = ep.itensNecessarios;
     if (!it) return "";
-    const block = (t) =>
-        t
-            ? fold(t.titulo, tableFrame(t.colunas.map(esc), trs(t.linhas.map((r) => r.map(richText))), "align-top"), {
-                  count: `${t.linhas.length} itens`,
-              })
+    const block = (bloco) =>
+        bloco
+            ? fold(
+                  bloco.titulo,
+                  tableFrame(bloco.colunas.map(esc), trs(bloco.linhas.map((r) => r.map(richText))), "align-top"),
+                  {
+                      count: `${bloco.linhas.length} ${t("guia.itens")}`,
+                  }
+              )
             : "";
     const corpoEmbarque = () => {
         const tabelaEmbarque = tableFrame(
@@ -120,19 +126,22 @@ function itensNecessariosHtml(ep) {
             "align-top"
         );
         const obsEquip = it.observacaoEquip
-            ? `<p class="gift-line"><b>Equipamentos e encantamentos:</b> ${richText(it.observacaoEquip)}</p>`
+            ? `<p class="gift-line"><b>${esc(t("guia.itensNec.obsEquip"))}</b> ${richText(it.observacaoEquip)}</p>`
             : "";
         const nota = it.nota ? `<p class="gift-line">${richText(it.nota)}</p>` : "";
         return `${tabelaEmbarque}${obsEquip}${nota}`;
     };
     const embarque = it.embarque
-        ? fold(it.embarque.titulo, corpoEmbarque(), { open: true, count: `${it.embarque.linhas.length} itens` })
+        ? fold(it.embarque.titulo, corpoEmbarque(), {
+              open: true,
+              count: `${it.embarque.linhas.length} ${t("guia.itens")}`,
+          })
         : "";
     return (
         `<section class="itens-necessarios">
     <div class="section-heading"><div>` +
-        `<h2>Itens necessários</h2>` +
-        `<p>Materiais da estória e o que levar de Midgard antes do passo a passo. Itens de diárias ficam na página Missões Diárias.</p>` +
+        `<h2>${esc(t("guia.itensNec.h"))}</h2>` +
+        `<p>${esc(t("guia.itensNec.p"))}</p>` +
         `</div></div>
     ${block(it.diarias)}${embarque}
   </section>`
@@ -149,11 +158,11 @@ function servicosHtml(ep) {
     const sv = ep.servicos,
         rep = ep.lojaReputacao;
     if (!sv && !rep) return "";
-    const tabela = (t) =>
+    const tabela = (tab) =>
         tableFrame(
-            t.colunas.map(esc),
+            tab.colunas.map((c) => esc(colLabel(c))),
             trs(
-                linhasNomeadas(t).map((r) => [
+                linhasNomeadas(tab).map((r) => [
                     esc(r["Serviço"]),
                     esc(r["NPC"]),
                     naviBtn(r["Onde (/navi)"]),
@@ -163,18 +172,23 @@ function servicosHtml(ep) {
             ),
             "align-top"
         );
-    const repTabela = (t) => tableFrame(t.colunas.map(esc), trs(t.linhas.map((r) => r.map(richText))), "align-top");
+    const repTabela = (tab) =>
+        tableFrame(
+            tab.colunas.map((c) => esc(colLabel(c))),
+            trs(tab.linhas.map((r) => r.map(richText))),
+            "align-top"
+        );
     const notaRep = rep?.nota ? `<p class="gift-line">${richText(rep.nota)}</p>` : "";
     const reputacao = rep
-        ? fold(rep.titulo, `${repTabela(rep)}${notaRep}`, { count: `${rep.linhas.length} itens` })
+        ? fold(rep.titulo, `${repTabela(rep)}${notaRep}`, { count: `${rep.linhas.length} ${t("guia.itens")}` })
         : "";
     return (
         `<section class="itens-necessarios">
     <div class="section-heading"><div>` +
-        `<h2>Serviços do episódio</h2>` +
-        `<p>NPCs de utilidade, lojas e trocas do episódio.</p></div></div>
+        `<h2>${esc(t("guia.servicos.h"))}</h2>` +
+        `<p>${esc(t("guia.servicos.p"))}</p></div></div>
     ` +
-        `${sv ? fold(sv.titulo, tabela(sv), { count: `${sv.linhas.length} serviços` }) : ""}` +
+        `${sv ? fold(sv.titulo, tabela(sv), { count: `${sv.linhas.length} ${t("guia.servicos")}` }) : ""}` +
         `
     ${reputacao}` +
         `
@@ -184,14 +198,15 @@ function servicosHtml(ep) {
 }
 
 /* Rótulo humano da secundária: o código S1/S2 do JSON é interno; exibe “Secundária 1”. */
-const secLabel = (sec) => (sec.codigo ? `Secundária ${sec.codigo.replace(/^S/i, "")} — ${sec.titulo}` : sec.titulo);
+const secLabel = (sec) =>
+    sec.codigo ? tf("guia.secundaria", { n: sec.codigo.replace(/^S/i, ""), titulo: sec.titulo }) : sec.titulo;
 
 function guideView() {
     const ep = pickEp();
-    if (!ep) return `<div class="panel-note">Nenhum guia de episódio carregado.</div>`;
+    if (!ep) return `<div class="panel-note">${esc(t("guia.nenhumGuia"))}</div>`;
 
     const avisosHtml = ep.avisos?.length
-        ? `<div class="panel-note"><b>Pontos de atenção:</b><ul style="margin:6px 0 0 18px">` +
+        ? `<div class="panel-note"><b>${esc(t("guia.pontosAtencao"))}</b><ul style="margin:6px 0 0 18px">` +
           `${ep.avisos.map((a) => `<li>${esc(a)}</li>`).join("")}</ul></div>`
         : "";
 
@@ -205,14 +220,14 @@ function guideView() {
                 : "";
             const premioCap = cap.recompensa ? `<p class="gift-line">🎁 ${esc(cap.recompensa)}</p>` : "";
             const desbloqueioCap = cap.desbloqueia
-                ? `<p class="gift-line">🔓 <b>Desbloqueia:</b> ${esc(cap.desbloqueia)}</p>`
+                ? `<p class="gift-line">🔓 <b>${esc(t("guia.desbloqueia"))}</b> ${esc(cap.desbloqueia)}</p>`
                 : "";
             const body =
                 `${itensEtapa(cap.itens)}${notaCap}${avisoCap}${premioCap}${desbloqueioCap}` +
                 `<ol class="guide-steps">${stepList(cap.passos)}</ol>`;
             return (
                 `<section class="guide-section" id="${ep.id}-cap${idx}"><div class="guide-section-head">` +
-                `<h3>${esc(cap.capitulo)}</h3><span>${cap.passos.length} ${cap.passos.length === 1 ? "passo" : "passos"}` +
+                `<h3>${esc(cap.capitulo)}</h3><span>${cap.passos.length} ${esc(cap.passos.length === 1 ? t("guia.passo") : t("guia.passos"))}` +
                 `</span></div>${body}</section>`
             );
         })
@@ -221,9 +236,9 @@ function guideView() {
     const secundariasHtml = ep.secundarias
         .map((sec, idx) => {
             const meta = [
-                sec.prerequisito && `<b>Pré:</b> ${esc(sec.prerequisito)}`,
+                sec.prerequisito && `<b>${esc(t("guia.pre"))}</b> ${esc(sec.prerequisito)}`,
                 sec.recompensa && `🎁 ${esc(sec.recompensa)}`,
-                sec.desbloqueia && `🔓 <b>Desbloqueia:</b> ${esc(sec.desbloqueia)}`,
+                sec.desbloqueia && `🔓 <b>${esc(t("guia.desbloqueia"))}</b> ${esc(sec.desbloqueia)}`,
             ]
                 .filter(Boolean)
                 .join(" · ");
@@ -232,7 +247,7 @@ function guideView() {
                 `${stepList(sec.passos)}</ol>`;
             return (
                 `<section class="guide-section" id="${ep.id}-sec${idx}"><div class="guide-section-head">` +
-                `<h3>${esc(secLabel(sec))}</h3><span>${sec.passos.length} ${sec.passos.length === 1 ? "passo" : "passos"}` +
+                `<h3>${esc(secLabel(sec))}</h3><span>${sec.passos.length} ${esc(sec.passos.length === 1 ? t("guia.passo") : t("guia.passos"))}` +
                 `</span></div>${body}</section>`
             );
         })
@@ -240,7 +255,7 @@ function guideView() {
 
     const sumario = (lista) =>
         lista.length
-            ? `<nav class="guide-sumario"><b>Nesta aba:</b><ul>${lista
+            ? `<nav class="guide-sumario"><b>${esc(t("guia.nestaAba"))}</b><ul>${lista
                   .map(([href, label]) => `<li><a href="#${href}">${esc(label)}</a></li>`)
                   .join("")}` + `</ul></nav>`
             : "";
@@ -254,7 +269,7 @@ function guideView() {
         `
     <div class="page-head">
       <div>
-        <div class="eyebrow">PASSO A PASSO · QUESTS</div>
+        <div class="eyebrow">${esc(t("guia.eyebrow"))}</div>
         ` +
         `<h1 class="page-title">` +
         `${esc(ep.titulo)}</h1>
@@ -272,19 +287,19 @@ function guideView() {
         `
     ` +
         `<div class="section-heading">` +
-        `<div><h2>Passo a passo</h2><p>Capítulos da história e missões secundárias, com /navi copiável em cada etapa.</p>` +
+        `<div><h2>${esc(t("guia.h"))}</h2><p>${esc(t("guia.p"))}</p>` +
         `</div></div>
     <div class="up-controls" style="margin-bottom:14px">
       <div class="subtabs" role="group" ` +
-        `aria-label="Tipo de missão">
+        `aria-label="${esc(t("guia.tipoMissao"))}">
         <button class="subtab ${guideTab === "principal" ? "active" : ""}` +
         `"${guideTab === "principal" ? ' aria-current="page"' : ""} ` +
-        `data-guide-tab="principal" type="button">Quest Principal (${ep.principal.length}` +
-        ` etapas)</button>
+        `data-guide-tab="principal" type="button">${esc(t("guia.tab.principal"))} (${ep.principal.length}` +
+        ` ${esc(t("guia.tab.etapas"))})</button>
         ` +
         `<button class="subtab ${guideTab === "secundarias" ? "active" : ""}"${guideTab === "secundarias" ? ' aria-current="page"' : ""}` +
         ` ` +
-        `data-guide-tab="secundarias" type="button">Missões Secundárias (${ep.secundarias.length}` +
+        `data-guide-tab="secundarias" type="button">${esc(t("guia.tab.secundarias"))} (${ep.secundarias.length}` +
         `)</button>
       ` +
         `</div>
@@ -317,7 +332,7 @@ function copiarNavi(btn) {
             /* Estado "copiado" visível por 2 s: troca o rótulo do chip e restaura os nós originais. */
             const original = [...btn.childNodes];
             btn.classList.add("copied");
-            btn.replaceChildren("Copiado ✓");
+            btn.replaceChildren(t("guia.copiado"));
             setTimeout(() => {
                 btn.classList.remove("copied");
                 btn.replaceChildren(...original);
@@ -328,7 +343,7 @@ function copiarNavi(btn) {
             /* Sem permissão ou sem clipboard: avisa o usuário no chip. */
             const titulo = btn.title;
             btn.classList.add("copy-fail");
-            btn.title = "Não foi possível copiar — selecione o texto e use Ctrl+C";
+            btn.title = t("guia.copiarFalha");
             setTimeout(() => {
                 btn.classList.remove("copy-fail");
                 btn.title = titulo;

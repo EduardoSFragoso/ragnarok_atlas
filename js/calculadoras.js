@@ -4,53 +4,51 @@
 const CALCS = [
     {
         id: "veneno",
-        title: "Criar Veneno Mortal",
-        kind: "Chance de sucesso",
-        desc: "DES e SOR definem a chance estimada de criar uma Garrafa de Veneno.",
+        title: "calc.veneno.title",
+        kind: "calc.kind.chance",
+        desc: "calc.veneno.desc",
         fields: [
-            ["des", "DES", 130],
-            ["luk", "SOR", 130],
+            ["des", "calc.f.des", 130],
+            ["luk", "calc.f.sor", 130],
         ],
         calc: (v) => ({
             value: 20 + v.des * 0.4 + v.luk * 0.2,
-            caption: "Chance estimada = 20 + DES × 0,4 + SOR × 0,2.",
+            caption: t("calc.veneno.caption"),
             unit: "%",
         }),
     },
     {
         id: "toxina",
-        title: "Criar Toxina",
-        kind: "Chance de sucesso",
-        desc: "Inclui a chance-base informada e a variação aleatória da fórmula.",
+        title: "calc.toxina.title",
+        kind: "calc.kind.chance",
+        desc: "calc.toxina.desc",
         fields: [
-            ["nivel", "Pesquisa de Toxinas (1–10)", 10],
-            ["base", "Chance-base da habilidade (%)", 80],
-            ["des", "DES", 130],
-            ["classe", "Nível de classe", 70],
-            ["luk", "SOR", 130],
-            ["rng", "Variação aleatória (−5 a +5)", -5],
+            ["nivel", "calc.f.pesqToxinas", 10],
+            ["base", "calc.f.chanceBase", 80],
+            ["des", "calc.f.des", 130],
+            ["classe", "calc.f.nivelClasse", 70],
+            ["luk", "calc.f.sor", 130],
+            ["rng", "calc.f.varAleatoria", -5],
         ],
         calc: (v) => ({
             value: v.base + (v.des + v.classe + v.luk * 2) / 20 + v.rng,
-            caption:
-                "A planilha não detalha a curva da chance-base por nível. O padrão inicial de 80% reproduz o exemplo " +
-                "da própria planilha; ajuste a base conforme sua referência.",
+            caption: t("calc.toxina.nota"),
             unit: "%",
         }),
     },
     {
         id: "runas",
-        title: "Perícia em Runas",
-        kind: "Chance de sucesso",
-        desc: "Estima a chance para uma runa bruta e uma dificuldade escolhidas.",
+        title: "calc.runas.title",
+        kind: "calc.kind.chance",
+        desc: "calc.runas.desc",
         fields: [
-            ["nivel", "Nível de Perícia em Runas (1–10)", 10],
-            ["des", "DES", 120],
-            ["luk", "SOR", 120],
-            ["classe", "Nível de classe", 70],
+            ["nivel", "calc.f.nivelRunas", 10],
+            ["des", "calc.f.des", 120],
+            ["luk", "calc.f.sor", 120],
+            ["classe", "calc.f.nivelClasse", 70],
             [
                 "raridade",
-                "Runa Bruta (bônus fixo)",
+                "calc.f.runaBruta",
                 60,
                 [
                     ["Runa Bruta Comum", 4],
@@ -60,29 +58,28 @@ const CALCS = [
                     ["Runa Bruta Mística", 60],
                 ],
             ],
-            ["dificuldade", "Dificuldade da runa (%)", 5],
+            ["dificuldade", "calc.f.difRuna", 5],
         ],
         calc: (v) => ({
             value: 30 + v.nivel * 2 + v.des / 30 + v.luk / 10 + v.classe / 10 + v.raridade - v.dificuldade,
-            caption:
-                "Chance-base por nível consultada na tabela da habilidade; o bônus é editável e a dificuldade vem da runa escolhida.",
+            caption: t("calc.runas.nota"),
             unit: "%",
         }),
     },
     {
         id: "preparar",
-        title: "Preparar Poção",
-        kind: "Chance de sucesso",
-        desc: "Calcule uma chance para receita e dificuldade escolhidas.",
+        title: "calc.preparar.title",
+        kind: "calc.kind.chance",
+        desc: "calc.preparar.desc",
         fields: [
-            ["pesquisa", "Pesquisa de Poções", 10],
-            ["preparar", "Preparar Poção", 10],
-            ["planos", "Mudança de Planos", 5],
-            ["classe", "Nível de classe", 70],
-            ["des", "DES", 120],
-            ["luk", "SOR", 120],
-            ["int", "INT", 120],
-            ["dificuldade", "Dificuldade (%)", -15],
+            ["pesquisa", "calc.f.pesqPocoes", 10],
+            ["preparar", "calc.f.prepararPocao", 10],
+            ["planos", "calc.f.mudancaPlanos", 5],
+            ["classe", "calc.f.nivelClasse", 70],
+            ["des", "calc.f.des", 120],
+            ["luk", "calc.f.sor", 120],
+            ["int", "calc.f.int", 120],
+            ["dificuldade", "calc.f.dif", -15],
         ],
         calc: (v) => ({
             value:
@@ -94,24 +91,24 @@ const CALCS = [
                 v.luk * 0.1 +
                 v.int * 0.05 +
                 v.dificuldade,
-            caption: "A fórmula e as dificuldades editáveis vieram da planilha de Preparar Poção.",
+            caption: t("calc.preparar.nota"),
             unit: "%",
         }),
     },
     {
         id: "manipular",
-        title: "Manipular Poção",
-        kind: "Estimativa de produção",
-        desc: "Compara a fórmula A (resultado) à taxa do item (fórmula B).",
+        title: "calc.manipular.title",
+        kind: "calc.kind.producao",
+        desc: "calc.manipular.desc",
         fields: [
-            ["nivel", "Nível da habilidade (1–5)", 5],
+            ["nivel", "calc.f.nivelHab5", 5],
             ["int", "INT", 100],
-            ["crv", "CRV", 100],
+            ["crv", "calc.f.crv", 100],
             ["luk", "SOR", 100],
-            ["base", "Nível base", 200],
-            ["pesquisa", "Pesquisa de Poções", 10],
-            ["aleatorio", "Aleatório (50–200)", 125],
-            ["taxa", "Taxa do item", 30],
+            ["base", "calc.f.nivelBase", 200],
+            ["pesquisa", "calc.f.pesqPocoes", 10],
+            ["aleatorio", "calc.f.aleat50", 125],
+            ["taxa", "calc.f.taxaItem", 30],
         ],
         calc: (v) => {
             const a = v.int / 3 + v.crv + v.luk / 3 + v.base / 5 + v.aleatorio + (v.base - 100) + v.pesquisa * 5,
@@ -121,31 +118,34 @@ const CALCS = [
                 penalty = d >= 550 ? 0 : d >= 450 ? 3 : d >= 200 ? 5 : d > 0 ? 6 : 7;
             return {
                 value: Math.max(0, max - penalty),
-                unit: "poções",
-                caption:
-                    `Diferença A−B: ${fmt(d)} pontos. Máximo pelo nível: ${fmt(max)}. Faixa estimada: máximo − ` +
-                    `${penalty}. ` +
-                    `Fórmula A: ${fmt(a)} · Fórmula B: ${fmt(b)}.`,
+                unit: t("calc.unidade.pocoes"),
+                caption: tf("calc.manipular.caption", {
+                    d: fmt(d),
+                    max: fmt(max),
+                    penalidade: penalty,
+                    a: fmt(a),
+                    b: fmt(b),
+                }),
             };
         },
     },
     {
         id: "farmacia",
-        title: "Farmacologia Avançada",
-        kind: "Estimativa de produção",
-        desc: "Compara a fórmula A à taxa do produto para estimar a quantidade.",
+        title: "calc.farmacia.title",
+        kind: "calc.kind.producao",
+        desc: "calc.farmacia.desc",
         fields: [
-            ["nivel", "Nível da habilidade", 10],
+            ["nivel", "calc.f.nivelHab", 10],
             ["int", "INT", 100],
             ["des", "DES", 200],
             ["luk", "SOR", 100],
-            ["classe", "Nível de classe", 70],
-            ["base", "Nível base", 250],
-            ["pesquisa", "Pesquisa de Poções", 10],
-            ["protecao", "Proteção Química Total", 5],
-            ["delta", "Aleatório Δ (30–150)", 90],
-            ["alpha", "Aleatório α (4–10)", 7],
-            ["taxa", "Taxa do item", 10],
+            ["classe", "calc.f.nivelClasse", 70],
+            ["base", "calc.f.nivelBase", 250],
+            ["pesquisa", "calc.f.pesqPocoes", 10],
+            ["protecao", "calc.f.protecao", 5],
+            ["delta", "calc.f.aleatDelta", 90],
+            ["alpha", "calc.f.aleatAlpha", 7],
+            ["taxa", "calc.f.taxaItem", 10],
         ],
         calc: (v) => {
             const a =
@@ -163,25 +163,28 @@ const CALCS = [
                 penalty = d >= 400 ? 0 : d >= 300 ? 3 : d >= 100 ? 4 : d >= 1 ? 5 : 6;
             return {
                 value: Math.max(0, max - penalty),
-                unit: "poções",
-                caption:
-                    `Diferença A−B: ${fmt(d)} pontos. Máximo pelo nível: ${fmt(max)}. Faixa estimada: máximo − ` +
-                    `${penalty}. ` +
-                    `Fórmula A: ${fmt(a)} · Fórmula B: ${fmt(b)}.`,
+                unit: t("calc.unidade.pocoes"),
+                caption: tf("calc.manipular.caption", {
+                    d: fmt(d),
+                    max: fmt(max),
+                    penalidade: penalty,
+                    a: fmt(a),
+                    b: fmt(b),
+                }),
             };
         },
     },
     {
         id: "culinaria",
-        title: "Culinária Avançada",
-        kind: "Estimativa de produção",
-        desc: "Compara a criação à dificuldade aleatória e à dificuldade do prato.",
+        title: "calc.culinaria.title",
+        kind: "calc.kind.producao",
+        desc: "calc.culinaria.desc",
         fields: [
-            ["classe", "Nível de classe", 70],
-            ["des", "DES", 130],
-            ["luk", "SOR", 130],
-            ["aleatorio", "Aleatório (30–150)", 90],
-            ["dificuldade", "Dificuldade do prato", 0],
+            ["classe", "calc.f.nivelClasse", 70],
+            ["des", "calc.f.des", 130],
+            ["luk", "calc.f.sor", 130],
+            ["aleatorio", "calc.f.aleat30", 90],
+            ["dificuldade", "calc.f.difPrato", 0],
         ],
         calc: (v) => {
             const a = v.classe / 4 + v.des / 3 + v.luk / 2,
@@ -189,18 +192,18 @@ const CALCS = [
                 diff = a - d;
             const estimativa =
                 diff >= 30
-                    ? "Estimativa indicada: 10 a 12 pratos."
+                    ? t("calc.culinaria.est30")
                     : diff >= 10
-                      ? "Estimativa indicada: 10 pratos."
+                      ? t("calc.culinaria.est10")
                       : diff === 0
-                        ? "Estimativa indicada: 8 pratos."
+                        ? t("calc.culinaria.est8")
                         : diff > -50
-                          ? "Estimativa indicada: 5 pratos."
-                          : "Estimativa indicada: falha.";
+                          ? t("calc.culinaria.est5")
+                          : t("calc.culinaria.estFalha");
             return {
                 value: diff,
                 unit: "pts",
-                caption: `Criação: ${fmt(a)} · Dificuldade: ${fmt(d)}. ${estimativa}`,
+                caption: tf("calc.culinaria.caption", { a: fmt(a), d: fmt(d), estimativa }),
             };
         },
     },
@@ -233,22 +236,21 @@ function calcView(selected = "") {
     const cards =
         CALCS.map(
             (c) =>
-                `<button class="card calc-card" data-calc="${c.id}"><span class="calc-type">${c.kind}` +
-                `</span><h3>${c.title}</h3><p>${c.desc}</p></button>`
+                `<button class="card calc-card" data-calc="${c.id}"><span class="calc-type">${t(c.kind)}` +
+                `</span><h3>${t(c.title)}</h3><p>${t(c.desc)}</p></button>`
         ).join("") +
-        `<button class="card calc-card" data-calc="flechas"><span class="calc-type">Materiais por lote</span>` +
-        `<h3>Fabricar Flechas</h3><p>Consulte todos os tipos de flecha e seus materiais.</p>` +
+        `<button class="card calc-card" data-calc="flechas"><span class="calc-type">${t("calc.kind.lote")}</span>` +
+        `<h3>${t("calc.flechas.t")}</h3><p>${t("calc.flechas.d")}</p>` +
         `</button>` +
         EXTRA_CALCS.map(
             (c) =>
-                `<button class="card calc-card" data-calc="${c.id}"><span class="calc-type">${c.kind}` +
-                `</span><h3>${c.title}</h3><p>${c.desc}</p></button>`
+                `<button class="card calc-card" data-calc="${c.id}"><span class="calc-type">${t(c.kind)}` +
+                `</span><h3>${t(c.title)}</h3><p>${t(c.desc)}</p></button>`
         ).join("");
     return (
-        `<div class="page-head"><div><div class="eyebrow">FERRAMENTAS DE JOGO · VERSÃO 1.3</div>` +
-        `<h1 class="page-title">Calculadoras</h1><p class="page-subtitle">Os valores são calculados no seu navegador ` +
-        `e não são enviados nem salvos.</p>` +
-        `</div><span class="count-pill">${CALCS.length + EXTRA_CALCS.length + 1} FERRAMENTAS</span>` +
+        `<div class="page-head"><div><div class="eyebrow">${t("calc.eyebrow")}</div>` +
+        `<h1 class="page-title">${t("calc.titulo")}</h1><p class="page-subtitle">${t("calc.subtitulo")}</p>` +
+        `</div><span class="count-pill">${CALCS.length + EXTRA_CALCS.length + 1} ${t("calc.ferramentas")}</span>` +
         `</div><div class="calc-grid">${cards}</div><div id="calcMount">${selected ? calcPanel(selected) : ""}` +
         `</div><div id="recipeCatalog">${selected ? recipeCatalog(selected) : ""}</div>`
     );
@@ -256,22 +258,17 @@ function calcView(selected = "") {
 
 function calcExplanation(id) {
     const notes = {
-        manipular:
-            `<b>Como a diferença determina a quantidade</b><ul><li>Δ = Fórmula A − Fórmula B.</li>` +
-            `<li>Produção máxima no nível 5: 15 poções.</li><li>Δ ≥ 550: sem redução; 450–549: −3; 200–449: −5; 1–199: −6; Δ ≤ 0: −7.</li>` +
-            `<li>Exemplo: Δ 401,7 aplica −5; resultado estimado: 10 poções.</li></ul>`,
-        farmacia:
-            `<b>Como a diferença determina a quantidade</b><ul><li>Δ = Fórmula A − Fórmula B.</li>` +
-            `<li>Produção máxima: nível da habilidade + 2 poções.</li><li>Δ ≥ 400: sem redução; 300–399: −3; 100–299: ` +
-            `−4; 1–99: −5; Δ ≤ 0: −6.</li>` +
-            `<li>O valor final é a produção máxima menos a penalidade da faixa.</li></ul>`,
-        culinaria:
-            `<b>Como a diferença determina a quantidade</b><ul><li>Δ = Criação − Dificuldade do prato.</li>` +
-            `<li>Δ ≥ 30: 10 a 12 pratos; 10–29: 10; Δ = 0: 8.</li><li>Δ entre −1 e −49: 5 pratos; Δ ≤ −50: falha.</li>` +
-            `<li>A calculadora mostra a faixa prevista; não trata a diferença como quantidade direta.</li>` +
-            `</ul>`,
+        manipular: "calc.expl.manipular",
+        farmacia: "calc.expl.farmacia",
+        culinaria: "calc.expl.culinaria",
     };
-    return notes[id] ? `<div class="calc-explanation">${notes[id]}</div>` : "";
+    if (!notes[id]) return "";
+    const itens = t(notes[id]).split("|");
+    return (
+        `<div class="calc-explanation"><b>${t("calc.expl.titulo")}</b><ul>` +
+        itens.map((i) => `<li>${i}</li>`).join("") +
+        `</ul></div>`
+    );
 }
 
 function calcPanel(id) {
@@ -280,19 +277,19 @@ function calcPanel(id) {
     if (id === "flechas")
         return (
             `<section class="calculator" data-active-calc="flechas"><div class="card calc-form">` +
-            `<h3>Fabricar Flechas</h3><p>Escolha o tipo de flecha para ver os materiais necessários.</p>` +
-            `<div class="fields"><div class="field"><label for="arrowType">Tipo de flecha</label>` +
+            `<h3>${t("calc.flechas.t")}</h3><p>${t("calc.flechas.painel.p")}</p>` +
+            `<div class="fields"><div class="field"><label for="arrowType">${t("calc.flechas.tipo")}</label>` +
             `<select id="arrowType" name="arrowType">${recipes.map((r) => `<option>${esc(r.name)}</option>`).join("")}` +
-            `</select></div></div></div><div class="card calc-result"><div class="eyebrow">MATERIAIS NECESSÁRIOS</div>` +
-            `<h3 id="arrowTitle">—</h3><p>Materiais para uma fabricação.</p><div class="ingredient-list" id="arrowIngredients">` +
+            `</select></div></div></div><div class="card calc-result"><div class="eyebrow">${t("calc.flechas.eyebrow")}</div>` +
+            `<h3 id="arrowTitle">—</h3><p>${t("calc.flechas.materiaisUm")}</p><div class="ingredient-list" id="arrowIngredients">` +
             `</div></div></section>`
         );
     const c = CALCS.find((x) => x.id === id);
     if (!c) return "";
     return (
         `<section class="calculator" data-active-calc="${c.id}"><div class="card calc-form">` +
-        `<h3>${c.title}</h3><p>${c.desc}</p><div class="fields"><div class="field">` +
-        `<label for="recipeProduct">Produto / receita</label>` +
+        `<h3>${t(c.title)}</h3><p>${t(c.desc)}</p><div class="fields"><div class="field">` +
+        `<label for="recipeProduct">${t("calc.produtoReceita")}</label>` +
         `<select id="recipeProduct" name="recipeProduct">${recipes.map((r) => `<option>${esc(r.name)}</option>`).join("")}` +
         `</select></div>${c.fields
             .map(([name, label, value, choices]) => {
@@ -305,18 +302,16 @@ function calcPanel(id) {
                           .join("")
                     : "";
                 const somenteLeitura =
-                    id === "runas" && name === "dificuldade"
-                        ? ' readonly title="Preenchido automaticamente pela receita escolhida"'
-                        : "";
+                    id === "runas" && name === "dificuldade" ? ` readonly title="${esc(t("calc.readonlyTitle"))}"` : "";
                 const controle = choices
                     ? `<select id="f_${name}" name="${name}">${opcoes}</select>`
                     : `<input id="f_${name}" name="${name}" type="number" step="any" value="${value}"${somenteLeitura}>`;
-                return `<div class="field"><label for="f_${name}">${label}</label>${controle}</div>`;
+                return `<div class="field"><label for="f_${name}">${esc(t(label))}</label>${controle}</div>`;
             })
             .join("")}` +
         `</div>${id === "preparar" ? '<p class="table-search-note" data-difficulty-range hidden></p>' : ""}` +
-        `</div><div class="card calc-result"><div class="eyebrow">RESULTADO EM TEMPO REAL</div>` +
-        `<h3>Estimativa</h3><p>Atualizada automaticamente quando você altera um campo.</p>` +
+        `</div><div class="card calc-result"><div class="eyebrow">${t("calc.tempoReal")}</div>` +
+        `<h3>${t("calc.estimativa")}</h3><p>${t("calc.atualizada")}</p>` +
         `<div class="result-value" id="calcValue">—</div><div class="result-caption" id="calcCaption">` +
         `</div>${calcExplanation(id)}<div class="chance-bar" id="chanceBar"><i></i></div>` +
         `<div id="selectedMaterials">${recipeIngredients(id, recipes[0]?.name)}</div></div>` +
@@ -336,9 +331,8 @@ function recipeIngredients(id, name) {
         )
         .join("");
     return (
-        `<div class="ingredient-list"><div class="ingredient"><span class="item-label">Materiais para ` +
-        `${itemLink(recipe.name)}` +
-        `</span><b>POR UNID.</b></div>${materials || '<span class="recipe-empty">Materiais não informados.</span>'}` +
+        `<div class="ingredient-list"><div class="ingredient"><span class="item-label">${tf("calc.materiaisPara", { nome: itemLink(recipe.name) })}` +
+        `</span><b>${t("calc.porUnid")}</b></div>${materials || `<span class="recipe-empty">${t("calc.materiaisNaoInformados")}</span>`}` +
         `</div>`
     );
 }
@@ -347,19 +341,18 @@ function recipeCatalog(id) {
     const recipes = getRecipes(id);
     if (!recipes.length) return "";
     return (
-        `<section class="recipe-catalog"><div class="section-heading"><div><h2>Lista completa de produtos e materiais</h2>` +
-        `<p>${recipes.length} receitas · cada linha mostra apenas os materiais daquele produto.</p>` +
-        `</div></div><div class="toolbar"><input id="recipeSearch" type="search" placeholder="Filtrar produto ` +
-        `ou material…" aria-label="Filtrar receitas">` +
-        `</div><div class="table-wrap"><table class="recipe-table"><thead><tr><th>Produto</th>` +
-        `<th>Materiais por receita</th></tr></thead><tbody id="recipeRows">${recipes
+        `<section class="recipe-catalog"><div class="section-heading"><div><h2>${t("calc.catalogo.h")}</h2>` +
+        `<p>${tf("calc.catalogo.p", { n: recipes.length })}</p>` +
+        `</div></div><div class="toolbar"><input id="recipeSearch" type="search" placeholder="${esc(t("calc.catalogo.buscar"))}" aria-label="${esc(t("calc.catalogo.buscarAria"))}">` +
+        `</div><div class="table-wrap"><table class="recipe-table"><thead><tr><th>${t("calc.catalogo.col.produto")}</th>` +
+        `<th>${t("calc.catalogo.col.materiais")}</th></tr></thead><tbody id="recipeRows">${recipes
             .map(
                 (r) =>
                     `<tr data-recipe-row data-search="${esc([r.name, ...r.materials.map((m) => m.name)].join(" ").toLocaleLowerCase(localeAtual()))}` +
                     `">` +
                     `<td><div class="recipe-product"><a class="recipe-select item-label" href="` +
                     `${itemHref(r.name)}" target="_blank" ` +
-                    `rel="noopener noreferrer" title="Abrir ${esc(r.name)} no Divine Pride">` +
+                    `rel="noopener noreferrer" title="${esc(tf("calc.catalogo.abrir", { nome: r.name }))}">` +
                     `${itemIcon(r.name)}${esc(r.name)}</a></div></td><td><div class="recipe-materials">` +
                     `${
                         r.materials
@@ -368,7 +361,7 @@ function recipeCatalog(id) {
                                     `<div class="recipe-material"><span class="item-label">${itemLink(m.name)}</span>` +
                                     `<b>${m.quantities.map(esc).join(" + ")}</b></div>`
                             )
-                            .join("") || '<span class="recipe-empty">Materiais não informados na planilha.</span>'
+                            .join("") || `<span class="recipe-empty">${t("calc.materiaisNaoInformadosPlanilha")}</span>`
                     }` +
                     `</div></td></tr>`
             )
@@ -421,11 +414,10 @@ function syncRecipeChoice() {
                 if (note) {
                     note.textContent =
                         nums.length > 1
-                            ? `Esta receita tem dificuldade variável: ${text}. A calculadora usa o menor valor (` +
-                              `${fmt(nums[0])}%).`
+                            ? tf("calc.dificuldadeVariavel", { texto: text, menor: fmt(nums[0]) })
                             : text.toLowerCase().includes("não indicada")
-                              ? "A página não informa dificuldade para esta receita."
-                              : `Dificuldade desta receita: ${text}.`;
+                              ? t("calc.dificuldadeAusente")
+                              : tf("calc.dificuldadeReceita", { texto: text });
                     note.hidden = false;
                 }
             }
@@ -487,11 +479,9 @@ function bindCalc() {
 const EXTRA_CALCS = [
     {
         id: "encanto",
-        kind: "Materiais totais",
-        title: "Custo total de encantamento",
-        desc:
-            "Soma os materiais dos efeitos escolhidos em cada slot. Os aleatórios do Ep. 19 ficam de fora; nos demais " +
-            "episódios o custo de cada sorteio é somado.",
+        kind: "calc.kind.materiais",
+        title: "calc.enc.title",
+        desc: "calc.enc.desc",
     },
 ];
 
@@ -548,24 +538,22 @@ function enchIndex() {
 /* Painel do farm diário: episódio + dias -> ganho estimado por item. */
 function enchantPanel() {
     const eps = [...enchIndex().keys()].sort((a, b) => episodeRank(b) - episodeRank(a)),
-        lv = (n) => (n ? `Nv. ${n}` : "Sem grau (aplicar Nv. 1)");
+        lv = (n) => (n ? tf("calc.enc.nv", { n }) : t("calc.enc.semGrau"));
     return (
         `<section class="calculator" data-active-calc="encanto"><div class="card calc-form">` +
-        `<h3>Custo total de encantamento</h3><p>Escolha o episódio, o equipamento e o efeito de cada encantamento ` +
-        `(posições 1, 2, 3…). Aleatórios do Ep. 19 ficam de fora; nos demais episódios o custo de cada sorteio ` +
-        `é somado. No Ep. 19 dá para incluir os materiais do upgrade de grau da Arma Vil Invernal.</p>` +
-        `<div class="fields"><div class="field"><label for="ecEp">Episódio</label><select id="ecEp">` +
+        `<h3>${t("calc.enc.title")}</h3><p>${t("calc.enc.painel.p")}</p>` +
+        `<div class="fields"><div class="field"><label for="ecEp">${t("calc.enc.ep")}</label><select id="ecEp">` +
         `${eps.map((e) => `<option>${esc(e)}</option>`).join("")}</select></div><div class="field">` +
-        `<label for="ecTarget">Equipamento-alvo</label><select id="ecTarget"></select></div>` +
+        `<label for="ecTarget">${t("calc.enc.alvo")}</label><select id="ecTarget"></select></div>` +
         `</div><div class="fields" data-grau hidden style="margin-top:11px"><div class="field">` +
-        `<label for="ecGrauDe">Grau da Arma Vil Invernal — de</label><select id="ecGrauDe">` +
+        `<label for="ecGrauDe">${t("calc.enc.grauDe")}</label><select id="ecGrauDe">` +
         `${[0, 1, 2, 3, 4].map((n) => `<option value="${n}">${lv(n)}</option>`).join("")}` +
-        `</select></div><div class="field"><label for="ecGrauAte">até</label><select id="ecGrauAte">` +
-        `${[1, 2, 3, 4, 5].map((n) => `<option value="${n}"${n === 5 ? " selected" : ""}>Nv. ${n}</option>`).join("")}` +
-        `</select></div><p class="table-search-note">Materiais do upgrade de grau da Arma Vil Invernal (encantamento {2}).</p>` +
+        `</select></div><div class="field"><label for="ecGrauAte">${t("calc.enc.grauAte")}</label><select id="ecGrauAte">` +
+        `${[1, 2, 3, 4, 5].map((n) => `<option value="${n}"${n === 5 ? " selected" : ""}>${tf("calc.enc.nv", { n })}</option>`).join("")}` +
+        `</select></div><p class="table-search-note">${t("calc.enc.grauMats")}</p>` +
         `</div><div class="fields" id="ecSlots" style="margin-top:11px"></div><p class="table-search-note" id="ecHint" ` +
         `style="margin-top:10px">` +
-        `</p></div><div class="card calc-result"><div class="eyebrow">CUSTO TOTAL</div>` +
+        `</p></div><div class="card calc-result"><div class="eyebrow">${t("calc.enc.custoTotal")}</div>` +
         `<h3 id="ecTitle">—</h3>` +
         `<p id="ecNote"></p><div class="ingredient-list" id="ecTotals"></div></div></section>`
     );
@@ -595,25 +583,26 @@ function updateEnchantCalc(sec) {
             .map((p) => {
                 const list = fixed.filter((e) => e.pos.includes(p)).sort((x, y) => x.pos.length - y.pos.length);
                 return (
-                    `<div class="field"><label for="ecPos${p}">Encantamento ${p}</label><select id="ecPos` +
+                    `<div class="field"><label for="ecPos${p}">${tf("calc.enc.slot", { n: p })}</label><select id="ecPos` +
                     `${p}" data-pos="${p}">` +
-                    `${list.map(opt).join("")}<option value="-1">— nenhum —</option></select></div>`
+                    `${list.map(opt).join("")}<option value="-1">${t("calc.enc.nenhum")}</option></select></div>`
                 );
             })
             .join("");
         if (any.length) {
             const n = Number((any[0].slot.match(/até\s*(\d+)/i) || [])[1]) || 1;
             h +=
-                `<div class="field"><label for="ecAny">Efeito do encantamento</label><select id="ecAny" data-any>` +
-                `${any.map(opt).join("")}<option value="-1">— nenhum —</option></select></div><div class="field">` +
-                `<label for="ecAnyN">Quantidade de encantos</label><select id="ecAnyN">` +
+                `<div class="field"><label for="ecAny">${t("calc.enc.efeito")}</label><select id="ecAny" data-any>` +
+                `${any.map(opt).join("")}<option value="-1">${t("calc.enc.nenhum")}</option></select></div><div class="field">` +
+                `<label for="ecAnyN">${t("calc.enc.qtd")}</label><select id="ecAnyN">` +
                 `${Array.from({ length: n }, (_, k) => `<option>${k + 1}</option>`).join("")}` +
                 `</select></div>`;
         }
-        defineHTML(box, h || '<p class="muted">Sem dados para este equipamento.</p>');
+        defineHTML(box, h || `<p class="muted">${t("calc.enc.semDados")}</p>`);
         const multi = [...new Set(fixed.filter((e) => e.pos.length > 1).map((e) => e.effect))].map((f) => {
             const ps = fixed.find((e) => e.effect === f && e.pos.length > 1).pos;
-            return `“${f}” pode ser usado nos encantamentos ${ps.length > 1 ? `${ps.slice(0, -1).join(", ")} ou ${ps[ps.length - 1]}` : ps[0]}`;
+            const lista = ps.length > 1 ? `${ps.slice(0, -1).join(", ")} ou ${ps[ps.length - 1]}` : ps[0];
+            return tf("calc.enc.podeUsar", { f, lista });
         });
         hint.textContent = multi.length ? multi.join(". ") + "." : "";
     }
@@ -631,12 +620,12 @@ function updateEnchantCalc(sec) {
     };
     box.querySelectorAll("[data-pos]").forEach((s) => {
         const e = E[Number(s.value)];
-        if (e) add(e, 1, `Encantamento ${s.dataset.pos}`);
+        if (e) add(e, 1, tf("calc.enc.slot", { n: s.dataset.pos }));
     });
     const sa = box.querySelector("[data-any]");
     if (sa) {
         const e = E[Number(sa.value)];
-        if (e) add(e, Number(box.querySelector("#ecAnyN").value) || 1, "Encantamentos");
+        if (e) add(e, Number(box.querySelector("#ecAnyN").value) || 1, t("calc.enc.plural"));
     }
     let grauNota = "";
     if (is19 && /Vil Invern/i.test(tg.value)) {
@@ -647,15 +636,16 @@ function updateEnchantCalc(sec) {
                 const q = c.slice(gf, gt).reduce((a, b) => a + b, 0);
                 if (q > 0) totals.set(nm, (totals.get(nm) || 0) + q);
             });
-            grauNota = ` · Inclui o upgrade de grau da Arma Vil Invernal (${gf ? `Nv. ${gf}` : "sem grau"} → Nv. ${gt}).`;
+            grauNota = tf("calc.enc.incluiGrau", {
+                de: gf ? tf("calc.enc.nv", { n: gf }) : t("calc.enc.semGrauCurto"),
+                ate: gt,
+            });
         }
     }
-    $("#ecTitle").textContent = picked.length || grauNota ? "Custo de 1 equipamento" : "Escolha ao menos um efeito";
+    $("#ecTitle").textContent = picked.length || grauNota ? t("calc.enc.custo1") : t("calc.enc.escolha");
     $("#ecNote").textContent =
-        (picked.join(" · ") || "Nenhum efeito escolhido.") +
+        (picked.join(" · ") || t("calc.enc.nenhumEfeito")) +
         grauNota +
-        (picked.some((p) => p.includes("*"))
-            ? " · * Valores confirmados somente no Hazy Forest (kRO); não constam na bROWiki ou iROWiki."
-            : "");
+        (picked.some((p) => p.includes("*")) ? t("calc.enc.classe3") : "");
     defineHTML($("#ecTotals"), totalList(totals, extras));
 }

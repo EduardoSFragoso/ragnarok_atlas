@@ -56,33 +56,33 @@ function diaTablesTsv(rows) {
     const tipos = [...new Set(rows.map((r) => r[K.tipo] || "—"))],
         temBonus = rows.some((r) => Number(r[K.bonus]) > 0),
         cols = [
-            [K.atividade, "Atividade", (c) => activityLink(c[K.atividade])],
-            [K.item, "Item", (c) => `<span class="item-label">${itemLink(c[K.item])}</span>`],
-            [K.qtd, "Qtd. por execução", (c) => esc(c[K.qtd] || "0")],
+            [K.atividade, t("diarias.col.atividade"), (c) => activityLink(c[K.atividade])],
+            [K.item, t("diarias.col.item"), (c) => `<span class="item-label">${itemLink(c[K.item])}</span>`],
+            [K.qtd, t("diarias.col.qtdExec"), (c) => esc(c[K.qtd] || "0")],
         ];
     if (temBonus)
         cols.push([
             K.bonus,
-            "Bônus por reputação",
+            t("diarias.col.bonus"),
             (c) => ((Number(c[K.bonus]) || 0) > 0 ? `+${esc(c[K.bonus])}` : "—"),
         ]);
-    cols.push([K.obs, "Observação", (c) => (c[K.obs] ? richText(c[K.obs]) : "—")]);
+    cols.push([K.obs, t("diarias.col.obs"), (c) => (c[K.obs] ? richText(c[K.obs]) : "—")]);
     const merge = [0];
     if (temBonus) merge.push(cols.length - 2);
     return tipos
-        .map((t) => {
-            const rs = rows.filter((r) => (r[K.tipo] || "—") === t),
+        .map((tp) => {
+            const rs = rows.filter((r) => (r[K.tipo] || "—") === tp),
                 n = new Set(rs.map((r) => r[K.atividade])).size,
                 title =
-                    t === "Missão diária"
-                        ? "Missões diárias"
-                        : t === "Instância diária"
-                          ? "Instâncias diárias"
-                          : esc(t),
+                    tp === "Missão diária"
+                        ? esc(t("diarias.tipo.missao"))
+                        : tp === "Instância diária"
+                          ? esc(t("diarias.tipo.instancia"))
+                          : esc(tp),
                 body = rowspanBody(rs, cols, merge);
             return (
                 `<section class="table-section"><div class="table-section-head"><h2>${title}</h2>` +
-                `<span>${n} atividade${n > 1 ? "s" : ""}</span></div>${tableFrame(
+                `<span>${n} ${esc(t("diarias.atividade"))}${n > 1 ? "s" : ""}</span></div>${tableFrame(
                     cols.map(([, rotulo]) => esc(rotulo)),
                     body,
                     "grouped-table align-top"
@@ -102,14 +102,14 @@ function diariasView() {
         grupos = ges?.diarias?.grupos;
     /* Título cru: o esc() é aplicado na interpolação, depois. Nem todo
        episódio tem diarias.título no guia — há um fallback. */
-    const title = (grupos && ges.diarias.titulo) || "Missões diárias de episódio";
+    const title = (grupos && ges.diarias.titulo) || t("diarias.titulo");
     const gruposHtml = grupos
         ? grupos
               .map((gr) => {
                   const body = trs(
                       gr.diarias.map((d) => [
                           d.linkBrowiki
-                              ? `<a class="table-link" href="${d.linkBrowiki}" target="_blank" rel="noopener noreferrer" title="Abrir na bROWiki">` +
+                              ? `<a class="table-link" href="${d.linkBrowiki}" target="_blank" rel="noopener noreferrer" title="${esc(t("diarias.browiki"))}">` +
                                 `${esc(d.nome)} ↗</a>`
                               : esc(d.nome),
                           richText(d.tarefa),
@@ -138,15 +138,25 @@ function diariasView() {
                                   .toLowerCase()
                                   .replace(/[^a-z0-9]+/g, "-")}` +
                               `">` +
-                              `<div class="guide-section-head"><h3>Como fazer — ${esc(d.nome)}</h3></div>${passos}${tabela}` +
+                              `<div class="guide-section-head"><h3>${esc(tf("diarias.comoFazer", { nome: d.nome }))}</h3></div>${passos}${tabela}` +
                               `</section>`
                           );
                       })
                       .join("");
                   return (
                       `<section class="table-section"><div class="table-section-head"><h2>${esc(gr.nome)}` +
-                      `</h2><span>${gr.diarias.length} diária${gr.diarias.length > 1 ? "s" : ""}</span>` +
-                      `</div>${tableFrame(["Diária", "Tarefa", "Itens", "Recompensa", "Observação"], body, "align-top")}${extra}` +
+                      `</h2><span>${gr.diarias.length} ${esc(t("diarias.diaria"))}${gr.diarias.length > 1 ? "s" : ""}</span>` +
+                      `</div>${tableFrame(
+                          [
+                              esc(t("diarias.col.diaria")),
+                              esc(t("diarias.col.tarefa")),
+                              esc(t("diarias.col.itens")),
+                              esc(t("diarias.col.recompensa")),
+                              esc(t("diarias.col.obs")),
+                          ],
+                          body,
+                          "align-top"
+                      )}${extra}` +
                       `</section>`
                   );
               })
@@ -157,16 +167,15 @@ function diariasView() {
         `
     <div class="page-head dia-head-start">
       <div class="dia-head">
-        <div class="eyebrow">DIÁRIAS DE EPISÓDIO</div>
+        <div class="eyebrow">${esc(t("diarias.eyebrow"))}</div>
         <h1 class="page-title">` +
         `${esc(title)}</h1>
-        <p class="page-subtitle">Tarefas repetíveis do episódio, com os itens de ` +
-        `cada uma.</p>
-        <div class="toolbar dia-ep-toolbar"><label for="diaSelect">Episódio:</label>` +
+        <p class="page-subtitle">${esc(t("diarias.subtitulo"))}</p>
+        <div class="toolbar dia-ep-toolbar"><label for="diaSelect">${esc(t("diarias.ep"))}</label>` +
         `<select id="diaSelect">${eps
             .map((e) => `<option${e === activeDiaEp ? " selected" : ""}>${esc(e)}</option>`)
             .join("")}</select></div>
-        <div class="panel-note dia-ganho"><b>Ganho por dia:</b> ` +
+        <div class="panel-note dia-ganho"><b>${esc(t("diarias.ganho"))}</b> ` +
         `<span id="diaTotalsList">${diaTotalsHtml(rows, diaBonus && temBonus)}</span></div>
       </div>
       ${diariasEstoqueWidget(activeDiaEp, rows)}` +
@@ -207,11 +216,10 @@ function diariasEstoqueWidget(ep, rows) {
     const est = estEpCarregar(ep);
     return (
         `<div id="diaEstoque" data-ep="${esc(ep)}" class="estoque-widget"><div class="est-head">` +
-        `<span class="eyebrow">ESTOQUE · ${esc(ep)}</span>${
+        `<span class="eyebrow">${esc(t("diarias.estoque"))} · ${esc(ep)}</span>${
             temBonus
                 ? `<label class="bonus-entry"><input type="checkbox" id="diaBonus"${diaBonus ? " checked" : ""}` +
-                  `> incluir ` +
-                  `bônus por reputação</label>`
+                  `> ${esc(t("diarias.estoque.bonus"))}</label>`
                 : ""
         }` +
         `</div>${moedas
@@ -220,21 +228,18 @@ function diariasEstoqueWidget(ep, rows) {
                 return (
                     `<div class="est-item"><span class="item-label">${itemIcon(m)}${esc(m)}` +
                     `</span><span class="est-controls">` +
-                    `<label>Tem <input type="number" min="0" step="1" data-est-item="${esc(m)}` +
+                    `<label>${esc(t("diarias.estoque.tem"))} <input type="number" min="0" step="1" data-est-item="${esc(m)}` +
                     `" value="${esc(est[m] ?? rec?.total_moedas?.[m] ?? 0)}" ` +
-                    `title="Valor salvo; vazio ou 0 volta ao total das quests">` +
+                    `title="${esc(t("diarias.estoque.temTitle"))}">` +
                     `</label><button type="button" class="button" data-est-add="${esc(m)}" data-farm="` +
-                    `${farm}" title="Somar ` +
-                    `o ganho das diárias de hoje ao estoque">+ ${fmt(farm)}` +
+                    `${farm}" title="${esc(t("diarias.estoque.addTitle"))}">+ ${fmt(farm)}` +
                     `</button><button type="button" class="button stock-reset" data-est-rst="` +
-                    `${esc(m)}" title="Voltar ao ` +
-                    `total das quests deste item">↺</button>` +
+                    `${esc(m)}" title="${esc(t("diarias.estoque.rstTitle"))}">↺</button>` +
                     `</span></div>`
                 );
             })
             .join("")}` +
-        `<p class="table-search-note">O valor inicial é o total das quests do episódio; use “+ N” para somar ` +
-        `o farm de hoje. Salvo no navegador, por episódio.</p>` +
+        `<p class="table-search-note">${esc(t("diarias.estoque.nota"))}</p>` +
         `</div>`
     );
 }

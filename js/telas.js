@@ -133,7 +133,7 @@ function render() {
         if (currentView === "reformas") seguro(renderReformTable, "tabela reforma");
     } catch (err) {
         console.error("Erro ao renderizar:", err);
-        defineHTML(host, caixaErroHtml("Erro inesperado ao montar a página.", err && err.message));
+        defineHTML(host, caixaErroHtml(t("erro.inesperado"), err && err.message));
     }
     try {
         bindContent();

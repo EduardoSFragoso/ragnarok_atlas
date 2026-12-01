@@ -286,7 +286,7 @@ function seguro(fn, nome) {
         return fn();
     } catch (err) {
         console.error(`Erro ao renderizar "${nome}":`, err);
-        return caixaErroHtml(`Não foi possível exibir esta seção (${nome}).`, err && err.message);
+        return caixaErroHtml(tf("erro.secao", { nome }), err && err.message);
     }
 }
 

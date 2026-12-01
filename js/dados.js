@@ -73,11 +73,9 @@ function mostrarBannerCarga(paths) {
     b.hidden = false;
     defineHTML(
         b,
-        `<span aria-hidden="true">⚠️</span> Falha ao carregar: ${paths
-            .map((p) => `<code>${esc(p)}</code>`)
-            .join(", ")}` +
-            `. ` +
-            `Algumas seções podem ficar incompletas.`
+        `<span aria-hidden="true">⚠️</span> ${tf("dados.falhaCarga", {
+            lista: paths.map((p) => `<code>${esc(p)}</code>`).join(", "),
+        })}` + `. ${t("dados.incompleto")}`
     );
 }
 
@@ -85,8 +83,7 @@ function mostrarBannerCarga(paths) {
 function avisoSeFalha(chave) {
     const path = DATA_FILES[chave];
     return falhasCarga.includes(path)
-        ? `<p class="table-search-note aviso-dados">⚠️ Falha ao carregar <code>${esc(path)}` +
-              `</code> — esta seção pode estar incompleta.</p>`
+        ? `<p class="table-search-note aviso-dados">${tf("dados.aviso", { path: esc(path) })}</p>`
         : "";
 }
 
