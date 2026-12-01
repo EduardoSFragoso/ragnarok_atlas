@@ -147,9 +147,9 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   contrato em pt (`linhasNomeadas()` em `js/guia.js` indexa as linhas por eles, ex. `r["Serviço"]`) —
   **ficam pt também em `data/en/guia_episodio.json`**; o rótulo exibido vem de `colLabel()` → chaves
   `guia.col.*` do dicionário (todas as 24 colunas têm chave pt e en). As tabelas de embarque/grupos usam
-  `colLabel()` desde a parte 3 (antes usavam `esc()` direto). "Legado do Sábio": nome do **episódio** 17.2 é
-  "Sage's Legacy" (URL da página do 17.2 no irowiki); "Legacy of the Wise One" é a quest principal — não trocar
-  um pelo outro. "Caminho da Oração" (Ep. 18) é **"Direction of Prayer"** no irowiki — a parte 3 corrigiu as
+  `colLabel()` desde a parte 3 (antes usavam `esc()` direto). "Legado do Sábio" (Ep. 17.2): o site usa
+  **"Legacy of the Wise One"** para episódio e quest (termo mais reconhecido; é o título exibido no irowiki —
+  "Sage's Legacy" é só a URL da página lá). Não usar "Sage's Legacy" no conteúdo EN. "Caminho da Oração" (Ep. 18) é **"Direction of Prayer"** no irowiki — a parte 3 corrigiu as
   210 ocorrências que diziam "Path of Prayer". Ep. 19: recompensas/fontes usam "Issgard, Land of Snow Flowers"
   (nome do episódio no irowiki); o guia mantém o subtítulo "The Land of Snow and Legends" (usado nas páginas
   de enchants do irowiki), espelhando o próprio pt.

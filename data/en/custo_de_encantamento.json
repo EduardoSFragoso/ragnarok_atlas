@@ -5784,7 +5784,7 @@
         "Notes": "Removes all stones at once. Success chance 100%."
     },
     {
-        "Episode": "Automatron (Ep. 17.2 – Sage's Legacy)",
+        "Episode": "Automatron (Ep. 17.2 – Legacy of the Wise One)",
         "Target equipment": "Vest",
         "Slot": "Any (up to 3 enchantments)",
         "Effect type": "Random automodule",
@@ -5796,7 +5796,7 @@
         "Notes": "- Random automodule\n- Enchant with Liza — /navi ba_in01 87/370\n- No failure; does not reset"
     },
     {
-        "Episode": "Automatron (Ep. 17.2 – Sage's Legacy)",
+        "Episode": "Automatron (Ep. 17.2 – Legacy of the Wise One)",
         "Target equipment": "Motor",
         "Slot": "Any (up to 3 enchantments)",
         "Effect type": "Random automodule",
@@ -5808,7 +5808,7 @@
         "Notes": "- Random automodule\n- Enchant with Liza — /navi ba_in01 87/370\n- No failure; does not reset"
     },
     {
-        "Episode": "Automatron (Ep. 17.2 – Sage's Legacy)",
+        "Episode": "Automatron (Ep. 17.2 – Legacy of the Wise One)",
         "Target equipment": "Leg",
         "Slot": "Any (up to 3 enchantments)",
         "Effect type": "Random automodule",
@@ -5820,7 +5820,7 @@
         "Notes": "- Random automodule\n- Enchant with Liza — /navi ba_in01 87/370\n- No failure; does not reset"
     },
     {
-        "Episode": "Automatron (Ep. 17.2 – Sage's Legacy)",
+        "Episode": "Automatron (Ep. 17.2 – Legacy of the Wise One)",
         "Target equipment": "Acc. D. (Socket)",
         "Slot": "Any (up to 3 enchantments)",
         "Effect type": "Random automodule",
@@ -5832,7 +5832,7 @@
         "Notes": "- Random automodule\n- Enchant with Liza — /navi ba_in01 87/370\n- No failure; does not reset"
     },
     {
-        "Episode": "Automatron (Ep. 17.2 – Sage's Legacy)",
+        "Episode": "Automatron (Ep. 17.2 – Legacy of the Wise One)",
         "Target equipment": "Acc. E. (Turbine)",
         "Slot": "Any (up to 3 enchantments)",
         "Effect type": "Random automodule",
@@ -5844,7 +5844,7 @@
         "Notes": "- Random automodule\n- Enchant with Liza — /navi ba_in01 87/370\n- No failure; does not reset"
     },
     {
-        "Episode": "Automatron (Ep. 17.2 – Sage's Legacy)",
+        "Episode": "Automatron (Ep. 17.2 – Legacy of the Wise One)",
         "Target equipment": "Shield",
         "Slot": "Any (up to 3 enchantments)",
         "Effect type": "Random automodule",
