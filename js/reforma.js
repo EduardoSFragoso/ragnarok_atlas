@@ -62,11 +62,11 @@ function refMulti(g) {
     const [ITEM, REQUISITOS, METODO, REFINO, MATERIAIS] = [0, 1, 2, 3, 4];
     const crua = (posicao) => (linha) => linha[posicao];
     const cols = [
-        [ITEM, "Item original \u2192 reformado", crua(ITEM)],
-        [REQUISITOS, "Requisitos", crua(REQUISITOS)],
-        [METODO, "M\u00e9todo", crua(METODO)],
-        [REFINO, "Altera\u00e7\u00e3o no refino", crua(REFINO)],
-        [MATERIAIS, "Materiais", crua(MATERIAIS)],
+        [ITEM, t("reforma.colOriginal"), crua(ITEM)],
+        [REQUISITOS, t("reforma.colRequisitos"), crua(REQUISITOS)],
+        [METODO, t("reforma.colMetodo"), crua(METODO)],
+        [REFINO, t("reforma.colRefino"), crua(REFINO)],
+        [MATERIAIS, t("reforma.colMateriais"), crua(MATERIAIS)],
     ];
     return tbl(ths(cols.map(([, rotulo]) => esc(rotulo))), rowspanBody(rows, cols, [0, 1]), "grouped-table align-top");
 }
@@ -134,11 +134,11 @@ function fidesBonus() {
         );
     const comb = (rot, nom) =>
         `<p class="table-search-note"><b>${esc(rot)}</b> ${nom.map((n) => itemLink(n)).join(", ")}</p>`;
-    const combAdulter = comb("Combinadores das Armas Adulter Fides:", b.combinadores.adulter);
-    const combVivatus = comb("Combinadores das Armas Vivatus Fides:", b.combinadores.vivatus);
+    const combAdulter = comb(t("reforma.combAdulter"), b.combinadores.adulter);
+    const combVivatus = comb(t("reforma.combVivatus"), b.combinadores.vivatus);
     return (
-        `<div class="panel-note lg"><b>Regras</b><ul>${b.regras.map((r) => `<li>${esc(r)}</li>`).join("")}` +
-        `</ul>${b.variaveis.map((v) => `<p><b>${esc(v.nome)}</b> pode ser, aleatoriamente: ${esc(v.opcoes)}.</p>`).join("")}` +
+        `<div class="panel-note lg"><b>${esc(t("reforma.regras"))}</b><ul>${b.regras.map((r) => `<li>${esc(r)}</li>`).join("")}` +
+        `</ul>${b.variaveis.map((v) => `<p>${tf("reforma.variavel", { nome: esc(v.nome), opcoes: esc(v.opcoes) })}</p>`).join("")}` +
         `</div>${combAdulter}${combVivatus}` +
         `<p class="table-search-note">${esc(b.combinadores.nota)}</p><div class="section-heading">` +
         `<div><h2>${t("reforma.bonusFisicos")}</h2></div></div>${fb(b.fisicos)}<div class="section-heading">` +
@@ -148,35 +148,35 @@ function fidesBonus() {
 
 function reformView() {
     const eq = db.reformaPagina?.equipes || [];
-    const textoReformas =
-        "Cada equipe marca as armas reformadas com um sufixo no nome. Clique no título de uma seção para recolher ou abrir.";
     return (
-        `<div class="page-head"><div><div class="eyebrow">MELHORIAS DE EQUIPAMENTO</div>` +
-        `<h1 class="page-title">Reforma</h1>` +
-        `<p class="page-subtitle">Equipes de reforma, armas Fides e minerais.</p>` +
+        `<div class="page-head"><div><div class="eyebrow">${esc(t("reforma.eyebrow"))}</div>` +
+        `<h1 class="page-title">${esc(t("reforma.h"))}</h1>` +
+        `<p class="page-subtitle">${esc(t("reforma.subtitulo"))}</p>` +
         `</div><span class="count-pill">` +
-        `${eq.length} EQUIPES + FIDES</span></div>
-<div class="panel-note lg">Reforma é um sistema que permite ` +
-        `transformar seus equipamentos em versões mais poderosas. Para reformar um item, vá ao Laboratório Regenschirm ` +
-        `e fale com a Promotora de Reformas, no Shopping ${naviBtn("/navi itemmall 15/50")}` +
-        ` ou em Lighthalzen ${naviBtn("/navi lighthalzen 99/156")}. ` +
-        `O processo exige o equipamento com o nível de refino e os materiais corretos.</div>
+        `${tf("reforma.countPill", { n: eq.length })}</span></div>
+<div class="panel-note lg">${tf("reforma.intro", {
+            shopping: naviBtn("/navi itemmall 15/50"),
+            lighthalzen: naviBtn("/navi lighthalzen 99/156"),
+        })}</div>
 ` +
         `${avisoSeFalha("fides")}${avisoSeFalha("reformaPagina")}
-${secH("Reformas", textoReformas)}${eq.map(refEquipe).join("")}` +
+${secH(t("reforma.secaoH"), t("reforma.secaoP"))}${eq.map(refEquipe).join("")}` +
         `
 ${fold(
-    "Armas Fides",
-    '<div id="reformNote"></div><div id="reformConversionMount"></div><div class="section-heading"><div><h2>B\u00f4nus ' +
-        "aleat\u00f3rios das Armas Fides</h2></div></div>" +
+    esc(t("reforma.fidesFold")),
+    '<div id="reformNote"></div><div id="reformConversionMount"></div><div class="section-heading"><div><h2>' +
+        esc(t("reforma.fidesBonusH")) +
+        "</h2></div></div>" +
         fidesBonus(),
-    { cls: "fold-top", count: `${(db.fides?.classes || []).reduce((n, c) => n + c.armas.length, 0)} armas` }
+    {
+        cls: "fold-top",
+        count: `${(db.fides?.classes || []).reduce((n, c) => n + c.armas.length, 0)} ${t("reforma.armasPlural")}`,
+    }
 )}` +
         `
 ${fold(
-    "Minerais",
-    '<div class="panel-note lg">São fabricados pelo Pesquisador de Minérios ${naviBtn("/navi rgsr_in 131/187")}. ' +
-        "Você também pode refinar os minerais em semijoias com o mesmo NPC.</div>" +
+    esc(t("reforma.mineraisFold")),
+    `<div class="panel-note lg">${tf("reforma.mineraisP", { navi: naviBtn("/navi rgsr_in 131/187") })}</div>` +
         refMinerais(),
     { cls: "fold-top" }
 )}`

@@ -113,7 +113,11 @@ function itensNecessariosHtml(ep) {
         bloco
             ? fold(
                   bloco.titulo,
-                  tableFrame(bloco.colunas.map(esc), trs(bloco.linhas.map((r) => r.map(richText))), "align-top"),
+                  tableFrame(
+                      bloco.colunas.map(colLabel).map(esc),
+                      trs(bloco.linhas.map((r) => r.map(richText))),
+                      "align-top"
+                  ),
                   {
                       count: `${bloco.linhas.length} ${t("guia.itens")}`,
                   }
@@ -121,7 +125,7 @@ function itensNecessariosHtml(ep) {
             : "";
     const corpoEmbarque = () => {
         const tabelaEmbarque = tableFrame(
-            it.embarque.colunas.map(esc),
+            it.embarque.colunas.map(colLabel).map(esc),
             trs(it.embarque.linhas.map((r) => r.map(richText))),
             "align-top"
         );
