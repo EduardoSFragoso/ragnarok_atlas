@@ -124,10 +124,14 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
 
 - Estado: `lang` (`"pt"` padrão, `"en"`), persistido cru no `localStorage` sob `ro-atlas-lang`. Botão 🌐 no topbar
   (`#langToggle`, `js/ui.js`) alterna e chama `setLang()`.
-- **Interface** vem do dicionário `UI` em `js/i18n.js` via `t(chave)`: pt é a fonte da verdade (chave ausente em `en`
-  cai no pt). Rótulos estáticos do `index.html` usam `data-i18n` (texto), `data-i18n-placeholder` e
-  `data-i18n-aria`, aplicados por `aplicarLangDocumento()`. Traduzido hoje: nav, topbar, visão geral e fontes.
-  **Pendência: as demais views** (guia, diárias, tabelas, calculadoras etc.) ainda têm strings fixas em pt-BR.
+- **Interface** vem do dicionário `UI` em `js/i18n.js` via `t(chave)`/`tf(chave, params)`: pt é a fonte da verdade
+  (chave ausente em `en` cai no pt). Rótulos estáticos do `index.html` usam `data-i18n` (texto),
+  `data-i18n-placeholder` e `data-i18n-aria`, aplicados por `aplicarLangDocumento()`. **Todas as views já usam o
+  dicionário** (guia, diárias, tabelas, reforma, grau & refinamento, reciclagem, calculadoras, erros comuns).
+  Interpolação: `{x}` escapa o valor; `{{x}}` insere cru (só para HTML já confiável/escapado, como `itemLink()`).
+  Nomes de itens, habilidades e textos vindos de `data/` continuam em pt-BR até existir `data/en/` — nas views, esses
+  passam por `itemLink()`/colunas e ficam como estão. `tools/` tem checagens ad hoc de cobertura de chaves; o teste
+  do botão de idioma (`tools/site.test.mjs`) cobre o toggle e o fallback de conteúdo.
 - **Conteúdo** não passa pelo dicionário: em `lang === "en"`, `loadData()` (`js/dados.js`, `carregarJson`) tenta
   `data/en/<arquivo>` e, sem o arquivo, usa o de `data/` (fallback por arquivo, sem banner falso). A tradução dos
   JSONs para `data/en/` é pendência documentada; `colunas.json` em EN troca os cabeçalhos das tabelas.

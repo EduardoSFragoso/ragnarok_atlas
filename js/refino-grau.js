@@ -8,7 +8,7 @@ function activityLink(name) {
             .trim(),
         u = ACTIVITY_LINKS[key];
     return u
-        ? `<a class="table-link" href="${u}" target="_blank" rel="noopener noreferrer" title="Abrir a página na bROWiki">` +
+        ? `<a class="table-link" href="${u}" target="_blank" rel="noopener noreferrer" title="${t("up.abrirBrowiki")}">` +
               `${esc(name)}</a>`
         : esc(name);
 }
@@ -39,105 +39,82 @@ const rb = (a, b, v) => {
 
 const refChanceTable = (k) =>
     tbl(
-        `<tr><th rowspan="2">Refino</th><th colspan="5">Arma</th><th colspan="3">Armadura</th>` +
-            `</tr><tr><th>Nível 1</th><th>Nível 2</th><th>Nível 3</th><th>Nível 4</th><th>Nível 5</th>` +
-            `<th>Nível 1</th><th>Nível 2</th><th>Sombrio</th></tr>`,
+        `<tr><th rowspan="2">${t("up.col.refino")}</th><th colspan="5">${t("up.h.arma")}</th><th colspan="3">${t("up.h.armadura")}</th>` +
+            `</tr><tr><th>${tf("up.h.nivel", { n: 1 })}</th><th>${tf("up.h.nivel", { n: 2 })}</th><th>${tf("up.h.nivel", { n: 3 })}</th><th>${tf("up.h.nivel", { n: 4 })}</th><th>${tf("up.h.nivel", { n: 5 })}</th>` +
+            `<th>${tf("up.h.nivel", { n: 1 })}</th><th>${tf("up.h.nivel", { n: 2 })}</th><th>${t("up.h.sombrio")}</th></tr>`,
         trs(REF_CH[k])
     );
 
-const grauChanceTable = (m) => tbl(ths(["Refino", "x → D", "D → C", "C → B", "B → A"]), trs(GRAU_CH[m]));
+const grauChanceTable = (m) => tbl(ths([t("up.col.refino"), "x → D", "D → C", "C → B", "B → A"]), trs(GRAU_CH[m]));
 
 const mine = (rows) =>
     tbl(
-        ths(["Minério", "Nv.", "Refina entre", "Penalidade da falha", "Obtenção via NPC"]),
+        ths([t("up.mine.h.ore"), t("up.mine.h.nv"), t("up.mine.h.refina"), t("up.mine.h.pen"), t("up.mine.h.npc")]),
         trs(rows.map(([n, nv, f, p, c]) => [`<span class="item-label">${itemLink(n)}</span>`, nv, f, p, c]))
     );
 
 function refinoPage() {
     return (
-        `<div class="panel-note">Refinar significa adicionar mais poder em armas e equipamentos. Itens refinados ` +
-        `mostram quantas vezes foram refinados: <code>Espada</code> (sem refino) e <code>+2 Espada</code> (refinado ` +
-        `2 vezes).</div>
-${secH("Como refinar")}` +
-        `<div class="card" style="padding:16px 20px"><ol><li>Vá para uma Refinaria e fale com o NPC.</li>` +
-        `<li>A interface de refino será aberta: arraste o item até a janela e selecione os materiais.</li>` +
-        `</ol><b>Preste atenção!</b>${ul([
-            "Existem chances de falha e de perda total do item.",
-            "Existe um limite de segurança em que o item pode ser refinado com 100% de sucesso: armas nível 1: +7; " +
-                "armas nível 2: +6; armas nível 3: +5; armas nível 4 e armaduras nível 1: +4; armas nível 5 e armaduras " +
-                "nível 2: +3.",
-            "Itens indicados como “Indestrutíveis em Batalha” ainda serão destruídos em refinamentos.",
-            "<b>Equipamentos Sombrios:</b> o limite máximo de refino é +10 (não vão até o +20 como os equipamentos " +
-                "comuns); as Manoplas Sombrias têm os mesmos requisitos das armas nível 4; o restante tem nível 1; os " +
-                "acessórios sombrios (Brinco e Colar) podem ser refinados; a Bênção do Ferreiro e os Pergaminhos de Refino " +
-                "não funcionam.",
+        `<div class="panel-note">${t("refino.intro")}</div>
+${secH(t("refino.como.h"))}` +
+        `<div class="card" style="padding:16px 20px"><ol><li>${t("refino.como.p1")}</li>` +
+        `<li>${t("refino.como.p2")}</li>` +
+        `</ol><b>${t("refino.atencao")}</b>${ul([
+            t("refino.aviso1"),
+            t("refino.aviso2"),
+            t("refino.aviso3"),
+            t("refino.aviso4"),
         ])}` +
         `</div>
-${secH(
-    "Bônus por refino",
-    "Cada refino dá um bônus acumulativo; ao passar do limite de segurança (Over), o bônus aumenta bastante. " +
-        "Refinado a partir do +15, o item ganha o bônus adicional, que aumenta ATQ e ATQM a cada refino acima " +
-        "do +16. Armas de ataque à distância não recebem bônus de ATQM nem o bônus de Over das outras armas. " +
-        "Equipamentos Sombrios não recebem estes bônus."
-)}` +
+${secH(t("refino.bonus.h"), t("refino.bonus.p"))}` +
         `
 ${tbl(
     ths([
-        "Arma",
-        "ATQ/ATQM por refino",
-        "Bônus de Over",
-        "Bônus adicional",
-        "Bônus adic. por refino",
-        "P.ATQ/S.ATQM por refino",
+        t("up.h.arma"),
+        t("refino.tab.atq"),
+        t("refino.tab.over"),
+        t("refino.tab.adicional"),
+        t("refino.tab.adicRefino"),
+        t("refino.tab.patq"),
     ]),
     trs([
-        ["Nv.1", "2", "1 ~ 3", "16", "1", "-"],
-        ["Nv.2", "3", "1 ~ 5", "32", "2", "-"],
-        ["Nv.3", "5", "1 ~ 8", "32", "2", "-"],
-        ["Nv.4", "7", "1 ~ 14", "48", "3", "-"],
-        ["Nv.5 sem Grau", "8", "-", "-", "-", "2"],
-        ["Nv.5 e Grau D", "8,8", "-", "-", "-", "2"],
-        ["Nv.5 e Grau C", "10,4", "-", "-", "-", "2"],
-        ["Nv.5 e Grau B", "12", "-", "-", "-", "2"],
-        ["Nv.5 e Grau A", "16", "-", "-", "-", "2"],
+        [t("up.mine.nv1"), "2", "1 ~ 3", "16", "1", "-"],
+        [t("up.mine.nv2"), "3", "1 ~ 5", "32", "2", "-"],
+        [t("up.mine.nv3"), "5", "1 ~ 8", "32", "2", "-"],
+        [t("up.mine.nv4"), "7", "1 ~ 14", "48", "3", "-"],
+        [t("up.h.nv5semGrau"), "8", "-", "-", "-", "2"],
+        [tf("up.h.nv5Grau", { g: "D" }), "8,8", "-", "-", "-", "2"],
+        [tf("up.h.nv5Grau", { g: "C" }), "10,4", "-", "-", "-", "2"],
+        [tf("up.h.nv5Grau", { g: "B" }), "12", "-", "-", "-", "2"],
+        [tf("up.h.nv5Grau", { g: "A" }), "16", "-", "-", "-", "2"],
     ])
 )}` +
         `
 <div ` +
         `style="height:12px">` +
         `</div>${tbl(
-            `<tr><th rowspan="2">Armadura</th><th colspan="4">DEF/DEFM por refino</th>` +
-                `<th rowspan="2">TEN/TENM por refino</th>` +
+            `<tr><th rowspan="2">${t("up.h.armadura")}</th><th colspan="4">${t("refino.tab.def")}</th>` +
+                `<th rowspan="2">${t("refino.tab.ten")}</th>` +
                 `</tr><tr><th>+1 ~ +4</th><th>+5 ~ +8</th><th>+9 ~ +12</th><th>+13 ~ +20</th></tr>`,
-            `<tr><td>Nv.1</td><td>1</td><td>2</td><td>3</td><td>4 ~ 5</td><td>-</td></tr><tr>` +
-                `<td>Nv.2</td><td colspan="4">20% da DEF dada pelo refino da armadura</td><td>2</td>` +
+            `<tr><td>${t("up.mine.nv1")}</td><td>1</td><td>2</td><td>3</td><td>4 ~ 5</td><td>-</td></tr><tr>` +
+                `<td>${t("up.mine.nv2")}</td><td colspan="4">${t("refino.def20")}</td><td>2</td>` +
                 `</tr>`
         )}` +
         `
-${secH(
-    "Minérios",
-    "Refinar custa dinheiro e exige o minério correto para o nível do item. Os minérios são obtidos nos NPCs " +
-        "das refinarias, por zeny ou trocando por itens."
-)}` +
+${secH(t("refino.minerios.h"), t("refino.minerios.p"))}` +
         `
 <h3 ` +
-        `class="table-group-title">Minérios comuns para armas</h3>` +
+        `class="table-group-title">${t("up.mine.comunsArma")}</h3>` +
         `${mine([
-            ["Fracon", "1", "0 ao +9", "Perde a arma", "200z"],
-            ["Emveretarcon", "2", "0 ao +9", "Perde a arma", "1.000z"],
-            ["Oridecon", "3 ~ 4", "0 ao +9", "Perde a arma", cst("", [[5, "Minério de Oridecon"]])],
-            [
-                "Bradium",
-                "1 ~ 4",
-                "+10 ao +19",
-                "Perde 3 refinos ou 20% de perda do item",
-                cst("50.000z", [[3, "Oridecon"]]),
-            ],
+            ["Fracon", "1", t("up.mine.r0a9"), t("up.mine.perdeArma"), "200z"],
+            ["Emveretarcon", "2", t("up.mine.r0a9"), t("up.mine.perdeArma"), "1.000z"],
+            ["Oridecon", "3 ~ 4", t("up.mine.r0a9"), t("up.mine.perdeArma"), cst("", [[5, "Minério de Oridecon"]])],
+            ["Bradium", "1 ~ 4", t("up.mine.r10a19"), t("up.mine.perde3ou20"), cst("50.000z", [[3, "Oridecon"]])],
             [
                 "Eteridecon",
                 "5",
-                "0 ao +9",
-                "Perde 3 refinos",
+                t("up.mine.r0a9"),
+                t("up.mine.perde3"),
                 cst("10.000z", [
                     [1, "Oridecon"],
                     [1, "Pó de Éter"],
@@ -146,8 +123,8 @@ ${secH(
             [
                 "Bradium de Éter",
                 "5",
-                "+10 ao +19",
-                "Perde a arma",
+                t("up.mine.r10a19"),
+                t("up.mine.perdeArma"),
                 cst("30.000z", [
                     [1, "Bradium"],
                     [3, "Pó de Éter"],
@@ -156,16 +133,16 @@ ${secH(
         ])}` +
         `
 <h3 ` +
-        `class="table-group-title" style="margin-top:16px">Minérios especiais para armas</h3>` +
+        `class="table-group-title" style="margin-top:16px">${t("up.mine.especiaisArma")}</h3>` +
         `${mine([
-            ["Oridecon Enriquecido", "3 ~ 4", "0 ao +9", "Perde a arma", "JoyCoins"],
-            ["Oridecon Perfeito", "3 ~ 4", "+7 ao +9", "Perde 1 refino", "JoyCoins"],
-            ["Bradium Perfeito", "1 ~ 4", "+10 ao +19", "Perde 1 refino", "JoyCoins"],
+            ["Oridecon Enriquecido", "3 ~ 4", t("up.mine.r0a9"), t("up.mine.perdeArma"), "JoyCoins"],
+            ["Oridecon Perfeito", "3 ~ 4", t("up.mine.r7a9"), t("up.mine.perde1"), "JoyCoins"],
+            ["Bradium Perfeito", "1 ~ 4", t("up.mine.r10a19"), t("up.mine.perde1"), "JoyCoins"],
             [
                 "Eteridecon Enriquecido",
                 "5",
-                "0 ao +9",
-                "Perde 1 refino",
+                t("up.mine.r0a9"),
+                t("up.mine.perde1"),
                 cst("20.000z", [
                     [1, "Oridecon Enriquecido"],
                     [2, "Pó de Éter"],
@@ -174,8 +151,8 @@ ${secH(
             [
                 "Eteridecon Perfeito",
                 "5",
-                "+10 ao +14",
-                "Perde a arma",
+                t("up.mine.r10a14"),
+                t("up.mine.perdeArma"),
                 cst("50.000z", [
                     [1, "Oridecon Perfeito"],
                     [3, "Pó de Éter"],
@@ -184,8 +161,8 @@ ${secH(
             [
                 "Bradium de Éter Perfeito",
                 "5",
-                "+15 ao +19",
-                "Perde a arma",
+                t("up.mine.r15a19"),
+                t("up.mine.perdeArma"),
                 cst("50.000z", [
                     [1, "Bradium Perfeito"],
                     [3, "Pó de Éter"],
@@ -194,21 +171,27 @@ ${secH(
         ])}` +
         `
 <h3 ` +
-        `class="table-group-title" style="margin-top:16px">Minérios comuns para armaduras</h3>` +
+        `class="table-group-title" style="margin-top:16px">${t("up.mine.comunsArmadura")}</h3>` +
         `${mine([
-            ["Elunium", "Nv.1", "0 ao +9", "Perde a armadura", cst("", [[5, "Minério de Elunium"]])],
+            [
+                "Elunium",
+                t("up.mine.nv1"),
+                t("up.mine.r0a9"),
+                t("up.mine.perdeArmadura"),
+                cst("", [[5, "Minério de Elunium"]]),
+            ],
             [
                 "Carnium",
-                "Nv.1",
-                "+10 ao +19",
-                "Perde 3 refinos ou 20% de perda do item",
+                t("up.mine.nv1"),
+                t("up.mine.r10a19"),
+                t("up.mine.perde3ou20"),
                 cst("50.000z", [[3, "Elunium"]]),
             ],
             [
                 "Eterium",
-                "Nv.2",
-                "0 ao +9",
-                "Perde 3 refinos",
+                t("up.mine.nv2"),
+                t("up.mine.r0a9"),
+                t("up.mine.perde3"),
                 cst("10.000z", [
                     [1, "Elunium"],
                     [1, "Pó de Éter"],
@@ -216,9 +199,9 @@ ${secH(
             ],
             [
                 "Carnium de Éter",
-                "Nv.2",
-                "+10 ao +19",
-                "Perde a armadura",
+                t("up.mine.nv2"),
+                t("up.mine.r10a19"),
+                t("up.mine.perdeArmadura"),
                 cst("50.000z", [
                     [1, "Carnium"],
                     [3, "Pó de Éter"],
@@ -227,16 +210,16 @@ ${secH(
         ])}` +
         `
 <h3 ` +
-        `class="table-group-title" style="margin-top:16px">Minérios especiais para armaduras</h3>` +
+        `class="table-group-title" style="margin-top:16px">${t("up.mine.especiaisArmadura")}</h3>` +
         `${mine([
-            ["Elunium Enriquecido", "Nv.1", "0 ao +9", "Perde a armadura", "JoyCoins"],
-            ["Elunium Perfeito", "Nv.1", "+7 ao +9", "Perde 1 refino", "JoyCoins"],
-            ["Carnium Perfeito", "Nv.1", "+10 ao +19", "Perde 1 refino", "JoyCoins"],
+            ["Elunium Enriquecido", t("up.mine.nv1"), t("up.mine.r0a9"), t("up.mine.perdeArmadura"), "JoyCoins"],
+            ["Elunium Perfeito", t("up.mine.nv1"), t("up.mine.r7a9"), t("up.mine.perde1"), "JoyCoins"],
+            ["Carnium Perfeito", t("up.mine.nv1"), t("up.mine.r10a19"), t("up.mine.perde1"), "JoyCoins"],
             [
                 "Eterium Enriquecido",
-                "Nv.2",
-                "0 ao +9",
-                "Perde 1 refino",
+                t("up.mine.nv2"),
+                t("up.mine.r0a9"),
+                t("up.mine.perde1"),
                 cst("20.000z", [
                     [1, "Elunium Enriquecido"],
                     [2, "Pó de Éter"],
@@ -244,9 +227,9 @@ ${secH(
             ],
             [
                 "Eterium Perfeito",
-                "Nv.2",
-                "+10 ao +14",
-                "Perde a armadura",
+                t("up.mine.nv2"),
+                t("up.mine.r10a14"),
+                t("up.mine.perdeArmadura"),
                 cst("50.000z", [
                     [1, "Elunium Perfeito"],
                     [3, "Pó de Éter"],
@@ -254,9 +237,9 @@ ${secH(
             ],
             [
                 "Carnium de Éter Perfeito",
-                "Nv.2",
-                "+15 ao +19",
-                "Perde a armadura",
+                t("up.mine.nv2"),
+                t("up.mine.r15a19"),
+                t("up.mine.perdeArmadura"),
                 cst("50.000z", [
                     [1, "Carnium Perfeito"],
                     [3, "Pó de Éter"],
@@ -264,41 +247,23 @@ ${secH(
             ],
         ])}` +
         `
-${secH("Outros métodos", "Na maioria dos casos, são itens especiais.")}` +
+${secH(t("refino.outros.h"), t("refino.outros.p"))}` +
         `
 ${tbl(
-    ths(["Item", "Efeito"]),
+    ths([t("comum.item"), t("comum.efeito")]),
     trs([
-        [
-            `<span class="item-label">${itemLink("Bênção do Ferreiro")}</span>`,
-            "Armas e equipamentos não são perdidos nem têm o refino rebaixado em caso de falha.<br>Só pode ser usada " +
-                "junto com outro minério e não funciona com Equipamentos Sombrios.<br>Funciona somente nos refinos +7 " +
-                "ao +13: +7 → +8: 1 un.; +8 → +9: 2 un.; +9 → +10: 4 un.; +10 → +11: 7 un.; +11 → +12: 11 un.; +12 → " +
-                "+13: 16 un.; +13 → +14: 22 un.; +6 e anteriores, e +14 em diante: não funciona.",
-        ],
-        [
-            `<span class="item-label">${itemLink("Pergaminho de Refino")}</span>`,
-            "Leva a arma ou o equipamento direto para o refino indicado no pergaminho, sem acumular com refinos já " +
-                "existentes.<br>Não pode ser negociado (vai em envelope no shopping) e não funciona em armas nível 5 " +
-                "nem em equipamentos nível 2.<br>Deve ser levado ao Mestre do Refino (prontera 184/177).",
-        ],
-        [
-            `<span class="item-label">${itemLink("Cubos de Refino")}</span>`,
-            "Levam a arma ou o equipamento direto para o refino indicado pelo cubo, sem acumular com refinos já existentes. " +
-                "Funcionam pelo sistema de Combinação.",
-        ],
-        [
-            `<span class="item-label">${itemLink("Martelos de Refino")}</span>`,
-            "Funcionam em Equipamentos Sombrios e levam direto ao refino indicado ou a um aleatório, sem acumular " +
-                "com refinos já existentes. Funcionam pelo sistema de Combinação.",
-        ],
+        [`<span class="item-label">${itemLink("Bênção do Ferreiro")}</span>`, t("refino.bencaoFerreiro")],
+        [`<span class="item-label">${itemLink("Pergaminho de Refino")}</span>`, t("refino.pergaminho")],
+        [`<span class="item-label">${itemLink("Cubos de Refino")}</span>`, t("refino.cubos")],
+        [`<span class="item-label">${itemLink("Martelos de Refino")}</span>`, t("refino.martelos")],
         [
             "Manufatura",
-            `Os minérios de manufatura são refinados em qualquer NPC das refinarias: ` +
-                `${cst("", [[20, "Minério de Zelunium"]])} ` +
-                `→ ${itemLink("Zelunium")}; ${cst("", [[20, "Minério de Sombridecon"]])}` +
-                ` → ${itemLink("Sombridecon")}. ` +
-                `Refinador de Prontera (prt_in 62/57).`,
+            tf("refino.manufatura", {
+                zore: cst("", [[20, "Minério de Zelunium"]]),
+                zelunium: itemLink("Zelunium"),
+                sore: cst("", [[20, "Minério de Sombridecon"]]),
+                sombridecon: itemLink("Sombridecon"),
+            }),
         ],
     ])
 )}`
@@ -306,104 +271,94 @@ ${tbl(
 }
 
 function grauPage() {
-    if (!GRAU_CH.normal.length)
-        return caixaErroHtml("Tabela de grau indisponível", "Falha ao carregar data/referencias.json");
+    if (!GRAU_CH.normal.length) return caixaErroHtml(t("grau.semDados.h"), t("grau.semDados.p"));
 
     return (
-        `<div class="panel-note">Grau é um sistema de aprimoramento que concede bônus especiais e altera a estética ` +
-        `dos equipamentos. Só armaduras nível 2 e armas nível 5 são afetadas.</div>
+        `<div class="panel-note">${t("grau.intro")}</div>
 ` +
-        `${secH(
-            "Bônus por grau",
-            "Cada Grau adiciona um bônus percentual a cada refino de uma arma nível 5. (O texto da bROWiki diz “nível " +
-                "2”, mas os valores são os das armas nível 5 da página Refinamento.) A letra do Grau aparece na frente " +
-                "do nome do item, como em [B] Adaga."
-        )}` +
+        `${secH(t("grau.bonus.h"), t("grau.bonus.p"))}` +
         `
 ${tbl(
-    ths(["Arma", "ATQ & ATQM por refino", "Bônus", "Prefixo"]),
+    ths([t("up.h.arma"), t("grau.tab.atq"), t("grau.tab.bonus"), t("grau.tab.prefixo")]),
     trs([
-        ["Sem Grau", "+8,00", "0% de aumento", "—"],
-        ["Grau D", "+8,80", "10% de aumento", "[D]"],
-        ["Grau C", "+10,4", "30% de aumento", "[C]"],
-        ["Grau B", "+12,0", "50% de aumento", "[B]"],
-        ["Grau A", "+16,0", "100% de aumento", "[A]"],
+        [t("up.h.semGrauRow"), "+8,00", tf("grau.aumento", { n: 0 }), "—"],
+        ["Grau D", "+8,80", tf("grau.aumento", { n: 10 }), "[D]"],
+        ["Grau C", "+10,4", tf("grau.aumento", { n: 30 }), "[C]"],
+        ["Grau B", "+12,0", tf("grau.aumento", { n: 50 }), "[B]"],
+        ["Grau A", "+16,0", tf("grau.aumento", { n: 100 }), "[A]"],
     ])
 )}` +
         `
-${secH("Como funciona")}` +
-        `<div class="card" style="padding:16px 20px"><ol><li>Vá para uma refinaria e fale com o NPC com indicação de Grau.</li>` +
-        `<li>A interface de Grau será aberta: arraste o item até a janela e selecione os materiais.</li>` +
-        `</ol><b>Preste atenção!</b>${ul([
-            "Para subir de grau, o item precisa de um refino mínimo. Quando o Grau sobe, <b>o refino volta para +0</b>.",
-            "<b>Processos:</b> em caso de sucesso, encantamentos, cartas e bônus aleatórios são preservados; em caso " +
-                "de falha em processo seguro, também são preservados; em caso de falha fora do processo seguro, o equipamento " +
-                "é perdido.",
-            "<b>Materiais:</b> no processo seguro, use 5 minérios em vez de 1; ele garante que o item não seja perdido em caso de falha.",
-            "<b>Bênção de Éter:</b> é opcional; cada adição aumenta as chances de sucesso, até 10% no máximo; o número " +
-                "de Bênçãos necessárias para subir 1% varia com o grau.",
+${secH(t("grau.como.h"))}` +
+        `<div class="card" style="padding:16px 20px"><ol><li>${t("grau.como.p1")}</li>` +
+        `<li>${t("grau.como.p2")}</li>` +
+        `</ol><b>${t("refino.atencao")}</b>${ul([
+            t("grau.aviso1"),
+            t("grau.aviso2"),
+            t("grau.aviso3"),
+            t("grau.aviso4"),
         ])}` +
         `</div>
-${secH("Informações", "Atualmente, para subir de grau, o item deve estar no +11 no mínimo.")}` +
+${secH(t("grau.info.h"), t("grau.info.p"))}` +
         `
 ${tbl(
     ths([
-        "Etapa",
-        "Refino mínimo",
-        "Materiais",
-        "Zeny",
-        "Penalidade da falha",
-        "Chance de sucesso (fora do evento)",
-        "Bênção de Éter",
+        t("grau.tab.etapa"),
+        t("grau.tab.refinoMin"),
+        t("comum.materiais"),
+        t("comum.zeny"),
+        t("up.mine.h.pen"),
+        t("grau.tab.chance"),
+        t("grau.tab.bencao"),
     ]),
     trs([
         [
-            "Sem Grau → Grau D",
+            t("grau.etapa.d"),
             "+11",
             cst("", [[1, "Aquamarina de Éter"]]),
             "100.000z",
-            "Perde tudo",
+            t("grau.perdeTudo"),
             "70%",
-            "+1% a cada 1 Bênção",
+            t("grau.bencao1"),
         ],
-        ["", "", cst("", [[5, "Aquamarina de Éter"]]), "500.000z", "Seguro", "—", "—"],
+        ["", "", cst("", [[5, "Aquamarina de Éter"]]), "500.000z", t("grau.seguro"), "—", "—"],
         [
-            "Grau D → Grau C",
+            t("grau.etapa.c"),
             "+11",
             cst("", [[1, "Topázio de Éter"]]),
             "125.000z",
-            "Perde tudo",
+            t("grau.perdeTudo"),
             "60%",
-            "+1% a cada 3 Bênçãos",
+            tf("grau.bencaoN", { n: 3 }),
         ],
-        ["", "", cst("", [[5, "Topázio de Éter"]]), "625.000z", "Seguro", "—", "—"],
+        ["", "", cst("", [[5, "Topázio de Éter"]]), "625.000z", t("grau.seguro"), "—", "—"],
         [
-            "Grau C → Grau B",
+            t("grau.etapa.b"),
             "+11",
             cst("", [[1, "Ametista de Éter"]]),
             "200.000z",
-            "Perde tudo",
+            t("grau.perdeTudo"),
             "50%",
-            "+1% a cada 5 Bênçãos",
+            tf("grau.bencaoN", { n: 5 }),
         ],
-        ["", "", cst("", [[5, "Ametista de Éter"]]), "1.000.000z", "Seguro", "—", "—"],
+        ["", "", cst("", [[5, "Ametista de Éter"]]), "1.000.000z", t("grau.seguro"), "—", "—"],
         [
-            "Grau B → Grau A",
+            t("grau.etapa.a"),
             "+11",
             cst("", [[2, "Âmbar de Éter"]]),
             "500.000z",
-            "Perde tudo",
+            t("grau.perdeTudo"),
             "40%",
-            "+1% a cada 7 Bênçãos",
+            tf("grau.bencaoN", { n: 7 }),
         ],
-        ["", "", cst("", [[10, "Âmbar de Éter"]]), "2.500.000z", "Seguro", "—", "—"],
+        ["", "", cst("", [[10, "Âmbar de Éter"]]), "2.500.000z", t("grau.seguro"), "—", "—"],
     ])
 )}` +
         `
-${secH("Materiais", "Os materiais podem ser obtidos com os NPCs de Grau. Topázio e Âmbar podem ser comprados com a Joalheira (morocc 166/54).")}` +
+${secH(t("grau.materiais.h"), t("grau.materiais.p"))}` +
         `
 ${tbl(
-    ths(["Item", "Zeny", "Materiais"]),
+    ths([t("comum.item"), t("comum.zeny"), t("comum.materiais")]),
     trs([
         [`<span class="item-label">${itemLink("Pedra de Éter")}</span>`, "100.000z", cst("", [[5, "Pó de Éter"]])],
         [
@@ -453,27 +408,24 @@ ${tbl(
 
 function upChance() {
     const ev = upMode === "evento",
-        suf = ev ? " — durante o evento" : "";
+        suf = ev ? ` — ${t("up.duranteEvento")}` : "";
     if (upTable === "grau")
         return (
-            `<h3 class="table-group-title">Grau${suf}: armas e armaduras</h3><p class="panel-note lg" style="margin:10px ` +
-            `0 12px">O evento de grau aumenta as chances de sucesso ao subir o Grau de um item. É sazonal e fica ` +
-            `ativo junto com o Evento de Refino.</p>` +
-            `${fold(`Chances de sucesso — Grau${suf}`, grauChanceTable(ev ? "evento" : "normal"), {
+            `<h3 class="table-group-title">${tf("up.grau.h", { suf })}</h3><p class="panel-note lg" style="margin:10px ` +
+            `0 12px">${t("up.grau.p")}</p>` +
+            `${fold(tf("up.fold.grau", { suf }), grauChanceTable(ev ? "evento" : "normal"), {
                 cls: "fold-top",
                 open: true,
             })}`
         );
     const esp = upSpecial;
     return (
-        `<h3 class="table-group-title">Refinamento — minérios ${esp ? "especiais" : "comuns"}${suf}` +
-        `</h3><p class="panel-note lg" style="margin:10px 0 12px">O evento de refino aumenta as chances de sucesso ` +
-        `nos NPCs de forja e é sazonal.${esp ? " Os minérios especiais estão listados em Detalhes do Refinamento." : ""}` +
-        `</p>${fold(
-            `Chances de sucesso — Refino${suf}`,
-            refChanceTable((esp ? "especiais" : "comuns") + (ev ? "Ev" : "")),
-            { cls: "fold-top", open: true }
-        )}`
+        `<h3 class="table-group-title">${tf("up.refino.h", { tipo: t(esp ? "up.mine.especiais" : "up.mine.comuns"), suf })}` +
+        `</h3><p class="panel-note lg" style="margin:10px 0 12px">${tf("up.refino.p", { extra: esp ? " " + t("up.refino.espExtra") : "" })}` +
+        `</p>${fold(tf("up.fold.refino", { suf }), refChanceTable((esp ? "especiais" : "comuns") + (ev ? "Ev" : "")), {
+            cls: "fold-top",
+            open: true,
+        })}`
     );
 }
 
@@ -488,22 +440,22 @@ function upgradesView() {
             )
             .join("");
     return (
-        `<div class="page-head"><div><div class="eyebrow">SISTEMAS DE MELHORIA</div>` +
-        `<h1 class="page-title">Grau & Refinamento</h1>` +
-        `<p class="page-subtitle">Chances de sucesso e, abaixo, os detalhes de Refinamento e Grau.</p>` +
-        `</div><span class="count-pill">CHANCES + DETALHES</span></div>
+        `<div class="page-head"><div><div class="eyebrow">${t("up.eyebrow")}</div>` +
+        `<h1 class="page-title">${t("up.titulo")}</h1>` +
+        `<p class="page-subtitle">${t("up.subtitulo")}</p>` +
+        `</div><span class="count-pill">${t("up.pill")}</span></div>
 <div class="up-controls">` +
-        `<div class="subtabs" role="group" aria-label="Tabela"><span class="muted" style="align-self:center;font-size:12px">Tabela:</span>` +
+        `<div class="subtabs" role="group" aria-label="${t("up.tabela")}"><span class="muted" style="align-self:center;font-size:12px">${t("up.tabela")}:</span>` +
         `${sw("up-table", upTable, [
-            ["refino", "Refino"],
-            ["grau", "Grau"],
+            ["refino", t("up.tab.refino")],
+            ["grau", t("up.tab.grau")],
         ])}` +
         `<label class="switch-entry" data-up-extra="especiais"><input type="checkbox" id="upEspeciais"` +
         `${upSpecial ? " checked" : ""}> ` +
-        `Minérios especiais</label>` +
+        `${t("up.especiais")}</label>` +
         `<label class="switch-entry" data-up-extra="modo"><input type="checkbox" id="upEvento"` +
         `${upMode === "evento" ? " checked" : ""}> ` +
-        `Chances durante o evento</label>` +
+        `${t("up.evento")}</label>` +
         `</div></div>
 <div id="upChance">${upChance()}</div>
 <div id="upDetail">${upDetail()}` +
@@ -513,8 +465,8 @@ function upgradesView() {
 
 function upDetail() {
     return upTable === "refino"
-        ? fold("Detalhes do Refinamento", refinoPage(), { cls: "fold-top" })
-        : fold("Detalhes do Grau", grauPage(), { cls: "fold-top" });
+        ? fold(t("up.detalhe.refino"), refinoPage(), { cls: "fold-top" })
+        : fold(t("up.detalhe.grau"), grauPage(), { cls: "fold-top" });
 }
 
 function bindUpgrades() {

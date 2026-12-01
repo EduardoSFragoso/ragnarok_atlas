@@ -72,14 +72,18 @@ function refMulti(g) {
 }
 
 const refGrupo = (g) =>
-    fold(g.titulo, refMulti(g), { count: `${g.itens.length} ${g.itens.length === 1 ? "item" : "itens"}` });
+    fold(g.titulo, refMulti(g), {
+        count: `${g.itens.length} ${t(g.itens.length === 1 ? "comum.itemSingular" : "comum.itemPlural")}`,
+    });
 
 const refEquipe = (e) =>
     fold(
         `${esc(e.nome)} <small>(${esc(e.sufixo)})</small>`,
-        `<p class="table-search-note">Armas reformadas pela ${esc(e.nome)} serão marcadas como <b>` +
-            `${esc(e.sufixo)}</b> no final dos nomes. São feitas pelo Pesquisador ${naviBtn(esc(e.navi))}.</p>` +
-            `${e.grupos.map(refGrupo).join("")}`,
+        `<p class="table-search-note">${tf("reforma.equipe", {
+            nome: esc(e.nome),
+            sufixo: esc(e.sufixo),
+            navi: naviBtn(esc(e.navi)),
+        })}</p>` + `${e.grupos.map(refGrupo).join("")}`,
         { open: true, cls: "fold-team" }
     );
 
@@ -92,7 +96,7 @@ function refMinerais() {
         ],
         tipos = ["Arma", "Armadura", "Acessório"];
     return tbl(
-        ths(["Categoria", "Item", "Materiais", "Zeny"]),
+        ths([t("reforma.categoria"), t("comum.item"), t("comum.materiais"), t("comum.zeny")]),
         cats
             .map(([c, prev, z]) =>
                 tipos
@@ -114,8 +118,8 @@ function fidesBonus() {
     if (!b) return "";
     const fb = (d) =>
         tbl(
-            ths(["Bônus", "Adulter", "Vivatus"]),
-            ["1º Bônus", "2º Bônus"]
+            ths([t("grau.tab.bonus"), "Adulter", "Vivatus"]),
+            [t("reforma.bonus1"), t("reforma.bonus2")]
                 .map((t, i) => {
                     const linhas = (i ? d.segundo : d.primeiro)
                         .map(
@@ -137,8 +141,8 @@ function fidesBonus() {
         `</ul>${b.variaveis.map((v) => `<p><b>${esc(v.nome)}</b> pode ser, aleatoriamente: ${esc(v.opcoes)}.</p>`).join("")}` +
         `</div>${combAdulter}${combVivatus}` +
         `<p class="table-search-note">${esc(b.combinadores.nota)}</p><div class="section-heading">` +
-        `<div><h2>Bônus Físicos</h2></div></div>${fb(b.fisicos)}<div class="section-heading">` +
-        `<div><h2>Bônus Mágicos</h2></div></div>${fb(b.magicos)}`
+        `<div><h2>${t("reforma.bonusFisicos")}</h2></div></div>${fb(b.fisicos)}<div class="section-heading">` +
+        `<div><h2>${t("reforma.bonusMagicos")}</h2></div></div>${fb(b.magicos)}`
     );
 }
 
