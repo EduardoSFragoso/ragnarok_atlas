@@ -4,7 +4,7 @@
         "ep19": {
             "nome": "Ep. 19 — Issgard, Land of Snow Flowers",
             "moedas": [
-                "Pétala de Flor Invernal"
+                "Snow Flower Petal"
             ],
             "fontes": [
                 "https://browiki.org/wiki/Issgard",
@@ -26,7 +26,7 @@
                     "nome": "Reconnaissance and Rgan Transformation",
                     "pétalas": 27,
                     "rep": 30,
-                    "extra": "+1 Disfarce de Rgan (1st and 2nd steps combined)"
+                    "extra": "+1 Transformation Scroll (Rgan) (1st and 2nd steps combined)"
                 },
                 {
                     "nome": "Infiltration of the Serpent Nest",
@@ -73,13 +73,13 @@
                     "nome": "Help Wanted",
                     "pétalas": 0,
                     "rep": 0,
-                    "obs": "unlocks the Search for the Missing (Miriam) daily, the purification of Núcleos de Baixa Qualidade, and the Friederike's Day daily"
+                    "obs": "unlocks the Search for the Missing (Miriam) daily, the purification of Low-quality Cores, and the Friederike's Day daily"
                 },
                 {
                     "nome": "Serpent Nest ×4 (A Unique Way to Survive, The Old Serpent, Doctrine and Sermon, Something Curious)",
                     "pétalas": 40,
                     "rep": 0,
-                    "obs": "10 Pétalas each; Reputation not stated"
+                    "obs": "10 Snow Flower Petals each; Reputation not stated"
                 }
             ],
             "somas": {
@@ -97,13 +97,13 @@
                 }
             },
             "total_moedas": {
-                "Pétala de Flor Invernal": 326
+                "Snow Flower Petal": 326
             }
         },
         "ep18": {
             "nome": "Ep. 18 — Direction of Prayer",
             "moedas": [
-                "Fragmento de Ametista"
+                "Amethyst Fragment"
             ],
             "fontes": [
                 "https://browiki.org/wiki/Caminho_da_Ora%C3%A7%C3%A3o",
@@ -170,7 +170,7 @@
                     "nome": "Where Is My Home",
                     "ame": 20,
                     "rep": 100,
-                    "obs": "consumes 3 Aço"
+                    "obs": "consumes 3 Steel"
                 },
                 {
                     "nome": "Water Supply",
@@ -182,7 +182,7 @@
                     "nome": "There Are No Evil Beasts in the World",
                     "ame": 20,
                     "rep": 100,
-                    "obs": "2 deliveries (10 Frag each), consumes 1 Carne"
+                    "obs": "2 deliveries (10 Frag each), consumes 1 Meat"
                 },
                 {
                     "nome": "I Can't Sleep",
@@ -204,7 +204,7 @@
                     "nome": "Troubles of the Merchant Caravan",
                     "ame": 40,
                     "rep": 100,
-                    "obs": "3 rewards along the quest + 1 Palha"
+                    "obs": "3 rewards along the quest + 1 Tough Vines"
                 },
                 {
                     "nome": "Helping the Children",
@@ -241,13 +241,13 @@
                 }
             },
             "total_moedas": {
-                "Fragmento de Ametista": 713
+                "Amethyst Fragment": 713
             }
         },
         "ep17.2": {
             "nome": "Ep. 17.2 — Legacy of the Wise One",
             "moedas": [
-                "Vale Varmida"
+                "Barmil Ticket"
             ],
             "fontes": [
                 "https://browiki.org/wiki/Legado_do_S%C3%A1bio",
@@ -262,7 +262,7 @@
                 {
                     "nome": "Mazang",
                     "varmida": 5,
-                    "obs": "consumes 1 Comunicador de Autômato (dropped by Betas Quebradas)"
+                    "obs": "consumes 1 Robot Communication Chip (dropped by Betas Quebradas)"
                 },
                 {
                     "nome": "Transmitter",
@@ -273,7 +273,7 @@
                     "varmida": 5
                 },
                 {
-                    "nome": "Gerente Alpha (registration completed)",
+                    "nome": "Mansion Manager Alpha (registration completed)",
                     "varmida": 15,
                     "obs": "unlocks the Transmitter with No Signal daily"
                 },
@@ -290,9 +290,9 @@
                     "varmida": 10
                 },
                 {
-                    "nome": "Elyumina (10 Espadas Chanfradas + 10 Líquido Fluorescente)",
+                    "nome": "Eliumina (10 Broken Sword + 10 Fluorescent Liquid)",
                     "varmida": 10,
-                    "obs": "+1 Radar da Elyumina"
+                    "obs": "+1 Radar da Eliumina"
                 },
                 {
                     "nome": "Elly (after the Garden at Dusk instance)",
@@ -337,9 +337,9 @@
                     "obs": "unlocks Eorpa's daily"
                 },
                 {
-                    "nome": "Talk to Doçura",
+                    "nome": "Talk to Sweetie",
                     "varmida": 0,
-                    "obs": "unlocks the Hey, Doçura! instance and the Collecting Cores daily"
+                    "obs": "unlocks the Hey, Sweetie! instance and the Collecting Cores daily"
                 },
                 {
                     "nome": "Omega Cleaning Robot",
@@ -359,14 +359,14 @@
                 }
             },
             "total_moedas": {
-                "Vale Varmida": 195
+                "Barmil Ticket": 195
             }
         },
         "ep17.1": {
             "nome": "Ep. 17.1 — Ilusión",
             "moedas": [
-                "Núcleo COR",
-                "Chip Misterioso"
+                "Cor Core",
+                "Unknown Part"
             ],
             "fontes": [
                 "https://browiki.org/wiki/Ilusi%C3%B3n",
@@ -403,12 +403,12 @@
                     "nome": "Delivering Dien's Envelope"
                 },
                 {
-                    "nome": "Capturing Elyumina (Elena Bolkova)",
+                    "nome": "Capturing Eliumina (Elena Bolkova)",
                     "cor": 5,
-                    "extra": "+1 Arma Danificada"
+                    "extra": "+1 Broken Weapon"
                 },
                 {
-                    "nome": "Capturing Elyumina (Lukie)",
+                    "nome": "Capturing Eliumina (Lukie)",
                     "obs": "unlocks the COR Memorial instance, Ilusión equips and OS Weapons"
                 }
             ],
@@ -436,7 +436,7 @@
                 {
                     "nome": "OS Occupation (instance)",
                     "cor": 5,
-                    "extra": "+1 Arma Danificada",
+                    "extra": "+1 Broken Weapon",
                     "obs": "unlocks the 2nd OS District Search daily"
                 }
             ],
@@ -457,9 +457,9 @@
                 }
             },
             "total_moedas": {
-                "Núcleo COR": 84,
-                "Chip Misterioso": 50,
-                "Arma Danificada": 2
+                "Cor Core": 84,
+                "Unknown Part": 50,
+                "Broken Weapon": 2
             }
         },
         "ep16.2": {
@@ -520,7 +520,7 @@
                 {
                     "nome": "Family Conflict",
                     "marcas": 14,
-                    "obs": "10 with Maximilian + 4 with Agnes; consumes 3 Pérola + 50 Pluma; unlocks Agnes's daily"
+                    "obs": "10 with Maximilian + 4 with Agnes; consumes 3 Pérola + 50 Feather; unlocks Agnes's daily"
                 },
                 {
                     "nome": "Prison Patrol",
@@ -544,7 +544,7 @@
     },
     "observacoes": [
         "XP shown are the base values listed on the browiki pages (without server/event bonuses).",
-        "Ep. 19: browiki sums differ from the totals decoded from the guide PDF (173 Pétalas / 176 Rep / 842,524,725 base / 72,000,000 class; secondaries 93/76) — confirm with the PDF author before treating as absolute.",
+        "Ep. 19: browiki sums differ from the totals decoded from the guide PDF (173 Snow Flower Petals / 176 Rep / 842,524,725 base / 72,000,000 class; secondaries 93/76) — confirm with the PDF author before treating as absolute.",
         "Ep. 17.2: the quests unlocked in the Mansion (Silence in the Library, Secret in the Warehouse, etc.) have their own pages and are NOT summed here."
     ]
 }

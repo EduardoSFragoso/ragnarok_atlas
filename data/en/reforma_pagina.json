@@ -9,68 +9,68 @@
                     "titulo": "Armas de Cinzas",
                     "itens": [
                         {
-                            "o": "Espada de Cinzas",
-                            "r": "Espada de Cinzas-AD",
+                            "o": "Thanos Sword [1]",
+                            "r": "Thanos Sword-AD [2]",
                             "i": 0
                         },
                         {
-                            "o": "Grande Espada de Cinzas",
-                            "r": "Grande Espada de Cinzas-AD",
+                            "o": "Thanos Great Sword [1]",
+                            "r": "Thanos Great Sword-AD [2]",
                             "i": null
                         },
                         {
-                            "o": "Maça de Cinzas",
-                            "r": "Maça de Cinzas-AD",
+                            "o": "Thanos Hammer [1]",
+                            "r": "Thanos Hammer-AD [2]",
                             "i": null
                         },
                         {
-                            "o": "Adaga de Cinzas",
-                            "r": "Adaga de Cinzas-AD",
+                            "o": "Thanos Dagger",
+                            "r": "Thanos Dagger-AD [2]",
                             "i": null
                         },
                         {
-                            "o": "Cajado Duplo de Cinzas",
-                            "r": "Cajado Duplo de Cinzas-AD",
+                            "o": "Thanos Two-handed Staff [1]",
+                            "r": "Thanos Two-handed Staff-AD [2]",
                             "i": null
                         },
                         {
-                            "o": "Chicote de Cinzas",
-                            "r": "Chicote de Cinzas-AD",
+                            "o": "Thanos Whip [1]",
+                            "r": "Thanos Whipsword-AD [2]",
                             "i": null
                         },
                         {
-                            "o": "Violino de Cinzas",
-                            "r": "Violino de Cinzas-AD",
+                            "o": "Thanos Violin [1]",
+                            "r": "Thanos Violin-AD [2]",
                             "i": null
                         },
                         {
-                            "o": "Cajado de Cinzas",
-                            "r": "Cajado de Cinzas-AD",
+                            "o": "Thanos Staff [1]",
+                            "r": "Thanos Staff-AD [2]",
                             "i": null
                         },
                         {
-                            "o": "Lança de Cinzas",
-                            "r": "Lança de Cinzas-AD",
+                            "o": "Thanos Spear [1]",
+                            "r": "Thanos Spear-AD [2]",
                             "i": null
                         },
                         {
-                            "o": "Katar de Cinzas",
-                            "r": "Katar de Cinzas-AD",
+                            "o": "Thanos Katar [1]",
+                            "r": "Thanos Katar-AD [2]",
                             "i": null
                         },
                         {
-                            "o": "Machado de Cinzas",
-                            "r": "Machado de Cinzas-AD",
+                            "o": "Thanos Axe [1]",
+                            "r": "Thanos Axe-AD [2]",
                             "i": null
                         },
                         {
-                            "o": "Arco de Cinzas",
-                            "r": "Arco de Cinzas-AD",
+                            "o": "Thanos Bow [1]",
+                            "r": "Thanos Bow-AD [2]",
                             "i": null
                         },
                         {
-                            "o": "Punho de Cinzas",
-                            "r": "Punho de Cinzas-AD",
+                            "o": "Thanos Knuckle [1]",
+                            "r": "Thanos Knuckle-AD [2]",
                             "i": null
                         }
                     ],
@@ -88,11 +88,11 @@
                                     "mats": [
                                         [
                                             100,
-                                            "Fragmento de Cinzas"
+                                            "Gray Shard"
                                         ],
                                         [
                                             100,
-                                            "Semijoia Inferior de Arma"
+                                            "Weapon Enhancement Stone (Low Grade)"
                                         ]
                                     ]
                                 },
@@ -102,21 +102,21 @@
                                     "mats": [
                                         [
                                             300,
-                                            "Fragmento de Cinzas"
+                                            "Gray Shard"
                                         ],
                                         [
                                             100,
-                                            "Semijoia Comum de Arma"
+                                            "Weapon Enhancement Stone (Medium Grade)"
                                         ]
                                     ]
                                 },
                                 {
-                                    "nome": "Reformador Primordial",
+                                    "nome": "Hero's Weapon Reform Box I",
                                     "nota": "Keeps refine and Cards",
                                     "mats": [
                                         [
                                             1,
-                                            "Reformador de Cinzas"
+                                            "Thanos Upgrade Box"
                                         ]
                                     ]
                                 }
@@ -128,83 +128,83 @@
                     "titulo": "Armas OS",
                     "itens": [
                         {
-                            "o": "AC-B44-OS",
-                            "r": "AC-B44-OSAD",
+                            "o": "AC-B44-OS [2] [2] [2]",
+                            "r": "AC-B44-OSAD [2] [2] [2]",
                             "i": 0
                         },
                         {
-                            "o": "Blasti-OS",
-                            "r": "Blasti-OSAD",
+                            "o": "Blasti-OS [2] [2] [2]",
+                            "r": "Blasti-OSAD [2] [2] [2]",
                             "i": null
                         },
                         {
-                            "o": "Claymore-OS",
-                            "r": "Claymore-OSAD",
+                            "o": "Beam Claymor-OS [2]",
+                            "r": "Beam Beam Beam Claymore-OSAD [2] [2] [2]",
                             "i": null
                         },
                         {
-                            "o": "Eletricauda-OS",
-                            "r": "Eletricauda-OSAD",
+                            "o": "Electric Fox-OS [2]",
+                            "r": "Electric Fox-OSAD [2]",
                             "i": null
                         },
                         {
-                            "o": "HR-S55-OS",
-                            "r": "HR-S55-OSAD",
+                            "o": "HR-S55-OS [2] [2] [2]",
+                            "r": "HR-55-OSAD [2]",
                             "i": null
                         },
                         {
-                            "o": "Incendiária-OS",
-                            "r": "Incendiária-OSAD",
+                            "o": "Burning Knuckle-OS [2]",
+                            "r": "Burning Knuckle-OSAD [2]",
                             "i": null
                         },
                         {
-                            "o": "Kuroiro-OS",
-                            "r": "Kuroiro-OSAD",
+                            "o": "Kuroiro-OS [2] [2] [2]",
+                            "r": "Kuroiro-OSAD [2] [2] [2]",
                             "i": null
                         },
                         {
-                            "o": "Meuchler-OS",
-                            "r": "Meuchler-OSAD",
+                            "o": "Meuchler-OS [2] [2] [2]",
+                            "r": "Meuchler-OSAD [2] [2] [2]",
                             "i": null
                         },
                         {
-                            "o": "MH-P89-OS",
-                            "r": "MH-P89-OSAD",
+                            "o": "MH-P89-OS [2] [2] [2]",
+                            "r": "MH-P89-OSAD [2] [2] [2]",
                             "i": null
                         },
                         {
-                            "o": "Placa-Mãe-OS",
-                            "r": "Placa-Mãe-OSAD",
+                            "o": "Circuit Board-OS [2]",
+                            "r": "Circuit Board-OSAD [2]",
                             "i": null
                         },
                         {
-                            "o": "Propulsora-OS",
-                            "r": "Propulsora-OSAD",
+                            "o": "Boost Lance-OS [2]",
+                            "r": "Boost Lance-OSAD [2]",
                             "i": null
                         },
                         {
-                            "o": "Rapieira-OS",
-                            "r": "Rapieira-OSAD",
+                            "o": "Cannon Rapier-OS [2]",
+                            "r": "Cannon Rapier-OSAD [2]",
                             "i": null
                         },
                         {
-                            "o": "Rutilus-OS",
-                            "r": "Rutilus-OSAD",
+                            "o": "Rutilus Stick-OS [2]",
+                            "r": "Rutilus Stick-OSAD [2]",
                             "i": null
                         },
                         {
-                            "o": "Safira-OS",
-                            "r": "Safira-OSAD",
+                            "o": "Saphir Mace-OS [2]",
+                            "r": "Saphir Mace-OSAD [2]",
                             "i": null
                         },
                         {
-                            "o": "Ultio-OS",
-                            "r": "Ultio-OSAD",
+                            "o": "Ultio-OS [2] [2] [2]",
+                            "r": "Ultio-OSAD [2] [2] [2]",
                             "i": null
                         },
                         {
-                            "o": "Virtual-OS",
-                            "r": "Virtual-OSAD",
+                            "o": "Virtual Bow-OS [2]",
+                            "r": "Virtual Bow-OSAD [2]",
                             "i": null
                         }
                     ],
@@ -214,7 +214,7 @@
                                 "Minimum refine to reform: +7.",
                                 "Loses: the original weapon's Random bonuses.",
                                 "Keeps: Refinement.",
-                                "-OSAD Weapons can be refined with {{Martelo de Refino OSAD}}."
+                                "-OSAD Weapons can be refined with {{OSAD Refine Hammer}}."
                             ],
                             "metodos": [
                                 {
@@ -223,15 +223,15 @@
                                     "mats": [
                                         [
                                             200,
-                                            "Chip Misterioso"
+                                            "Unknown Part"
                                         ],
                                         [
                                             40,
-                                            "Núcleo COR"
+                                            "Cor Core"
                                         ],
                                         [
                                             70,
-                                            "Semijoia Inferior de Arma"
+                                            "Weapon Enhancement Stone (Low Grade)"
                                         ]
                                     ]
                                 }
@@ -250,8 +250,8 @@
                     "titulo": "Espada de Thanatos",
                     "itens": [
                         {
-                            "o": "Espada Mágica de Thanatos",
-                            "r": "Espada Mágica de Thanatos-FA",
+                            "o": "Magic Swordsman Thanatos's Sword [1]",
+                            "r": "Magic Swordsman Thanatos's Sword-FA [1]",
                             "i": 0
                         }
                     ],
@@ -268,15 +268,15 @@
                                     "mats": [
                                         [
                                             15,
-                                            "Peça de Armadura de Esqueleto"
+                                            "Skeletal Armor Piece"
                                         ],
                                         [
                                             5,
-                                            "Ira de Sakray"
+                                            "Condensed Sakray's Fury"
                                         ],
                                         [
                                             5,
-                                            "Culpa de Sakray"
+                                            "Condensed Sakray's Regret"
                                         ],
                                         [
                                             50,
@@ -284,7 +284,7 @@
                                         ],
                                         [
                                             200,
-                                            "Semijoia Inferior de Armadura"
+                                            "Armor Enhancement Stone (Low Grade)"
                                         ]
                                     ]
                                 },
@@ -294,15 +294,15 @@
                                     "mats": [
                                         [
                                             30,
-                                            "Peça de Armadura de Esqueleto"
+                                            "Skeletal Armor Piece"
                                         ],
                                         [
                                             9,
-                                            "Ira de Sakray"
+                                            "Condensed Sakray's Fury"
                                         ],
                                         [
                                             9,
-                                            "Culpa de Sakray"
+                                            "Condensed Sakray's Regret"
                                         ],
                                         [
                                             100,
@@ -310,7 +310,7 @@
                                         ],
                                         [
                                             200,
-                                            "Semijoia Comum de Armadura"
+                                            "Armor Enhancement Stone (Medium Grade)"
                                         ]
                                     ]
                                 }
@@ -329,188 +329,188 @@
                     "titulo": "Armas Primordiais",
                     "itens": [
                         {
-                            "o": "Espada Primordial",
-                            "r": "Espada Primordial-LT",
+                            "o": "Patent Oriental Sword [2]",
+                            "r": "Oriental Sword-LT [2]",
                             "i": 0
                         },
                         {
-                            "o": "Bastarda primordial",
-                            "r": "Bastada Primordial-LT",
+                            "o": "Awakened Dragonic Slayer [2]",
+                            "r": "Dragonic Slayer-LT [2]",
                             "i": null
                         },
                         {
-                            "o": "Lança Primordial",
-                            "r": "Lança Primordial-LT",
+                            "o": "Patent Aquatic Spear [2]",
+                            "r": "Aquatic Spear-LT [2]",
                             "i": null
                         },
                         {
-                            "o": "Vingadora Ancestral",
-                            "r": "Vingadora Primordial",
+                            "o": "Light Blade [2]",
+                            "r": "Patent Light Blade [2]",
                             "i": null
                         },
                         {
-                            "o": "Cetro Primordial",
-                            "r": "Cetro Primordial-LT",
+                            "o": "Patent Aeon Staff [2]",
+                            "r": "Aeon Staff-LT [2]",
                             "i": null
                         },
                         {
-                            "o": "Báculo Primordial",
-                            "r": "Báculo Primordial-LT",
+                            "o": "Patent Blue Crystal Staff [2]",
+                            "r": "Blue Crystal Staff-LT [2]",
                             "i": null
                         },
                         {
-                            "o": "Cajado Primordial",
-                            "r": "Cajado Primordial-LT",
+                            "o": "Patent Shadow Staff [2]",
+                            "r": "Shadow Staff-LT [2]",
                             "i": null
                         },
                         {
-                            "o": "Feitiço Primordial",
-                            "r": "Feitiço Primordial-LT",
+                            "o": "Patent Chilling Cane [2]",
+                            "r": "Chilling Cane-LT [2]",
                             "i": null
                         },
                         {
-                            "o": "Tomo Primordial",
-                            "r": "Tomo Primordial-LT",
+                            "o": "Patent Exorcist's Bible [2]",
+                            "r": "Exorcist's Bible-LT [2]",
                             "i": null
                         },
                         {
-                            "o": "Clava Primordial",
-                            "r": "Clava Primordial-LT",
+                            "o": "Patent Saint Mace [2]",
+                            "r": "Saint Mace-LT [2]",
                             "i": null
                         },
                         {
-                            "o": "Garra Primordial",
-                            "r": "Garra Primordial-LT",
+                            "o": "Patent Iron Nail [2]",
+                            "r": "Iron Nail-LT [2]",
                             "i": null
                         },
                         {
-                            "o": "Soqueira Primordial",
-                            "r": "Soqueira Primordial-LT",
+                            "o": "Patent Ray Knuckle [2]",
+                            "r": "Ray Knuckle-LT [2]",
                             "i": null
                         },
                         {
-                            "o": "Jur Primordial",
-                            "r": "Jur Primordial-LT",
+                            "o": "Patent Blade Katar [2]",
+                            "r": "Blade Katar-LT [2]",
                             "i": null
                         },
                         {
-                            "o": "Katar Primordial",
-                            "r": "Katar Primordial-LT",
+                            "o": "Patent Shiver Katar [2]",
+                            "r": "Shiver Katar-LT [2]",
                             "i": null
                         },
                         {
-                            "o": "Punhal Primordial",
-                            "r": "Punhal Primordial-LT",
+                            "o": "Patent Madogum [2]",
+                            "r": "Madogum-LT [2]",
                             "i": null
                         },
                         {
-                            "o": "Adaga Primordial",
-                            "r": "Adaga Primordial-LT",
+                            "o": "Patent Fatalist [2]",
+                            "r": "Fatalist-LT [2]",
                             "i": null
                         },
                         {
-                            "o": "Cutelo Primordial",
-                            "r": "Cutelo Primordial-LT",
+                            "o": "Patent Avenger [2]",
+                            "r": "Avenger-LT [2]",
                             "i": null
                         },
                         {
-                            "o": "Maça Primordial",
-                            "r": "Maça Primordial-LT",
+                            "o": "Patent Meteor Striker [2]",
+                            "r": "Meteor Striker-LT [2]",
                             "i": null
                         },
                         {
-                            "o": "Sabre Primordial",
-                            "r": "Sabre Primordial-LT",
+                            "o": "Patent Red Lotus Sword [2]",
+                            "r": "Red Lotus Sword-LT [2]",
                             "i": null
                         },
                         {
-                            "o": "Lâmina Primordial",
-                            "r": "Lâmina Primordial-LT",
+                            "o": "Patent Slate Sword [2]",
+                            "r": "Slate Sword-LT [2]",
                             "i": null
                         },
                         {
-                            "o": "Gakkung Primordial",
-                            "r": "Gakkung Primordial-LT",
+                            "o": "Patent Scarlet Dragon Leather Bow [2]",
+                            "r": "Scarlet Dragon Leather Bow-LT [2]",
                             "i": null
                         },
                         {
-                            "o": "Balista Primordial",
-                            "r": "Balista Primordial-LT",
+                            "o": "Patent Royal Bow [2]",
+                            "r": "Royal Bow-LT [2]",
                             "i": null
                         },
                         {
-                            "o": "Arco Primordial",
-                            "r": "Arco Primordial-LT",
+                            "o": "Patent Royal Bow [2]",
+                            "r": "Narcissus Bow-LT [2]",
                             "i": null
                         },
                         {
-                            "o": "Concertina Primordial",
-                            "r": "Concertina Primordial-LT",
+                            "o": "Patent Barbed Wire Whip [2]",
+                            "r": "Barbed Wire Whip-LT [2]",
                             "i": null
                         },
                         {
-                            "o": "Ocarina Primordial",
-                            "r": "Ocarina Primordial-LT",
+                            "o": "Patent Trumpet Shell [2]",
+                            "r": "Trumpet Shell-LT [2]",
                             "i": null
                         },
                         {
-                            "o": "Wakizashi Primordial",
-                            "r": "Wakizashi Primordial-LT",
+                            "o": "Patent Kiri no Tsuyu [2]",
+                            "r": "Kiri no Tsuyu-LT [2]",
                             "i": null
                         },
                         {
-                            "o": "Shuriken Huuma Primordial",
-                            "r": "Shuriken Huuma Primordial-LT",
+                            "o": "Patent Huuma Shuriken Clearness [2]",
+                            "r": "Huuma Shuriken Clearness-LT [2]",
                             "i": null
                         },
                         {
-                            "o": "Revólver Primordial",
-                            "r": "Revólver Primordial-LT",
+                            "o": "Patent Crimson Rose [2]",
+                            "r": "Crimson Rose-LT [2]",
                             "i": null
                         },
                         {
-                            "o": "Rifle Primordial",
-                            "r": "Rifle Primordial-LT",
+                            "o": "Patent Master Soul Rifle [2]",
+                            "r": "Master Soul Rifle-LT [2]",
                             "i": null
                         },
                         {
-                            "o": "Gatling Primordial",
-                            "r": "Gatling Primordial-LT",
+                            "o": "Patent The Black [2]",
+                            "r": "The Black-LT [2]",
                             "i": null
                         },
                         {
-                            "o": "Lança-Granadas Primordial",
-                            "r": "Lança-Granadas Primordial-LT",
+                            "o": "Patent Golden Lord Launcher [2]",
+                            "r": "Golden Lord Launcher-LT [2]",
                             "i": null
                         },
                         {
-                            "o": "Escopeta Primordial",
-                            "r": "Escopeta Primordial-LT",
+                            "o": "Patent Demon Slayer Shot [2]",
+                            "r": "Demon Slayer Shot-LT [2]",
                             "i": null
                         },
                         {
-                            "o": "Enciclopédia Primordial",
-                            "r": "Enciclopédia Primordial-LT",
+                            "o": "Patent One Sky One Sun [2]",
+                            "r": "One Sky One Sun-LT [2]",
                             "i": null
                         },
                         {
-                            "o": "Pêndulo Primordial",
-                            "r": "Pêndulo Primordial-LT",
+                            "o": "Patent Spirit Pendulum [2]",
+                            "r": "Spirit Pendulum-LT [2]",
                             "i": null
                         },
                         {
-                            "o": "Bastão Primordial",
-                            "r": "Bastão Primordial-LT",
+                            "o": "Patent Freedom Stick [2]",
+                            "r": "Freedom Stick-LT [2]",
                             "i": null
                         },
                         {
-                            "o": "Faca Primordial",
-                            "r": "Faca Primordial-LT",
+                            "o": "Patent Blessed Knife [2]",
+                            "r": "Blessed Knife-LT [2]",
                             "i": null
                         },
                         {
-                            "o": "Cauda de Gato Primordial",
-                            "r": "Cauda de Gato Primordial-LT",
+                            "o": "Patent Meowmeow Foxtail [2]",
+                            "r": "Meow Meow Foxtail-LT [2]",
                             "i": null
                         }
                     ],
@@ -527,15 +527,15 @@
                                     "mats": [
                                         [
                                             50,
-                                            "Arquivos de Biopesquisa"
+                                            "Somatology Research Document"
                                         ],
                                         [
                                             100,
-                                            "Fragmento de Experimento"
+                                            "Somatology Experimental Fragment"
                                         ],
                                         [
                                             100,
-                                            "Semijoia Inferior de Arma"
+                                            "Weapon Enhancement Stone (Low Grade)"
                                         ]
                                     ]
                                 },
@@ -545,15 +545,15 @@
                                     "mats": [
                                         [
                                             150,
-                                            "Arquivos de Biopesquisa"
+                                            "Somatology Research Document"
                                         ],
                                         [
                                             300,
-                                            "Fragmento de Experimento"
+                                            "Somatology Experimental Fragment"
                                         ],
                                         [
                                             100,
-                                            "Semijoia Comum de Arma"
+                                            "Weapon Enhancement Stone (Medium Grade)"
                                         ]
                                     ]
                                 },
@@ -563,29 +563,29 @@
                                     "mats": [
                                         [
                                             150,
-                                            "Arquivos de Biopesquisa"
+                                            "Somatology Research Document"
                                         ],
                                         [
                                             300,
-                                            "Fragmento de Experimento"
+                                            "Somatology Experimental Fragment"
                                         ],
                                         [
                                             100,
-                                            "Semijoia Incomum de Arma"
+                                            "Weapon Enhancement Stone (High Grade)"
                                         ],
                                         [
                                             1,
-                                            "Âmago Dimensional"
+                                            "Powerful Dimensional Essence"
                                         ]
                                     ]
                                 },
                                 {
-                                    "nome": "Reformador Primordial",
+                                    "nome": "Hero's Weapon Reform Box I",
                                     "nota": "Keeps refine and Cards",
                                     "mats": [
                                         [
                                             1,
-                                            "Reformador Primordial"
+                                            "Hero's Weapon Reform Box I"
                                         ]
                                     ]
                                 }
@@ -597,23 +597,23 @@
                     "titulo": "Gálea de Cinzas",
                     "itens": [
                         {
-                            "o": "Gálea Guerreira de Cinzas",
-                            "r": "Gálea Guerreira de Cinzas-LT",
+                            "o": "Thanos Warrior Helmet [1]",
+                            "r": "Thanos Warrior Helmet-LT [1]",
                             "i": 0
                         },
                         {
-                            "o": "Gálea Afiada de Cinzas",
-                            "r": "Gálea Afiada de Cinzas-LT",
+                            "o": "Thanos Shooter Helmet [1]",
+                            "r": "Thanos Shooter Helmet-LT [1]",
                             "i": null
                         },
                         {
-                            "o": "Gálea Mágica de Cinzas",
-                            "r": "Gálea Mágica de Cinzas-LT",
+                            "o": "Thanos Magic Helmet [1]",
+                            "r": "Thanos Magic Helmet-LT [1]",
                             "i": null
                         },
                         {
-                            "o": "Gálea Lutadora de Cinzas",
-                            "r": "Gálea Lutadora de Cinzas-LT",
+                            "o": "Thanos Fighter Helmet [1]",
+                            "r": "Thanos Fighter Helmet-LT [1]",
                             "i": null
                         }
                     ],
@@ -630,11 +630,11 @@
                                     "mats": [
                                         [
                                             100,
-                                            "Fragmento de Cinzas"
+                                            "Gray Shard"
                                         ],
                                         [
                                             100,
-                                            "Semijoia Inferior de Armadura"
+                                            "Armor Enhancement Stone (Low Grade)"
                                         ]
                                     ]
                                 },
@@ -644,21 +644,21 @@
                                     "mats": [
                                         [
                                             300,
-                                            "Fragmento de Cinzas"
+                                            "Gray Shard"
                                         ],
                                         [
                                             100,
-                                            "Semijoia Comum de Armadura"
+                                            "Armor Enhancement Stone (Medium Grade)"
                                         ]
                                     ]
                                 },
                                 {
-                                    "nome": "Reformador Primordial",
+                                    "nome": "Hero's Weapon Reform Box I",
                                     "nota": "Keeps refine and Cards",
                                     "mats": [
                                         [
                                             1,
-                                            "Reformador de Cinzas"
+                                            "Thanos Upgrade Box"
                                         ]
                                     ]
                                 }
@@ -670,53 +670,53 @@
                     "titulo": "Elmos Reformáveis",
                     "itens": [
                         {
-                            "o": "Chapéu Transformacento",
-                            "r": "Chapéu Transformacento-LT",
+                            "o": "Smokie Transformation Leaf [1]",
+                            "r": "Smokie Transformation Leaf-LT [1]",
                             "i": 0
                         },
                         {
-                            "o": "Orelhinhas da Wickebine",
-                            "r": "Orelhinhas da Wickebine-LT",
+                            "o": "Wickebine's Black Cat Ears [1]",
+                            "r": "Wickebine's Black Cat Ears-LT [1]",
                             "i": 1
                         },
                         {
-                            "o": "Diadema do Sobrevivente",
-                            "r": "Diadema do Sobrevivente-LT",
+                            "o": "Survivor's Circlet [1]",
+                            "r": "Survivor's Circlet-LT [1]",
                             "i": 2
                         },
                         {
-                            "o": "Esferas do Sobrevivente",
-                            "r": "Esferas do Sobrevivente-LT",
+                            "o": "Survivor's Orb",
+                            "r": "Survivor's Orb-LT",
                             "i": 3
                         },
                         {
-                            "o": "Chapéu de Dourado",
-                            "r": "Chapéu de Dourado-LT",
+                            "o": "Golden Fish Hat [1]",
+                            "r": "Golden Fish Hat-LT [1]",
                             "i": 4
                         },
                         {
-                            "o": "Chapéu de Imp",
-                            "r": "Chapéu de Imp-LT",
+                            "o": "Imp Hat [1]",
+                            "r": "Imp Hat-LT [1]",
                             "i": 5
                         },
                         {
-                            "o": "Chapéu de Eddga",
-                            "r": "Chapéu de Eddga-LT",
+                            "o": "Edgga Doll [1]",
+                            "r": "Tiger King Doll Hat-LT [1]",
                             "i": 6
                         },
                         {
-                            "o": "Boneca da Lady Branca",
-                            "r": "Boneca da Lady Branca-LT",
+                            "o": "Zaha Doll Hat [1]",
+                            "r": "Bacsojin Hat-LT [1]",
                             "i": 7
                         },
                         {
-                            "o": "Chapéu de Oficial",
-                            "r": "Chapéu de Oficial-LT",
+                            "o": "Officer's Hat [1]",
+                            "r": "Officer's Hat-LT [1]",
                             "i": 8
                         },
                         {
-                            "o": "Marionete de Thanatos",
-                            "r": "Marionete de Thanatos-LT",
+                            "o": "Drooping Thanatos's Dolor [1]",
+                            "r": "Drooping Thanatos's Dolor-LT [1]",
                             "i": 9
                         }
                     ],
@@ -730,11 +730,11 @@
                                     "mats": [
                                         [
                                             150,
-                                            "Folha de Fumacento"
+                                            "Raccoon Leaf"
                                         ],
                                         [
                                             150,
-                                            "Semijoia Inferior de Armadura"
+                                            "Armor Enhancement Stone (Low Grade)"
                                         ]
                                     ]
                                 },
@@ -744,11 +744,11 @@
                                     "mats": [
                                         [
                                             300,
-                                            "Folha de Fumacento"
+                                            "Raccoon Leaf"
                                         ],
                                         [
                                             100,
-                                            "Semijoia Comum de Armadura"
+                                            "Armor Enhancement Stone (Medium Grade)"
                                         ]
                                     ]
                                 }
@@ -763,11 +763,11 @@
                                     "mats": [
                                         [
                                             50,
-                                            "Boneco de Gato Preto"
+                                            "Black Cat Doll"
                                         ],
                                         [
                                             150,
-                                            "Semijoia Inferior de Armadura"
+                                            "Armor Enhancement Stone (Low Grade)"
                                         ]
                                     ]
                                 },
@@ -777,11 +777,11 @@
                                     "mats": [
                                         [
                                             100,
-                                            "Boneco de Gato Preto"
+                                            "Black Cat Doll"
                                         ],
                                         [
                                             100,
-                                            "Semijoia Comum de Armadura"
+                                            "Armor Enhancement Stone (Medium Grade)"
                                         ]
                                     ]
                                 }
@@ -796,11 +796,11 @@
                                     "mats": [
                                         [
                                             100,
-                                            "Seda Macia"
+                                            "Soft Silk"
                                         ],
                                         [
                                             150,
-                                            "Semijoia Inferior de Armadura"
+                                            "Armor Enhancement Stone (Low Grade)"
                                         ]
                                     ]
                                 },
@@ -810,11 +810,11 @@
                                     "mats": [
                                         [
                                             200,
-                                            "Seda Macia"
+                                            "Soft Silk"
                                         ],
                                         [
                                             100,
-                                            "Semijoia Comum de Armadura"
+                                            "Armor Enhancement Stone (Medium Grade)"
                                         ]
                                     ]
                                 }
@@ -829,11 +829,11 @@
                                     "mats": [
                                         [
                                             450,
-                                            "Fragmento de Cristal"
+                                            "Crystal Fragment"
                                         ],
                                         [
                                             100,
-                                            "Semijoia Incomum de Armadura"
+                                            "Armor Enhancement Stone (High Grade)"
                                         ]
                                     ]
                                 }
@@ -848,11 +848,11 @@
                                     "mats": [
                                         [
                                             150,
-                                            "Escama Brilhante"
+                                            "Shining Scale"
                                         ],
                                         [
                                             150,
-                                            "Semijoia Inferior de Armadura"
+                                            "Armor Enhancement Stone (Low Grade)"
                                         ]
                                     ]
                                 },
@@ -862,11 +862,11 @@
                                     "mats": [
                                         [
                                             300,
-                                            "Escama Brilhante"
+                                            "Shining Scale"
                                         ],
                                         [
                                             100,
-                                            "Semijoia Comum de Armadura"
+                                            "Armor Enhancement Stone (Medium Grade)"
                                         ]
                                     ]
                                 }
@@ -881,11 +881,11 @@
                                     "mats": [
                                         [
                                             150,
-                                            "Pelugem Incandescente"
+                                            "Burning Hair"
                                         ],
                                         [
                                             150,
-                                            "Semijoia Inferior de Armadura"
+                                            "Armor Enhancement Stone (Low Grade)"
                                         ]
                                     ]
                                 },
@@ -895,11 +895,11 @@
                                     "mats": [
                                         [
                                             300,
-                                            "Pelugem Incandescente"
+                                            "Burning Hair"
                                         ],
                                         [
                                             100,
-                                            "Semijoia Comum de Armadura"
+                                            "Armor Enhancement Stone (Medium Grade)"
                                         ]
                                     ]
                                 }
@@ -914,11 +914,11 @@
                                     "mats": [
                                         [
                                             40,
-                                            "Pata de Tigre"
+                                            "Tiger's Footskin"
                                         ],
                                         [
                                             150,
-                                            "Semijoia Inferior de Armadura"
+                                            "Armor Enhancement Stone (Low Grade)"
                                         ]
                                     ]
                                 },
@@ -928,11 +928,11 @@
                                     "mats": [
                                         [
                                             80,
-                                            "Pata de Tigre"
+                                            "Tiger's Footskin"
                                         ],
                                         [
                                             100,
-                                            "Semijoia Comum de Armadura"
+                                            "Armor Enhancement Stone (Medium Grade)"
                                         ]
                                     ]
                                 }
@@ -947,15 +947,15 @@
                                     "mats": [
                                         [
                                             100,
-                                            "Seda Macia"
+                                            "Soft Silk"
                                         ],
                                         [
                                             100,
-                                            "Manto Cerimonial Celestial"
+                                            "Transparent Celestial Robe"
                                         ],
                                         [
                                             150,
-                                            "Semijoia Inferior de Armadura"
+                                            "Armor Enhancement Stone (Low Grade)"
                                         ]
                                     ]
                                 },
@@ -965,15 +965,15 @@
                                     "mats": [
                                         [
                                             200,
-                                            "Seda Macia"
+                                            "Soft Silk"
                                         ],
                                         [
                                             400,
-                                            "Manto Cerimonial Celestial"
+                                            "Transparent Celestial Robe"
                                         ],
                                         [
                                             100,
-                                            "Semijoia Comum de Armadura"
+                                            "Armor Enhancement Stone (Medium Grade)"
                                         ]
                                     ]
                                 }
@@ -988,11 +988,11 @@
                                     "mats": [
                                         [
                                             100,
-                                            "Pele Negra de Urso"
+                                            "Black Bear Skin"
                                         ],
                                         [
                                             150,
-                                            "Semijoia Inferior de Armadura"
+                                            "Armor Enhancement Stone (Low Grade)"
                                         ]
                                     ]
                                 },
@@ -1002,11 +1002,11 @@
                                     "mats": [
                                         [
                                             200,
-                                            "Pele Negra de Urso"
+                                            "Black Bear Skin"
                                         ],
                                         [
                                             100,
-                                            "Semijoia Comum de Armadura"
+                                            "Armor Enhancement Stone (Medium Grade)"
                                         ]
                                     ]
                                 }
@@ -1021,15 +1021,15 @@
                                     "mats": [
                                         [
                                             15,
-                                            "Mana Sombria"
+                                            "Contaminated Magic"
                                         ],
                                         [
                                             100,
-                                            "Mana Coagulada"
+                                            "Coagulated Spell"
                                         ],
                                         [
                                             150,
-                                            "Semijoia Inferior de Armadura"
+                                            "Armor Enhancement Stone (Low Grade)"
                                         ]
                                     ]
                                 },
@@ -1039,15 +1039,15 @@
                                     "mats": [
                                         [
                                             30,
-                                            "Mana Sombria"
+                                            "Contaminated Magic"
                                         ],
                                         [
                                             200,
-                                            "Mana Coagulada"
+                                            "Coagulated Spell"
                                         ],
                                         [
                                             100,
-                                            "Semijoia Comum de Armadura"
+                                            "Armor Enhancement Stone (Medium Grade)"
                                         ]
                                     ]
                                 }
@@ -1059,38 +1059,38 @@
                     "titulo": "Elmos OS",
                     "itens": [
                         {
-                            "o": "Tiara Oracular-OS",
-                            "r": "Tiara Oracular-LT",
+                            "o": "Sagittarius Celestial Coronet [1]",
+                            "r": "Sagittarius Celestial Coronet-LT [1]",
                             "i": 0
                         },
                         {
-                            "o": "Tiara Venenosa-OS",
-                            "r": "Tiara Venenosa-LT",
+                            "o": "Scorpio Celestial Coronet [1]",
+                            "r": "Scorpio Celestial Coronet-LT [1]",
                             "i": null
                         },
                         {
-                            "o": "Coroa Oriental-OS",
-                            "r": "Coroa Oriental-LT",
+                            "o": "Great Magician's Ceremonial Crown [1]",
+                            "r": "Great Magician's Ceremonial Crown-LT [1]",
                             "i": null
                         },
                         {
-                            "o": "Boina Listrada-OS",
-                            "r": "Boina Listrada-LT",
+                            "o": "Stripe Hat [1]",
+                            "r": "Stripe Hat-LT [1]",
                             "i": null
                         },
                         {
-                            "o": "Cartola Mascarada-OS",
-                            "r": "Cartola Mascarada-LT",
+                            "o": "Phantom of Masquerade [1]",
+                            "r": "Phantom Cap-LT [1]",
                             "i": null
                         },
                         {
-                            "o": "Ignis-OS",
-                            "r": "Ignis-LT",
+                            "o": "Ignis Cap [1]",
+                            "r": "Ignis Cap-LT [1]",
                             "i": null
                         },
                         {
-                            "o": "Quepe Chaveiro-OS",
-                            "r": "Quepe Chaveiro-LT",
+                            "o": "Red Clock Casquette [1]",
+                            "r": "Red Clock Casquette-LT [1]",
                             "i": null
                         }
                     ],
@@ -1107,15 +1107,15 @@
                                     "mats": [
                                         [
                                             20,
-                                            "Núcleo COR"
+                                            "Cor Core"
                                         ],
                                         [
                                             100,
-                                            "Chip Misterioso"
+                                            "Unknown Part"
                                         ],
                                         [
                                             100,
-                                            "Semijoia Inferior de Armadura"
+                                            "Armor Enhancement Stone (Low Grade)"
                                         ]
                                     ]
                                 },
@@ -1125,15 +1125,15 @@
                                     "mats": [
                                         [
                                             60,
-                                            "Núcleo COR"
+                                            "Cor Core"
                                         ],
                                         [
                                             300,
-                                            "Chip Misterioso"
+                                            "Unknown Part"
                                         ],
                                         [
                                             100,
-                                            "Semijoia Comum de Armadura"
+                                            "Armor Enhancement Stone (Medium Grade)"
                                         ]
                                     ]
                                 }
@@ -1145,33 +1145,33 @@
                     "titulo": "Equipamentos",
                     "itens": [
                         {
-                            "o": "Coelho Macabro",
-                            "r": "Coelho Macabro-LT",
+                            "o": "Mad Bunny [1]",
+                            "r": "Mad Bunny-LT [1]",
                             "i": 0
                         },
                         {
-                            "o": "Bota Primordial",
-                            "r": "Bota Primordial-LT",
+                            "o": "Great Hero's Boots [1]",
+                            "r": "Hero Boots-LT [1]",
                             "i": 1
                         },
                         {
-                            "o": "Ventilador Portátil",
-                            "r": "Ventilador Portátil-LT",
+                            "o": "Sea Otter Mini Fan [1]",
+                            "r": "Sea Otter Mini Fan-LT [1]",
                             "i": 2
                         },
                         {
-                            "o": "Ventilador Quebrado",
-                            "r": "Ventilador Quebrado-LT",
+                            "o": "Fur Seal Mini Fan [1]",
+                            "r": "Fur Seal Mini Fan-LT [1]",
                             "i": null
                         },
                         {
-                            "o": "Pingente da Força Física",
-                            "r": "Pingente da Força Física-LT",
+                            "o": "Red Force Pendant [1]",
+                            "r": "Red Force Pendant-LT [1]",
                             "i": 3
                         },
                         {
-                            "o": "Pingente da Força Mental",
-                            "r": "Pingente da Força Mental-LT",
+                            "o": "Blue Mental Pendant [1]",
+                            "r": "Blue Mental Pendant-LT [1]",
                             "i": null
                         }
                     ],
@@ -1188,15 +1188,15 @@
                                     "mats": [
                                         [
                                             100,
-                                            "Pluma"
+                                            "Feather"
                                         ],
                                         [
                                             100,
-                                            "Pena Macia"
+                                            "Soft Feather"
                                         ],
                                         [
                                             100,
-                                            "Semijoia Inferior de Armadura"
+                                            "Armor Enhancement Stone (Low Grade)"
                                         ]
                                     ]
                                 },
@@ -1206,15 +1206,15 @@
                                     "mats": [
                                         [
                                             200,
-                                            "Pluma"
+                                            "Feather"
                                         ],
                                         [
                                             200,
-                                            "Pena Macia"
+                                            "Soft Feather"
                                         ],
                                         [
                                             100,
-                                            "Semijoia Comum de Armadura"
+                                            "Armor Enhancement Stone (Medium Grade)"
                                         ]
                                     ]
                                 }
@@ -1232,15 +1232,15 @@
                                     "mats": [
                                         [
                                             50,
-                                            "Arquivos de Biopesquisa"
+                                            "Somatology Research Document"
                                         ],
                                         [
                                             100,
-                                            "Fragmento de Experimento"
+                                            "Somatology Experimental Fragment"
                                         ],
                                         [
                                             100,
-                                            "Semijoia Inferior de Armadura"
+                                            "Armor Enhancement Stone (Low Grade)"
                                         ]
                                     ]
                                 },
@@ -1250,15 +1250,15 @@
                                     "mats": [
                                         [
                                             150,
-                                            "Arquivos de Biopesquisa"
+                                            "Somatology Research Document"
                                         ],
                                         [
                                             300,
-                                            "Fragmento de Experimento"
+                                            "Somatology Experimental Fragment"
                                         ],
                                         [
                                             100,
-                                            "Semijoia Comum de Armadura"
+                                            "Armor Enhancement Stone (Medium Grade)"
                                         ]
                                     ]
                                 }
@@ -1276,11 +1276,11 @@
                                     "mats": [
                                         [
                                             300,
-                                            "Pele de Lontra"
+                                            "Sea-otter Fur"
                                         ],
                                         [
                                             100,
-                                            "Semijoia Incomum de Acessório"
+                                            "Accessory Enhancement Stone (High Grade)"
                                         ]
                                     ]
                                 }
@@ -1298,15 +1298,15 @@
                                     "mats": [
                                         [
                                             150,
-                                            "Cristal Corrompido"
+                                            "Curse Eroded Crystal"
                                         ],
                                         [
                                             350,
-                                            "Gema Corrompida"
+                                            "Curse Eroded Gemstone"
                                         ],
                                         [
                                             150,
-                                            "Semijoia Incomum de Acessório"
+                                            "Accessory Enhancement Stone (High Grade)"
                                         ]
                                     ]
                                 }

@@ -142,7 +142,7 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   fontes, `recompensas_episodio.json` e `referencias.json` (aqui, só prosa visível: links browiki/hazy/irowiki e
   itens_conhecidos/ep19_ids ficam pt). **Parte 3 (concluída)**: `guia_episodio.json` e `reforma_pagina.json`
   (nesta, só `notas`/`nota` e os nomes de método "Reforma Comum/Incomum/Inferior"; itens/NPCs/`o`/`r`/`mats`
-  ficam pt). Pendente: nenhum — `itens_divine_pride.json` não precisa de EN (só mapeia nome→ID).
+  ficam pt).
   **Contrato do guia**: os valores dos arrays `colunas` dentro de `data/guia_episodio.json` são chaves de
   contrato em pt (`linhasNomeadas()` em `js/guia.js` indexa as linhas por eles, ex. `r["Serviço"]`) —
   **ficam pt também em `data/en/guia_episodio.json`**; o rótulo exibido vem de `colLabel()` → chaves
@@ -152,12 +152,45 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   "Sage's Legacy" é só a URL da página lá). Não usar "Sage's Legacy" no conteúdo EN. "Caminho da Oração" (Ep. 18) é **"Direction of Prayer"** no irowiki — a parte 3 corrigiu as
   210 ocorrências que diziam "Path of Prayer". Ep. 19: recompensas/fontes usam "Issgard, Land of Snow Flowers"
   (nome do episódio no irowiki); o guia mantém o subtítulo "The Land of Snow and Legends" (usado nas páginas
-  de enchants do irowiki), espelhando o próprio pt.
-  **Terminologia EN segue o iRO/irowiki** (Flee, HIT, After-cast delay, ATK/MATK, MDEF, CRIT, STR/DEX/LUK).
-  **Atributos de talento (4th jobs)**, pt → iRO (`irowiki.org/wiki/Stats`): POD→POW, SAB→WIS, FEI→SPL,
-  CRV→CRT, TEN→RES, TENM→MRES (confirmado no Divine Pride: "DEF+250, RES+50"); STA e CON são iguais.
-  **Não traduzir**: nomes de item/produto/material (identificadores de link via
-  `itemLink()` → `itens_divine_pride.json`), NPC, `/navi`, mapas e classes.
+  de enchants do irowiki), espelhando o próprio pt. **Parte 4 (concluída)**: os nomes de item, NPC e classe dos
+  arquivos EN foram trocados pelos nomes oficiais do iRO — ver a bala "Parte 4 — nomes iRO" abaixo.
+  Pendente: nenhum — o `data/en/itens_divine_pride.json` da parte 4 mapeia **nome EN → ID** (ver parte 4).
+- **Parte 4 — nomes iRO em `data/en/`**: todo nome de item linkável dos arquivos EN usa o nome oficial do iRO
+  (extraído do Divine Pride/db.irowiki/RagnaPlace iRO; o texto clicável muda, o ID e o link continuam os mesmos).
+  Suportes:
+    - `data/en/itens_divine_pride.json` (NOVO): mapa **nome EN → ID** (1.085 nomes, 0 colisões). Em `lang === "en"`,
+      `loadData()` (`js/dados.js`) mescla esse mapa **por cima** do pt (`data/itens_divine_pride.json`) — token
+      `{{Snow Flower Petal}}` resolve o mesmo ID que `{{Pétala de Flor Invernal}}` no pt; nome sem tradução cai no
+      mapa pt (fallback).
+    - `js/base.js`: `itemLabel(name)` traduz pelo dicionário (`chaves item.*` do `js/i18n.js`) os poucos nomes de
+      item **fixados no código** das views (reforma Fides, minerais etc.); tooltip dos links usa
+      `t("comum.linkDivinePride")`. Nomes vindos de `data/en/` já chegam em EN e não passam por `item.*`.
+    - Regra dos códigos de encantamento: 121 nomes curtos (`B-AGI`, `H-Canção`, `F-Astúcia`... — puros e os que têm
+      "Automódulo de X" no mapa) ficam **pt**: são nomes de encantamento, não itens linkáveis. Na colisão de nome EN
+      entre o módulo ("Automódulo de X") e o orbe (código X) — o Divine Pride dá o mesmo heading para os dois —, o
+      mapa EN guarda o ID do **módulo** (o orbe só aparece como código).
+    - 31 nomes da whitelist sem tradução nos lotes A/B foram completados depois (Eterium→Ethernium, Semijoia
+      Superior de Arma→Weapon Enhancement Stone (Supreme Grade), Reformador de Fides→Adulter Weapon Reform Box,
+      Turbina/Soquete/Motor/Perna/Colete Ilusión→Illusion Booster R/L, Battle Chip R/L, Engine Wing, Leg, Armor
+      Type A/B etc.). Itens do Ep. 19 sem nome iRO (1000829–1000831: Isca de Flor Sino, Casca Fina e Resistente,
+      Caule de Alga Brilhante) ficam pt. "Pétala(s)" avulsas (moeda do Ep. 19) viram "Snow Flower Petal(s)".
+    - Itens de quest FORA da whitelist continuam pt de propósito (Medalhão de Carne, Pão de Carne Picante, Salada
+      Verde, Pó de Bolor, Pérola, Estrela da Bênção, Bela Asa de Fada, Olho de Sangue, Pedra do Mar, Pedaço de
+      Papel, Geleia de Poring, Limão, Laranja, Álcool, Anéis Brilhantes, Gavião Ardente, Dente-de-leão, Radar da
+      Elyumina, Convite do Guardião, Cartões de Cobaia, Componentes de Máquina, Núcleos COR etc.) — o varredor usa
+      fronteira de palavra, então eles precisam estar protegidos ao revarrir (nomes mantidos que contêm um nome de
+      item como palavra: "Medalhão de **Carne**" contém o item "Carne"). Plurais não saem do mapa (só singular) —
+      os poucos plurais em prosa ("Espadas Chanfradas"→"Broken Sword", "Líquidos Fluorescentes"→"Fluorescent
+      Liquid", "Núcleo(s) de Baixa Qualidade"→"Low-quality Core(s)") foram ajustados à mão.
+    - NPC: 43 nomes trocados (`tools/cache/en_npcs.json`; Vellgunde→Velgunde, Liza→Ryza, Elyumina→Eliumina,
+      Doçura→Sweetie, Wolf Lugenburg→Wolf Roegenburg, Camareiro Belle→Servant Bell...); classes idem
+      (`tools/cache/en_classes.json`, 35 entradas). "Mercador de Asas" não tem nome iRO → mantido.
+    - Os JSONs de coleta em `tools/cache/en_*` são suporte NÃO versionado (não commitar; regeráveis).
+      **Terminologia EN segue o iRO/irowiki** (Flee, HIT, After-cast delay, ATK/MATK, MDEF, CRIT, STR/DEX/LUK).
+      **Atributos de talento (4th jobs)**, pt → iRO (`irowiki.org/wiki/Stats`): POD→POW, SAB→WIS, FEI→SPL,
+      CRV→CRT, TEN→RES, TENM→MRES (confirmado no Divine Pride: "DEF+250, RES+50"); STA e CON são iguais.
+      **Não traduzir**: nomes de item/produto/material (identificadores de link via
+      `itemLink()` → `itens_divine_pride.json`), NPC, `/navi`, mapas e classes.
 - **Sentinelas bilíngues no código**: onde o JS compara valores de `data/`, aceitar pt e en — `calculadoras.js`
   (`/não indicada|not listed/i` na dificuldade de Preparar Poção) e `diarias.js` (`/^(sim|yes)$/i` na coluna Incluir
   e `/^(missão diária|daily quest)$/i` nos tipos). O teste do botão de idioma (`tools/site.test.mjs`) cobre os

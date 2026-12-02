@@ -247,8 +247,8 @@
         ],
         [
             "Automatron (Ep. 17.2)",
-            "Salvando Elyumina",
-            "https://browiki.org/wiki/Salvando_Elyumina"
+            "Salvando Eliumina",
+            "https://browiki.org/wiki/Salvando_Eliumina"
         ],
         [
             "Automatron (Ep. 17.2)",
@@ -351,45 +351,45 @@
         ]
     ],
     "itens_conhecidos": {
-        "Armadura Invernal [1]": 450206,
-        "Veste Invernal [1]": 450207,
-        "Manto Invernal [1]": 480159,
-        "Sobrepeliz Invernal [1]": 480160,
-        "Bota Invernal [1]": 470115,
-        "Sapato Invernal [1]": 470116,
-        "Anel Invernal [1]": 490177,
-        "Pingente Invernal [1]": 490176,
-        "Brinco Invernal [1]": 490179,
-        "Colar Invernal [1]": 490178,
-        "Pétala de Flor Invernal": 1000608,
-        "Peça de Flor Invernal (DEF)": 1000717,
-        "Peça de Flor Invernal (Dragão)": 1000757,
-        "Montante Invernal": 600027,
-        "Katar Invernal": 610037,
-        "Berdiche Invernal": 620017,
-        "Lança Invernal": 630018,
-        "Báculo Invernal": 640033,
-        "Huuma Invernal": 650025,
-        "Arco Invernal": 700052,
-        "Revólver Invernal": 800014,
-        "Carabina Invernal": 810010,
-        "Fuzil Invernal": 820008,
-        "Metralhadora Invernal": 830013,
-        "Lança-Granadas Invernal": 840009,
-        "Flambergue Invernal": 500049,
-        "Espada Invernal": 500050,
-        "Punhal Invernal": 510061,
-        "Faca Invernal": 510062,
-        "Lábris Invernal": 520017,
-        "Espontão Invernal": 530025,
-        "Grimório Invernal": 540049,
-        "Varinha Invernal": 550069,
-        "Cauda de Gato Invernal": 550070,
-        "Soqueira Invernal": 560032,
-        "Violino Invernal": 570029,
-        "Chicote Invernal": 580030,
-        "Mangual Invernal": 590038,
-        "Clava Invernal": 590039,
+        "Snow Flower Armor [1]": 450206,
+        "Snow Flower Robe [1]": 450207,
+        "Snow Flower Manteau [1]": 480159,
+        "Snow Flower Muffler [1]": 480160,
+        "Snow Flower Boots [1]": 470115,
+        "Snow Flower Shoes [1]": 470116,
+        "Snow Flower Ring [1]": 490177,
+        "Snow Flower Pendant [1]": 490176,
+        "Snow Flower Earring [1]": 490179,
+        "Snow Flower Necklace [1]": 490178,
+        "Snow Flower Petal": 1000608,
+        "Ice Flower Magic Stone (Physical Defense)": 1000717,
+        "Ice Flower Magic Stone (Dragonic Breath)": 1000757,
+        "Glacier Two-handed Sword": 600027,
+        "Glacier Katar": 610037,
+        "Glacier Mechanic Axe": 620017,
+        "Glacier Lance": 630018,
+        "Glacier Staff": 640033,
+        "Glacier Huuma Shuriken": 650025,
+        "Glacier Bow": 700052,
+        "Glacier Revolver": 800014,
+        "Glacier Rifle": 810010,
+        "Glacier Shotgun": 820008,
+        "Glacier Gatling": 830013,
+        "Glacier Launcher": 840009,
+        "Glacier Sword": 500049,
+        "Glacier Basic Sword": 500050,
+        "Glacier Rogue Knife": 510061,
+        "Glacier Basic Knife": 510062,
+        "Glacier Axe": 520017,
+        "Glacier Spear": 530025,
+        "Glacier Book": 540049,
+        "Glacier Wand": 550069,
+        "Glacier Foxtail": 550070,
+        "Glacier Knuckle": 560032,
+        "Glacier Violin": 570029,
+        "Glacier Whip": 580030,
+        "Glacier Mace": 590038,
+        "Glacier Mechanic Mace": 590039,
         "Pedra do Mar": 6927,
         "Marca de Honra": 6919,
         "Brasão de Honra": 25155,
@@ -429,27 +429,27 @@
         "Chá de Ervas e Mel": 12048,
         "Mousse de Chocolate": 12062,
         "Salada de Frutas": 12063,
-        "Runa Bruta Comum": 12737,
-        "Runa Bruta Forte": 12734,
-        "Runa Bruta Rara": 12738,
-        "Runa Bruta Antiga": 12735,
-        "Runa Bruta Mística": 12736,
+        "General Rough Runestone": 12737,
+        "Quality Rough Runestone": 12734,
+        "Rare Rough Runestone": 12738,
+        "Ancient Rough Runestone": 12735,
+        "Mystic Rough Runestone": 12736,
         "Bela Asa de Fada": 6557
     },
     "ep19_ids": {
-        "Minério Mágico de Flor Invernal": 1000811,
-        "Globo de Flor Invernal": 1000812,
-        "Globo de Flor Invernal Brilhante": 1000813,
-        "Globo de Flor Invernal Reluzente": 1000814,
+        "Snow Flower Ore": 1000811,
+        "Snow Flower Magic Stone": 1000812,
+        "Shining Snow Flower Magic Stone": 1000813,
+        "Brilliant Snow Flower Magic Stone": 1000814,
         "Pedra da Fonte Mágica Corrompida": 1001029,
         "Pedra da Fonte Mágica Purificada": 1001030,
-        "Cristal Mágico Corrompido": 1001031,
-        "Cristal Mágico Purificado": 1001032,
-        "Magia Corrompida": 1001033,
-        "Extrato de Pedra Mágica da Flor de Neve": 1001034,
-        "Extrato de Pedra Mágica Brilhante da Flor de Neve": 1001035,
-        "Extrato de Pedra Mágica Radiante da Flor de Neve": 1001036,
-        "Extrato Glacial": 1001037
+        "Encroached Magical Crystal": 1001031,
+        "Neutralized Magical Crystal": 1001032,
+        "Miasmal Spell": 1001033,
+        "Snow Flower Magic Stone Extract": 1001034,
+        "Shining Snow Flower Magic Stone Extract": 1001035,
+        "Brilliant Snow Flower Magic Stone Extract": 1001036,
+        "Glacier Extract": 1001037
     },
     "grau19": {
         "steps": [
@@ -461,7 +461,7 @@
         ],
         "mats": [
             [
-                "Extrato de Pedra Mágica Radiante da Flor de Neve",
+                "Brilliant Snow Flower Magic Stone Extract",
                 [
                     60,
                     30,
@@ -471,7 +471,7 @@
                 ]
             ],
             [
-                "Extrato de Pedra Mágica Brilhante da Flor de Neve",
+                "Shining Snow Flower Magic Stone Extract",
                 [
                     40,
                     20,
@@ -481,7 +481,7 @@
                 ]
             ],
             [
-                "Extrato de Pedra Mágica da Flor de Neve",
+                "Snow Flower Magic Stone Extract",
                 [
                     30,
                     15,
@@ -491,7 +491,7 @@
                 ]
             ],
             [
-                "Extrato Glacial",
+                "Glacier Extract",
                 [
                     50,
                     25,
@@ -501,7 +501,7 @@
                 ]
             ],
             [
-                "Cristal Mágico Corrompido",
+                "Encroached Magical Crystal",
                 [
                     0,
                     5,
@@ -511,7 +511,7 @@
                 ]
             ],
             [
-                "Cristal Mágico Purificado",
+                "Neutralized Magical Crystal",
                 [
                     0,
                     5,
@@ -521,7 +521,7 @@
                 ]
             ],
             [
-                "Magia Corrompida",
+                "Miasmal Spell",
                 [
                     0,
                     0,
@@ -537,7 +537,7 @@
             "Ore and Magic Fountain Stones",
             [
                 [
-                    "Minério Mágico de Flor Invernal",
+                    "Snow Flower Ore",
                     1,
                     4
                 ],
@@ -557,17 +557,17 @@
             "Globos de Flor Invernal",
             [
                 [
-                    "Globo de Flor Invernal",
+                    "Snow Flower Magic Stone",
                     1,
                     3
                 ],
                 [
-                    "Globo de Flor Invernal Brilhante",
+                    "Shining Snow Flower Magic Stone",
                     1,
                     3
                 ],
                 [
-                    "Globo de Flor Invernal Reluzente",
+                    "Brilliant Snow Flower Magic Stone",
                     1,
                     2
                 ]
@@ -577,22 +577,22 @@
             "Magic Stone Extracts",
             [
                 [
-                    "Extrato de Pedra Mágica da Flor de Neve",
+                    "Snow Flower Magic Stone Extract",
                     1,
                     1
                 ],
                 [
-                    "Extrato de Pedra Mágica Brilhante da Flor de Neve",
+                    "Shining Snow Flower Magic Stone Extract",
                     1,
                     1
                 ],
                 [
-                    "Extrato de Pedra Mágica Radiante da Flor de Neve",
+                    "Brilliant Snow Flower Magic Stone Extract",
                     1,
                     1
                 ],
                 [
-                    "Extrato Glacial",
+                    "Glacier Extract",
                     1,
                     1
                 ]
@@ -602,17 +602,17 @@
             "Crystals and Corrupted Magic",
             [
                 [
-                    "Cristal Mágico Corrompido",
+                    "Encroached Magical Crystal",
                     1,
                     2
                 ],
                 [
-                    "Cristal Mágico Purificado",
+                    "Neutralized Magical Crystal",
                     1,
                     2
                 ],
                 [
-                    "Magia Corrompida",
+                    "Miasmal Spell",
                     1,
                     1
                 ]

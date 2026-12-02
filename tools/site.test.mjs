@@ -285,7 +285,7 @@ describe("botão de idioma (js/i18n.js)", () => {
         assert.match(doc.querySelector("#diaSelect").textContent, /Direction of Prayer \(Ep\. 18 – Gray Wolf\)/);
         /* Linhas "Yes" somam nos totais (o sentinela antigo só entendia "sim" e
            deixaria o ganho do dia vazio). */
-        assert.match(texto, /Daily earnings: Pétala de Flor Invernal: \d+/);
+        assert.match(texto, /Daily earnings: Snow Flower Petal: \d+/);
         /* Plural EN correto na contagem das seções do guia. */
         assert.match(texto, /dailies/);
         doc.querySelector("#langToggle").click(); // deixa o estado pt para os testes seguintes
