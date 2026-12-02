@@ -3608,7 +3608,7 @@
             "navi": "/navi jor_nest 22/141"
           }
         ],
-        "nota": "No Ninho da Serpente (jor_nest), entre SEMPRE usando o Disfarce de Rgan (dura 180s). Compre extras com o Lunch /navi jor_back2 250/30.",
+        "nota": "No Ninho da Serpente (jor_nest), entre SEMPRE usando o Disfarce de Rgan (dura 20 min / 900 s). Compre extras com o Lunch /navi jor_back2 250/30.",
         "itens": [
           "Casca de Ovo Rgan Superior (recebida na quest)",
           "{{Disfarce de Rgan}} — mantenha ativo no Ninho"
@@ -4077,7 +4077,7 @@
             "{{Disfarce de Rgan}}",
             "Vários (1 vem na quest)",
             "Transformar o grupo (cap. 2) · toda visita ao Ninho (cap. 3–7, S5–S8 e diárias do Ninho) · área especial jor_dun01 8/238 (cap. 9)",
-            "- Dura só 180 s e acaba se você morrer\n- Compre com o Lunch — /navi jor_back2 250/30\n- A diária do cardápio entrega 1 por dia\n- Também é criável com 2 {{Núcleo Mágico Rgan de Baixa Qualidade}}\n- !!Não é transferível para outros personagens!!"
+            "- Dura 20 min (900 s) e acaba se você morrer\n- Compre com o Lunch — /navi jor_back2 250/30\n- A diária do cardápio entrega 1 por dia\n- Também é criável com 2 {{Núcleo Mágico Rgan de Baixa Qualidade}}\n- !!Não é transferível para outros personagens!!"
           ],
           [
             "{{Núcleo Mágico Rgan de Baixa Qualidade}}",

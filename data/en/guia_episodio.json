@@ -3608,7 +3608,7 @@
                         "navi": "/navi jor_nest 22/141"
                     }
                 ],
-                "nota": "In the Serpent Nest (jor_nest), ALWAYS enter using the Transformation Scroll (Rgan) (lasts 180s). Buy extras from Lunch /navi jor_back2 250/30.",
+                "nota": "In the Serpent Nest (jor_nest), ALWAYS enter using the Transformation Scroll (Rgan) (lasts 20 min / 900 s). Buy extras from Lunch /navi jor_back2 250/30.",
                 "itens": [
                     "Casca de Ovo Rgan Superior (received in the quest)",
                     "{{Transformation Scroll (Rgan)}} — keep it active in the Nest"
@@ -4077,7 +4077,7 @@
                         "{{Transformation Scroll (Rgan)}}",
                         "Several (1 comes with the quest)",
                         "Transforming the party (ch. 2) · every Nest visit (ch. 3–7, S5–S8 and Nest dailies) · special area jor_dun01 8/238 (ch. 9)",
-                        "- Lasts only 180 s and ends if you die\n- Buy from Lunch — /navi jor_back2 250/30\n- The menu daily gives 1 per day\n- Can also be crafted with 2 {{Low-quality Rgan Magic Core}}\n- !!Not transferable to other characters!!"
+                        "- Lasts 20 min (900 s) and ends if you die\n- Buy from Lunch — /navi jor_back2 250/30\n- The menu daily gives 1 per day\n- Can also be crafted with 2 {{Low-quality Rgan Magic Core}}\n- !!Not transferable to other characters!!"
                     ],
                     [
                         "{{Low-quality Rgan Magic Core}}",
