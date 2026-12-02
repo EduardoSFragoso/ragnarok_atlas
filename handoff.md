@@ -242,7 +242,13 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   1000927, Mini Cannon Kit 1000931, 4leaf Clover Bookmark 1000932, Knight Badge 1000934, Knight Commander Portrait
   1000942, Bloody Sword 1000943, Old Dagger 1000944, Sloppy Glasses 1000947, Nillem Handmirror 1000949, Blacktea Tin
   1000953, Candy Pile 1000954 e "A Scientist's Escape Record" (id fora da faixa 1000924–1000956, localizar pela
-  busca). Seguem sem correspondência na página: os extras das obras 009/012.
+  busca). Extra da obra 009 mapeado (2026-12-02): a **Gelatina de Alívio de Estresse** (스트레스 완화 젤리) tem ficha
+  no DP = 1001016 "Fantasy - Stress Relief Jelly" (resource VR_Stress_Jelly, adicionada em 2022-08-17, servidores
+  cRO/iRO/jRO/kROM/twRO — sem seção bRO/kRO, logo o nome pt segue tradução própria); whitelists pt/EN atualizadas.
+  Extra da obra 012 segue sem ficha: a leitura "수제 욕포" (Toalha de Banho Artesanal / Handmade Bath Towel) é de
+  imagem de baixa resolução e **não foi confirmada em nenhuma base pública** (DP, iRO Wiki, myrag.kr, item DB
+  oficial da Gravity — nada de "욕포" nem "Fantasy - Towel"); quando o item aparecer no DP, corrigir o nome e
+  adicionar aos whitelists (o usuário vai avisar o id, se achar antes).
 - Título da obra 002 corrigido (2026-12-02): o item 101391 "Fantasy - A Scientist's Escape Record" (livro-aluguel do
   relançamento do kRO em 2026-01-14; AOSNAME VR_Books001, desc "Fantasy Series-002") traz o título oficial
   kROM 어느 과학자의 탈출 기록 / iRO "A Scientist's Escape Record". O título antigo da página, "A Borboleta de Certa
@@ -257,7 +263,7 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   souvenirs ×20 dos cartões 001–004 hoje confirmados indiretamente pelos itens ×50 das minis (1000933, 1000926,
   1000928, 1000930); correções aplicadas: "Punheira" → **Munhequeira** (nome oficial LATAM-PT do 1000928; kRO
   손목 아대), efeito da caixa de Greed (101461 contém 1 Pergaminho de Ganância Ilimitada usável por 1 hora, item de
-  aluguel — não "1 conjuração") e extras dos minimis Marlbron (스트레스 완화 젤리, sem ficha no DP) e Tilbi
+  aluguel — não "1 conjuração") e extras dos minimis Marlbron (스트레스 완화 젤리 = 1001016, ver acima) e Tilbi
   (수제 욕포, sem ficha no DP). Pendências da obra 012 (post da série 4, leitura de imagem com baixa confiança):
   mini "모험가 교황(?)" trocando 동화책 e o item 모험가의 모자 (peça do figurino) trocando 모험가의 가방 — não
   adicionados; existe tradução oficial LATAM-PT para vários itens (ex.: "Marcador Fantástico" 1000924, "Cartão
