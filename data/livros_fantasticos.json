@@ -2,7 +2,7 @@
     "notas": [
         "O sistema vive na biblioteca a leste de Prontera: entre pela entrada leste e use os VR-Books (/navi prt_elib 54/37); o balcão de trocas fica na entrada da biblioteca (/navi prt_elib 22/45). O livro 012 fica na estante do fundo (/navi prt_elib 72/53).",
         "Para ler, é preciso estar em Base Nv. 100 ou mais. Ao terminar uma obra você ganha EXP, 1 {{Cartão de Leitura Completa (Livros Fantásticos)}} e 1 {{Marcador de Páginas (Livros Fantásticos)}}. O conteúdo é permanente, sem data de fim.",
-        "Nas releituras, a Pedra do Viajante dentro do livro dá 1 buff aleatório da lista abaixo usando Marcadores (o post da série 1 descreve 1 uso; o da série 4, 2 Marcadores — confirme in game). A fada do sumário Ink pula capítulos já lidos por 2 Marcadores por pulo (NPC 68008).",
+        "Nas releituras, a Pedra do Viajante dentro do livro dá 1 buff aleatório da lista abaixo usando Marcadores.",
         "Os cartões de buff dos protagonistas (um por obra) dão 30 min de buff, com reuso após 30 min — e cooldown compartilhado entre toda a série: usar um cartão trava os outros.",
         "Os minimis custam 100 Cartões de Leitura Completa + 50 Marcadores + 50 do souvenir da obra e são descritos pela editoria como a série de bonecos automáticos da Série Fantástica (fantasia/costume).",
         "Os cartões de buff também são trocáveis: 10 Cartões de Leitura Completa, ou 10 Marcadores de Páginas, ou 20× do souvenir da obra."
@@ -112,6 +112,35 @@
             "nota": null
         },
         {
+            "catalogo": "010",
+            "serie": null,
+            "titulo": "LAVA — A Aventura do Herói Salsicha",
+            "personagens": [
+                "Herói Salsicha",
+                "Princesa Salsicha",
+                "Violet",
+                "Red"
+            ],
+            "onde": "/navi prt_elib 54/37",
+            "quest": 11898,
+            "nota": "Identificação como obra 010 é inferência: nenhuma fonte rotula o número, e o catálogo comprovadamente não segue a ordem de lançamento. Collab com a marca coreana de lanches LAVA (dez/2022–jan/2023; depois virou leitura repetível com reset às 4h). História original do Herói Salsicha resgatando a Princesa Salsicha de Violet e Red; cadeia de quests 11893–11914 no Divine Pride (a 11898 abre a obra) e instância no 1@lvcb. Sem cartão de buff, souvenir ou minimi próprios."
+        },
+        {
+            "catalogo": "011",
+            "serie": null,
+            "titulo": "Sonic: A Base Secreta do Dr. Eggman",
+            "personagens": [
+                "Sonic",
+                "Tails",
+                "Knuckles",
+                "Chao",
+                "Dr. Eggman"
+            ],
+            "onde": "/navi prt_elib 54/37",
+            "quest": 8860,
+            "nota": "Identificação como obra 011 é inferência: nenhuma fonte rotula o número (lançada após a 012). Collab com a SEGA (fev–mar/2024; depois leitura repetível na biblioteca). Sonic, Tails, Knuckles e Chao libertam os monstros de Ragnarök sequestrados pelo Dr. Eggman (boss Metal Sonic na quest 8873); cadeia de quests no Divine Pride a partir da 8860, com instância no 1@vrsn. Sem cartão de buff, souvenir ou minimi próprios."
+        },
+        {
             "catalogo": "012",
             "serie": 4,
             "titulo": "A Grande Aventura Além do Fim do Arco-íris",
@@ -167,25 +196,25 @@
         {
             "catalogo": "001",
             "nome": "Cartão de Buff dos Livros Fantásticos 001",
-            "buff": "Efeito não divulgado nos posts",
+            "buff": "INT +5, FLEE +30 e aumento de velocidade de movimento",
             "souvenir": "Caderninho e Caneta-Tinteiro"
         },
         {
             "catalogo": "002",
             "nome": "Cartão de Buff dos Livros Fantásticos 002",
-            "buff": "Efeito não divulgado nos posts",
+            "buff": "HP máx. +10%, SP máx. +5% e recuperação de Erva Amarela +500%",
             "souvenir": "Adesivo da Nabi"
         },
         {
             "catalogo": "003",
             "nome": "Cartão de Buff dos Livros Fantásticos 003",
-            "buff": "Efeito não divulgado nos posts",
+            "buff": "Dano físico à distância +5% (texto do iRO/DP; o texto kRO coreano indica +10%)",
             "souvenir": "Punheira"
         },
         {
             "catalogo": "004",
             "nome": "Cartão de Buff dos Livros Fantásticos 004",
-            "buff": "Efeito não divulgado nos posts",
+            "buff": "O conjuramento (casting) não pode ser interrompido",
             "souvenir": "Biscoito de Coração"
         },
         {

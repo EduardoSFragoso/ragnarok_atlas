@@ -632,6 +632,9 @@ const UI = {
         "livros.colCitacao": "Citação",
         "livros.colExtra": "Extra (×50)",
         "livros.secaoFontesH": "Fontes",
+        "livros.notasH": "Notas de catalogação",
+        "livros.notasP":
+            "Ressalvas da pesquisa sobre as obras — não são informação oficial do jogo: numeração inferida dos posts kRO, tema do conto original e particularidades por obra.",
     },
     en: {
         "nav.inicio": "Overview",
@@ -641,7 +644,7 @@ const UI = {
         "nav.encantamentos": "Enchants",
         "nav.custos": "Costs & materials",
         "nav.reformas": "Weapon reform",
-        "nav.livros": "Fantastic Books",
+        "nav.livros": "Fantasy Books",
         "nav.grau": "Grade & Refinement",
         "nav.reciclagem": "Recycling and Globes",
         "nav.calculadoras": "Calculators",
@@ -653,7 +656,7 @@ const UI = {
         "crumb.encantamentos": "ENCHANTS",
         "crumb.custos": "COSTS & MATERIALS",
         "crumb.reformas": "WEAPON REFORM",
-        "crumb.livros": "FANTASTIC BOOKS",
+        "crumb.livros": "FANTASY BOOKS",
         "crumb.grau": "GRADE & REFINEMENT",
         "crumb.reciclagem": "RECYCLING (EP. 19)",
         "crumb.calculadoras": "CALCULATORS",
@@ -682,7 +685,7 @@ const UI = {
         "inicio.card.custos.d": "See enchant requirements, NPCs and materials.",
         "inicio.card.reformas.t": "Weapon reform",
         "inicio.card.reformas.d": "Look up conversions, materials and refine loss.",
-        "inicio.card.livros.t": "Fantastic Books",
+        "inicio.card.livros.t": "Fantasy Books",
         "inicio.card.livros.d": "Prontera library VR-Books: stories, buffs, shop and minis.",
         "inicio.card.grau.t": "Grade & Refinement",
         "inicio.card.grau.d": "Look up upgrade rules, chances and materials.",
@@ -1251,7 +1254,7 @@ const UI = {
         "dados.incompleto": "Some sections may be incomplete.",
         "dados.aviso": "⚠️ Failed to load <code>{{path}}</code> — this section may be incomplete.",
         "livros.eyebrow": "Prontera library",
-        "livros.h": "Fantastic Books",
+        "livros.h": "Fantasy Books",
         "livros.subtitulo":
             "The Fantastic Experience Collection (VR-Books): read interactive stories, earn currency and trade it for buffs and minis.",
         "livros.countPill": "{n} catalogued stories",
@@ -1292,6 +1295,9 @@ const UI = {
         "livros.colPersonagem": "Story / character",
         "livros.colCitacao": "Quote",
         "livros.colExtra": "Extra (×50)",
+        "livros.notasH": "Cataloguing notes",
+        "livros.notasP":
+            "Research caveats about the stories — not official in-game information: numbering inferred from the kRO posts, theme of the original tale and per-story quirks.",
         "livros.secaoFontesH": "Sources",
     },
 };

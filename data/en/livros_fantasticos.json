@@ -2,7 +2,7 @@
     "notas": [
         "The system lives in the library east of Prontera: enter through the east door and use the VR-Books (/navi prt_elib 54/37); the trade counter is at the library entrance (/navi prt_elib 22/45). Story 012 sits on the back shelf (/navi prt_elib 72/53).",
         "Reading requires Base Lv. 100 or higher. Finishing a story grants EXP, 1 {{Fantasy Reading Completion Card}} and 1 {{Fantasy Bookmark}}. The content is permanent, with no end date.",
-        "On rereads, the Traveler's Stone inside the story gives 1 random buff from the list below for Bookmarks (the series 1 post describes 1 use; the series 4 one, 2 Bookmarks — confirm in game). The table-of-contents fairy Ink skips already-read chapters for 2 Bookmarks per skip (NPC 68008).",
+        "On rereads, the Traveler's Stone inside the story gives 1 random buff from the list below for Bookmarks.",
         "The protagonist buff cards grant 30 min of buff, reusable after 30 min — with a cooldown shared across the whole series: using one card locks the others.",
         "Minis cost 100 Reading Completion Cards + 50 Bookmarks + 50 of the story's souvenir and are described by the publisher as the Fantastic Series automaton doll line (costume).",
         "Buff cards are also tradeable: 10 Reading Completion Cards, or 10 Bookmarks, or 20× the story's souvenir."
@@ -112,6 +112,35 @@
             "nota": null
         },
         {
+            "catalogo": "010",
+            "serie": null,
+            "titulo": "LAVA — The Heart-Pounding Sausage Hero's Adventure",
+            "personagens": [
+                "Sausage Hero",
+                "Sausage Princess",
+                "Violet",
+                "Red"
+            ],
+            "onde": "/navi prt_elib 54/37",
+            "quest": 11898,
+            "nota": "Identifying it as story 010 is an inference: no source labels the number, and the catalogue is known not to follow release order. Collaboration with the Korean snack brand LAVA (Dec 2022–Jan 2023; later became a repeatable read with a 4 a.m. reset). Original story of the Sausage Hero rescuing the Sausage Princess from Violet and Red; quest chain 11893–11914 on Divine Pride (11898 opens the story) with an instance in 1@lvcb. No buff card, souvenir or mini of its own."
+        },
+        {
+            "catalogo": "011",
+            "serie": null,
+            "titulo": "Sonic: Dr. Eggman's Secret Base",
+            "personagens": [
+                "Sonic",
+                "Tails",
+                "Knuckles",
+                "Chao",
+                "Dr. Eggman"
+            ],
+            "onde": "/navi prt_elib 54/37",
+            "quest": 8860,
+            "nota": "Identifying it as story 011 is an inference: no source labels the number (released after 012). SEGA collaboration (Feb–Mar 2024; later a repeatable read in the library). Sonic, Tails, Knuckles and Chao free the Ragnarök monsters kidnapped by Dr. Eggman (Metal Sonic boss in quest 8873); Divine Pride quest chain starting at 8860, with an instance in 1@vrsn. No buff card, souvenir or mini of its own."
+        },
+        {
             "catalogo": "012",
             "serie": 4,
             "titulo": "The Great Adventure Beyond the Rainbow's End",
@@ -167,25 +196,25 @@
         {
             "catalogo": "001",
             "nome": "Fantasy Series 001",
-            "buff": "Effect not disclosed in the posts",
+            "buff": "INT +5, FLEE +30 and increased movement speed",
             "souvenir": "Small Notebook and Fountain Pen"
         },
         {
             "catalogo": "002",
             "nome": "Fantasy Series 002",
-            "buff": "Effect not disclosed in the posts",
+            "buff": "MHP +10%, MSP +5% and Yellow Herb recovery +500%",
             "souvenir": "Nabi Sticker"
         },
         {
             "catalogo": "003",
             "nome": "Fantasy Series 003",
-            "buff": "Effect not disclosed in the posts",
+            "buff": "Ranged physical damage +5% (iRO/DP text; the kRO Korean text reads +10%)",
             "souvenir": "Wrist Guard"
         },
         {
             "catalogo": "004",
             "nome": "Fantasy Series 004",
-            "buff": "Effect not disclosed in the posts",
+            "buff": "Casting cannot be interrupted",
             "souvenir": "Heart Cookie"
         },
         {
