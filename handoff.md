@@ -226,6 +226,12 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   EN no mapa `data/en/itens_divine_pride.json` (ex.: Fantasy Bookmark, Fantasy Series 001–009, Costume Mini …).
   Souvenirs sem ficha indexada no Divine Pride ficam como texto puro (`livroItem()` no `js/livros.js` não linka
   nome sem ID — evita busca vazia no DP). Ícones dos 46 itens novos baixados com `tools/baixar_icones.py`.
+- Mapeamentos de souvenirs extras dos minimis (2024–25, bloco DP 1000935+): "Chocolate de Laranja" = 1000935
+  (Orange Chocolate, kRO 오랜지 초콜랫 — match exato), "Garfo-Colher" = 1000946 (Fork Spoon, lanchonete da academia
+  Heart Hunter = obra 008) e "Bandagem Selada" = 1000941 (Sealing Bandage, a bandagem de "demônio selado" da Lehar
+  chuunibyou da obra 005). Correções de leitura do anexo kRO: "Garfo-Dedo" → Garfo-Colher (포크 손가락 → 포크 숟가락)
+  e "Envelope Selado" → Bandagem Selada (봉인 봉투 → 봉인 붕대). Seguem sem ficha no DP: "Tábua com Machado Cravado"
+  (obra 006) e os extras das obras 009/012.
 - Formato `/navi`: o site exige `mapa x/y` — as coordenadas dos posts (`54,37`) foram convertidas (`/navi prt_elib 54/37`).
 - Teste novo em `tools/site.test.mjs` cobre a página em pt e EN (títulos, link de ID e ícone).
 
