@@ -209,7 +209,7 @@
             "catalogo": "003",
             "nome": "Cartão de Buff dos Livros Fantásticos 003",
             "buff": "Dano físico à distância +5% (texto do iRO/DP; o texto kRO coreano indica +10%)",
-            "souvenir": "Punheira"
+            "souvenir": "Munhequeira"
         },
         {
             "catalogo": "004",
@@ -291,7 +291,7 @@
         },
         {
             "nome": "Caixa do Pergaminho da Ganância (Livros Fantásticos)",
-            "efeito": "Habilita 1 conjuração de Greed (recolhe os itens do chão ao redor); não funciona em cidade"
+            "efeito": "Contém 1 Pergaminho de Ganância Ilimitada, usável por 1 hora (item de aluguel); não funciona em cidade"
         }
     ],
     "minimis": [
@@ -335,7 +335,7 @@
             "obra": "003",
             "personagem": "Elena Volkova",
             "citacao": "\"Estou contando com vocês!\"",
-            "extra": "Punheira"
+            "extra": "Munhequeira"
         },
         {
             "nome": "Fantasia Mini Elumina",
@@ -391,14 +391,14 @@
             "obra": "009",
             "personagem": "Marlbron",
             "citacao": "\"Vou trabalhar só até este ano e me demitir...\"",
-            "extra": null
+            "extra": "Gelatina de Alívio de Estresse"
         },
         {
             "nome": "Fantasia Mini Tilbi Voadora",
             "obra": "012",
             "personagem": "Tilbi",
             "citacao": "\"Aí, eu vooooou, a Tilbi voa!\"",
-            "extra": null
+            "extra": "Toalha de Banho Artesanal"
         }
     ],
     "fontes": [
