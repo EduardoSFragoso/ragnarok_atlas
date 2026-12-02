@@ -234,8 +234,15 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   (Orange Chocolate, kRO 오랜지 초콜랫 — match exato), "Garfo-Colher" = 1000946 (Fork Spoon, lanchonete da academia
   Heart Hunter = obra 008) e "Bandagem Selada" = 1000941 (Sealing Bandage, a bandagem de "demônio selado" da Lehar
   chuunibyou da obra 005). Correções de leitura do anexo kRO: "Garfo-Dedo" → Garfo-Colher (포크 손가락 → 포크 숟가락)
-  e "Envelope Selado" → Bandagem Selada (봉인 봉투 → 봉인 붕대). Seguem sem ficha no DP: "Tábua com Machado Cravado"
-  (obra 006) e os extras das obras 009/012.
+  e "Envelope Selado" → Bandagem Selada (봉인 봉투 → 봉인 붕대). O souvenir da obra 006, que os anexos liam como
+  "토키품 꽃반지" (série 2) e depois "도끼를 꽂은 판자/Tábua com Machado Cravado" (série 4), é na verdade o
+  **Anel de Trevo** = 1000952 (Clover Ring): a ficha do DP diz "Seyren made it himself" e a data de adição é a da
+  série 2 — as leituras dos anexos é que estavam erradas. Itens Fantasy do DP que a página ainda não cita (pistas
+  para os souvenirs ×20 dos cartões 001–004, hoje inferidos dos extras, e para as obras 010–012): Reading Tracker
+  1000927, Mini Cannon Kit 1000931, 4leaf Clover Bookmark 1000932, Knight Badge 1000934, Knight Commander Portrait
+  1000942, Bloody Sword 1000943, Old Dagger 1000944, Sloppy Glasses 1000947, Nillem Handmirror 1000949, Blacktea Tin
+  1000953, Candy Pile 1000954 e "A Scientist's Escape Record" (id fora da faixa 1000924–1000956, localizar pela
+  busca). Seguem sem correspondência na página: os extras das obras 009/012.
 - Formato `/navi`: o site exige `mapa x/y` — as coordenadas dos posts (`54,37`) foram convertidas (`/navi prt_elib 54/37`).
 - Teste novo em `tools/site.test.mjs` cobre a página em pt e EN (títulos, link de ID e ícone).
 
