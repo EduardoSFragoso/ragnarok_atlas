@@ -291,7 +291,7 @@
         },
         {
             "nome": "Fantasy Series Greed Scroll Box",
-            "efeito": "Enables 1 Greed cast (collects nearby ground items); does not work in towns"
+            "efeito": "Contains 1 Unlimited Greed Scroll, usable for 1 hour (rental item); does not work in towns"
         }
     ],
     "minimis": [
@@ -391,14 +391,14 @@
             "obra": "009",
             "personagem": "Marlbron",
             "citacao": "\"I'll work only until this year is over, then quit...\"",
-            "extra": null
+            "extra": "Stress Relief Jelly"
         },
         {
             "nome": "Costume Mini Tilbi",
             "obra": "012",
             "personagem": "Tilbi",
             "citacao": "\"Here I gooooo, Tilbi is flying!\"",
-            "extra": null
+            "extra": "Handmade Bath Towel"
         }
     ],
     "fontes": [

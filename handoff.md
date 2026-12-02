@@ -251,7 +251,19 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
 - Cartão de buff 009 em **duas linhas** (2026-12-02): o post da série 3 (2022) lia MDEF +300 e o da série 4 (2023) /
   ficha 101834 do DP dizem MDEF +100 — não há como decidir qual é a leitura certa, então `cartoes[]` tem uma entrada
   por leitura com campo opcional `"serie"` (override) e `livroCartoes()` (`js/livros.js`) usa `c.serie ??`
-  `serieDe.get(c.catalogo)`. Demais cartões não têm `serie` e seguem herdando a série da obra.
+  `serieDe.get(c.catalogo)`. Demais cartões não têm `serie` e seguem herdando a série da obra. Conferido depois nas
+  imagens dos popups salvos: a série 3 imprime "DEF +400, MDEF +300" e a série 4 "DEF +400, MDEF +100"; todo o resto
+  da linha do cartão é idêntico nos dois posts.
+- Auditoria contra os 4 posts kRO com as imagens dos popups (2026-12-02): buffs da Pedra do Viajante batem 7/7;
+  souvenirs ×20 dos cartões 001–004 hoje confirmados indiretamente pelos itens ×50 das minis (1000933, 1000926,
+  1000928, 1000930); correções aplicadas: "Punheira" → **Munhequeira** (nome oficial LATAM-PT do 1000928; kRO
+  손목 아대), efeito da caixa de Greed (101461 contém 1 Pergaminho de Ganância Ilimitada usável por 1 hora, item de
+  aluguel — não "1 conjuração") e extras dos minimis Marlbron (스트레스 완화 젤리, sem ficha no DP) e Tilbi
+  (수제 욕포, sem ficha no DP). Pendências da obra 012 (post da série 4, leitura de imagem com baixa confiança):
+  mini "모험가 교황(?)" trocando 동화책 e o item 모험가의 모자 (peça do figurino) trocando 모험가의 가방 — não
+  adicionados; existe tradução oficial LATAM-PT para vários itens (ex.: "Marcador Fantástico" 1000924, "Cartão
+  Fantástico" 1000925, "Adesivo de Navi" 1000926, "Conjunto de Bule e Xícara" 1000936, "Registro de Fuga de um
+  Cientista" 101391) — adotá-los ou manter as traduções próprias é decisão em aberto.
 - Teste novo em `tools/site.test.mjs` cobre a página em pt e EN (títulos, link de ID e ícone).
 
 ### 3.6 Injeção de HTML e API de DOM
