@@ -72,7 +72,7 @@ function livroMoedasEBuffs() {
 function livroCartoes() {
     const serieDe = livroSerieDe();
     const cartoes = (db.livrosFantasticos?.cartoes || []).map((c) => [
-        itemLink(c.nome) + livroSerieMeta(serieDe.get(c.catalogo)),
+        itemLink(c.nome) + livroSerieMeta(c.serie ?? serieDe.get(c.catalogo)),
         esc(c.buff),
         `20 ×${livroItem(c.souvenir)}`,
     ]);
