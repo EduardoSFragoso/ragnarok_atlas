@@ -5,7 +5,8 @@
         "On rereads, the Traveler's Stone inside the story gives 1 random buff from the list below for Bookmarks.",
         "The protagonist buff cards grant 30 min of buff, reusable after 30 min — with a cooldown shared across the whole series: using one card locks the others.",
         "Minis cost 100 Reading Completion Cards + 50 Bookmarks + 50 of the story's souvenir and are described by the publisher as the Fantastic Series automaton doll line (costume).",
-        "Buff cards are also tradeable: 10 Reading Completion Cards, or 10 Bookmarks, or 20× the story's souvenir."
+        "Buff cards are also tradeable: 10 Reading Completion Cards, or 10 Bookmarks, or 20× the story's souvenir.",
+        "The series 3 (2022) post printed MDEF +300 for card 009, but the Divine Pride kROM history shows the item already entered the game on 2022-10-19 with MDEF +100 — a printing error in the post, not a nerf."
     ],
     "obras": [
         {
@@ -243,14 +244,6 @@
         },
         {
             "catalogo": "009",
-            "serie": 3,
-            "nome": "Fantasy Series 009",
-            "buff": "DEF +400 and MDEF +300",
-            "souvenir": "Critura Academy Doll"
-        },
-        {
-            "catalogo": "009",
-            "serie": 4,
             "nome": "Fantasy Series 009",
             "buff": "DEF +400 and MDEF +100",
             "souvenir": "Critura Academy Doll"

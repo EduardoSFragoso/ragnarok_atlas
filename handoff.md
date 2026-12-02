@@ -248,12 +248,11 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   kROM 어느 과학자의 탈출 기록 / iRO "A Scientist's Escape Record". O título antigo da página, "A Borboleta de Certa
   Cientista", era tradução própria sem fonte primária; a correção está registrada na `nota` da obra.
 - Formato `/navi`: o site exige `mapa x/y` — as coordenadas dos posts (`54,37`) foram convertidas (`/navi prt_elib 54/37`).
-- Cartão de buff 009 em **duas linhas** (2026-12-02): o post da série 3 (2022) lia MDEF +300 e o da série 4 (2023) /
-  ficha 101834 do DP dizem MDEF +100 — não há como decidir qual é a leitura certa, então `cartoes[]` tem uma entrada
-  por leitura com campo opcional `"serie"` (override) e `livroCartoes()` (`js/livros.js`) usa `c.serie ??`
-  `serieDe.get(c.catalogo)`. Demais cartões não têm `serie` e seguem herdando a série da obra. Conferido depois nas
-  imagens dos popups salvos: a série 3 imprime "DEF +400, MDEF +300" e a série 4 "DEF +400, MDEF +100"; todo o resto
-  da linha do cartão é idêntico nos dois posts.
+- Cartão de buff 009 (2026-12-02, **resolvido**): o post da série 3 (18/10/2022) imprimiu MDEF +300, mas o histórico
+  kROM do Divine Pride (verificado pelo usuário) mostra que o item 101834 entrou no jogo em 19/10/2022 **já com
+  MDEF +100** — o post nasceu com typo, não houve nerf. A tabela tem linha única com "DEF +400 e MDEF +100" e o
+  bloco `notas` registra a divergência. O mecanismo de override `"serie"` em `cartoes[]`/`livroCartoes()` foi
+  desfeito (não há mais uso; se alguma linha precisar de série própria no futuro, o padrão está neste histórico).
 - Auditoria contra os 4 posts kRO com as imagens dos popups (2026-12-02): buffs da Pedra do Viajante batem 7/7;
   souvenirs ×20 dos cartões 001–004 hoje confirmados indiretamente pelos itens ×50 das minis (1000933, 1000926,
   1000928, 1000930); correções aplicadas: "Punheira" → **Munhequeira** (nome oficial LATAM-PT do 1000928; kRO

@@ -5,7 +5,8 @@
         "Nas releituras, a Pedra do Viajante dentro do livro dá 1 buff aleatório da lista abaixo usando Marcadores.",
         "Os cartões de buff dos protagonistas (um por obra) dão 30 min de buff, com reuso após 30 min — e cooldown compartilhado entre toda a série: usar um cartão trava os outros.",
         "Os minimis custam 100 Cartões de Leitura Completa + 50 Marcadores + 50 do souvenir da obra e são descritos pela editoria como a série de bonecos automáticos da Série Fantástica (fantasia/costume).",
-        "Os cartões de buff também são trocáveis: 10 Cartões de Leitura Completa, ou 10 Marcadores de Páginas, ou 20× do souvenir da obra."
+        "Os cartões de buff também são trocáveis: 10 Cartões de Leitura Completa, ou 10 Marcadores de Páginas, ou 20× do souvenir da obra.",
+        "O post da série 3 (2022) imprimiu MDEF +300 para o cartão 009, mas o histórico kROM do Divine Pride mostra que o item já entrou no jogo em 19/10/2022 com MDEF +100 — erro de impressão do post, não nerf."
     ],
     "obras": [
         {
@@ -243,14 +244,6 @@
         },
         {
             "catalogo": "009",
-            "serie": 3,
-            "nome": "Cartão de Buff dos Livros Fantásticos 009",
-            "buff": "DEF +400 e MDEF +300",
-            "souvenir": "Boneco da Academia Critura"
-        },
-        {
-            "catalogo": "009",
-            "serie": 4,
             "nome": "Cartão de Buff dos Livros Fantásticos 009",
             "buff": "DEF +400 e MDEF +100",
             "souvenir": "Boneco da Academia Critura"
