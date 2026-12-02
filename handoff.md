@@ -443,5 +443,7 @@ nome da coluna em `colunas.json`), nunca por posição. Escritas de JSON usam
   de listas, o que é legítimo.
 - Em `js/tabelas.js`, a renderização de custos separa as regras de Episódio 19 das regras dos demais episódios; o
   snapshot confirmou que os 331 estados visuais permaneceram iguais nessa refatoração.
+- TODO (ideia adiada): estender o hash da URL ao estado interno das guias (ex. `#guia/ep19`, filtros de tabela) —
+  hoje o hash guarda só a guia (§3.4). Definir o formato antes de implementar para não pintar num cantinho só.
 - Se mudar algo estrutural (ordem dos scripts, contrato de colunas, fluxo de CI), **atualize este arquivo** e o README
   na mesma alteração.
