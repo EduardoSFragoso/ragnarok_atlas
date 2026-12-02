@@ -245,14 +245,14 @@
             "catalogo": "009",
             "serie": 3,
             "nome": "Cartão de Buff dos Livros Fantásticos 009",
-            "buff": "DEF +400 e MDEF +300 (leitura do post de 2022)",
+            "buff": "DEF +400 e MDEF +300",
             "souvenir": "Boneco da Academia Critura"
         },
         {
             "catalogo": "009",
             "serie": 4,
             "nome": "Cartão de Buff dos Livros Fantásticos 009",
-            "buff": "DEF +400 e MDEF +100 (post de 2023 e valor atual do jogo — ficha 101834 do Divine Pride)",
+            "buff": "DEF +400 e MDEF +100",
             "souvenir": "Boneco da Academia Critura"
         }
     ],
