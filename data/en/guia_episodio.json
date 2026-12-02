@@ -1819,7 +1819,7 @@
         "id": "ep172",
         "titulo": "Ep. 17.2: Legacy of the Wise One",
         "requisitos": "Base Level 130 · Previous quest: Ilusión (Ep. 17.1) · Items: 1 Yggdrasil Leaf, 10 Broken Sword, 10 Fluorescent Liquid",
-        "recompensaTotal": "195 Barmil Ticket in total (story 105 + side quests 90)",
+        "recompensaTotal": "195 Barmeal Ticket in total (story 105 + side quests 90)",
         "avisos": [
             "The O Jardim ao Anoitecer instance allows a party; members who are not on screen when Sweety dies may fail to complete it, and those who have already completed the instance cannot re-enter."
         ],
@@ -1850,7 +1850,7 @@
             },
             {
                 "capitulo": "1. Mansion Guest and Transmitters",
-                "recompensa": "35 Barmil Ticket",
+                "recompensa": "35 Barmeal Ticket",
                 "passos": [
                     {
                         "texto": "Talk to Tamarin at the mansion and register as a visiting guest with Manager Alpha.",
@@ -1884,7 +1884,7 @@
             },
             {
                 "capitulo": "2. The Tea House and the testimonies",
-                "recompensa": "35 Barmil Ticket",
+                "recompensa": "35 Barmeal Ticket",
                 "passos": [
                     {
                         "texto": "At the Tea House, talk to Philophontess and to Dien: the quest is to collect testimonies about the true story of the Mercenary Rebellion.",
@@ -1926,7 +1926,7 @@
             },
             {
                 "capitulo": "3. Broken Automata Cores",
-                "recompensa": "10 Barmil Ticket",
+                "recompensa": "10 Barmeal Ticket",
                 "passos": [
                     {
                         "texto": "Leaving the Tea House, talk to Lukie.",
@@ -1947,7 +1947,7 @@
             },
             {
                 "capitulo": "4. The hidden Rebellion — Eliumina's Radar",
-                "recompensa": "10 Barmil Ticket",
+                "recompensa": "10 Barmeal Ticket",
                 "passos": [
                     {
                         "texto": "Head to the maids' dormitory and ask the Rebel for access.",
@@ -2005,7 +2005,7 @@
             },
             {
                 "capitulo": "6. Conclusion — Crux in Prontera",
-                "recompensa": "15 Barmil Ticket",
+                "recompensa": "15 Barmeal Ticket",
                 "passos": [
                     {
                         "texto": "Return to the dormitory and talk to Est.",
@@ -2036,7 +2036,7 @@
                 "codigo": "S1",
                 "titulo": "Silence in the Library",
                 "prerequisito": "Ch. 0 — Registered as a guest at the Varmunt Mansion",
-                "recompensa": "5 Barmil Ticket",
+                "recompensa": "5 Barmeal Ticket",
                 "passos": [
                     {
                         "texto": "Talk to Tamarin; watch Dew jump into the Mansion fountain.",
@@ -2054,7 +2054,7 @@
                         "texto": "Call each one to register: Mark (84/84), Tamarin (97/207), Maggie (112/265), Oliver (198/234) and Alp (292/234)."
                     },
                     {
-                        "texto": "Return to the Manager to receive 5 Barmil Ticket (the library dailies become unlocked)."
+                        "texto": "Return to the Manager to receive 5 Barmeal Ticket (the library dailies become unlocked)."
                     }
                 ],
                 "desbloqueia": "Organizing Books, Hunting Bookworms and Collecting Scrap (3 Library dailies)"
@@ -2111,7 +2111,7 @@
                 "codigo": "S5",
                 "titulo": "Flower Garden Access Permission",
                 "prerequisito": "Ch. 0 completed",
-                "recompensa": "20 Barmil Ticket",
+                "recompensa": "20 Barmeal Ticket",
                 "passos": [
                     {
                         "texto": "Reach the Flower Garden at the Mansion; the Entrance Manager appears at the coords. Do the self-check and enter the instance.",
@@ -2127,7 +2127,7 @@
                         "texto": "Follow Sigma, Barmund's guide, and warn the other two Pimenta Vermelha (Kappa and Lambda) that Barmund is alive."
                     },
                     {
-                        "texto": "Keep selecting all the dialogue options until Lambda is revealed eavesdropping: you receive 20 Barmil Ticket; talk to Sigma to leave."
+                        "texto": "Keep selecting all the dialogue options until Lambda is revealed eavesdropping: you receive 20 Barmeal Ticket; talk to Sigma to leave."
                     }
                 ],
                 "desbloqueia": "Restricted Zone 1 and Restricted Zone 2 daily instances"
@@ -2136,14 +2136,14 @@
                 "codigo": "S6",
                 "titulo": "Tartarus Warehouse 2",
                 "prerequisito": "Ch. 0 completed",
-                "recompensa": "15 Barmil Ticket",
+                "recompensa": "15 Barmeal Ticket",
                 "passos": [
                     {
                         "texto": "Talk to Tweet, in the Mansion's Tartarus Warehouse 2.",
                         "navi": "/navi ba_2whs01 151/51"
                     },
                     {
-                        "texto": "Defeat 5 Broken Cleaning Omegas (you receive 3 Barmil Ticket)."
+                        "texto": "Defeat 5 Broken Cleaning Omegas (you receive 3 Barmeal Ticket)."
                     },
                     {
                         "texto": "Check the source of the noise in the basement and get the stairs key (3 Vales Varmida).",
@@ -2169,7 +2169,7 @@
                 "codigo": "S7",
                 "titulo": "Floating Garden",
                 "prerequisito": "Ch. 0 completed",
-                "recompensa": "20 Barmil Ticket",
+                "recompensa": "20 Barmeal Ticket",
                 "passos": [
                     {
                         "texto": "Talk to Renshiz, at the Magic Power Plant Yard, who sees Eliumina as an invader.",
@@ -2196,7 +2196,7 @@
                 "codigo": "S8",
                 "titulo": "Searching in the Bath",
                 "prerequisito": "Ch. 0 completed",
-                "recompensa": "30 Barmil Ticket",
+                "recompensa": "30 Barmeal Ticket",
                 "passos": [
                     {
                         "texto": "Talk to Rubber, in the Mansion Bath corridor, and go in.",
@@ -2269,7 +2269,7 @@
         },
         "diarias": {
             "titulo": "Episode daily quests",
-            "aviso": "Varmunt Mansion dailies (reset at 4 a.m.). They all pay Barmil Ticket; the Mansion has no Reputation system, so there is no reputation bonus.",
+            "aviso": "Varmunt Mansion dailies (reset at 4 a.m.). They all pay Barmeal Ticket; the Mansion has no Reputation system, so there is no reputation bonus.",
             "grupos": [
                 {
                     "nome": "Varmunt Mansion",
@@ -2278,49 +2278,49 @@
                             "nome": "Transmitter with No Signal",
                             "tarefa": "Collect 10 Robot Communication Chip (they go straight to your inventory when you defeat Beta Quebrada)",
                             "itens": "10 × {{Robot Communication Chip}}",
-                            "recompensa": "2 Barmil Ticket",
+                            "recompensa": "2 Barmeal Ticket",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Mans%C3%A3o#Transmissor_sem_Sinal"
                         },
                         {
                             "nome": "Sewer Cleanup",
                             "tarefa": "Eliminate 44 Cachoeira Poluída, 44 Cãibra Poluída and 44 Venenum Poluída",
                             "itens": "",
-                            "recompensa": "2 Barmil Ticket",
+                            "recompensa": "2 Barmeal Ticket",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Mans%C3%A3o#Faxina_no_Esgoto"
                         },
                         {
                             "nome": "Power Plant Cleanup",
                             "tarefa": "Eliminate 44 Bellare Elite, 44 Dolor Viciada and 44 Magia Libertada",
                             "itens": "",
-                            "recompensa": "2 Barmil Ticket",
+                            "recompensa": "2 Barmeal Ticket",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Mans%C3%A3o#Faxina_na_Usina"
                         },
                         {
                             "nome": "Playing with Pitayas",
                             "tarefa": "Eliminate 20 Pitayas of the day's random color (Yellow, Blue, Red, Purple or Green)",
                             "itens": "",
-                            "recompensa": "2 Barmil Ticket",
+                            "recompensa": "2 Barmeal Ticket",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Mans%C3%A3o#Brincando_com_Pitayas"
                         },
                         {
                             "nome": "Bioelectronic Interference (Lv. 180+)",
                             "tarefa": "Collect 10 {{Potato Chip}}",
                             "itens": "10 × {{Potato Chip}}",
-                            "recompensa": "1 Barmil Ticket",
+                            "recompensa": "1 Barmeal Ticket",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Mans%C3%A3o#Interfer.C3.AAncia_Bioeletr.C3.B4nica"
                         },
                         {
                             "nome": "Collecting Scrap",
                             "tarefa": "Eliminate 20 Partes de Guardião",
                             "itens": "",
-                            "recompensa": "2 Barmil Ticket",
+                            "recompensa": "2 Barmeal Ticket",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Mans%C3%A3o#Coletando_Sucata"
                         },
                         {
                             "nome": "Collecting Cores",
                             "tarefa": "Collect 10 {{Broken Robot Core}}",
                             "itens": "10 × {{Broken Robot Core}}",
-                            "recompensa": "2 Barmil Ticket",
+                            "recompensa": "2 Barmeal Ticket",
                             "obs": "Requirement: Talk to Sweetie side quest"
                         }
                     ]
@@ -2332,7 +2332,7 @@
                             "nome": "Library Cleanup",
                             "tarefa": "Eliminate 20 Traça-de-Livro",
                             "itens": "",
-                            "recompensa": "2 Barmil Ticket",
+                            "recompensa": "2 Barmeal Ticket",
                             "obs": "Prerequisite: Silence in the Library",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Mans%C3%A3o#Limpeza_na_Biblioteca"
                         },
@@ -2340,7 +2340,7 @@
                             "nome": "Organizing Books",
                             "tarefa": "Eliminate 20 Grimório Errante",
                             "itens": "",
-                            "recompensa": "2 Barmil Ticket",
+                            "recompensa": "2 Barmeal Ticket",
                             "obs": "Prerequisite: Silence in the Library",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Mans%C3%A3o#Organizando_Livros"
                         },
@@ -2348,7 +2348,7 @@
                             "nome": "Warehouse Cleanup",
                             "tarefa": "Eliminate 20 Caçador de Coração",
                             "itens": "",
-                            "recompensa": "1 Barmil Ticket",
+                            "recompensa": "1 Barmeal Ticket",
                             "obs": "Prerequisite: Secret in the Warehouse",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Mans%C3%A3o#Limpeza_do_Armaz.C3.A9m"
                         },
@@ -2356,7 +2356,7 @@
                             "nome": "Watching the Underground (Lv. 170+)",
                             "tarefa": "Eliminate 20 Almoxarife",
                             "itens": "",
-                            "recompensa": "1 Barmil Ticket",
+                            "recompensa": "1 Barmeal Ticket",
                             "obs": "- Prerequisite: Secret in the Warehouse\n- the Mansion Adventures marks 1 Vale; the Secret in the Warehouse page cites 2 — to verify",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Mans%C3%A3o#Vigiar_o_Subsolo"
                         }
@@ -2369,7 +2369,7 @@
                             "nome": "Between Hot and Cold Water",
                             "tarefa": "Eliminate 10 Empregada Quebrada (Balde), 10 Empregada Quebrada (Cano) and collect 5 {{Broken Robot Part}}",
                             "itens": "5 × {{Broken Robot Part}}",
-                            "recompensa": "2 Barmil Ticket + 2 {{Bath Salt B}}",
+                            "recompensa": "2 Barmeal Ticket + 2 {{Bath Salt B}}",
                             "obs": "Prerequisite: Mystery in the Sauna",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Mans%C3%A3o#Entre_.C3.81gua_Quente_e_Fria"
                         },
@@ -2377,7 +2377,7 @@
                             "nome": "Fish in Boiling Water",
                             "tarefa": "Eliminate 15 Marc Escaldado and 15 Carpa Escaldada",
                             "itens": "",
-                            "recompensa": "2 Barmil Ticket",
+                            "recompensa": "2 Barmeal Ticket",
                             "obs": "Prerequisite: Mystery in the Sauna",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Mans%C3%A3o#Peixe_de_.C3.81gua_Fervida"
                         }
@@ -2390,14 +2390,14 @@
                             "nome": "Duel with Sweety",
                             "tarefa": "Instance in the Varmunt Mansion menu",
                             "itens": "",
-                            "recompensa": "6 Barmil Ticket",
+                            "recompensa": "6 Barmeal Ticket",
                             "linkBrowiki": "https://browiki.org/wiki/Duelo_com_Sweety"
                         },
                         {
                             "nome": "Pitaya Farm",
                             "tarefa": "Instance in the Varmunt Mansion menu",
                             "itens": "",
-                            "recompensa": "4 Barmil Ticket",
+                            "recompensa": "4 Barmeal Ticket",
                             "obs": "The 1st time there are +20 Vales Varmida (one-off; not included in the rate)",
                             "linkBrowiki": "https://browiki.org/wiki/Fazenda_de_Pitayas"
                         },
@@ -2405,7 +2405,7 @@
                             "nome": "Secret Garden — Normal (Lv. 130)",
                             "tarefa": "Instance in the Varmunt Mansion menu",
                             "itens": "",
-                            "recompensa": "6 Barmil Ticket",
+                            "recompensa": "6 Barmeal Ticket",
                             "obs": "The MVP death must happen within your field of view; on Hard (Lv. 180) the prize is the Caixa de Automódulo H-, not Vales",
                             "linkBrowiki": "https://browiki.org/wiki/Jardim_Secreto"
                         },
@@ -2413,7 +2413,7 @@
                             "nome": "Ortus Aqua — Hunt Papilia Violeta (Normal, Lv. 130)",
                             "tarefa": "Seiyu's quest inside the Ortus Aqua instance",
                             "itens": "",
-                            "recompensa": "4 Barmil Ticket",
+                            "recompensa": "4 Barmeal Ticket",
                             "obs": "Normal and Hard cannot be done on the same day",
                             "linkBrowiki": "https://browiki.org/wiki/Ortus_Aqua"
                         },
@@ -2421,7 +2421,7 @@
                             "nome": "Ortus Aqua — Find the Jardineiras (Lv. 130)",
                             "tarefa": "Seiyu's quest: collect Biscoito da Jardineira",
                             "itens": "",
-                            "recompensa": "4 Barmil Ticket",
+                            "recompensa": "4 Barmeal Ticket",
                             "obs": "Not confirmed whether it can be done in the same run as the other quest",
                             "linkBrowiki": "https://browiki.org/wiki/Ortus_Aqua"
                         },
@@ -2429,7 +2429,7 @@
                             "nome": "Ortus Aqua — Hunt Papilia Rubra (Hard, Lv. 180)",
                             "tarefa": "Seiyu's quest inside the Ortus Aqua instance",
                             "itens": "",
-                            "recompensa": "4 Barmil Ticket",
+                            "recompensa": "4 Barmeal Ticket",
                             "obs": "Normal and Hard cannot be done on the same day",
                             "linkBrowiki": "https://browiki.org/wiki/Ortus_Aqua"
                         }
