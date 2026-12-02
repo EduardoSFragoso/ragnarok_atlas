@@ -104,7 +104,7 @@
         {
             "catalogo": "009",
             "serie": 3,
-            "titulo": "Manual para Trabalhadores de Atendimento: Compêndio de Trabalho de Critura",
+            "titulo": "Manual para Trabalhadores de Atendimento: Compêndio de Trabalho de Criatura",
             "personagens": [
                 "Marlbron"
             ],
@@ -246,7 +246,7 @@
             "catalogo": "009",
             "nome": "Cartão de Buff dos Livros Fantásticos 009",
             "buff": "DEF +400 e MDEF +100",
-            "souvenir": "Boneco da Academia Critura"
+            "souvenir": "Boneco da Academia Criatura"
         }
     ],
     "loja": [
