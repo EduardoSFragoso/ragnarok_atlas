@@ -243,8 +243,16 @@
         },
         {
             "catalogo": "009",
+            "serie": 3,
             "nome": "Fantasy Series 009",
-            "buff": "DEF +400 and MDEF +300 (the series 4 post reads MDEF +100; series 3 reads +300)",
+            "buff": "DEF +400 and MDEF +300 (2022 post reading)",
+            "souvenir": "Critura Academy Doll"
+        },
+        {
+            "catalogo": "009",
+            "serie": 4,
+            "nome": "Fantasy Series 009",
+            "buff": "DEF +400 and MDEF +100 (2023 post and current in-game value — DP item 101834)",
             "souvenir": "Critura Academy Doll"
         }
     ],

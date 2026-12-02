@@ -248,6 +248,10 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   kROM 어느 과학자의 탈출 기록 / iRO "A Scientist's Escape Record". O título antigo da página, "A Borboleta de Certa
   Cientista", era tradução própria sem fonte primária; a correção está registrada na `nota` da obra.
 - Formato `/navi`: o site exige `mapa x/y` — as coordenadas dos posts (`54,37`) foram convertidas (`/navi prt_elib 54/37`).
+- Cartão de buff 009 em **duas linhas** (2026-12-02): o post da série 3 (2022) lia MDEF +300 e o da série 4 (2023) /
+  ficha 101834 do DP dizem MDEF +100 — não há como decidir qual é a leitura certa, então `cartoes[]` tem uma entrada
+  por leitura com campo opcional `"serie"` (override) e `livroCartoes()` (`js/livros.js`) usa `c.serie ??`
+  `serieDe.get(c.catalogo)`. Demais cartões não têm `serie` e seguem herdando a série da obra.
 - Teste novo em `tools/site.test.mjs` cobre a página em pt e EN (títulos, link de ID e ícone).
 
 ### 3.6 Injeção de HTML e API de DOM
