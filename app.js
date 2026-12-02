@@ -27,7 +27,7 @@ const ARQUIVOS_DA_CARGA = [
     ["reforma", () => [reformView]],
     ["livros", () => [booksView]],
     ["guia", () => [guideView, richText, naviBtn]],
-    ["telas", () => [setView, render, bindContent]],
+    ["telas", () => [setView, render, bindContent, viewDoHash]],
 ];
 
 function cargaFaltando() {
@@ -72,6 +72,6 @@ if (faltando.length) {
     );
 } else {
     loadData()
-        .then(() => setView("inicio"))
+        .then(() => setView(viewDoHash() || "inicio"))
         .catch((err) => mostrarErroDeCarga(err.message));
 }

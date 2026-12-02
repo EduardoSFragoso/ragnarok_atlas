@@ -8,6 +8,7 @@
  *   clipboard       "ok" (padrão), "falha" (writeText rejeita) ou "ausente" (sem navigator.clipboard)
  *   acelerarTempo   divisor para setTimeout (ex.: 20 faz 2 s virarem 100 ms)
  *   aguardarCarga   se true (padrão), espera a tela inicial ou uma caixa de erro aparecer
+ *   hash            fragmento da URL inicial (ex.: "#livros") para testar a guia aberta por link
  */
 import { JSDOM, VirtualConsole } from "jsdom";
 import { readFileSync } from "node:fs";
@@ -24,6 +25,7 @@ export async function abrirSite({
     clipboard = "ok",
     acelerarTempo = 1,
     aguardarCarga = true,
+    hash = "",
 } = {}) {
     const logs = [];
     const vc = new VirtualConsole();
@@ -36,7 +38,7 @@ export async function abrirSite({
         .map((m) => m[1].split("?")[0])
         .filter((s) => !semScripts.includes(s));
     const dom = new JSDOM(html.replace(/<script[^>]*\ssrc=[^>]*><\/script>/g, ""), {
-        url: "http://localhost/",
+        url: `http://localhost/${hash}`,
         runScripts: "outside-only",
         pretendToBeVisual: true,
         virtualConsole: vc,

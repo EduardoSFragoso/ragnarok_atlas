@@ -12,7 +12,24 @@ function setView(view) {
     const crumb = t(`crumb.${view}`);
     $("#crumb").textContent = crumb || t("crumb.inicio");
     render();
+    /* A URL reflete a guia atual (#guia, #livros…) para copiar/colar e para os
+       botões voltar/avançar. pushState não dispara hashchange nem rola a página. */
+    if (location.hash !== `#${view}`) history.pushState(null, "", `#${view}`);
 }
+
+/* Guia correspondente ao hash da URL, validado contra o menu; "" se o hash
+   estiver ausente ou não for uma guia conhecida (hash estranho é ignorado). */
+function viewDoHash() {
+    const hash = location.hash.slice(1);
+    return $$(".nav-link").some((b) => b.dataset.view === hash) ? hash : "";
+}
+
+/* Voltar/avançar do navegador navegam entre as guias. Hash desconhecido: fica
+   na guia atual (o hash só é autoritativo na carga inicial). */
+window.addEventListener("popstate", () => {
+    const view = viewDoHash();
+    if (view && view !== currentView) setView(view);
+});
 function landing() {
     return (
         `<div class="eyebrow">${esc(t("inicio.eyebrow"))}</div>
