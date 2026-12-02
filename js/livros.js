@@ -7,6 +7,19 @@
     (souvenirs sem ficha indexada não devem gerar busca vazia). */
 const livroItem = (n) => (n ? (ICON_IDS[String(n).trim()] ? itemLink(n) : esc(n)) : "—");
 
+/** Mapa catálogo → série (obras collab ficam sem série). */
+function livroSerieDe() {
+    const m = new Map();
+    (db.livrosFantasticos?.obras || []).forEach((o) => m.set(o.catalogo, o.serie));
+    return m;
+}
+
+/** Marcador de série com asterisco (legenda em livros.legendaSeries). */
+function livroSerieMeta(serie) {
+    const rotulo = serie ? tf("livros.serie", { n: serie }) : t("livros.collab");
+    return `<br><span class="table-meta">${esc(rotulo)} *</span>`;
+}
+
 function livroQuest(id) {
     return id
         ? `<a href="https://www.divine-pride.net/database/quest/${id}" target="_blank" rel="noopener noreferrer">` +
@@ -26,7 +39,9 @@ function livroObras() {
     const linhas = obras.map((o) => [
         `<b>${esc(o.catalogo)}</b>`,
         esc(o.titulo) +
-            (o.serie ? `<br><span class="table-meta">${esc(tf("livros.serie", { n: o.serie }))}</span>` : ""),
+            (o.serie
+                ? `<br><span class="table-meta">${esc(tf("livros.serie", { n: o.serie }))}</span>`
+                : `<br><span class="table-meta">${esc(t("livros.collab"))}</span>`),
         o.personagens.map(esc).join(", "),
         naviBtn(esc(o.onde)),
         livroQuest(o.quest),
@@ -55,15 +70,18 @@ function livroMoedasEBuffs() {
 }
 
 function livroCartoes() {
+    const serieDe = livroSerieDe();
     const cartoes = (db.livrosFantasticos?.cartoes || []).map((c) => [
-        itemLink(c.nome),
+        itemLink(c.nome) + livroSerieMeta(serieDe.get(c.catalogo)),
         esc(c.buff),
         `20 ×${livroItem(c.souvenir)}`,
     ]);
-    return tbl(
-        ths([t("livros.colCartao"), t("livros.colBuff"), t("livros.colSouvenir")]),
-        trs(cartoes),
-        "grouped-table align-top"
+    return (
+        tbl(
+            ths([t("livros.colCartao"), t("livros.colBuff"), t("livros.colSouvenir")]),
+            trs(cartoes),
+            "grouped-table align-top"
+        ) + `<p class="table-search-note">${esc(t("livros.legendaSeries"))}</p>`
     );
 }
 
@@ -76,9 +94,11 @@ function livroLoja() {
 }
 
 function livroMinimis() {
+    const serieDe = livroSerieDe();
     const minimis = (db.livrosFantasticos?.minimis || []).map((m) => [
         itemLink(m.nome),
-        `${esc(tf("livros.serieCurta", { n: m.obra }))} — ${esc(m.personagem)}`,
+        `${esc(tf("livros.serieCurta", { n: m.obra }))} — ${esc(m.personagem)}` +
+            livroSerieMeta(serieDe.get(String(m.obra).padStart(3, "0"))),
         esc(m.citacao),
         m.extra ? `50 ×${livroItem(m.extra)}` : `<span class="table-meta">${esc(t("livros.extraIndefinido"))}</span>`,
     ]);
@@ -88,7 +108,8 @@ function livroMinimis() {
             ths([t("livros.colFantasia"), t("livros.colPersonagem"), t("livros.colCitacao"), t("livros.colExtra")]),
             trs(minimis),
             "grouped-table align-top"
-        )
+        ) +
+        `<p class="table-search-note">${esc(t("livros.legendaSeries"))}</p>`
     );
 }
 

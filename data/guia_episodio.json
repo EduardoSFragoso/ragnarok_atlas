@@ -4034,16 +4034,13 @@
             "navi": "/navi jor_nest 239/239",
             "subpassos": [
               {
-                "texto": "Rgan no incubatório em jor_nest (274/199).",
-                "navi": "/navi jor_nest 274/199"
+                "texto": "Rgan no incubatório em /navi jor_nest 274/199."
               },
               {
-                "texto": "Rgan no incubatório em jor_nest (274/256).",
-                "navi": "/navi jor_nest 274/256"
+                "texto": "Rgan no incubatório em /navi jor_nest 274/256."
               },
               {
-                "texto": "Rgan no incubatório em jor_nest (220/279).",
-                "navi": "/navi jor_nest 220/279"
+                "texto": "Rgan no incubatório em /navi jor_nest 220/279."
               }
             ]
           }
