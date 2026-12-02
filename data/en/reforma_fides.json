@@ -16,23 +16,23 @@
             "mats": [
                 [
                     200,
-                    "Fragmento de Ametista"
+                    "Amethyst Fragment"
                 ],
                 [
                     50,
-                    "Óleo Ungido"
+                    "Purificatory Holy Oil"
                 ],
                 [
                     50,
-                    "Água Ungida"
+                    "Purificatory Holy Water"
                 ],
                 [
                     50,
-                    "Sudário Santo"
+                    "Sanctuary Sudarium"
                 ],
                 [
                     10,
-                    "Esboço de Arma"
+                    "Fides Knuckle Blueprint"
                 ]
             ]
         },
@@ -42,23 +42,23 @@
             "mats": [
                 [
                     400,
-                    "Fragmento de Ametista"
+                    "Amethyst Fragment"
                 ],
                 [
                     200,
-                    "Óleo Ungido"
+                    "Purificatory Holy Oil"
                 ],
                 [
                     200,
-                    "Água Ungida"
+                    "Purificatory Holy Water"
                 ],
                 [
                     200,
-                    "Sudário Santo"
+                    "Sanctuary Sudarium"
                 ],
                 [
                     30,
-                    "Esboço de Arma"
+                    "Fides Knuckle Blueprint"
                 ]
             ]
         },
@@ -68,74 +68,74 @@
             "mats": [
                 [
                     400,
-                    "Fragmento de Ametista"
+                    "Amethyst Fragment"
                 ]
             ]
         }
     ],
     "classes": [
         {
-            "classe": "Cavaleiros Draconianos",
+            "classe": "Dragon Knights",
             "armas": [
                 {
-                    "o": "Arpão Adulter Fides",
-                    "r": "Arpão Vivatus Fides"
+                    "o": "Adulter Fides Lance [2]",
+                    "r": "Vivatus Fides Lance [2]"
                 },
                 {
-                    "o": "Bastarda Adulter Fides",
-                    "r": "Bastarda Vivatus Fides"
+                    "o": "Adulter Fides Two-handed Sword [2]",
+                    "r": "Vivatus Fides Two-handed Sword [2]"
                 }
             ]
         },
         {
-            "classe": "Guardiões Imperiais",
+            "classe": "Imperial Guards",
             "armas": [
                 {
-                    "o": "Espada Adulter Fides",
-                    "r": "Espada Vivatus Fides"
+                    "o": "Adulter Fides Guardian Sword [2]",
+                    "r": "Vivatus Fides Guardian Sword [2]"
                 },
                 {
-                    "o": "Lança Adulter Fides",
-                    "r": "Lança Vivatus Fides"
+                    "o": "Adulter Fides Guardian Spear [2]",
+                    "r": "Vivatus Fides Guardian Spear [2]"
                 }
             ]
         },
         {
-            "classe": "Magus",
+            "classe": "Arch Mages",
             "armas": [
                 {
-                    "o": "Bastão Adulter Fides",
-                    "r": "Bastão Vivatus Fides"
+                    "o": "Adulter Fides Two-handed Staff [2]",
+                    "r": "Vivatus Fides Two-handed Staff [2]"
                 },
                 {
-                    "o": "Báculo Adulter Fides",
-                    "r": "Báculo Vivatus Fides"
+                    "o": "Adulter Fides Rod [2]",
+                    "r": "Vivatus Fides Rod [2]"
                 }
             ]
         },
         {
-            "classe": "Elementalistas",
+            "classe": "Elemental Masters",
             "armas": [
                 {
-                    "o": "Grimório Adulter Fides",
-                    "r": "Grimório Vivatus Fides"
+                    "o": "Adulter Fides Magic Book [2]",
+                    "r": "Vivatus Fides Magic Book [2]"
                 },
                 {
-                    "o": "Livro Adulter Fides",
-                    "r": "Livro Vivatus Fides"
+                    "o": "Adulter Fides Poison Book [2]",
+                    "r": "Vivatus Fides Poison Book [2]"
                 }
             ]
         },
         {
-            "classe": "Falcões do Vento",
+            "classe": "Windhawks",
             "armas": [
                 {
-                    "o": "Arco Adulter Fides",
-                    "r": "Arco Vivatus Fides"
+                    "o": "Adulter Fides Aiming Bow [2]",
+                    "r": "Vivatus Fides Aiming Bow [2]"
                 },
                 {
-                    "o": "Balista Adulter Fides",
-                    "r": "Balista Vivatus Fides"
+                    "o": "Adulter Fides Ballista [2]",
+                    "r": "Vivatus Fides Ballista [2]"
                 }
             ]
         },
@@ -143,12 +143,12 @@
             "classe": "Maestros",
             "armas": [
                 {
-                    "o": "Harpa Adulter Fides",
-                    "r": "Harpa Vivatus Fides"
+                    "o": "Adulter Fides Harp [2]",
+                    "r": "Vivatus Fides Harp [2]"
                 },
                 {
-                    "o": "Violino Adulter Fides",
-                    "r": "Violino Vivatus Fides"
+                    "o": "Adulter Fides Violin [2]",
+                    "r": "Vivatus Fides Violin [2]"
                 }
             ]
         },
@@ -156,90 +156,90 @@
             "classe": "Divas",
             "armas": [
                 {
-                    "o": "Açoite Adulter Fides",
-                    "r": "Açoite Vivatus Fides"
+                    "o": "Adulter Fides Chain Rope [2]",
+                    "r": "Vivatus Fides Chain Rope [2]"
                 },
                 {
-                    "o": "Chicote Adulter Fides",
-                    "r": "Chicote Vivatus Fides"
+                    "o": "Adulter Fides Ribbon [2]",
+                    "r": "Vivatus Fides Ribbon [2]"
                 }
             ]
         },
         {
-            "classe": "Engenheiros",
+            "classe": "Meisters",
             "armas": [
                 {
-                    "o": "Clava Adulter Fides",
-                    "r": "Clava Vivatus Fides"
+                    "o": "Adulter Fides Mace [2]",
+                    "r": "Vivatus Fides Mace [2]"
                 },
                 {
-                    "o": "Lábris Adulter Fides",
-                    "r": "Lábris Vivatus Fides"
+                    "o": "Adulter Fides Axe [2]",
+                    "r": "Vivatus Fides Axe [2]"
                 }
             ]
         },
         {
-            "classe": "Cientistas",
+            "classe": "Biolos",
             "armas": [
                 {
-                    "o": "Maça Adulter Fides",
-                    "r": "Maça Vivatus Fides"
+                    "o": "Adulter Fides Scepter [2]",
+                    "r": "Vivatus Fides Scepter [2]"
                 },
                 {
-                    "o": "Rapieira Adulter Fides",
-                    "r": "Rapieira Vivatus Fides"
+                    "o": "Adulter Fides Rapier [2]",
+                    "r": "Vivatus Fides Rapier [2]"
                 }
             ]
         },
         {
-            "classe": "Executores",
+            "classe": "Shadow Crosses",
             "armas": [
                 {
-                    "o": "Chakram Adulter Fides",
-                    "r": "Chakram Vivatus Fides"
+                    "o": "Adulter Fides Chakram [2]",
+                    "r": "Vivatus Fides Chakram [2]"
                 },
                 {
-                    "o": "Katar Adulter Fides",
-                    "r": "Katar Vivatus Fides"
+                    "o": "Adulter Fides Katar [2]",
+                    "r": "Vivatus Fides Katar [2]"
                 }
             ]
         },
         {
-            "classe": "Mandraques",
+            "classe": "Abyss Chasers",
             "armas": [
                 {
-                    "o": "Adaga Adulter Fides",
-                    "r": "Adaga Vivatus Fides"
+                    "o": "Adulter Fides Dagger [2]",
+                    "r": "Vivatus Fides Dagger [2]"
                 },
                 {
-                    "o": "Besta Adulter Fides",
-                    "r": "Besta Vivatus Fides"
+                    "o": "Adulter Fides Crossbow [2]",
+                    "r": "Vivatus Fides Cross Bow [2]"
                 }
             ]
         },
         {
-            "classe": "Cardeais",
+            "classe": "Cardinals",
             "armas": [
                 {
-                    "o": "Bíblia Adulter Fides",
-                    "r": "Bíblia Vivatus Fides"
+                    "o": "Adulter Fides Bible [2]",
+                    "r": "Vivatus Fides Bible [2]"
                 },
                 {
-                    "o": "Cetro Adulter Fides",
-                    "r": "Cetro Vivatus Fides"
+                    "o": "Adulter Fides Wand [2]",
+                    "r": "Vivatus Fides Wand [2]"
                 }
             ]
         },
         {
-            "classe": "Inquisidores",
+            "classe": "Inquisitors",
             "armas": [
                 {
-                    "o": "Garra Adulter Fides",
-                    "r": "Garra Vivatus Fides"
+                    "o": "Adulter Fides Claw [2]",
+                    "r": "Vivatus Fides Claw [2]"
                 },
                 {
-                    "o": "Manopla Adulter Fides",
-                    "r": "Manopla Vivatus Fides"
+                    "o": "Adulter Fides Knuckle [2]",
+                    "r": "Vivatus Fides Knuckle [2]"
                 }
             ]
         },
@@ -247,76 +247,76 @@
             "classe": "Shinkiro e Shiranui",
             "armas": [
                 {
-                    "o": "Huuma Adulter Fides",
-                    "r": "Huuma Vivatus Fides"
+                    "o": "Adulter Fides Huuma Shuriken [2]",
+                    "r": "Vivatus Fides Huuma Shuriken [2]"
                 },
                 {
-                    "o": "Shuriken Adulter Fides",
-                    "r": "Shuriken Vivatus Fides"
+                    "o": "Adulter Fides Cross Huuma Shuriken [2]",
+                    "r": "Vivatus Fides Cross Huuma Shuriken [2]"
                 }
             ]
         },
         {
-            "classe": "Animistas",
+            "classe": "Animists",
             "armas": [
                 {
-                    "o": "Cauda de Gato Adulter Fides",
-                    "r": "Cauda de Gato Vivatus Fides"
+                    "o": "Adulter Fides Foxtail Model [2]",
+                    "r": "Vivatus Fides Foxtail Model [2]"
                 },
                 {
-                    "o": "Rabo-de-Gato Adulter Fides",
-                    "r": "Rabo-de-Gato Vivatus Fides"
+                    "o": "Adulter Fides Foxtail Wand [2]",
+                    "r": "Vivatus Fides Foxtail Wand [2]"
                 }
             ]
         },
         {
-            "classe": "Mestres Celestiais",
+            "classe": "Sky Emperors",
             "armas": [
                 {
-                    "o": "Manual Adulter Fides",
-                    "r": "Manual Vivatus Fides"
+                    "o": "Adulter Fides Moon Book [2]",
+                    "r": "Vivatus Fides Moon Book [2]"
                 },
                 {
-                    "o": "Compêndio Adulter Fides",
-                    "r": "Compêndio Vivatus Fides"
+                    "o": "Adulter Fides Stardust Book [2]",
+                    "r": "Vivatus Fides Stardust Book [2]"
                 }
             ]
         },
         {
-            "classe": "Ascetas das Almas",
+            "classe": "Soul Ascetics",
             "armas": [
                 {
-                    "o": "Cajado Adulter Fides",
-                    "r": "Cajado Vivatus Fides"
+                    "o": "Adulter Fides Soul Stick [2]",
+                    "r": "Vivatus Fides Soul Stick [2]"
                 },
                 {
-                    "o": "Varinha Adulter Fides",
-                    "r": "Varinha Vivatus Fides"
+                    "o": "Adulter Fides Dark Wand [2]",
+                    "r": "Vivatus Fides Dark Wand [2]"
                 }
             ]
         },
         {
-            "classe": "Guerrilheiros",
+            "classe": "Night Watch",
             "armas": [
                 {
-                    "o": "Espingarda Adulter Fides",
-                    "r": "Espingarda Vivatus Fides"
+                    "o": "Adulter Fides Shotgun [2]",
+                    "r": "Vivatus Fides Shotgun [2]"
                 },
                 {
-                    "o": "Granadeira Adulter Fides",
-                    "r": "Granadeira Vivatus Fides"
+                    "o": "Adulter Fides Launcher [2]",
+                    "r": "Vivatus Fides Launcher [2]"
                 },
                 {
-                    "o": "Metralhadora Adulter Fides",
-                    "r": "Metralhadora Vivatus Fides"
+                    "o": "Adulter Fides Gatling Gun [2]",
+                    "r": "Vivatus Fides Gatling Gun [2]"
                 },
                 {
-                    "o": "Revólver Adulter Fides",
-                    "r": "Revólver Vivatus Fides"
+                    "o": "Adulter Fides Revolver [2]",
+                    "r": "Vivatus Fides Revolver [2]"
                 },
                 {
-                    "o": "Rifle Adulter Fides",
-                    "r": "Rifle Vivatus Fides"
+                    "o": "Adulter Fides Rifle [2]",
+                    "r": "Vivatus Fides Rifle [2]"
                 }
             ]
         }
@@ -343,12 +343,12 @@
         ],
         "combinadores": {
             "adulter": [
-                "Pontifex da Coragem",
-                "Pontifex da Sabedoria"
+                "Pontifex Courage",
+                "Pontifex Wisdom"
             ],
             "vivatus": [
-                "Pontifex da Tenacidade",
-                "Pontifex da Crença"
+                "Pontifex Tenacity",
+                "Pontifex Belief"
             ],
             "nota": "The combinators drop only from monsters in the Mansion of Disillusion, on the instance's hard mode."
         },

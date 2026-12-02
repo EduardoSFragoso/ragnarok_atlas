@@ -119,6 +119,14 @@ async function loadData() {
     entries.forEach(([key]) => {
         if (db[key] === undefined) db[key] = ["itemIds", "referencias", "colunas"].includes(key) ? {} : [];
     });
+    /* itemIds em EN contém só nomes EN → ID; mescla o mapa pt por baixo para
+       que itemLink()/ícones resolvam também nomes ainda não traduzidos. */
+    if (lang === "en" && Object.keys(db.itemIds || {}).length > 0) {
+        try {
+            const respostaPt = await fetch(DATA_FILES.itemIds);
+            if (respostaPt.ok) db.itemIds = Object.assign({}, await respostaPt.json(), db.itemIds);
+        } catch {}
+    }
     for (const key of ROW_JSON_KEYS)
         db[key] = Array.isArray(db[key]?.[0])
             ? db[key]

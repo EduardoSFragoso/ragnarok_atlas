@@ -129,13 +129,19 @@ function itemHref(name) {
     return `https://www.divine-pride.net/database/item?query=${encodeURIComponent(query)}&server=LATAM`;
 }
 
+/** Rótulo de item no idioma atual: em EN, o dicionário traduz o nome pt fixado
+    no código (chaves item.<nome pt>); nomes vindos de data/en/ já estão em EN. */
+function itemLabel(name) {
+    const n = String(name || "").trim();
+    return UI[lang]?.[`item.${n}`] ?? n;
+}
+
 /** Link de item com ícone (label opcional); nomes genéricos viram texto puro. */
 function itemLink(name, label = null) {
-    const n = String(name || "").trim();
+    const n = itemLabel(name);
     if (/varia por habilidade|lista a confirmar/i.test(n)) return esc(n);
     return n
-        ? `<a class="item-link" href="${itemHref(n)}" title="Abre no Divine Pride (confira se o servidor LATAM ` +
-              `está selecionado)" target="_blank" rel="noopener noreferrer">` +
+        ? `<a class="item-link" href="${itemHref(n)}" title="${esc(t("comum.linkDivinePride"))}" target="_blank" rel="noopener noreferrer">` +
               `${label ?? `${itemIcon(n)}${esc(n)}`}</a>`
         : "—";
 }
