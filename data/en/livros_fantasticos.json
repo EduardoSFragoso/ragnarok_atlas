@@ -1,0 +1,373 @@
+{
+    "notas": [
+        "The system lives in the library east of Prontera: enter through the east door and use the VR-Books (/navi prt_elib 54/37); the trade counter is at the library entrance (/navi prt_elib 22/45). Story 012 sits on the back shelf (/navi prt_elib 72/53).",
+        "Reading requires Base Lv. 100 or higher. Finishing a story grants EXP, 1 {{Fantasy Reading Completion Card}} and 1 {{Fantasy Bookmark}}. The content is permanent, with no end date.",
+        "On rereads, the Traveler's Stone inside the story gives 1 random buff from the list below for Bookmarks (the series 1 post describes 1 use; the series 4 one, 2 Bookmarks — confirm in game). The table-of-contents fairy Ink skips already-read chapters for 2 Bookmarks per skip (NPC 68008).",
+        "The protagonist buff cards grant 30 min of buff, reusable after 30 min — with a cooldown shared across the whole series: using one card locks the others.",
+        "Minis cost 100 Reading Completion Cards + 50 Bookmarks + 50 of the story's souvenir and are described by the publisher as the Fantastic Series automaton doll line (costume).",
+        "Buff cards are also tradeable: 10 Reading Completion Cards, or 10 Bookmarks, or 20× the story's souvenir."
+    ],
+    "obras": [
+        {
+            "catalogo": "001",
+            "serie": 1,
+            "titulo": "The Golden-Spoon Noblewoman Wants to Live in Silence",
+            "personagens": [
+                "Agnes Rögenburg",
+                "Speka Terius",
+                "the King"
+            ],
+            "onde": "/navi prt_elib 54/37",
+            "quest": null,
+            "nota": "Drawing-room romance. Cataloguing as 001 is inferred (the posts don't list numbers per story); buff card 001 exists since the first batch, alongside the Agnes, Eisen, Elena and De Vries stories."
+        },
+        {
+            "catalogo": "002",
+            "serie": 1,
+            "titulo": "A Certain Scientist's Butterfly",
+            "personagens": [
+                "Eisen Werner",
+                "AI-Nabi"
+            ],
+            "onde": "/navi prt_elib 54/37",
+            "quest": null,
+            "nota": null
+        },
+        {
+            "catalogo": "003",
+            "serie": 1,
+            "titulo": "Elena Volkova, the Great Flame",
+            "personagens": [
+                "Elena Volkova",
+                "Elumina"
+            ],
+            "onde": "/navi prt_elib 54/37",
+            "quest": null,
+            "nota": "War romance."
+        },
+        {
+            "catalogo": "004",
+            "serie": 1,
+            "titulo": "Ornamental Plants Anyone Can Grow",
+            "personagens": [
+                "De Vries"
+            ],
+            "onde": "/navi prt_elib 54/37",
+            "quest": null,
+            "nota": "The scientist's growing guide, featuring his \"Poppo\"."
+        },
+        {
+            "catalogo": "005",
+            "serie": 3,
+            "titulo": "Me and Myself",
+            "personagens": [
+                "Lehar"
+            ],
+            "onde": "/navi prt_elib 54/37",
+            "quest": 27011,
+            "nota": null
+        },
+        {
+            "catalogo": "006",
+            "serie": 2,
+            "titulo": "Seyren's culinary story (title uncertain in the records)",
+            "personagens": [
+                "Seyren Windsor"
+            ],
+            "onde": "/navi prt_elib 54/37",
+            "quest": null,
+            "nota": "The Korean title could not be read with high confidence in the records; the theme is culinary."
+        },
+        {
+            "catalogo": "007",
+            "serie": 2,
+            "titulo": "Raising an Angeling, Dreaming Poring",
+            "personagens": [
+                "Gularing"
+            ],
+            "onde": "/navi prt_elib 54/38",
+            "quest": null,
+            "nota": "Quest \"Nilem's Poring Research [Fantastic Books 007]\" with the NPC at prt_elib 54,37."
+        },
+        {
+            "catalogo": "008",
+            "serie": 3,
+            "titulo": "I'm the Only Pure-Blooded Human at the Academy",
+            "personagens": [
+                "Evil"
+            ],
+            "onde": "/navi prt_elib 54/37",
+            "quest": null,
+            "nota": "Also has a \"forbidden book edition\" (금서판)."
+        },
+        {
+            "catalogo": "009",
+            "serie": 3,
+            "titulo": "Guide for Front-Desk Workers: Critura Work Compendium",
+            "personagens": [
+                "Marlbron"
+            ],
+            "onde": "/navi prt_elib 54/37",
+            "quest": null,
+            "nota": null
+        },
+        {
+            "catalogo": "012",
+            "serie": 4,
+            "titulo": "The Great Adventure Beyond the Rainbow's End",
+            "personagens": [
+                "Tilbi"
+            ],
+            "onde": "/navi prt_elib 72/53",
+            "quest": 27088,
+            "nota": "Little Tilbi's adventure after the Rainbow Lake, across deserts, snowy mountains and forests."
+        }
+    ],
+    "moedas": [
+        {
+            "nome": "Fantasy Reading Completion Card",
+            "uso": "Currency of the souvenir shop (library counter)."
+        },
+        {
+            "nome": "Fantasy Bookmark",
+            "uso": "Activates buffs at the Traveler's Stone and skips chapters with the fairy Ink (2 per skip)."
+        }
+    ],
+    "buffs": [
+        {
+            "efeito": "Movement speed increased",
+            "duracao": "60 s"
+        },
+        {
+            "efeito": "Attack speed (ASPD) increased",
+            "duracao": "180 s"
+        },
+        {
+            "efeito": "Max HP (MHP) increased",
+            "duracao": "60 s"
+        },
+        {
+            "efeito": "Max SP (MSP) increased",
+            "duracao": "60 s"
+        },
+        {
+            "efeito": "HIT increased",
+            "duracao": "180 s"
+        },
+        {
+            "efeito": "Physical DEF increased",
+            "duracao": "180 s"
+        },
+        {
+            "efeito": "MDEF increased",
+            "duracao": "180 s"
+        }
+    ],
+    "cartoes": [
+        {
+            "catalogo": "001",
+            "nome": "Fantasy Series 001",
+            "buff": "Effect not disclosed in the posts",
+            "souvenir": "Small Notebook and Fountain Pen"
+        },
+        {
+            "catalogo": "002",
+            "nome": "Fantasy Series 002",
+            "buff": "Effect not disclosed in the posts",
+            "souvenir": "Nabi Sticker"
+        },
+        {
+            "catalogo": "003",
+            "nome": "Fantasy Series 003",
+            "buff": "Effect not disclosed in the posts",
+            "souvenir": "Wrist Guard"
+        },
+        {
+            "catalogo": "004",
+            "nome": "Fantasy Series 004",
+            "buff": "Effect not disclosed in the posts",
+            "souvenir": "Heart Cookie"
+        },
+        {
+            "catalogo": "005",
+            "nome": "Fantasy Series 005",
+            "buff": "ASPD +3 and guided attack chance +10%",
+            "souvenir": "Abyss Mirror"
+        },
+        {
+            "catalogo": "006",
+            "nome": "Fantasy Series 006",
+            "buff": "All basic stats +5, ATK +2% and MATK +2%",
+            "souvenir": "Plank with a Wedged Axe"
+        },
+        {
+            "catalogo": "007",
+            "nome": "Fantasy Series 007",
+            "buff": "Magical damage of the Shadow, Holy, Water, Earth and Fire elements +10%",
+            "souvenir": "Bitten Apple"
+        },
+        {
+            "catalogo": "008",
+            "nome": "Fantasy Series 008",
+            "buff": "Physical and magical damage against humanoid race +7%; damage received from humanoids −7%",
+            "souvenir": "Old Necktie"
+        },
+        {
+            "catalogo": "009",
+            "nome": "Fantasy Series 009",
+            "buff": "DEF +400 and MDEF +300 (the series 4 post reads MDEF +100; series 3 reads +300)",
+            "souvenir": "Critura Academy Doll"
+        }
+    ],
+    "loja": [
+        {
+            "nome": "Fantasy Growth Potion",
+            "efeito": "+100,000 Base EXP; grants at most 1 level per potion"
+        },
+        {
+            "nome": "Fantasy Job Growth Potion",
+            "efeito": "+100,000 Job EXP; at most 1 level-up per potion; above Lv. 200 the effect drops drastically"
+        },
+        {
+            "nome": "Yellow Butterfly Wing",
+            "efeito": "Teleports to the Rune-Midgard cities: Prontera, Geffen, Payon, Morroc, Al De Baran or Alberta (the shop stocks event variant 12507; common variant 12451 has the same destinations)"
+        },
+        {
+            "nome": "Green Butterfly Wing",
+            "efeito": "Teleports to Schwartzwald cities: Yuno, Lighthalzen, Einbroch and the like"
+        },
+        {
+            "nome": "Red Butterfly Wing",
+            "efeito": "Teleports to Arunafeltz: Rachel and Veins"
+        },
+        {
+            "nome": "Blue Butterfly Wing",
+            "efeito": "Teleports to the Far East: Ayothaya, Amatsu, Louyang and Gonryun"
+        },
+        {
+            "nome": "Move Scroll (Safe Area)",
+            "efeito": "Teleports to convenience facilities: Comodo, Regenschuh lab, Prontera refine spot, suburban training ground, Juno library (transcendence) and others"
+        },
+        {
+            "nome": "Move Scroll (Hazardous Area)",
+            "efeito": "Teleports to hazardous areas: Aldebaran Clock Tower, Glast Heim underground prison, Rachel ice cave, Kamidal Tunnel, Prontera Culverts, Abyss Lake, Einbech mines, Odin Temple and others"
+        },
+        {
+            "nome": "Fantasy Series Greed Scroll Box",
+            "efeito": "Enables 1 Greed cast (collects nearby ground items); does not work in towns"
+        }
+    ],
+    "minimis": [
+        {
+            "nome": "Costume Mini Agnes",
+            "obra": "001",
+            "personagem": "Agnes Rögenburg",
+            "citacao": "\"Something is suspicious, isn't it?\"",
+            "extra": "Small Notebook and Fountain Pen"
+        },
+        {
+            "nome": "Costume Mini Speka",
+            "obra": "001",
+            "personagem": "Speka Terius",
+            "citacao": "\"I had to publish under a pseudonym.\"",
+            "extra": "Orange Chocolate"
+        },
+        {
+            "nome": "Costume Mini King",
+            "obra": "001",
+            "personagem": "the King",
+            "citacao": "\"Thou shalt come with me.\"",
+            "extra": "Teapot and Teacup Set"
+        },
+        {
+            "nome": "Costume Mini Eisen Werner",
+            "obra": "002",
+            "personagem": "Eisen Werner",
+            "citacao": "\"Nabi, starting the record.\"",
+            "extra": "Nabi Sticker"
+        },
+        {
+            "nome": "Costume Mini AI-Nabi",
+            "obra": "002",
+            "personagem": "AI-Nabi",
+            "citacao": "\"Meow! Searching for a route.\"",
+            "extra": "Nabi Sticker"
+        },
+        {
+            "nome": "Costume Mini Elena Volkova",
+            "obra": "003",
+            "personagem": "Elena Volkova",
+            "citacao": "\"I'm counting on you all!\"",
+            "extra": "Wrist Guard"
+        },
+        {
+            "nome": "Costume Mini Elumina",
+            "obra": "003",
+            "personagem": "Elumina",
+            "citacao": "\"I'm no machine, but I can handle magic too, you know?\"",
+            "extra": "Metal Cube"
+        },
+        {
+            "nome": "Costume Mini De Vries",
+            "obra": "004",
+            "personagem": "De Vries",
+            "citacao": "\"Poppo, that's not how you water plants.\"",
+            "extra": "Heart Cookie"
+        },
+        {
+            "nome": "Costume Mini Lehar",
+            "obra": "005",
+            "personagem": "Lehar",
+            "citacao": "\"I'll collect it all and burn it!!\"",
+            "extra": "Sealed Envelope"
+        },
+        {
+            "nome": "Costume Mini Seyren",
+            "obra": "006",
+            "personagem": "Seyren Windsor",
+            "citacao": "\"A warm meal worth remembering...\"",
+            "extra": "Plank with a Wedged Axe"
+        },
+        {
+            "nome": "Costume Mini Gularing",
+            "obra": "007",
+            "personagem": "Gularing",
+            "citacao": "\"Ahem. I shall become a remarkable adult!\"",
+            "extra": "Small Jellopy"
+        },
+        {
+            "nome": "Costume Mini Angeling",
+            "obra": "007",
+            "personagem": "Gularing turned Angeling",
+            "citacao": "\"I will walk the path of the strongest...!\"",
+            "extra": "Small Jellopy"
+        },
+        {
+            "nome": "Costume Mini Evil",
+            "obra": "008",
+            "personagem": "Evil",
+            "citacao": "\"It is safe now. It's... time to eat.\"",
+            "extra": "Finger Fork"
+        },
+        {
+            "nome": "Costume Mini Marlbron",
+            "obra": "009",
+            "personagem": "Marlbron",
+            "citacao": "\"I'll work only until this year is over, then quit...\"",
+            "extra": null
+        },
+        {
+            "nome": "Costume Mini Tilbi",
+            "obra": "012",
+            "personagem": "Tilbi",
+            "citacao": "\"Here I gooooo, Tilbi is flying!\"",
+            "extra": null
+        }
+    ],
+    "fontes": [
+        "kRO update post of 04/26/2022 (series 1) and the series 2 (08/17/2022), 3 (10/18/2022) and 4 (Oct 2023) posts — ro.gnjoy.com/news/update/View.asp?seq=269 and official event images.",
+        "Divine Pride pages opened directly for each ID cited on this page.",
+        "kRO changelog of 08/17/2022 on the Divine Pride forum (confirms the series quests at prt_elib 54,37+).",
+        "Passages with uncertain readings in the original records had their names checked against the kROM Divine Pride pages; those still uncertain appear with \"(?)\" on this page."
+    ]
+}
