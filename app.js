@@ -25,6 +25,7 @@ const ARQUIVOS_DA_CARGA = [
     ["reciclagem", () => [recycleView]],
     ["refino-grau", () => [upgradesView, bindUpgrades]],
     ["reforma", () => [reformView]],
+    ["livros", () => [booksView]],
     ["guia", () => [guideView, richText, naviBtn]],
     ["telas", () => [setView, render, bindContent]],
 ];

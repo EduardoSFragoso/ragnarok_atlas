@@ -1,0 +1,373 @@
+{
+    "notas": [
+        "O sistema vive na biblioteca a leste de Prontera: entre pela entrada leste e use os VR-Books (/navi prt_elib 54/37); o balcão de trocas fica na entrada da biblioteca (/navi prt_elib 22/45). O livro 012 fica na estante do fundo (/navi prt_elib 72/53).",
+        "Para ler, é preciso estar em Base Nv. 100 ou mais. Ao terminar uma obra você ganha EXP, 1 {{Cartão de Leitura Completa (Livros Fantásticos)}} e 1 {{Marcador de Páginas (Livros Fantásticos)}}. O conteúdo é permanente, sem data de fim.",
+        "Nas releituras, a Pedra do Viajante dentro do livro dá 1 buff aleatório da lista abaixo usando Marcadores (o post da série 1 descreve 1 uso; o da série 4, 2 Marcadores — confirme in game). A fada do sumário Ink pula capítulos já lidos por 2 Marcadores por pulo (NPC 68008).",
+        "Os cartões de buff dos protagonistas (um por obra) dão 30 min de buff, com reuso após 30 min — e cooldown compartilhado entre toda a série: usar um cartão trava os outros.",
+        "Os minimis custam 100 Cartões de Leitura Completa + 50 Marcadores + 50 do souvenir da obra e são descritos pela editoria como a série de bonecos automáticos da Série Fantástica (fantasia/costume).",
+        "Os cartões de buff também são trocáveis: 10 Cartões de Leitura Completa, ou 10 Marcadores de Páginas, ou 20× do souvenir da obra."
+    ],
+    "obras": [
+        {
+            "catalogo": "001",
+            "serie": 1,
+            "titulo": "A Nobre de Colher de Ouro Quer Viver em Silêncio",
+            "personagens": [
+                "Agnes Rögenburg",
+                "Speka Terius",
+                "o Rei"
+            ],
+            "onde": "/navi prt_elib 54/37",
+            "quest": null,
+            "nota": "Romance de salão. Catalogação como 001 inferida (os posts não listam número por obra); o cartão de buff 001 existe desde a 1ª leva, junto com as obras da Agnes, Eisen, Elena e De Vries."
+        },
+        {
+            "catalogo": "002",
+            "serie": 1,
+            "titulo": "A Borboleta de Certa Cientista",
+            "personagens": [
+                "Eisen Werner",
+                "AI-Nabi"
+            ],
+            "onde": "/navi prt_elib 54/37",
+            "quest": null,
+            "nota": null
+        },
+        {
+            "catalogo": "003",
+            "serie": 1,
+            "titulo": "Elena Volkova, a Grande Chama",
+            "personagens": [
+                "Elena Volkova",
+                "Elumina"
+            ],
+            "onde": "/navi prt_elib 54/37",
+            "quest": null,
+            "nota": "Romance de guerra."
+        },
+        {
+            "catalogo": "004",
+            "serie": 1,
+            "titulo": "Plantas Ornamentais que Qualquer Um Cultiva",
+            "personagens": [
+                "De Vries"
+            ],
+            "onde": "/navi prt_elib 54/37",
+            "quest": null,
+            "nota": "Guia de cultivo do cientista e sua \"Poppo\"."
+        },
+        {
+            "catalogo": "005",
+            "serie": 3,
+            "titulo": "Eu e Eu",
+            "personagens": [
+                "Lehar"
+            ],
+            "onde": "/navi prt_elib 54/37",
+            "quest": 27011,
+            "nota": null
+        },
+        {
+            "catalogo": "006",
+            "serie": 2,
+            "titulo": "Obra culinária da Seyren (título de leitura incerta nos registros)",
+            "personagens": [
+                "Seyren Windsor"
+            ],
+            "onde": "/navi prt_elib 54/37",
+            "quest": null,
+            "nota": "O título coreano não teve leitura de alta confiança nos registros; a temática é culinária."
+        },
+        {
+            "catalogo": "007",
+            "serie": 2,
+            "titulo": "Criando um Angeling, Sonhando com um Poring",
+            "personagens": [
+                "Gularing"
+            ],
+            "onde": "/navi prt_elib 54/38",
+            "quest": null,
+            "nota": "Quest \"Pesquisa de Poring do Nilem [Livros Fantásticos 007]\" com o NPC na prt_elib 54,37."
+        },
+        {
+            "catalogo": "008",
+            "serie": 3,
+            "titulo": "Sou o Único Humano de Sangue Puro da Academia",
+            "personagens": [
+                "Evil"
+            ],
+            "onde": "/navi prt_elib 54/37",
+            "quest": null,
+            "nota": "Tem também uma versão \"edição livro proibido\" (금서판)."
+        },
+        {
+            "catalogo": "009",
+            "serie": 3,
+            "titulo": "Manual para Trabalhadores de Atendimento: Compêndio de Trabalho de Critura",
+            "personagens": [
+                "Marlbron"
+            ],
+            "onde": "/navi prt_elib 54/37",
+            "quest": null,
+            "nota": null
+        },
+        {
+            "catalogo": "012",
+            "serie": 4,
+            "titulo": "A Grande Aventura Além do Fim do Arco-íris",
+            "personagens": [
+                "Tilbi"
+            ],
+            "onde": "/navi prt_elib 72/53",
+            "quest": 27088,
+            "nota": "A aventura da pequena Tilbi atrás do Lago do Arco-íris, com desertos, montanhas nevadas e florestas no caminho."
+        }
+    ],
+    "moedas": [
+        {
+            "nome": "Cartão de Leitura Completa (Livros Fantásticos)",
+            "uso": "Moeda da loja de souvenirs (balcão da biblioteca)."
+        },
+        {
+            "nome": "Marcador de Páginas (Livros Fantásticos)",
+            "uso": "Ativa buffs na Pedra do Viajante e pula capítulos com a fada Ink (2 por pulo)."
+        }
+    ],
+    "buffs": [
+        {
+            "efeito": "Velocidade de movimento aumentada",
+            "duracao": "60 s"
+        },
+        {
+            "efeito": "Velocidade de ataque (ASPD) aumentada",
+            "duracao": "180 s"
+        },
+        {
+            "efeito": "HP máx. (MHP) aumentado",
+            "duracao": "60 s"
+        },
+        {
+            "efeito": "SP máx. (MSP) aumentado",
+            "duracao": "60 s"
+        },
+        {
+            "efeito": "Precisão (HIT) aumentada",
+            "duracao": "180 s"
+        },
+        {
+            "efeito": "DEF física aumentada",
+            "duracao": "180 s"
+        },
+        {
+            "efeito": "MDEF aumentada",
+            "duracao": "180 s"
+        }
+    ],
+    "cartoes": [
+        {
+            "catalogo": "001",
+            "nome": "Cartão de Buff dos Livros Fantásticos 001",
+            "buff": "Efeito não divulgado nos posts",
+            "souvenir": "Caderninho e Caneta-Tinteiro"
+        },
+        {
+            "catalogo": "002",
+            "nome": "Cartão de Buff dos Livros Fantásticos 002",
+            "buff": "Efeito não divulgado nos posts",
+            "souvenir": "Adesivo da Nabi"
+        },
+        {
+            "catalogo": "003",
+            "nome": "Cartão de Buff dos Livros Fantásticos 003",
+            "buff": "Efeito não divulgado nos posts",
+            "souvenir": "Punheira"
+        },
+        {
+            "catalogo": "004",
+            "nome": "Cartão de Buff dos Livros Fantásticos 004",
+            "buff": "Efeito não divulgado nos posts",
+            "souvenir": "Biscoito de Coração"
+        },
+        {
+            "catalogo": "005",
+            "nome": "Cartão de Buff dos Livros Fantásticos 005",
+            "buff": "ASPD +3 e chance de ataque guiado +10%",
+            "souvenir": "Espelho do Abismo"
+        },
+        {
+            "catalogo": "006",
+            "nome": "Cartão de Buff dos Livros Fantásticos 006",
+            "buff": "Todos os atributos básicos +5, ATK +2% e MATK +2%",
+            "souvenir": "Tábua com Machado Cravado"
+        },
+        {
+            "catalogo": "007",
+            "nome": "Cartão de Buff dos Livros Fantásticos 007",
+            "buff": "Dano mágico das propriedades Sombria, Sagrada, Água, Terra e Fogo +10%",
+            "souvenir": "Maçã Mordida"
+        },
+        {
+            "catalogo": "008",
+            "nome": "Cartão de Buff dos Livros Fantásticos 008",
+            "buff": "Dano físico e mágico contra humanoides +7%; dano recebido de humanoides −7%",
+            "souvenir": "Gravata Velha"
+        },
+        {
+            "catalogo": "009",
+            "nome": "Cartão de Buff dos Livros Fantásticos 009",
+            "buff": "DEF +400 e MDEF +300 (o post da série 4 lê MDEF +100; a série 3, +300)",
+            "souvenir": "Boneco da Academia Critura"
+        }
+    ],
+    "loja": [
+        {
+            "nome": "Poção de Crescimento da Fantasia",
+            "efeito": "+100.000 Base EXP; sobe no máximo 1 nível por poção"
+        },
+        {
+            "nome": "Poção de Crescimento de Classe da Fantasia",
+            "efeito": "+100.000 Job EXP; no máximo 1 level-up por poção; acima do Nv. 200 o efeito cai drasticamente"
+        },
+        {
+            "nome": "Asa de Borboleta Amarela",
+            "efeito": "Teleporta para as cidades de Rune-Midgard: Prontera, Geffen, Payon, Morroc, Al De Baran ou Alberta (a loja usa a variante de evento 12507; a variante comum 12451 tem os mesmos destinos)"
+        },
+        {
+            "nome": "Asa de Borboleta Verde",
+            "efeito": "Teleporta para cidades de Schwartzwald: Yuno, Lighthalzen, Einbroch e afins"
+        },
+        {
+            "nome": "Asa de Borboleta Vermelha",
+            "efeito": "Teleporta para Arunafeltz: Rachel e Veins"
+        },
+        {
+            "nome": "Asa de Borboleta Azul",
+            "efeito": "Teleporta para o Extremo Oriente: Ayothaya, Amatsu, Louyang e Gonryun"
+        },
+        {
+            "nome": "Pergaminho de Movimento (Conveniência)",
+            "efeito": "Teleporta para instalações de conveniência: Comodo, laboratório Regenschuh, local de refino de Prontera, campo de treino suburbano, biblioteca de Juno (transcendência) e outros"
+        },
+        {
+            "nome": "Pergaminho de Movimento (Área de Perigo)",
+            "efeito": "Teleporta para áreas de perigo: Torre do Relógio de Aldebaran, prisão subterrânea de Glast Heim, caverna de gelo de Rachel, Túnel Kamidal, Poços de Prontera, Lago do Abismo, minas de Einbech, Templo de Odin e outros"
+        },
+        {
+            "nome": "Caixa do Pergaminho da Ganância (Livros Fantásticos)",
+            "efeito": "Habilita 1 conjuração de Greed (recolhe os itens do chão ao redor); não funciona em cidade"
+        }
+    ],
+    "minimis": [
+        {
+            "nome": "Fantasia Mini Agnes",
+            "obra": "001",
+            "personagem": "Agnes Rögenburg",
+            "citacao": "\"Algo é suspeito, não?\"",
+            "extra": "Caderninho e Caneta-Tinteiro"
+        },
+        {
+            "nome": "Fantasia Mini Speka",
+            "obra": "001",
+            "personagem": "Speka Terius",
+            "citacao": "\"Tive que publicar com pseudônimo.\"",
+            "extra": "Chocolate de Laranja"
+        },
+        {
+            "nome": "Fantasia Mini Rei",
+            "obra": "001",
+            "personagem": "o Rei",
+            "citacao": "\"Tu virás comigo.\"",
+            "extra": "Bule e Xícara"
+        },
+        {
+            "nome": "Fantasia Mini Eisen Werner",
+            "obra": "002",
+            "personagem": "Eisen Werner",
+            "citacao": "\"Nabi, iniciando o registro.\"",
+            "extra": "Adesivo da Nabi"
+        },
+        {
+            "nome": "Fantasia Mini AI-Nabi",
+            "obra": "002",
+            "personagem": "AI-Nabi",
+            "citacao": "\"Miau! Buscando rota.\"",
+            "extra": "Adesivo da Nabi"
+        },
+        {
+            "nome": "Fantasia Mini Elena Volkova",
+            "obra": "003",
+            "personagem": "Elena Volkova",
+            "citacao": "\"Estou contando com vocês!\"",
+            "extra": "Punheira"
+        },
+        {
+            "nome": "Fantasia Mini Elumina",
+            "obra": "003",
+            "personagem": "Elumina",
+            "citacao": "\"Sei consertar máquinas, mas de magia eu também entendo.\"",
+            "extra": "Cubo de Metal"
+        },
+        {
+            "nome": "Fantasia Mini De Vries",
+            "obra": "004",
+            "personagem": "De Vries",
+            "citacao": "\"Poppo, a primavera não se dá assim.\"",
+            "extra": "Biscoito de Coração"
+        },
+        {
+            "nome": "Fantasia Mini Lehar",
+            "obra": "005",
+            "personagem": "Lehar",
+            "citacao": "\"Vou recolher tudo e queimar!!\"",
+            "extra": "Envelope Selado"
+        },
+        {
+            "nome": "Fantasia Mini Seyren",
+            "obra": "006",
+            "personagem": "Seyren Windsor",
+            "citacao": "\"Uma refeição calorosa digna de memória...\"",
+            "extra": "Tábua com Machado Cravado"
+        },
+        {
+            "nome": "Fantasia Mini Gularing",
+            "obra": "007",
+            "personagem": "Gularing",
+            "citacao": "\"Ahem. Vou ser um adulto notável!\"",
+            "extra": "Jellopy Pequenino"
+        },
+        {
+            "nome": "Fantasia Mini Angeling",
+            "obra": "007",
+            "personagem": "Gularing que virou Angeling",
+            "citacao": "\"Vou trilhar o caminho dos mais fortes...!\"",
+            "extra": "Jellopy Pequenino"
+        },
+        {
+            "nome": "Fantasia Mini Evil",
+            "obra": "008",
+            "personagem": "Evil",
+            "citacao": "\"Agora está seguro. É... hora de comer.\"",
+            "extra": "Garfo-Dedo"
+        },
+        {
+            "nome": "Fantasia Mini Marlbron",
+            "obra": "009",
+            "personagem": "Marlbron",
+            "citacao": "\"Vou trabalhar só até este ano e me demitir...\"",
+            "extra": null
+        },
+        {
+            "nome": "Fantasia Mini Tilbi Voadora",
+            "obra": "012",
+            "personagem": "Tilbi",
+            "citacao": "\"Aí, eu vooooou, a Tilbi voa!\"",
+            "extra": null
+        }
+    ],
+    "fontes": [
+        "Post de atualização do kRO de 26/04/2022 (série 1) e posts das séries 2 (17/08/2022), 3 (18/10/2022) e 4 (out/2023) — ro.gnjoy.com/news/update/View.asp?seq=269 e imagens oficiais do evento.",
+        "Fichas do Divine Pride abertas diretamente para cada ID citado nesta página.",
+        "Changelog do kRO de 17/08/2022 no fórum do Divine Pride (confirma as quests da série em prt_elib 54,37+).",
+        "Trechos marcados com leitura incerta nos registros originais tiveram os nomes conferidos com as fichas kROM do Divine Pride; os que continuam incertos aparecem com \"(?)\" nesta página."
+    ]
+}

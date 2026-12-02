@@ -293,6 +293,33 @@ describe("botão de idioma (js/i18n.js)", () => {
     });
 });
 
+describe("página Livros Fantásticos (js/livros.js)", () => {
+    test("renderiza em pt e troca para os dados EN com o idioma", async () => {
+        const s = await abrir({ acelerarTempo: 20 });
+        await esperar(50);
+        const doc = s.w.document;
+        s.ev("setView('livros')");
+        await esperar(80);
+        const texto = doc.querySelector("#content").textContent;
+        /* pt: cabeçalho, obras e minimis com links do whitelist. */
+        assert.match(texto, /Livros Fantásticos/);
+        assert.match(texto, /A Grande Aventura Além do Fim do Arco-íris/);
+        assert.match(doc.querySelector("#content").innerHTML, /divine-pride\.net\/database\/item\/101461/);
+        assert.match(doc.querySelector("#content").innerHTML, /assets\/icons\/410145\.png/);
+        /* EN: dados de data/en/livros_fantasticos.json + rótulos EN. */
+        doc.querySelector("#langToggle").click();
+        await esperar(80);
+        s.ev("setView('livros')");
+        await esperar(80);
+        const textoEn = doc.querySelector("#content").textContent;
+        assert.match(textoEn, /Fantastic Books/);
+        assert.match(textoEn, /The Great Adventure Beyond the Rainbow's End/);
+        assert.match(doc.querySelector("#content").innerHTML, /divine-pride\.net\/database\/item\/101461/);
+        doc.querySelector("#langToggle").click(); // deixa o estado pt para os testes seguintes
+        await esperar(80);
+    });
+});
+
 describe("guarda de carga (app.js)", () => {
     test("site completo: sem caixa de erro e com conteúdo", async () => {
         const s = await abrir();

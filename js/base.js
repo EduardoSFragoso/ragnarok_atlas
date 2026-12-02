@@ -9,6 +9,7 @@ const DATA_FILES = {
     reforma: "data/reforma_de_armas.json",
     itemIds: "data/itens_divine_pride.json",
     reformaPagina: "data/reforma_pagina.json",
+    livrosFantasticos: "data/livros_fantasticos.json",
     fides: "data/reforma_fides.json",
     guia: "data/guia_episodio.json",
     recompensas: "data/recompensas_episodio.json",

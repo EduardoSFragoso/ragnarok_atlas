@@ -34,6 +34,7 @@ O `index.html` carrega estes scripts, com `defer`, **nesta ordem** (eles são sc
 | 6   | `js/reciclagem.js`   | reciclagem do Ep. 19                                                                                                                                                            |
 | 7   | `js/refino-grau.js`  | páginas de Refinamento e Grau                                                                                                                                                   |
 | 8   | `js/reforma.js`      | página de Reforma e seções recolhíveis                                                                                                                                          |
+| 8b  | `js/livros.js`       | página Livros Fantásticos (VR-Books): obras, moedas, buffs, cartões, loja e minimis                                                                                             |
 | 9   | `js/guia.js`         | Guia de Episódio, `richText`, botão de copiar `/navi`                                                                                                                           |
 | 10  | `js/telas.js`        | navegação (`setView`), `render()`, eventos do conteúdo                                                                                                                          |
 | 11  | `js/ui.js`           | busca global, menu móvel, tema claro/escuro                                                                                                                                     |
@@ -206,6 +207,22 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   (validados por ID na raiz, não no sub).
 - `fmt()` formata números com o locale do idioma (`en-US`/`pt-BR`). Novos textos de interface devem usar `t()`,
   nunca string fixa em pt-BR.
+
+### 3.5b Página Livros Fantásticos — `data/livros_fantasticos.json` + `js/livros.js`
+
+- Página do sistema 환상총서 (VR-Books da biblioteca de Prontera, `prt_elib`): obras 001–009 e 012, moedas
+  ({{Cartão de Leitura Completa (Livros Fantásticos)}} 1000925 / {{Marcador de Páginas (Livros Fantásticos)}} 1000924),
+  buffs da Pedra do Viajante, cartões de buff por obra (101522–101525, 101705, 101706, 101834–101837), loja de
+  souvenirs e minimis (fantasias 410145+). Dados de posts de update do kRO (2022–2023) + fichas do Divine Pride.
+- View `js/livros.js` (`booksView`), registrada em `DATA_FILES` (`db.livrosFantasticos`), nav `data-view="livros"`,
+  card na visão geral e entrada na guarda de carga (`app.js`). Reaproveita `tbl`/`ths`/`trs`/`secH` (refino-grau),
+  `richText`/`naviBtn` (guia) e `fold` (reforma) — carregada após `reforma.js`.
+- **Nomes de item pt e EN desta página são traduções próprias** (conteúdo de kRO sem nome oficial no iRO/bRO);
+  EN no mapa `data/en/itens_divine_pride.json` (ex.: Fantasy Bookmark, Fantasy Series 001–009, Costume Mini …).
+  Souvenirs sem ficha indexada no Divine Pride ficam como texto puro (`livroItem()` no `js/livros.js` não linka
+  nome sem ID — evita busca vazia no DP). Ícones dos 46 itens novos baixados com `tools/baixar_icones.py`.
+- Formato `/navi`: o site exige `mapa x/y` — as coordenadas dos posts (`54,37`) foram convertidas (`/navi prt_elib 54/37`).
+- Teste novo em `tools/site.test.mjs` cobre a página em pt e EN (títulos, link de ID e ícone).
 
 ### 3.6 Injeção de HTML e API de DOM
 
