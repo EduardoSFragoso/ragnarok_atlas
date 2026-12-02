@@ -120,6 +120,10 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   de um erro distante. A caixa é montada com DOM puro, então funciona mesmo se o `base.js` ou o `dados.js` forem os
   ausentes. Ao **renomear ou mover** uma função de topo, atualize essa lista; ao **criar um script**, acrescente a
   entrada dele. O `npm run check` falha se a lista e os `js/*.js` do `index.html` divergirem.
+- **URL por guia (hash)**: `setView` grava `#<guia>` na URL (`history.pushState`) e a carga inicial de `app.js` abre
+  `viewDoHash() || "inicio"` — copiar a URL de uma guia reabre nela. `popstate` (voltar/avançar do navegador) troca de
+  guia quando o hash é válido; hash desconhecido é ignorado (fica na guia atual) e, na carga, cai no início.
+  `viewDoHash` valida contra os `data-view` do menu; estado fino (episódio do guia, filtros) não vai para a URL.
 
 ### 3.5 Idioma (pt/en) — js/i18n.js
 

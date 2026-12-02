@@ -345,3 +345,33 @@ describe("guarda de carga (app.js)", () => {
         assert.equal(caixa.querySelector("code").textContent, "data/");
     });
 });
+
+describe("url por guia (hash)", () => {
+    test("link com #guia abre direto na guia e mantém o hash", async () => {
+        const s = await abrir({ hash: "#guia" });
+        assert.equal(s.ev("currentView"), "guia");
+        assert.equal(s.w.location.hash, "#guia");
+        assert.equal(s.w.document.querySelector(".nav-link.active").dataset.view, "guia");
+    });
+
+    test("hash desconhecido cai na visão geral", async () => {
+        const s = await abrir({ hash: "#nao-existe" });
+        assert.equal(s.ev("currentView"), "inicio");
+        assert.equal(s.w.location.hash, "#inicio");
+    });
+
+    test("trocar de guia atualiza a URL; voltar do navegador retorna à guia anterior", async () => {
+        const s = await abrir();
+        assert.equal(s.w.location.hash, "#inicio");
+        s.ev("setView('livros')");
+        await esperar(50);
+        assert.equal(s.w.location.hash, "#livros");
+        s.ev("setView('guia')");
+        await esperar(50);
+        assert.equal(s.w.location.hash, "#guia");
+        s.w.history.back();
+        await esperar(50);
+        assert.equal(s.ev("currentView"), "livros");
+        assert.equal(s.w.location.hash, "#livros");
+    });
+});
