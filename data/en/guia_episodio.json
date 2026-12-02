@@ -4030,8 +4030,22 @@
                 "recompensa": "10 Snow Flower Petals",
                 "passos": [
                     {
-                        "texto": "Disguised, talk to Delfanagand, talk to the 3 Rgans in the incubatories (274/199, 274/256 and 220/279) and return.",
-                        "navi": "/navi jor_nest 239/239"
+                        "texto": "Disguised, talk to Delfanagand, then talk to the 3 Rgans in the incubatories and return.",
+                        "navi": "/navi jor_nest 239/239",
+                        "subpassos": [
+                            {
+                                "texto": "Rgan in the incubatory at jor_nest (274/199).",
+                                "navi": "/navi jor_nest 274/199"
+                            },
+                            {
+                                "texto": "Rgan in the incubatory at jor_nest (274/256).",
+                                "navi": "/navi jor_nest 274/256"
+                            },
+                            {
+                                "texto": "Rgan in the incubatory at jor_nest (220/279).",
+                                "navi": "/navi jor_nest 220/279"
+                            }
+                        ]
                     }
                 ],
                 "itens": []

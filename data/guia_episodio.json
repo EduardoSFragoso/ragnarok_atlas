@@ -4030,8 +4030,22 @@
         "recompensa": "10 Pétalas",
         "passos": [
           {
-            "texto": "Disfarçado, fale com Delfanagand, converse com os 3 Rgans nos incubatórios (274/199, 274/256 e 220/279) e retorne.",
-            "navi": "/navi jor_nest 239/239"
+            "texto": "Disfarçado, fale com Delfanagand, depois converse com os 3 Rgans nos incubatórios e retorne.",
+            "navi": "/navi jor_nest 239/239",
+            "subpassos": [
+              {
+                "texto": "Rgan no incubatório em jor_nest (274/199).",
+                "navi": "/navi jor_nest 274/199"
+              },
+              {
+                "texto": "Rgan no incubatório em jor_nest (274/256).",
+                "navi": "/navi jor_nest 274/256"
+              },
+              {
+                "texto": "Rgan no incubatório em jor_nest (220/279).",
+                "navi": "/navi jor_nest 220/279"
+              }
+            ]
           }
         ],
         "itens": []
