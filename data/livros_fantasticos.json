@@ -24,14 +24,14 @@
         {
             "catalogo": "002",
             "serie": 1,
-            "titulo": "A Borboleta de Certa Cientista",
+            "titulo": "O Registro de Fuga de Certo Cientista",
             "personagens": [
                 "Eisen Werner",
                 "AI-Nabi"
             ],
             "onde": "/navi prt_elib 54/37",
             "quest": null,
-            "nota": null
+            "nota": "Título oficial (kROM/iRO, item 101391 do livro-aluguel do relançamento de 2026): 어느 과학자의 탈출 기록 / A Scientist's Escape Record — 'O Registro de Fuga de Certo Cientista'. A leitura anterior, 'A Borboleta de Certa Cientista', não tinha fonte primária (provável influência do nome da AI-Nabi; 나비 significa 'borboleta')."
         },
         {
             "catalogo": "003",

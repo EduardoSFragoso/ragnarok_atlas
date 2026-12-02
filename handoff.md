@@ -243,6 +243,10 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   1000942, Bloody Sword 1000943, Old Dagger 1000944, Sloppy Glasses 1000947, Nillem Handmirror 1000949, Blacktea Tin
   1000953, Candy Pile 1000954 e "A Scientist's Escape Record" (id fora da faixa 1000924–1000956, localizar pela
   busca). Seguem sem correspondência na página: os extras das obras 009/012.
+- Título da obra 002 corrigido (2026-12-02): o item 101391 "Fantasy - A Scientist's Escape Record" (livro-aluguel do
+  relançamento do kRO em 2026-01-14; AOSNAME VR_Books001, desc "Fantasy Series-002") traz o título oficial
+  kROM 어느 과학자의 탈출 기록 / iRO "A Scientist's Escape Record". O título antigo da página, "A Borboleta de Certa
+  Cientista", era tradução própria sem fonte primária; a correção está registrada na `nota` da obra.
 - Formato `/navi`: o site exige `mapa x/y` — as coordenadas dos posts (`54,37`) foram convertidas (`/navi prt_elib 54/37`).
 - Teste novo em `tools/site.test.mjs` cobre a página em pt e EN (títulos, link de ID e ícone).
 

@@ -24,14 +24,14 @@
         {
             "catalogo": "002",
             "serie": 1,
-            "titulo": "A Certain Scientist's Butterfly",
+            "titulo": "A Scientist's Escape Record",
             "personagens": [
                 "Eisen Werner",
                 "AI-Nabi"
             ],
             "onde": "/navi prt_elib 54/37",
             "quest": null,
-            "nota": null
+            "nota": "Official title (kROM/iRO, item 101391 from the 2026 relaunch's rental book): 어느 과학자의 탈출 기록 / A Scientist's Escape Record. The earlier reading, 'A Certain Scientist's Butterfly', had no primary source (likely influenced by AI-Nabi's name; 나비 means 'butterfly')."
         },
         {
             "catalogo": "003",
