@@ -312,7 +312,7 @@ describe("página Livros Fantásticos (js/livros.js)", () => {
         s.ev("setView('livros')");
         await esperar(80);
         const textoEn = doc.querySelector("#content").textContent;
-        assert.match(textoEn, /Fantastic Books/);
+        assert.match(textoEn, /Fantasy Books/);
         assert.match(textoEn, /The Great Adventure Beyond the Rainbow's End/);
         assert.match(doc.querySelector("#content").innerHTML, /divine-pride\.net\/database\/item\/101461/);
         doc.querySelector("#langToggle").click(); // deixa o estado pt para os testes seguintes

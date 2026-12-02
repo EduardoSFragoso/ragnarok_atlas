@@ -35,7 +35,12 @@ function livroObras() {
         .filter((o) => o.nota)
         .map((o) => `<p class="table-search-note"><b>${esc(o.catalogo)}</b> — ${esc(o.nota)}</p>`)
         .join("");
-    return tbl(ths(cols.map(([, r]) => esc(r))), trs(linhas), "grouped-table align-top") + notas;
+    const blocoNotas = notas
+        ? `<div class="section-heading"><div><h2>${esc(t("livros.notasH"))}</h2></div></div>` +
+          `<p class="table-search-note">${esc(t("livros.notasP"))}</p>` +
+          notas
+        : "";
+    return tbl(ths(cols.map(([, r]) => esc(r))), trs(linhas), "grouped-table align-top") + blocoNotas;
 }
 
 function livroMoedasEBuffs() {

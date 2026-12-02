@@ -210,10 +210,15 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
 
 ### 3.5b Página Livros Fantásticos — `data/livros_fantasticos.json` + `js/livros.js`
 
-- Página do sistema 환상총서 (VR-Books da biblioteca de Prontera, `prt_elib`): obras 001–009 e 012, moedas
+- Página do sistema 환상총서 (VR-Books da biblioteca de Prontera, `prt_elib`): obras 001–012 (catálogo completo —
+  as collabs LAVA e Sonic ocupam 010/011 por inferência de encaixe, ver `nota` delas), moedas
   ({{Cartão de Leitura Completa (Livros Fantásticos)}} 1000925 / {{Marcador de Páginas (Livros Fantásticos)}} 1000924),
-  buffs da Pedra do Viajante, cartões de buff por obra (101522–101525, 101705, 101706, 101834–101837), loja de
-  souvenirs e minimis (fantasias 410145+). Dados de posts de update do kRO (2022–2023) + fichas do Divine Pride.
+  buffs da Pedra do Viajante, cartões de buff por obra (101522–101525, 101705, 101706, 101834–101837; efeitos dos
+  001–004 extraídos do Divine Pride — a 003 diverge: iRO +5% × kRO +10%), loja de souvenirs e minimis
+  (fantasias 410145+). Dados de posts de update do kRO (2022–2024) + fichas do Divine Pride.
+- Nome em EN: **Fantasy Books** (i18n `nav/crumb/card/livros.h`); pt mantém "Livros Fantásticos". O bloco de
+  `nota`s das obras renderiza com cabeçalho próprio ("Notas de catalogação") — são ressalvas de pesquisa, não
+  informação oficial.
 - View `js/livros.js` (`booksView`), registrada em `DATA_FILES` (`db.livrosFantasticos`), nav `data-view="livros"`,
   card na visão geral e entrada na guarda de carga (`app.js`). Reaproveita `tbl`/`ths`/`trs`/`secH` (refino-grau),
   `richText`/`naviBtn` (guia) e `fold` (reforma) — carregada após `reforma.js`.
