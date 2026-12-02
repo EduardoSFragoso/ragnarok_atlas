@@ -83,10 +83,16 @@ function epSwitcher() {
 function stepList(list) {
     return list
         .map((p, i) => {
-            /* Subpassos são itens de segundo nível, cada um com seu botão de navi. */
+            /* Subpassos são itens de segundo nível; o texto passa por richText,
+               então um /navi embutido no texto vira chip clicável — nesse caso o
+               botão do campo navi é omitido para não duplicar. */
             const subs = p.subpassos?.length
                 ? `<ul class="step-sublist">${p.subpassos
-                      .map((s) => `<li><span class="step-text">${esc(s.texto)}</span>${naviBtn(s.navi)}</li>`)
+                      .map(
+                          (s) =>
+                              `<li><span class="step-text">${richText(s.texto)}</span>` +
+                              `${/\/navi\s/.test(s.texto) ? "" : naviBtn(s.navi)}</li>`
+                      )
                       .join("")}</ul>`
                 : "";
             return (

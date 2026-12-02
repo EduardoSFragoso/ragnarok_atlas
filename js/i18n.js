@@ -627,6 +627,9 @@ const UI = {
             "Bonecos automáticos dos protagonistas: 100 Cartões de Leitura Completa + 50 Marcadores de Páginas + 50 do souvenir da obra.",
         "livros.minimisNota": "Souvenirs sem ficha indexada no Divine Pride aparecem como texto puro.",
         "livros.extraIndefinido": "souvenir não identificado nos registros",
+        "livros.collab": "Collab",
+        "livros.legendaSeries":
+            "Série 1: 001–004 · Série 2: 006–007 · Série 3: 005, 008 e 009 · Série 4: 012 · Collab: 010 e 011. O asterisco (*) indica a série de cada item.",
         "livros.colFantasia": "Fantasia",
         "livros.colPersonagem": "Obra / personagem",
         "livros.colCitacao": "Citação",
@@ -1291,6 +1294,9 @@ const UI = {
             "Automaton dolls of the protagonists: 100 Reading Completion Cards + 50 Bookmarks + 50 of the story's souvenir.",
         "livros.minimisNota": "Souvenirs without an indexed Divine Pride entry appear as plain text.",
         "livros.extraIndefinido": "souvenir not identified in the records",
+        "livros.collab": "Collab",
+        "livros.legendaSeries":
+            "Series 1: 001–004 · Series 2: 006–007 · Series 3: 005, 008 and 009 · Series 4: 012 · Collab: 010 and 011. The asterisk (*) marks each item's series.",
         "livros.colFantasia": "Costume",
         "livros.colPersonagem": "Story / character",
         "livros.colCitacao": "Quote",
