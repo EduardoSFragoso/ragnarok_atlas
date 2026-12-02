@@ -104,7 +104,7 @@
         {
             "catalogo": "009",
             "serie": 3,
-            "titulo": "Guide for Front-Desk Workers: Critura Work Compendium",
+            "titulo": "Guide for Front-Desk Workers: Criatura Work Compendium",
             "personagens": [
                 "Marlbron"
             ],
@@ -246,7 +246,7 @@
             "catalogo": "009",
             "nome": "Fantasy Series 009",
             "buff": "DEF +400 and MDEF +100",
-            "souvenir": "Critura Academy Doll"
+            "souvenir": "Criatura Academy Doll"
         }
     ],
     "loja": [
