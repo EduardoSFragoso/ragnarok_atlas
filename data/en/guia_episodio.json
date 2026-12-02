@@ -558,21 +558,21 @@
                     "diarias": [
                         {
                             "nome": "Emergency: Sauces",
-                            "tarefa": "Pick up each ingredient from the kitchen NPCs according to the Sauce Master's hints (he asks for 4) and hand them over",
+                            "tarefa": "Pick up each ingredient from the kitchen NPCs according to the Sauce Master's hints (he asks for 4) and hand them over · /navi prt_cas 319/211",
                             "itens": "",
                             "recompensa": "4 Honor Marks",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Cozinha#Emerg.C3.AAnca:_Molhos"
                         },
                         {
                             "nome": "Emergency: Grifo Grelhado",
-                            "tarefa": "Talk to the Chef Mestra (308/200), assemble the dish between the cooks (314/199) and hand it to the Grifo Grelhado (361/124)",
+                            "tarefa": "Talk to the Chef Mestra /navi prt_cas 308/200, assemble the dish between the cooks /navi prt_cas 314/199 and hand it to the Grifo Grelhado /navi prt_cas 361/124",
                             "itens": "",
                             "recompensa": "4 Honor Marks",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Cozinha#Emerg.C3.AAnca:_Grifo_Grelhado"
                         },
                         {
                             "nome": "Emergency: Dirty Dishes",
-                            "tarefa": "Collect 15 Pratos Luxuosos by eliminating the Pratos Luxuosos of the Dining Room (370/170) and hand them to the Dishwasher",
+                            "tarefa": "Collect 15 Pratos Luxuosos by eliminating the Pratos Luxuosos of the Dining Room /navi prt_cas 370/170 and hand them to the Dishwasher · /navi prt_cas 302/204",
                             "itens": "",
                             "recompensa": "4 Honor Marks",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Cozinha#Emerg.C3.AAnca:_Lou.C3.A7a_Suja"
@@ -584,7 +584,7 @@
                     "diarias": [
                         {
                             "nome": "Agnes's Dress (Os Lugenburg)",
-                            "tarefa": "Hand Agnes the material of the dress drawn in the dialogue (table below)",
+                            "tarefa": "Hand Agnes the material of the dress drawn in the dialogue (table below) · /navi prt_cas_q 96/184",
                             "itens": "Depending on the dress",
                             "recompensa": "4 Honor Marks",
                             "linkBrowiki": "https://browiki.org/wiki/As_Fam%C3%ADlias_Reais#Os_Lugenburg",
@@ -623,14 +623,14 @@
                         },
                         {
                             "nome": "The Wigners' Maid (Today I feel…)",
-                            "tarefa": "Collect 15 Pedra do Mar by hunting Medusas and hand 15 Pedra do Mar + 1 Rosa Eterna to the kitchen Maid (322/216), then return to Jurgen",
+                            "tarefa": "Collect 15 Pedra do Mar by hunting Medusas and hand 15 Pedra do Mar + 1 Rosa Eterna to the kitchen Maid /navi prt_cas 322/216, then return to Jurgen · /navi prt_cas_q 94/9",
                             "itens": "15 × {{Pedra do Mar}} · 1 × {{Rosa Eterna}}",
                             "recompensa": "4 Honor Marks",
                             "linkBrowiki": "https://browiki.org/wiki/As_Fam%C3%ADlias_Reais#Os_Wigner"
                         },
                         {
                             "nome": "Warrior's Discipline (Os Richard)",
-                            "tarefa": "Hunt 50 level 140+ monsters of the race drawn by the Butler (demi-human, brute, insect, fish, plant, demon, angel, undead, formless; the Dragon race has no monsters at the requested level — do not pick it)",
+                            "tarefa": "Hunt 50 level 140+ monsters of the race drawn by the Butler (demi-human, brute, insect, fish, plant, demon, angel, undead, formless; the Dragon race has no monsters at the requested level — do not pick it) · /navi prt_cas_q 80/80",
                             "itens": "",
                             "recompensa": "4 Honor Marks",
                             "linkBrowiki": "https://browiki.org/wiki/As_Fam%C3%ADlias_Reais#Os_Richard"
@@ -642,47 +642,47 @@
                     "diarias": [
                         {
                             "nome": "Old Friend",
-                            "tarefa": "Find the Forma Escura on the map, receive the Carta do Prisioneiro and return it to the Prisoner (243/259)",
+                            "tarefa": "Find the Forma Escura on the map, receive the Carta do Prisioneiro and return it to the Prisoner /navi prt_prison 243/259",
                             "itens": "",
                             "recompensa": "4 Honor Marks",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Pris%C3%A3o#Velho_Amigo",
                             "detalhes": [
                                 "Talk to Prisoner 243AD265 /navi prt_prison 243/259.",
-                                "Find the Forma Escura at one of the spots: prt_prison 167/81, 203/213, 161/224, 153/173 or 205/138; talk to it until you receive the Carta do Prisioneiro (if it is not at the spot, try another).",
+                                "Find the Forma Escura at one of the spots: /navi prt_prison 167/81, /navi prt_prison 203/213, /navi prt_prison 161/224, /navi prt_prison 153/173 or /navi prt_prison 205/138; talk to it until you receive the Carta do Prisioneiro (if it is not at the spot, try another).",
                                 "Hand the Carta do Prisioneiro to the Prisoner to receive the reward."
                             ]
                         },
                         {
                             "nome": "Vampiric Favor",
-                            "tarefa": "Collect 20 Olho de Sangue by hunting Observador and hand them to the Prisoner (268/188)",
+                            "tarefa": "Collect 20 Olho de Sangue by hunting Observador and hand them to the Prisoner /navi prt_prison 268/188",
                             "itens": "20 × {{Olho de Sangue}}",
                             "recompensa": "4 Honor Marks",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Pris%C3%A3o#Favor_Vampiresco"
                         },
                         {
                             "nome": "Improving the Quarters",
-                            "tarefa": "Clean the Trash Piles scattered around the map until the dialogue allows returning to the Female Prisoner (260/153)",
+                            "tarefa": "Clean the Trash Piles scattered around the map until the dialogue allows returning to the Female Prisoner /navi prt_prison 260/153",
                             "itens": "",
                             "recompensa": "4 Honor Marks",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Pris%C3%A3o#Melhorando_o_Ambiente"
                         },
                         {
                             "nome": "Collecting Light",
-                            "tarefa": "Collect 1 Luz Flamejante by clicking the Torches scattered around the map and hand it to the Prisoner (101/71)",
+                            "tarefa": "Collect 1 Luz Flamejante by clicking the Torches scattered around the map and hand it to the Prisoner /navi prt_prison 101/71",
                             "itens": "1 × {{Luz Flamejante}}",
                             "recompensa": "4 Honor Marks",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Pris%C3%A3o#Coleta_de_Luz"
                         },
                         {
                             "nome": "Excess Humidity",
-                            "tarefa": "Collect 20 {{Desumidificador}} by hunting Lobo de Gelo and hand them to the Female Prisoner (111/187)",
+                            "tarefa": "Collect 20 {{Desumidificador}} by hunting Lobo de Gelo and hand them to the Female Prisoner /navi prt_prison 111/187",
                             "itens": "20 × {{Desumidificador}}",
                             "recompensa": "4 Honor Marks",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Pris%C3%A3o#Umidade_em_Excesso"
                         },
                         {
                             "nome": "Controlling the Darkness",
-                            "tarefa": "Hand any flower to the Prisoner (98/215) until one is accepted — the rejected flower is consumed (chances in the table below)",
+                            "tarefa": "Hand any flower to the Prisoner /navi prt_prison 98/215 until one is accepted — the rejected flower is consumed (chances in the table below)",
                             "itens": "Flowers",
                             "recompensa": "4 Honor Marks",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Pris%C3%A3o#Controlando_a_Escurid.C3.A3o",
@@ -713,7 +713,7 @@
                         },
                         {
                             "nome": "Hey, Hornhead",
-                            "tarefa": "Collect 20 Lixa by hunting Tappy and hand it to the Prisoner (54/118)",
+                            "tarefa": "Collect 20 Lixa by hunting Tappy and hand it to the Prisoner /navi prt_prison 54/118",
                             "itens": "20 × {{Lixa}}",
                             "recompensa": "4 Honor Marks",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Pris%C3%A3o#Ei_Chifrudo"
@@ -725,7 +725,7 @@
                     "diarias": [
                         {
                             "nome": "Ymir's Room — repeat",
-                            "tarefa": "Talk to Friedrich S. Heine (prt_cas_q 21/83) and redo the Ymir's Room instance; access through the Memorial (Valet Belle → Nillem → Time Machine, or Observer Terketh)",
+                            "tarefa": "Talk to Friedrich S. Heine /navi prt_cas_q 21/83 and redo the Ymir's Room instance; access through the Memorial (Valet Belle → Nillem → Time Machine, or Observer Terketh)",
                             "itens": "",
                             "recompensa": "10 Honor Marks",
                             "obs": "- Instance with a 16 h cooldown\n- The 1st completion, during the story, pays 30 Honor Marks.",
@@ -1179,21 +1179,21 @@
                     "diarias": [
                         {
                             "nome": "Rebelião Weaponsmith",
-                            "tarefa": "Hand Rachel Smith the material of the day (5 Iron, 2 Oridecon or 2 Elunium); the 1st time includes taking the Revólver de Rachel to the Blacksmith",
+                            "tarefa": "Hand Rachel Smith the material of the day (5 Iron, 2 Oridecon or 2 Elunium); the 1st time includes taking the Revólver de Rachel to the Blacksmith · /navi rebel_in 88/51",
                             "itens": "5 × {{Iron}} or 2 × {{Oridecon}} or 2 × {{Elunium}}",
                             "recompensa": "3 Brasões de Honra · (1st time: 10 Brasões)",
                             "linkBrowiki": "https://browiki.org/wiki/Clana_Nemieri#Armeira_da_Rebeli.C3.A3o"
                         },
                         {
                             "nome": "Flyer Day",
-                            "tarefa": "Distribute the 3 Shop Flyers among Sleepy Old Woman (einbech 170/143), Tired Man (71/168) and Tired Old Man (79/100)",
+                            "tarefa": "Distribute the 3 Shop Flyers among Sleepy Old Woman /navi einbech 170/143, Tired Man /navi einbech 71/168 and Tired Old Man /navi einbech 79/100",
                             "itens": "",
                             "recompensa": "3 Brasões de Honra · (1st time: 10 Brasões)",
                             "linkBrowiki": "https://browiki.org/wiki/Clana_Nemieri#Dia_de_Panfletagem"
                         },
                         {
                             "nome": "Gesture of Affection",
-                            "tarefa": "Take 3 {{Pedaço de Papel}} to the Flower Girl (einbroch 168/160), receive the Ceremonial Bouquet and leave it at the Great Tree (163/152)",
+                            "tarefa": "Take 3 {{Pedaço de Papel}} to the Flower Girl /navi einbroch 168/160, receive the Ceremonial Bouquet and leave it at the Great Tree /navi einbroch 163/152",
                             "itens": "3 × {{Pedaço de Papel}}",
                             "recompensa": "3 Brasões de Honra · (1st time: 10 Brasões)",
                             "linkBrowiki": "https://browiki.org/wiki/Clana_Nemieri#Gesto_de_Carinho"
@@ -1227,7 +1227,7 @@
                         },
                         {
                             "nome": "Milo's Requests — Veterans' Snack",
-                            "tarefa": "Hand 1 cooking dish to Milo River: {{Chá de Ervas com Uvas}}, {{Chá Vermelho de Outono}}, {{Chá de Ervas e Mel}}, {{Mousse de Chocolate}} or {{Salada de Frutas}}",
+                            "tarefa": "Hand 1 cooking dish to Milo River: {{Chá de Ervas com Uvas}}, {{Chá Vermelho de Outono}}, {{Chá de Ervas e Mel}}, {{Mousse de Chocolate}} or {{Salada de Frutas}} · /navi rebel_in 108/27",
                             "itens": "1 cooking dish",
                             "recompensa": "3 Brasões de Honra",
                             "linkBrowiki": "https://browiki.org/wiki/Clana_Nemieri#Pedidos_de_Milo",
@@ -1235,7 +1235,7 @@
                         },
                         {
                             "nome": "Milo's Requests — Lost Cat",
-                            "tarefa": "Use the Anchova Crocante given by the quest itself to find Charity at one of the Empty Benches of einbech (257/100, 34/209, 144/98 or 244/129)",
+                            "tarefa": "Use the Anchova Crocante given by the quest itself to find Charity at one of the Empty Benches of einbech (/navi einbech 257/100, /navi einbech 34/209, /navi einbech 144/98 or /navi einbech 244/129) · /navi rebel_in 108/27",
                             "itens": "",
                             "recompensa": "3 Brasões de Honra · (1st time: 10 Brasões)",
                             "linkBrowiki": "https://browiki.org/wiki/Clana_Nemieri#Pedidos_de_Milo"
@@ -1248,14 +1248,14 @@
                             "linkBrowiki": "https://browiki.org/wiki/Clana_Nemieri#Recuperando_Armas",
                             "detalhes": [
                                 "Agree to help the Boss behind the Clana Nemieri counter.",
-                                "The sand piles in ein_fild09 have 10 possible spots: 135/305, 255/282, 335/239, 332/216, 256/320, 127/276, 164/290, 103/352, 70/175 and 71/106.",
+                                "The sand piles in ein_fild09 have 10 possible spots: /navi ein_fild09 135/305, /navi ein_fild09 255/282, /navi ein_fild09 335/239, /navi ein_fild09 332/216, /navi ein_fild09 256/320, /navi ein_fild09 127/276, /navi ein_fild09 164/290, /navi ein_fild09 103/352, /navi ein_fild09 70/175 and /navi ein_fild09 71/106.",
                                 "Collect 3 Resto de Arma Quebrada and eliminate the 5 Rancores de Arma summoned at the piles.",
                                 "Return to the Boss to receive the reward."
                             ]
                         },
                         {
                             "nome": "Elena's Challenge",
-                            "tarefa": "Defeat Elena Bolkova in the arena within 2 minutes (Archbishops and transcendent classes: 1,300 HP); enter by clicking the chat and leave by talking to Sorita Doritas",
+                            "tarefa": "Defeat Elena Bolkova in the arena within 2 minutes (Archbishops and transcendent classes: 1,300 HP); enter by clicking the chat /navi rebel_in 69/78 and leave by talking to Sorita Doritas",
                             "itens": "",
                             "recompensa": "3 Brasões de Honra",
                             "linkBrowiki": "https://browiki.org/wiki/Clana_Nemieri#Desafio_de_Elena",
@@ -1263,21 +1263,21 @@
                         },
                         {
                             "nome": "Party: Dien's Tea",
-                            "tarefa": "Eliminate 1 Malícia at the Military Base; the Chá Sofisicado goes straight to your inventory with the quest active",
+                            "tarefa": "Eliminate 1 Malícia at the Military Base; the Chá Sofisicado goes straight to your inventory with the quest active · /navi rebel_in 123/41",
                             "itens": "",
                             "recompensa": "3 Brasões de Honra",
                             "linkBrowiki": "https://browiki.org/wiki/Clana_Nemieri#Festa_das_Idosas"
                         },
                         {
                             "nome": "Party: Ridsh's Letter",
-                            "tarefa": "Eliminate Giant Heart Hunters until you get 1 Carta Antiga (goes straight to your inventory with the quest active)",
+                            "tarefa": "Eliminate Giant Heart Hunters until you get 1 Carta Antiga (goes straight to your inventory with the quest active) · /navi rebel_in 123/41",
                             "itens": "",
                             "recompensa": "3 Brasões de Honra",
                             "linkBrowiki": "https://browiki.org/wiki/Clana_Nemieri#Festa_das_Idosas"
                         },
                         {
                             "nome": "Party: Cotnes' Rings",
-                            "tarefa": "Eliminate 5 Heart Hunters; the Anéis Brilhantes go straight to your inventory with the quest active",
+                            "tarefa": "Eliminate 5 Heart Hunters; the Anéis Brilhantes go straight to your inventory with the quest active · /navi rebel_in 123/41",
                             "itens": "",
                             "recompensa": "3 Brasões de Honra",
                             "linkBrowiki": "https://browiki.org/wiki/Clana_Nemieri#Festa_das_Idosas"
@@ -1289,7 +1289,7 @@
                     "diarias": [
                         {
                             "nome": "Lukie's Quests — Eliminate Fofinho",
-                            "tarefa": "Defeat 1 Fofinho in Laboratório Werner's battle mode (reserved with Lukie, que_swat 150/58)",
+                            "tarefa": "Defeat 1 Fofinho in Laboratório Werner's battle mode (reserved with Lukie, /navi que_swat 150/58)",
                             "itens": "",
                             "recompensa": "3 Brasões de Honra",
                             "linkBrowiki": "https://browiki.org/wiki/Clana_Nemieri#Miss.C3.B5es_de_Lukie",
@@ -1297,7 +1297,7 @@
                         },
                         {
                             "nome": "Lukie's Quests — Eliminate YSF01",
-                            "tarefa": "Defeat 1 YSF01 in Laboratório Werner's story mode",
+                            "tarefa": "Defeat 1 YSF01 in Laboratório Werner's story mode · /navi que_swat 150/58",
                             "itens": "",
                             "recompensa": "3 Brasões de Honra",
                             "linkBrowiki": "https://browiki.org/wiki/Clana_Nemieri#Miss.C3.B5es_de_Lukie",
@@ -1311,7 +1311,7 @@
                             "linkBrowiki": "https://browiki.org/wiki/Clana_Nemieri#Pesquisadores_Escondidos",
                             "detalhes": [
                                 "Help Philophontess at the Military Base /navi que_swat 145/57.",
-                                "In Laboratório Werner (slabw01): Suspicious Cabinet 235/137 and 254/131; Suspicious Recess 247/111 and 255/63; Suspicious Desk 179/58; Suspicious Tube 143/100; Suspicious Shelf 247/34; Suspicious Trash Bin 231/125.",
+                                "In Laboratório Werner (slabw01): Suspicious Cabinet /navi slabw01 235/137 and /navi slabw01 254/131; Suspicious Recess /navi slabw01 247/111 and /navi slabw01 255/63; Suspicious Desk /navi slabw01 179/58; Suspicious Tube /navi slabw01 143/100; Suspicious Shelf /navi slabw01 247/34; Suspicious Trash Bin /navi slabw01 231/125.",
                                 "Find 3 Researchers to receive the reward."
                             ]
                         },
@@ -1737,21 +1737,21 @@
                     "diarias": [
                         {
                             "nome": "Working on the Farm",
-                            "tarefa": "Help the Farmer: perform the requested action (remove aphids, remove weeds or fertilize) on the 3 crops of the map — Pumpkin, Grape and Bean (the farthest one) — and return",
+                            "tarefa": "Help the Farmer: perform the requested action (remove aphids, remove weeds or fertilize) on the 3 crops of the map — Pumpkin, Grape and Bean (the farthest one) — and return · /navi sp_cor 246/97",
                             "itens": "",
                             "recompensa": "1 Cor Core · 5 Chips Misteriosos",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_no_Distrito#Trabalhando_na_Fazenda"
                         },
                         {
                             "nome": "Hunt the Hunters",
-                            "tarefa": "Eliminate 15 Bellare and 15 Sanare in the OS District",
+                            "tarefa": "Eliminate 15 Bellare and 15 Sanare in the OS District · /navi sp_cor 155/94",
                             "itens": "",
                             "recompensa": "1 Cor Core · 5 Chips Misteriosos",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_no_Distrito#Ca.C3.A7a_aos_Ca.C3.A7adores"
                         },
                         {
                             "nome": "Morning",
-                            "tarefa": "Dig near the NPC in Rudus and hand over 10 of the day's food (the food is the same for the whole server)",
+                            "tarefa": "Dig near the NPC in Rudus and hand over 10 of the day's food (the food is the same for the whole server) · /navi sp_rudus 130/200",
                             "itens": "10 of: {{Jellopy}} · {{Tree Root}} · {{Grasshopper's Leg}} · {{Clover}} · {{Feather of Birds}} · {{Rat Tail}} · {{Venom Canine}} · {{Yoyo Tail}} · {{Tooth of Bat}} · {{Bear's Footskin}}",
                             "recompensa": "1 Cor Core · 5 Chips Misteriosos",
                             "obs": "- Intimacy: every 10 levels the Morning may ask for 1 Pet Egg (Poring, Picky, Rocker or Lunatic)\n- The eggs requested by the intimacy letters (Poring 5 · Rocker 4 · Picky 3 · Lunatic 6) also pay Cor Core.",
@@ -1759,7 +1759,7 @@
                         },
                         {
                             "nome": "Rest in Peace",
-                            "tarefa": "Eliminate 20 Dolor in Rudus and collect 10 {{Identification Bracelet}}",
+                            "tarefa": "Eliminate 20 Dolor in Rudus and collect 10 {{Identification Bracelet}} · /navi sp_cor 135/147",
                             "itens": "10 × {{Identification Bracelet}}",
                             "recompensa": "1 Cor Core · 5 Chips Misteriosos",
                             "obs": "Prerequisite: Looking for Patrick",
@@ -1772,14 +1772,14 @@
                     "diarias": [
                         {
                             "nome": "OS Quest",
-                            "tarefa": "OS District instance",
+                            "tarefa": "OS District instance · /navi sp_cor 164/56",
                             "itens": "",
                             "recompensa": "Random: 1 Broken Weapon or 1 Cor Core + 5 Chips Misteriosos",
                             "linkBrowiki": "https://browiki.org/wiki/Ocupa%C3%A7%C3%A3o_OS"
                         },
                         {
                             "nome": "COR Memorial",
-                            "tarefa": "Instance unlocked at the end of the episode story",
+                            "tarefa": "Instance unlocked at the end of the episode story · /navi sp_cor 113/130",
                             "itens": "",
                             "recompensa": "Random: 1 Broken Weapon or 1 Cor Core + 5 Chips Misteriosos",
                             "linkBrowiki": "https://browiki.org/wiki/Memorial_COR"
@@ -2276,49 +2276,49 @@
                     "diarias": [
                         {
                             "nome": "Transmitter with No Signal",
-                            "tarefa": "Collect 10 Robot Communication Chip (they go straight to your inventory when you defeat Beta Quebrada)",
+                            "tarefa": "Collect 10 Robot Communication Chip (they go straight to your inventory when you defeat Beta Quebrada) · /navi ba_maison 74/150",
                             "itens": "10 × {{Robot Communication Chip}}",
                             "recompensa": "2 Barmeal Ticket",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Mans%C3%A3o#Transmissor_sem_Sinal"
                         },
                         {
                             "nome": "Sewer Cleanup",
-                            "tarefa": "Eliminate 44 Cachoeira Poluída, 44 Cãibra Poluída and 44 Venenum Poluída",
+                            "tarefa": "Eliminate 44 Cachoeira Poluída, 44 Cãibra Poluída and 44 Venenum Poluída · /navi ba_in01 22/326",
                             "itens": "",
                             "recompensa": "2 Barmeal Ticket",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Mans%C3%A3o#Faxina_no_Esgoto"
                         },
                         {
                             "nome": "Power Plant Cleanup",
-                            "tarefa": "Eliminate 44 Bellare Elite, 44 Dolor Viciada and 44 Magia Libertada",
+                            "tarefa": "Eliminate 44 Bellare Elite, 44 Dolor Viciada and 44 Magia Libertada · /navi ba_in01 22/326",
                             "itens": "",
                             "recompensa": "2 Barmeal Ticket",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Mans%C3%A3o#Faxina_na_Usina"
                         },
                         {
                             "nome": "Playing with Pitayas",
-                            "tarefa": "Eliminate 20 Pitayas of the day's random color (Yellow, Blue, Red, Purple or Green)",
+                            "tarefa": "Eliminate 20 Pitayas of the day's random color (Yellow, Blue, Red, Purple or Green) · /navi ba_maison 306/206",
                             "itens": "",
                             "recompensa": "2 Barmeal Ticket",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Mans%C3%A3o#Brincando_com_Pitayas"
                         },
                         {
                             "nome": "Bioelectronic Interference (Lv. 180+)",
-                            "tarefa": "Collect 10 {{Potato Chip}}",
+                            "tarefa": "Collect 10 {{Potato Chip}} · /navi ba_maison 79/278",
                             "itens": "10 × {{Potato Chip}}",
                             "recompensa": "1 Barmeal Ticket",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Mans%C3%A3o#Interfer.C3.AAncia_Bioeletr.C3.B4nica"
                         },
                         {
                             "nome": "Collecting Scrap",
-                            "tarefa": "Eliminate 20 Partes de Guardião",
+                            "tarefa": "Eliminate 20 Partes de Guardião · /navi ba_maison 70/145",
                             "itens": "",
                             "recompensa": "2 Barmeal Ticket",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Mans%C3%A3o#Coletando_Sucata"
                         },
                         {
                             "nome": "Collecting Cores",
-                            "tarefa": "Collect 10 {{Broken Robot Core}}",
+                            "tarefa": "Collect 10 {{Broken Robot Core}} · /navi ba_in01 28/255",
                             "itens": "10 × {{Broken Robot Core}}",
                             "recompensa": "2 Barmeal Ticket",
                             "obs": "Requirement: Talk to Sweetie side quest"
@@ -2330,7 +2330,7 @@
                     "diarias": [
                         {
                             "nome": "Library Cleanup",
-                            "tarefa": "Eliminate 20 Traça-de-Livro",
+                            "tarefa": "Eliminate 20 Traça-de-Livro · /navi ba_lib 157/19",
                             "itens": "",
                             "recompensa": "2 Barmeal Ticket",
                             "obs": "Prerequisite: Silence in the Library",
@@ -2338,7 +2338,7 @@
                         },
                         {
                             "nome": "Organizing Books",
-                            "tarefa": "Eliminate 20 Grimório Errante",
+                            "tarefa": "Eliminate 20 Grimório Errante · /navi ba_lib 157/19",
                             "itens": "",
                             "recompensa": "2 Barmeal Ticket",
                             "obs": "Prerequisite: Silence in the Library",
@@ -2346,7 +2346,7 @@
                         },
                         {
                             "nome": "Warehouse Cleanup",
-                            "tarefa": "Eliminate 20 Caçador de Coração",
+                            "tarefa": "Eliminate 20 Caçador de Coração · /navi ba_2whs01 150/51",
                             "itens": "",
                             "recompensa": "1 Barmeal Ticket",
                             "obs": "Prerequisite: Secret in the Warehouse",
@@ -2354,7 +2354,7 @@
                         },
                         {
                             "nome": "Watching the Underground (Lv. 170+)",
-                            "tarefa": "Eliminate 20 Almoxarife",
+                            "tarefa": "Eliminate 20 Almoxarife · /navi ba_2whs01 150/51",
                             "itens": "",
                             "recompensa": "1 Barmeal Ticket",
                             "obs": "- Prerequisite: Secret in the Warehouse\n- the Mansion Adventures marks 1 Vale; the Secret in the Warehouse page cites 2 — to verify",
@@ -2367,7 +2367,7 @@
                     "diarias": [
                         {
                             "nome": "Between Hot and Cold Water",
-                            "tarefa": "Eliminate 10 Empregada Quebrada (Balde), 10 Empregada Quebrada (Cano) and collect 5 {{Broken Robot Part}}",
+                            "tarefa": "Eliminate 10 Empregada Quebrada (Balde), 10 Empregada Quebrada (Cano) and collect 5 {{Broken Robot Part}} · /navi ba_bath 286/68",
                             "itens": "5 × {{Broken Robot Part}}",
                             "recompensa": "2 Barmeal Ticket + 2 {{Bath Salt B}}",
                             "obs": "Prerequisite: Mystery in the Sauna",
@@ -2375,7 +2375,7 @@
                         },
                         {
                             "nome": "Fish in Boiling Water",
-                            "tarefa": "Eliminate 15 Marc Escaldado and 15 Carpa Escaldada",
+                            "tarefa": "Eliminate 15 Marc Escaldado and 15 Carpa Escaldada · /navi ba_bath 288/68",
                             "itens": "",
                             "recompensa": "2 Barmeal Ticket",
                             "obs": "Prerequisite: Mystery in the Sauna",
@@ -2388,14 +2388,14 @@
                     "diarias": [
                         {
                             "nome": "Duel with Sweety",
-                            "tarefa": "Instance in the Varmunt Mansion menu",
+                            "tarefa": "Instance in the Varmunt Mansion menu · /navi ba_in01 28/255",
                             "itens": "",
                             "recompensa": "6 Barmeal Ticket",
                             "linkBrowiki": "https://browiki.org/wiki/Duelo_com_Sweety"
                         },
                         {
                             "nome": "Pitaya Farm",
-                            "tarefa": "Instance in the Varmunt Mansion menu",
+                            "tarefa": "Instance in the Varmunt Mansion menu · /navi ba_maison 311/206",
                             "itens": "",
                             "recompensa": "4 Barmeal Ticket",
                             "obs": "The 1st time there are +20 Vales Varmida (one-off; not included in the rate)",
@@ -2403,7 +2403,7 @@
                         },
                         {
                             "nome": "Secret Garden — Normal (Lv. 130)",
-                            "tarefa": "Instance in the Varmunt Mansion menu",
+                            "tarefa": "Instance in the Varmunt Mansion menu · /navi ba_maison 120/321",
                             "itens": "",
                             "recompensa": "6 Barmeal Ticket",
                             "obs": "The MVP death must happen within your field of view; on Hard (Lv. 180) the prize is the Caixa de Automódulo H-, not Vales",
@@ -2411,7 +2411,7 @@
                         },
                         {
                             "nome": "Ortus Aqua — Hunt Papilia Violeta (Normal, Lv. 130)",
-                            "tarefa": "Seiyu's quest inside the Ortus Aqua instance",
+                            "tarefa": "Seiyu's quest inside the Ortus Aqua instance · /navi ba_maison 237/47",
                             "itens": "",
                             "recompensa": "4 Barmeal Ticket",
                             "obs": "Normal and Hard cannot be done on the same day",
@@ -2419,7 +2419,7 @@
                         },
                         {
                             "nome": "Ortus Aqua — Find the Jardineiras (Lv. 130)",
-                            "tarefa": "Seiyu's quest: collect Biscoito da Jardineira",
+                            "tarefa": "Seiyu's quest: collect Biscoito da Jardineira · /navi ba_maison 237/47",
                             "itens": "",
                             "recompensa": "4 Barmeal Ticket",
                             "obs": "Not confirmed whether it can be done in the same run as the other quest",
@@ -2427,7 +2427,7 @@
                         },
                         {
                             "nome": "Ortus Aqua — Hunt Papilia Rubra (Hard, Lv. 180)",
-                            "tarefa": "Seiyu's quest inside the Ortus Aqua instance",
+                            "tarefa": "Seiyu's quest inside the Ortus Aqua instance · /navi ba_maison 237/47",
                             "itens": "",
                             "recompensa": "4 Barmeal Ticket",
                             "obs": "Normal and Hard cannot be done on the same day",
@@ -3203,63 +3203,63 @@
                     "diarias": [
                         {
                             "nome": "Gathering Stories",
-                            "tarefa": "Talk to Dinar, Amira and Shanina and return to Gudura",
+                            "tarefa": "Talk to Dinar /navi wolfvill 106/224, Amira /navi wolfvill 180/204 and Shanina /navi wolfvill 154/184 and return to Gudura /navi wolfvill 61/170",
                             "itens": "",
                             "recompensa": "3 Amethyst Fragment (+1) · Rep. +30",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Aldeia#Reunindo_Hist.C3.B3rias"
                         },
                         {
                             "nome": "Water Supply",
-                            "tarefa": "Buy the Filtro de Água from the Vendor in Rachel (103/141), click the Barrel (104/235) and hand over the Bucket",
+                            "tarefa": "Buy the Filtro de Água from the Vendor in Rachel /navi rachel 103/141, click the Barrel /navi rachel 104/235 and hand over the Bucket",
                             "itens": "",
                             "recompensa": "3 Amethyst Fragment (+1) · Rep. +30",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Aldeia#Abastecimento_de_.C3.81gua"
                         },
                         {
                             "nome": "Where Is My Home",
-                            "tarefa": "Collect 1 Steel and 10 Very Unusual Crystal (drops from the Lobo Cinzento)",
+                            "tarefa": "Collect 1 Steel and 10 Very Unusual Crystal (drops from the Lobo Cinzento) · /navi wolfvill 171/253",
                             "itens": "1 × {{Steel}} · 10 × {{Very Unusual Crystal}}",
                             "recompensa": "3 Amethyst Fragment · Rep. +30",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Aldeia#Onde_Fica_Minha_Casa"
                         },
                         {
                             "nome": "Our Daily Bread",
-                            "tarefa": "Click the Traps of the Gray Forest (1) and collect 5 Trapped Things (Trapped Animal, Critter or Fruit)",
+                            "tarefa": "Click the Traps of the Gray Forest (1) and collect 5 Trapped Things (Trapped Animal, Critter or Fruit) · /navi wolfvill 202/166",
                             "itens": "5 of: {{Trapped Bird}} · {{Trapped Lizard}} · {{Trapped Pear}}",
                             "recompensa": "3 Amethyst Fragment · Rep. +30",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Aldeia#P.C3.A3o_Nosso_de_Cada_Dia"
                         },
                         {
                             "nome": "Oz Labyrinth — 20 Sapo Cinzento",
-                            "tarefa": "Eliminate 20 Sapo Cinzento",
+                            "tarefa": "Eliminate 20 Sapo Cinzento · /navi wolfvill 143/113",
                             "itens": "",
                             "recompensa": "3 Amethyst Fragment · Rep. +30",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Aldeia#Labirinto_de_Oz"
                         },
                         {
                             "nome": "Oz Labyrinth — 20 Molares de Fogo (Lv. 200+)",
-                            "tarefa": "Eliminate 20 Molares de Fogo",
+                            "tarefa": "Eliminate 20 Molares de Fogo · /navi wolfvill 143/113",
                             "itens": "",
                             "recompensa": "3 Amethyst Fragment · Rep. +30",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Aldeia#Labirinto_de_Oz"
                         },
                         {
                             "nome": "I Can't Sleep",
-                            "tarefa": "Eliminate 30 Gavião Ardente",
+                            "tarefa": "Eliminate 30 Gavião Ardente · /navi wolfvill 147/97",
                             "itens": "",
                             "recompensa": "3 Amethyst Fragment (+1) · Rep. +30",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Aldeia#N.C3.A3o_Consigo_Dormir"
                         },
                         {
                             "nome": "Unexpected Shepherd",
-                            "tarefa": "Click the Grass (138/106) and eliminate 20 Cinzaring",
+                            "tarefa": "Click the Grass /navi wolfvill 138/106 and eliminate 20 Cinzaring",
                             "itens": "",
                             "recompensa": "3 Amethyst Fragment (+1) · Rep. +30",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Aldeia#Pastor_Inesperado"
                         },
                         {
                             "nome": "Make the Forest Safer",
-                            "tarefa": "Eliminate 30 monsters in the Gray Forest (1)",
+                            "tarefa": "Eliminate 30 monsters in the Gray Forest (1) · /navi gw_fild01 32/101",
                             "itens": "",
                             "recompensa": "3 Amethyst Fragment · Rep. +30",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Aldeia#Torne_a_Floresta_mais_Segura"
@@ -3271,7 +3271,7 @@
                     "diarias": [
                         {
                             "nome": "Watching the Situation",
-                            "tarefa": "Talk to the NPCs marked on the minimap (random spots each day)",
+                            "tarefa": "Talk to the NPCs marked on the minimap (random spots each day) · /navi rachel 155/236",
                             "itens": "",
                             "recompensa": "3 Amethyst Fragment",
                             "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Aldeia#Observando_a_Situa.C3.A7.C3.A3o",
@@ -3337,7 +3337,7 @@
                     "diarias": [
                         {
                             "nome": "Sanctuary Purification",
-                            "tarefa": "Accept the 2 quests with the Priest and complete the instance",
+                            "tarefa": "Accept the 2 quests with the Priest and complete the instance · /navi rachel 169/245",
                             "itens": "",
                             "recompensa": "8 Amethyst Fragment (4 + 4)",
                             "obs": "Group of 1+ people; resets at 4 a.m. — step by step in the Episode Guide tab, S1",
@@ -3345,7 +3345,7 @@
                         },
                         {
                             "nome": "Mansion of Disillusion — Normal",
-                            "tarefa": "Instance in the instance menu (party of 2+ people)",
+                            "tarefa": "Instance in the instance menu (party of 2+ people) · /navi wolfvill 79/260",
                             "itens": "",
                             "recompensa": "8 (+2) Amethyst Fragment · 10% chance of the Villa Basement Key",
                             "obs": "Bonus (+2) with Reputation lv. 5+; step by step in the Episode Guide tab, S2",
@@ -3353,7 +3353,7 @@
                         },
                         {
                             "nome": "Mansion of Disillusion — Hard",
-                            "tarefa": "Instance in the instance menu (Lv. 200; each member with 1 Chave da Mansão)",
+                            "tarefa": "Instance in the instance menu (Lv. 200; each member with 1 Chave da Mansão) · /navi wolfvill 79/260",
                             "itens": "1 × {{Villa Basement Key}} per member",
                             "recompensa": "10 (+3) Amethyst Fragment",
                             "obs": "The Key only drops on Normal (10%); it is not obtained on Hard",
@@ -4120,91 +4120,91 @@
                     "diarias": [
                         {
                             "nome": "Helping Moryara with the Fish",
-                            "tarefa": "Defeat 20 Alga Brilhante (hunt, consumes no item)",
+                            "tarefa": "Defeat 20 Alga Brilhante (hunt, consumes no item) · /navi jor_tail 48/241",
                             "itens": "",
                             "recompensa": "2 Snow Flower Petals · Rep. +5",
                             "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#Ajuda_na_pesca_de_Moryara"
                         },
                         {
                             "nome": "Searching for the Underground Hideout",
-                            "tarefa": "Bury 10 High-sensitivity Feeler (handed over by the daily itself) at the spots in jor_back2 and jor_back3",
+                            "tarefa": "Bury 10 High-sensitivity Feeler (handed over by the daily itself) at the spots in jor_back2 and jor_back3 · /navi icecastle 27/126",
                             "itens": "{{High-sensitivity Feeler}}",
                             "recompensa": "2 Snow Flower Petals · Rep. +5",
                             "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#Procurando_o_Esconderijo_Subterr.C3.A2neo"
                         },
                         {
                             "nome": "Do Not Feed the Animals",
-                            "tarefa": "Recover 1 Monster's Feed in the Planície de Escamas Congeladas",
+                            "tarefa": "Recover 1 Monster's Feed in the Planície de Escamas Congeladas · /navi icecastle 97/177",
                             "itens": "1 × {{Monster's Feed}}",
                             "recompensa": "2 Snow Flower Petals · Rep. +5",
                             "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#N.C3.A3o_Alimente_os_Animais"
                         },
                         {
                             "nome": "Lunch with Zoryara",
-                            "tarefa": "Hand over 15 Thin and Tough Shell",
+                            "tarefa": "Hand over 15 Thin and Tough Shell · /navi icas_in 241/66",
                             "itens": "15 × {{Thin and Tough Shell}}",
                             "recompensa": "2 Snow Flower Petals · Rep. +5",
                             "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#Um_agrad.C3.A1vel_momento_de_Jeomsim"
                         },
                         {
                             "nome": "Friederike's Day",
-                            "tarefa": "Defeat 10 Primitive Rgan and 10 Lowest Rgan; collect 10 Rgan Magic Core that drop during the hunt",
+                            "tarefa": "Defeat 10 Primitive Rgan and 10 Lowest Rgan; collect 10 Rgan Magic Core that drop during the hunt · /navi icas_in 32/123",
                             "itens": "10 × {{Rgan Magic Core}}",
                             "recompensa": "2 Snow Flower Petals · Rep. +5",
                             "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#.3F.3F.3F"
                         },
                         {
                             "nome": "Obtaining Research Materials",
-                            "tarefa": "Take 10 Low-quality Cores to Friederike (icas_in 32/123) → 1 Purified, and hand over 3 Purified ones",
+                            "tarefa": "Take 10 Low-quality Cores to Friederike /navi icas_in 32/123 → 1 Purified, and hand over 3 Purified ones · /navi icas_in 33/56",
                             "itens": "30 × {{Low-quality Rgan Magic Core}} → 3 × {{Purified Magic Core}}",
                             "recompensa": "2 Snow Flower Petals · Rep. +5",
                             "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#Obten.C3.A7.C3.A3o_de_Materiais_de_Pesquisa"
                         },
                         {
                             "nome": "Fun in Hiding",
-                            "tarefa": "Hand over 10 of one of the accepted feathers (any type works)",
+                            "tarefa": "Hand over 10 of one of the accepted feathers (any type works) · /navi icas_in 33/56",
                             "itens": "10 of: {{Feather of Birds}} · {{Soft Feather}} · {{Round Feather}} · {{Fire Feather}} · {{Red Feather}} · {{Cendrawasih Feather}} · {{PecoPeco Feather}} · {{Blue Feather}} · {{Harpy Feather}}",
                             "recompensa": "2 Snow Flower Petals · Rep. +5",
                             "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#Divers.C3.A3o_.C3.A0s_Escondidas"
                         },
                         {
                             "nome": "Need a Fridge?",
-                            "tarefa": "Defeat 20 monsters in the Geleira de Escamas Congeladas and collect 10 Frozen Meat",
+                            "tarefa": "Defeat 20 monsters in the Geleira de Escamas Congeladas and collect 10 Frozen Meat · /navi icas_in 28/119",
                             "itens": "10 × {{Frozen Meat}}",
                             "recompensa": "2 Snow Flower Petals · Rep. +5",
                             "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#Precisa_de_uma_Geladeira.3F_.2F_Ferramenta_Crocante"
                         },
                         {
                             "nome": "Crunchy Tool",
-                            "tarefa": "Check the Frozen Traps",
+                            "tarefa": "Check the Frozen Traps · /navi icas_in 28/119",
                             "itens": "",
                             "recompensa": "2 Snow Flower Petals · Rep. +5",
                             "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#Precisa_de_uma_Geladeira.3F_.2F_Ferramenta_Crocante"
                         },
                         {
                             "nome": "A Place Worth Abandoning (1F, Lv. 220+)",
-                            "tarefa": "Defeat 40 monsters on the 1st floor of the Well of Depths and collect 20 Frozen Meat",
+                            "tarefa": "Defeat 40 monsters on the 1st floor of the Well of Depths and collect 20 Frozen Meat · /navi icas_in 27/116",
                             "itens": "20 × {{Frozen Meat}}",
                             "recompensa": "2 Snow Flower Petals · Rep. +5",
                             "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#Um_lugar_que_Merece_ser_Abandonado_.2F_Cavar_e_Cavar"
                         },
                         {
                             "nome": "A Place Worth Abandoning (2F, Lv. 240+)",
-                            "tarefa": "Defeat 40 monsters on the 2nd floor of the Well of Depths and collect 20 Frozen Meat",
+                            "tarefa": "Defeat 40 monsters on the 2nd floor of the Well of Depths and collect 20 Frozen Meat · /navi icas_in 27/116",
                             "itens": "20 × {{Frozen Meat}}",
                             "recompensa": "2 Snow Flower Petals · Rep. +5",
                             "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#Um_lugar_que_Merece_ser_Abandonado_.2F_Cavar_e_Cavar"
                         },
                         {
                             "nome": "Dig and Dig",
-                            "tarefa": "Talk to Surr (icas_in 27/116), enter the Well of Depths and talk to Alf (jor_ab01 115/14); investigate the tracks indicated by the quest on both floors and return to Surr",
+                            "tarefa": "Talk to Surr /navi icas_in 27/116, enter the Well of Depths and talk to Alf /navi jor_ab01 115/14; investigate the tracks indicated by the quest on both floors and return to Surr",
                             "itens": "",
                             "recompensa": "2 Snow Flower Petals · Rep. +5",
                             "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#Um_lugar_que_Merece_ser_Abandonado_.2F_Cavar_e_Cavar"
                         },
                         {
                             "nome": "Search for the Missing (Miriam)",
-                            "tarefa": "Talk to Miriam, choose one of the two locations (Geleira or Planície de Escamas Congeladas), look for the missing person in the indicated pit and hand the quest to Maram",
+                            "tarefa": "Talk to Miriam, choose one of the two locations (Geleira or Planície de Escamas Congeladas), look for the missing person in the indicated pit and hand the quest to Maram · /navi icas_in 48/252",
                             "itens": "",
                             "recompensa": "2 Snow Flower Petals · Rep. +5",
                             "obs": "Requirement: Procura-se Ajuda side quest; the search location alternates",
@@ -4217,7 +4217,7 @@
                     "diarias": [
                         {
                             "nome": "Search for the Missing (Lunch's meal)",
-                            "tarefa": "Hand over 10 of one of the menu items",
+                            "tarefa": "Hand over 10 of one of the menu items · /navi jor_back2 250/30",
                             "itens": "10 of: {{Cloud Crumb}} · {{Broken Liquor Jar}} · {{Piece of Bamboo}} · {{Cendrawasih Feather}} · {{Straw Basket}} · {{Brown Rat Tail}} · {{Yaga's Pestle}} · {{Denture from Dragon Mask}} · {{Jejellopy}} · {{Leopard Skin}}",
                             "recompensa": "2 Snow Flower Petals · Includes 1 {{Transformation Scroll (Rgan)}}",
                             "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#Busca_por_Desaparecidos"
@@ -4229,35 +4229,35 @@
                     "diarias": [
                         {
                             "nome": "For Safe Work",
-                            "tarefa": "Defeat 20 Calamaring and 20 Limacina",
+                            "tarefa": "Defeat 20 Calamaring and 20 Limacina · /navi jor_nest 257/26",
                             "itens": "",
                             "recompensa": "2 Snow Flower Petals",
                             "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#Por_um_Trabalho_Seguro"
                         },
                         {
                             "nome": "Priest, Have Mercy",
-                            "tarefa": "Hand over 30 {{Rgan Shell}}",
+                            "tarefa": "Hand over 30 {{Rgan Shell}} · /navi jor_nest 235/57",
                             "itens": "30 × {{Rgan Shell}}",
                             "recompensa": "2 Snow Flower Petals",
                             "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#Sacerdote.2C_tenha_piedade.3F.3F"
                         },
                         {
                             "nome": "Refined Pastime",
-                            "tarefa": "Hand over 10 of each: Thin and Tough Shell, Bait Bellflower, Calapy and Fluorescent Liquid",
+                            "tarefa": "Hand over 10 of each: Thin and Tough Shell, Bait Bellflower, Calapy and Fluorescent Liquid · /navi jor_nest 37/75",
                             "itens": "10 × {{Thin and Tough Shell}} · 10 × {{Bait Bellflower}} · 10 × {{Calapy}} · 10 × {{Fluorescent Liquid}}",
                             "recompensa": "2 Snow Flower Petals",
                             "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#Passatempo_Refinado"
                         },
                         {
                             "nome": "Our Precious Food",
-                            "tarefa": "Defeat 30 Primitive Rgan and 30 Lowest Rgan; collect 30 Low-quality Rgan Magic Core",
+                            "tarefa": "Defeat 30 Primitive Rgan and 30 Lowest Rgan; collect 30 Low-quality Rgan Magic Core · /navi jor_nest 257/26",
                             "itens": "30 × {{Low-quality Rgan Magic Core}}",
                             "recompensa": "2 Snow Flower Petals",
                             "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#Nosso_Precioso_Alimento"
                         },
                         {
                             "nome": "The Rgan Who Gives Orders",
-                            "tarefa": "Defeat 20 Primitive Rgan",
+                            "tarefa": "Defeat 20 Primitive Rgan · /navi jor_nest 239/244",
                             "itens": "",
                             "recompensa": "2 Snow Flower Petals",
                             "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#Rgan_que_D.C3.A1_Ordens"
@@ -4269,7 +4269,7 @@
                     "diarias": [
                         {
                             "nome": "Simulation Battle",
-                            "tarefa": "Instance in the Issgard menu; entering consumes the lobby materials",
+                            "tarefa": "Instance in the Issgard menu; entering consumes the lobby materials · /navi jor_nest 65/259",
                             "itens": "4 × {{Snow Flower Petal}} · 1 × {{Snow Flower Ore}}",
                             "linkBrowiki": "https://browiki.org/wiki/Batalha_de_Simula%C3%A7%C3%A3o"
                         }

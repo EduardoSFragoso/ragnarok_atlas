@@ -558,21 +558,21 @@
           "diarias": [
             {
               "nome": "Emergência: Molhos",
-              "tarefa": "Pegar cada ingrediente nos NPCs da cozinha conforme as pistas do Mestre dos Molhos (pede 4) e entregar",
+              "tarefa": "Pegar cada ingrediente nos NPCs da cozinha conforme as pistas do Mestre dos Molhos (pede 4) e entregar · /navi prt_cas 319/211",
               "itens": "",
               "recompensa": "4 Marcas de Honra",
               "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Cozinha#Emerg.C3.AAnca:_Molhos"
             },
             {
               "nome": "Emergência: Grifo Grelhado",
-              "tarefa": "Falar com a Chef Mestra (308/200), montar o prato entre os cozinheiros (314/199) e entregar ao Grifo Grelhado (361/124)",
+              "tarefa": "Falar com a Chef Mestra /navi prt_cas 308/200, montar o prato entre os cozinheiros /navi prt_cas 314/199 e entregar ao Grifo Grelhado /navi prt_cas 361/124",
               "itens": "",
               "recompensa": "4 Marcas de Honra",
               "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Cozinha#Emerg.C3.AAnca:_Grifo_Grelhado"
             },
             {
               "nome": "Emergência: Louça Suja",
-              "tarefa": "Coletar 15 Pratos Luxuosos eliminando os Pratos Luxuosos da Sala de Jantar (370/170) e entregar ao Lavador de Louças",
+              "tarefa": "Coletar 15 Pratos Luxuosos eliminando os Pratos Luxuosos da Sala de Jantar /navi prt_cas 370/170 e entregar ao Lavador de Louças · /navi prt_cas 302/204",
               "itens": "",
               "recompensa": "4 Marcas de Honra",
               "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Cozinha#Emerg.C3.AAnca:_Lou.C3.A7a_Suja"
@@ -584,7 +584,7 @@
           "diarias": [
             {
               "nome": "O vestido de Agnes (Os Lugenburg)",
-              "tarefa": "Entregar a Agnes o material do vestido sorteado no diálogo (tabela abaixo)",
+              "tarefa": "Entregar a Agnes o material do vestido sorteado no diálogo (tabela abaixo) · /navi prt_cas_q 96/184",
               "itens": "Conforme o vestido",
               "recompensa": "4 Marcas de Honra",
               "linkBrowiki": "https://browiki.org/wiki/As_Fam%C3%ADlias_Reais#Os_Lugenburg",
@@ -623,14 +623,14 @@
             },
             {
               "nome": "Empregada dos Wigner (Hoje eu me sinto…)",
-              "tarefa": "Coletar 15 Pedra do Mar caçando Medusas e entregar 15 Pedra do Mar + 1 Rosa Eterna à Empregada da cozinha (322/216), depois voltar a Jurgen",
+              "tarefa": "Coletar 15 Pedra do Mar caçando Medusas e entregar 15 Pedra do Mar + 1 Rosa Eterna à Empregada da cozinha /navi prt_cas 322/216, depois voltar a Jurgen · /navi prt_cas_q 94/9",
               "itens": "15 × {{Pedra do Mar}} · 1 × {{Rosa Eterna}}",
               "recompensa": "4 Marcas de Honra",
               "linkBrowiki": "https://browiki.org/wiki/As_Fam%C3%ADlias_Reais#Os_Wigner"
             },
             {
               "nome": "Disciplina de guerreiro (Os Richard)",
-              "tarefa": "Caçar 50 monstros de nível 140+ da raça sorteada pelo Mordomo (humanóide, bruto, inseto, peixe, planta, demônio, anjo, morto-vivo, amorfos; a raça Dragão não possui monstros no nível pedido — não escolha)",
+              "tarefa": "Caçar 50 monstros de nível 140+ da raça sorteada pelo Mordomo (humanóide, bruto, inseto, peixe, planta, demônio, anjo, morto-vivo, amorfos; a raça Dragão não possui monstros no nível pedido — não escolha) · /navi prt_cas_q 80/80",
               "itens": "",
               "recompensa": "4 Marcas de Honra",
               "linkBrowiki": "https://browiki.org/wiki/As_Fam%C3%ADlias_Reais#Os_Richard"
@@ -642,47 +642,47 @@
           "diarias": [
             {
               "nome": "Velho Amigo",
-              "tarefa": "Encontrar a Forma Escura no mapa, receber a Carta do Prisioneiro e devolvê-la ao Prisioneiro (243/259)",
+              "tarefa": "Encontrar a Forma Escura no mapa, receber a Carta do Prisioneiro e devolvê-la ao Prisioneiro /navi prt_prison 243/259",
               "itens": "",
               "recompensa": "4 Marcas de Honra",
               "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Pris%C3%A3o#Velho_Amigo",
               "detalhes": [
                 "Converse com o Prisioneiro 243AD265 /navi prt_prison 243/259.",
-                "Encontre a Forma Escura em um dos pontos: prt_prison 167/81, 203/213, 161/224, 153/173 ou 205/138; fale com ela até receber a Carta do Prisioneiro (se não estiver no ponto, tente outro).",
+                "Encontre a Forma Escura em um dos pontos: /navi prt_prison 167/81, /navi prt_prison 203/213, /navi prt_prison 161/224, /navi prt_prison 153/173 ou /navi prt_prison 205/138; fale com ela até receber a Carta do Prisioneiro (se não estiver no ponto, tente outro).",
                 "Entregue a Carta do Prisioneiro ao Prisioneiro para receber a recompensa."
               ]
             },
             {
               "nome": "Favor Vampiresco",
-              "tarefa": "Coletar 20 Olho de Sangue caçando Observador e entregar ao Prisioneiro (268/188)",
+              "tarefa": "Coletar 20 Olho de Sangue caçando Observador e entregar ao Prisioneiro /navi prt_prison 268/188",
               "itens": "20 × {{Olho de Sangue}}",
               "recompensa": "4 Marcas de Honra",
               "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Pris%C3%A3o#Favor_Vampiresco"
             },
             {
               "nome": "Melhorando o Ambiente",
-              "tarefa": "Limpar as Pilhas de Lixo espalhadas pelo mapa até o diálogo liberar o retorno à Prisioneira (260/153)",
+              "tarefa": "Limpar as Pilhas de Lixo espalhadas pelo mapa até o diálogo liberar o retorno à Prisioneira /navi prt_prison 260/153",
               "itens": "",
               "recompensa": "4 Marcas de Honra",
               "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Pris%C3%A3o#Melhorando_o_Ambiente"
             },
             {
               "nome": "Coleta de Luz",
-              "tarefa": "Coletar 1 Luz Flamejante clicando nas Torchas espalhadas pelo mapa e entregar ao Prisioneiro (101/71)",
+              "tarefa": "Coletar 1 Luz Flamejante clicando nas Torchas espalhadas pelo mapa e entregar ao Prisioneiro /navi prt_prison 101/71",
               "itens": "1 × {{Luz Flamejante}}",
               "recompensa": "4 Marcas de Honra",
               "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Pris%C3%A3o#Coleta_de_Luz"
             },
             {
               "nome": "Umidade em Excesso",
-              "tarefa": "Coletar 20 {{Desumidificador}} caçando Lobo de Gelo e entregar à Prisioneira (111/187)",
+              "tarefa": "Coletar 20 {{Desumidificador}} caçando Lobo de Gelo e entregar à Prisioneira /navi prt_prison 111/187",
               "itens": "20 × {{Desumidificador}}",
               "recompensa": "4 Marcas de Honra",
               "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Pris%C3%A3o#Umidade_em_Excesso"
             },
             {
               "nome": "Controlando a Escuridão",
-              "tarefa": "Entregar qualquer flor ao Prisioneiro (98/215) até uma ser aceita — a flor recusada é consumida (chances na tabela abaixo)",
+              "tarefa": "Entregar qualquer flor ao Prisioneiro /navi prt_prison 98/215 até uma ser aceita — a flor recusada é consumida (chances na tabela abaixo)",
               "itens": "Flores",
               "recompensa": "4 Marcas de Honra",
               "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Pris%C3%A3o#Controlando_a_Escurid.C3.A3o",
@@ -713,7 +713,7 @@
             },
             {
               "nome": "Ei Chifrudo",
-              "tarefa": "Coletar 20 Lixa caçando Tappy e entregar ao Prisioneiro (54/118)",
+              "tarefa": "Coletar 20 Lixa caçando Tappy e entregar ao Prisioneiro /navi prt_prison 54/118",
               "itens": "20 × {{Lixa}}",
               "recompensa": "4 Marcas de Honra",
               "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Pris%C3%A3o#Ei_Chifrudo"
@@ -725,7 +725,7 @@
           "diarias": [
             {
               "nome": "Sala de Ymir — repetição",
-              "tarefa": "Falar com Friedrich S. Heine (prt_cas_q 21/83) e refazer a instância Sala de Ymir; acesso pelo Memorial (Camareiro Belle → Nillem → Máquina do Tempo, ou Observador Terketh)",
+              "tarefa": "Falar com Friedrich S. Heine /navi prt_cas_q 21/83 e refazer a instância Sala de Ymir; acesso pelo Memorial (Camareiro Belle → Nillem → Máquina do Tempo, ou Observador Terketh)",
               "itens": "",
               "recompensa": "10 Marcas de Honra",
               "obs": "- Instância com cooldown de 16 h\n- A 1.ª conclusão, durante a estória, paga 30 Marcas de Honra.",
@@ -1179,21 +1179,21 @@
           "diarias": [
             {
               "nome": "Armeira da Rebelião",
-              "tarefa": "Entregar a Rachel Smith o material do dia (5 Ferro, 2 Oridecon ou 2 Elunium); na 1ª vez inclui levar o Revólver de Rachel ao Ferreiro",
+              "tarefa": "Entregar a Rachel Smith o material do dia (5 Ferro, 2 Oridecon ou 2 Elunium); na 1ª vez inclui levar o Revólver de Rachel ao Ferreiro · /navi rebel_in 88/51",
               "itens": "5 × {{Ferro}} ou 2 × {{Oridecon}} ou 2 × {{Elunium}}",
               "recompensa": "3 Brasões de Honra · (1ª vez: 10 Brasões)",
               "linkBrowiki": "https://browiki.org/wiki/Clana_Nemieri#Armeira_da_Rebeli.C3.A3o"
             },
             {
               "nome": "Dia de Panfletagem",
-              "tarefa": "Distribuir os 3 Panfletos de Loja entre Idosa Sonolenta (einbech 170/143), Homem Cansado (71/168) e Idoso Cansado (79/100)",
+              "tarefa": "Distribuir os 3 Panfletos de Loja entre Idosa Sonolenta /navi einbech 170/143, Homem Cansado /navi einbech 71/168 e Idoso Cansado /navi einbech 79/100",
               "itens": "",
               "recompensa": "3 Brasões de Honra · (1ª vez: 10 Brasões)",
               "linkBrowiki": "https://browiki.org/wiki/Clana_Nemieri#Dia_de_Panfletagem"
             },
             {
               "nome": "Gesto de Carinho",
-              "tarefa": "Levar 3 {{Pedaço de Papel}} à Menina Florista (einbroch 168/160), receber o Buquê Cerimonial e deixá-lo na Grande Árvore (163/152)",
+              "tarefa": "Levar 3 {{Pedaço de Papel}} à Menina Florista /navi einbroch 168/160, receber o Buquê Cerimonial e deixá-lo na Grande Árvore /navi einbroch 163/152",
               "itens": "3 × {{Pedaço de Papel}}",
               "recompensa": "3 Brasões de Honra · (1ª vez: 10 Brasões)",
               "linkBrowiki": "https://browiki.org/wiki/Clana_Nemieri#Gesto_de_Carinho"
@@ -1227,7 +1227,7 @@
             },
             {
               "nome": "Pedidos de Milo — Lanche dos Veteranos",
-              "tarefa": "Entregar 1 prato de culinária a Milo River: {{Chá de Ervas com Uvas}}, {{Chá Vermelho de Outono}}, {{Chá de Ervas e Mel}}, {{Mousse de Chocolate}} ou {{Salada de Frutas}}",
+              "tarefa": "Entregar 1 prato de culinária a Milo River: {{Chá de Ervas com Uvas}}, {{Chá Vermelho de Outono}}, {{Chá de Ervas e Mel}}, {{Mousse de Chocolate}} ou {{Salada de Frutas}} · /navi rebel_in 108/27",
               "itens": "1 prato de culinária",
               "recompensa": "3 Brasões de Honra",
               "linkBrowiki": "https://browiki.org/wiki/Clana_Nemieri#Pedidos_de_Milo",
@@ -1235,7 +1235,7 @@
             },
             {
               "nome": "Pedidos de Milo — Gata Perdida",
-              "tarefa": "Usar a Anchova Crocante entregue pela própria missão para achar a Charity em um dos Bancos Vazios de einbech (257/100, 34/209, 144/98 ou 244/129)",
+              "tarefa": "Usar a Anchova Crocante entregue pela própria missão para achar a Charity em um dos Bancos Vazios de einbech (/navi einbech 257/100, /navi einbech 34/209, /navi einbech 144/98 ou /navi einbech 244/129) · /navi rebel_in 108/27",
               "itens": "",
               "recompensa": "3 Brasões de Honra · (1ª vez: 10 Brasões)",
               "linkBrowiki": "https://browiki.org/wiki/Clana_Nemieri#Pedidos_de_Milo"
@@ -1248,14 +1248,14 @@
               "linkBrowiki": "https://browiki.org/wiki/Clana_Nemieri#Recuperando_Armas",
               "detalhes": [
                 "Aceite ajudar a Chefe atrás do balcão de Clana Nemieri.",
-                "As pilhas de areia em ein_fild09 têm 10 pontos possíveis: 135/305, 255/282, 335/239, 332/216, 256/320, 127/276, 164/290, 103/352, 70/175 e 71/106.",
+                "As pilhas de areia em ein_fild09 têm 10 pontos possíveis: /navi ein_fild09 135/305, /navi ein_fild09 255/282, /navi ein_fild09 335/239, /navi ein_fild09 332/216, /navi ein_fild09 256/320, /navi ein_fild09 127/276, /navi ein_fild09 164/290, /navi ein_fild09 103/352, /navi ein_fild09 70/175 e /navi ein_fild09 71/106.",
                 "Colete 3 Resto de Arma Quebrada e elimine os 5 Rancores de Arma que são invocados nas pilhas.",
                 "Volte à Chefe para receber a recompensa."
               ]
             },
             {
               "nome": "Desafio de Elena",
-              "tarefa": "Derrotar Elena Bolkova na arena em até 2 minutos (Arcebispos e evoluções: 1.300 HP); entre clicando no chat e saia falando com Sorita Doritas",
+              "tarefa": "Derrotar Elena Bolkova na arena em até 2 minutos (Arcebispos e evoluções: 1.300 HP); entre clicando no chat /navi rebel_in 69/78 e saia falando com Sorita Doritas",
               "itens": "",
               "recompensa": "3 Brasões de Honra",
               "linkBrowiki": "https://browiki.org/wiki/Clana_Nemieri#Desafio_de_Elena",
@@ -1263,21 +1263,21 @@
             },
             {
               "nome": "Festa: Chá de Dien",
-              "tarefa": "Eliminar 1 Malícia na Base Militar; o Chá Sofisicado vem direto ao inventário com a missão ativa",
+              "tarefa": "Eliminar 1 Malícia na Base Militar; o Chá Sofisicado vem direto ao inventário com a missão ativa · /navi rebel_in 123/41",
               "itens": "",
               "recompensa": "3 Brasões de Honra",
               "linkBrowiki": "https://browiki.org/wiki/Clana_Nemieri#Festa_das_Idosas"
             },
             {
               "nome": "Festa: Carta de Ridsh",
-              "tarefa": "Eliminar Caça-Corações Gigantes até conseguir 1 Carta Antiga (vem direto ao inventário com a missão ativa)",
+              "tarefa": "Eliminar Caça-Corações Gigantes até conseguir 1 Carta Antiga (vem direto ao inventário com a missão ativa) · /navi rebel_in 123/41",
               "itens": "",
               "recompensa": "3 Brasões de Honra",
               "linkBrowiki": "https://browiki.org/wiki/Clana_Nemieri#Festa_das_Idosas"
             },
             {
               "nome": "Festa: Anéis de Cotnes",
-              "tarefa": "Eliminar 5 Caça-Corações; os Anéis Brilhantes vêm direto ao inventário com a missão ativa",
+              "tarefa": "Eliminar 5 Caça-Corações; os Anéis Brilhantes vêm direto ao inventário com a missão ativa · /navi rebel_in 123/41",
               "itens": "",
               "recompensa": "3 Brasões de Honra",
               "linkBrowiki": "https://browiki.org/wiki/Clana_Nemieri#Festa_das_Idosas"
@@ -1289,7 +1289,7 @@
           "diarias": [
             {
               "nome": "Missões de Lukie — Elimine Fofinho",
-              "tarefa": "Derrotar 1 Fofinho no modo batalha do Laboratório Werner (reservado com Lukie, que_swat 150/58)",
+              "tarefa": "Derrotar 1 Fofinho no modo batalha do Laboratório Werner (reservado com Lukie, /navi que_swat 150/58)",
               "itens": "",
               "recompensa": "3 Brasões de Honra",
               "linkBrowiki": "https://browiki.org/wiki/Clana_Nemieri#Miss.C3.B5es_de_Lukie",
@@ -1297,7 +1297,7 @@
             },
             {
               "nome": "Missões de Lukie — Elimine YSF01",
-              "tarefa": "Derrotar 1 YSF01 no modo história do Laboratório Werner",
+              "tarefa": "Derrotar 1 YSF01 no modo história do Laboratório Werner · /navi que_swat 150/58",
               "itens": "",
               "recompensa": "3 Brasões de Honra",
               "linkBrowiki": "https://browiki.org/wiki/Clana_Nemieri#Miss.C3.B5es_de_Lukie",
@@ -1311,7 +1311,7 @@
               "linkBrowiki": "https://browiki.org/wiki/Clana_Nemieri#Pesquisadores_Escondidos",
               "detalhes": [
                 "Ajude Philophontess na Base Militar /navi que_swat 145/57.",
-                "No Laboratório Werner (slabw01): Armário Suspeito 235/137 e 254/131; Vão Suspeito 247/111 e 255/63; Mesa Suspeita 179/58; Tubo Suspeito 143/100; Estante Suspeita 247/34; Lixeira Suspeita 231/125.",
+                "No Laboratório Werner (slabw01): Armário Suspeito /navi slabw01 235/137 e /navi slabw01 254/131; Vão Suspeito /navi slabw01 247/111 e /navi slabw01 255/63; Mesa Suspeita /navi slabw01 179/58; Tubo Suspeito /navi slabw01 143/100; Estante Suspeita /navi slabw01 247/34; Lixeira Suspeita /navi slabw01 231/125.",
                 "Encontre 3 Pesquisadores para receber a recompensa."
               ]
             },
@@ -1737,21 +1737,21 @@
           "diarias": [
             {
               "nome": "Trabalhando na Fazenda",
-              "tarefa": "Ajudar o Fazendeiro: executar a ação pedida (retirar pulgões, remover ervas daninhas ou fertilizar) nos 3 pés do mapa — Abóbora, Uva e Feijão (o mais distante) — e retornar",
+              "tarefa": "Ajudar o Fazendeiro: executar a ação pedida (retirar pulgões, remover ervas daninhas ou fertilizar) nos 3 pés do mapa — Abóbora, Uva e Feijão (o mais distante) — e retornar · /navi sp_cor 246/97",
               "itens": "",
               "recompensa": "1 Núcleo COR · 5 Chips Misteriosos",
               "linkBrowiki": "https://browiki.org/wiki/Aventuras_no_Distrito#Trabalhando_na_Fazenda"
             },
             {
               "nome": "Caça aos Caçadores",
-              "tarefa": "Eliminar 15 Bellare e 15 Sanare no Distrito OS",
+              "tarefa": "Eliminar 15 Bellare e 15 Sanare no Distrito OS · /navi sp_cor 155/94",
               "itens": "",
               "recompensa": "1 Núcleo COR · 5 Chips Misteriosos",
               "linkBrowiki": "https://browiki.org/wiki/Aventuras_no_Distrito#Ca.C3.A7a_aos_Ca.C3.A7adores"
             },
             {
               "nome": "Morning",
-              "tarefa": "Cavar perto do NPC em Rudus e entregar 10 do alimento do dia (a comida é a mesma para todo o servidor)",
+              "tarefa": "Cavar perto do NPC em Rudus e entregar 10 do alimento do dia (a comida é a mesma para todo o servidor) · /navi sp_rudus 130/200",
               "itens": "10 de: {{Jellopy}} · {{Raiz de Árvore}} · {{Perna de Gafanhoto}} · {{Trevo}} · {{Plumas de Ave}} · {{Cauda de Rato}} · {{Canino Venenoso}} · {{Cauda de Yoyo}} · {{Dente de Morcego}} · {{Pata de Urso}}",
               "recompensa": "1 Núcleo COR · 5 Chips Misteriosos",
               "obs": "- Intimidade: a cada 10 níveis Morning pode pedir 1 Ovo de bichinho (Poring, Picky, Rocker ou Lunático)\n- Os ovos pedidos pelas cartas de intimidade (Poring 5 · Rocker 4 · Picky 3 · Lunatic 6) também pagam Núcleo COR.",
@@ -1759,7 +1759,7 @@
             },
             {
               "nome": "Descanse em Paz",
-              "tarefa": "Eliminar 20 Dolor em Rudus e coletar 10 {{Bracelete de Identificação}}",
+              "tarefa": "Eliminar 20 Dolor em Rudus e coletar 10 {{Bracelete de Identificação}} · /navi sp_cor 135/147",
               "itens": "10 × {{Bracelete de Identificação}}",
               "recompensa": "1 Núcleo COR · 5 Chips Misteriosos",
               "obs": "Pré-requisito: Procurando Patrick",
@@ -1772,14 +1772,14 @@
           "diarias": [
             {
               "nome": "Missão OS",
-              "tarefa": "Instância do Distrito OS",
+              "tarefa": "Instância do Distrito OS · /navi sp_cor 164/56",
               "itens": "",
               "recompensa": "Aleatória: 1 Arma Danificada ou 1 Núcleo COR + 5 Chips Misteriosos",
               "linkBrowiki": "https://browiki.org/wiki/Ocupa%C3%A7%C3%A3o_OS"
             },
             {
               "nome": "Memorial COR",
-              "tarefa": "Instância liberada no fim da história do episódio",
+              "tarefa": "Instância liberada no fim da história do episódio · /navi sp_cor 113/130",
               "itens": "",
               "recompensa": "Aleatória: 1 Arma Danificada ou 1 Núcleo COR + 5 Chips Misteriosos",
               "linkBrowiki": "https://browiki.org/wiki/Memorial_COR"
@@ -2276,49 +2276,49 @@
           "diarias": [
             {
               "nome": "Transmissor sem Sinal",
-              "tarefa": "Coletar 10 Comunicador de Autômato (aparecem direto no inventário ao derrotar Beta Quebrada)",
+              "tarefa": "Coletar 10 Comunicador de Autômato (aparecem direto no inventário ao derrotar Beta Quebrada) · /navi ba_maison 74/150",
               "itens": "10 × {{Comunicador de Autômato}}",
               "recompensa": "2 Vales Varmida",
               "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Mans%C3%A3o#Transmissor_sem_Sinal"
             },
             {
               "nome": "Faxina no Esgoto",
-              "tarefa": "Eliminar 44 Cachoeira Poluída, 44 Cãibra Poluída e 44 Venenum Poluída",
+              "tarefa": "Eliminar 44 Cachoeira Poluída, 44 Cãibra Poluída e 44 Venenum Poluída · /navi ba_in01 22/326",
               "itens": "",
               "recompensa": "2 Vales Varmida",
               "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Mans%C3%A3o#Faxina_no_Esgoto"
             },
             {
               "nome": "Faxina na Usina",
-              "tarefa": "Eliminar 44 Bellare Elite, 44 Dolor Viciada e 44 Magia Libertada",
+              "tarefa": "Eliminar 44 Bellare Elite, 44 Dolor Viciada e 44 Magia Libertada · /navi ba_in01 22/326",
               "itens": "",
               "recompensa": "2 Vales Varmida",
               "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Mans%C3%A3o#Faxina_na_Usina"
             },
             {
               "nome": "Brincando com Pitayas",
-              "tarefa": "Eliminar 20 Pitayas da cor aleatória do dia (Amarela, Azul, Vermelha, Roxa ou Verde)",
+              "tarefa": "Eliminar 20 Pitayas da cor aleatória do dia (Amarela, Azul, Vermelha, Roxa ou Verde) · /navi ba_maison 306/206",
               "itens": "",
               "recompensa": "2 Vales Varmida",
               "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Mans%C3%A3o#Brincando_com_Pitayas"
             },
             {
               "nome": "Interferência Bioeletrônica (Nv. 180+)",
-              "tarefa": "Coletar 10 {{Chip de Batata}}",
+              "tarefa": "Coletar 10 {{Chip de Batata}} · /navi ba_maison 79/278",
               "itens": "10 × {{Chip de Batata}}",
               "recompensa": "1 Vale Varmida",
               "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Mans%C3%A3o#Interfer.C3.AAncia_Bioeletr.C3.B4nica"
             },
             {
               "nome": "Coletando Sucata",
-              "tarefa": "Eliminar 20 Partes de Guardião",
+              "tarefa": "Eliminar 20 Partes de Guardião · /navi ba_maison 70/145",
               "itens": "",
               "recompensa": "2 Vales Varmida",
               "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Mans%C3%A3o#Coletando_Sucata"
             },
             {
               "nome": "Coletando Núcleos",
-              "tarefa": "Coletar 10 {{Núcleo de Autômata Quebrada}}",
+              "tarefa": "Coletar 10 {{Núcleo de Autômata Quebrada}} · /navi ba_in01 28/255",
               "itens": "10 × {{Núcleo de Autômata Quebrada}}",
               "recompensa": "2 Vales Varmida",
               "obs": "Requisito: secundária Fale com Doçura"
@@ -2330,7 +2330,7 @@
           "diarias": [
             {
               "nome": "Limpeza na Biblioteca",
-              "tarefa": "Eliminar 20 Traça-de-Livro",
+              "tarefa": "Eliminar 20 Traça-de-Livro · /navi ba_lib 157/19",
               "itens": "",
               "recompensa": "2 Vales Varmida",
               "obs": "Pré-requisito: Silêncio na Biblioteca",
@@ -2338,7 +2338,7 @@
             },
             {
               "nome": "Organizando Livros",
-              "tarefa": "Eliminar 20 Grimório Errante",
+              "tarefa": "Eliminar 20 Grimório Errante · /navi ba_lib 157/19",
               "itens": "",
               "recompensa": "2 Vales Varmida",
               "obs": "Pré-requisito: Silêncio na Biblioteca",
@@ -2346,7 +2346,7 @@
             },
             {
               "nome": "Limpeza do Armazém",
-              "tarefa": "Eliminar 20 Caçador de Coração",
+              "tarefa": "Eliminar 20 Caçador de Coração · /navi ba_2whs01 150/51",
               "itens": "",
               "recompensa": "1 Vale Varmida",
               "obs": "Pré-requisito: Segredo no Armazém",
@@ -2354,7 +2354,7 @@
             },
             {
               "nome": "Vigiar o Subsolo (Nv. 170+)",
-              "tarefa": "Eliminar 20 Almoxarife",
+              "tarefa": "Eliminar 20 Almoxarife · /navi ba_2whs01 150/51",
               "itens": "",
               "recompensa": "1 Vale Varmida",
               "obs": "- Pré-requisito: Segredo no Armazém\n- a Aventuras na Mansão marca 1 Vale; a página Segredo no Armazém cita 2 — conferir",
@@ -2367,7 +2367,7 @@
           "diarias": [
             {
               "nome": "Entre Água Quente e Fria",
-              "tarefa": "Eliminar 10 Empregada Quebrada (Balde), 10 Empregada Quebrada (Cano) e coletar 5 {{Peça de Autômata Quebrada}}",
+              "tarefa": "Eliminar 10 Empregada Quebrada (Balde), 10 Empregada Quebrada (Cano) e coletar 5 {{Peça de Autômata Quebrada}} · /navi ba_bath 286/68",
               "itens": "5 × {{Peça de Autômata Quebrada}}",
               "recompensa": "2 Vales Varmida + 2 {{Sais de Banho B}}",
               "obs": "Pré-requisito: Mistério na Sauna",
@@ -2375,7 +2375,7 @@
             },
             {
               "nome": "Peixe de Água Fervida",
-              "tarefa": "Eliminar 15 Marc Escaldado e 15 Carpa Escaldada",
+              "tarefa": "Eliminar 15 Marc Escaldado e 15 Carpa Escaldada · /navi ba_bath 288/68",
               "itens": "",
               "recompensa": "2 Vales Varmida",
               "obs": "Pré-requisito: Mistério na Sauna",
@@ -2388,14 +2388,14 @@
           "diarias": [
             {
               "nome": "Duelo com Sweety",
-              "tarefa": "Instância no menu da Mansão de Varmunt",
+              "tarefa": "Instância no menu da Mansão de Varmunt · /navi ba_in01 28/255",
               "itens": "",
               "recompensa": "6 Vales Varmida",
               "linkBrowiki": "https://browiki.org/wiki/Duelo_com_Sweety"
             },
             {
               "nome": "Fazenda de Pitayas",
-              "tarefa": "Instância no menu da Mansão de Varmunt",
+              "tarefa": "Instância no menu da Mansão de Varmunt · /navi ba_maison 311/206",
               "itens": "",
               "recompensa": "4 Vales Varmida",
               "obs": "Na 1ª vez há +20 Vales Varmida (único; não entra na taxa)",
@@ -2403,7 +2403,7 @@
             },
             {
               "nome": "Jardim Secreto — Normal (Nv. 130)",
-              "tarefa": "Instância no menu da Mansão de Varmunt",
+              "tarefa": "Instância no menu da Mansão de Varmunt · /navi ba_maison 120/321",
               "itens": "",
               "recompensa": "6 Vales Varmida",
               "obs": "A morte do MVP precisa ocorrer no seu campo de visão; no Difícil (Nv. 180) o prêmio é a Caixa de Automódulo H-, não Vales",
@@ -2411,7 +2411,7 @@
             },
             {
               "nome": "Ortus Aqua — Caçar Papilia Violeta (Normal, Nv. 130)",
-              "tarefa": "Missão do Seiyu dentro da instância Ortus Aqua",
+              "tarefa": "Missão do Seiyu dentro da instância Ortus Aqua · /navi ba_maison 237/47",
               "itens": "",
               "recompensa": "4 Vales Varmida",
               "obs": "Normal e Difícil não podem ser feitos no mesmo dia",
@@ -2419,7 +2419,7 @@
             },
             {
               "nome": "Ortus Aqua — Encontrar Jardineiras (Nv. 130)",
-              "tarefa": "Missão do Seiyu: coletar Biscoito da Jardineira",
+              "tarefa": "Missão do Seiyu: coletar Biscoito da Jardineira · /navi ba_maison 237/47",
               "itens": "",
               "recompensa": "4 Vales Varmida",
               "obs": "Não confirmado se pode ser feita na mesma execução que a outra missão",
@@ -2427,7 +2427,7 @@
             },
             {
               "nome": "Ortus Aqua — Caçar Papilia Rubra (Difícil, Nv. 180)",
-              "tarefa": "Missão do Seiyu dentro da instância Ortus Aqua",
+              "tarefa": "Missão do Seiyu dentro da instância Ortus Aqua · /navi ba_maison 237/47",
               "itens": "",
               "recompensa": "4 Vales Varmida",
               "obs": "Normal e Difícil não podem ser feitos no mesmo dia",
@@ -3203,63 +3203,63 @@
           "diarias": [
             {
               "nome": "Reunindo Histórias",
-              "tarefa": "Falar com Dinar, Amira e Shanina e retornar à Gudura",
+              "tarefa": "Falar com Dinar /navi wolfvill 106/224, Amira /navi wolfvill 180/204 e Shanina /navi wolfvill 154/184 e retornar à Gudura /navi wolfvill 61/170",
               "itens": "",
               "recompensa": "3 Fragmento de Ametista (+1) · Rep. +30",
               "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Aldeia#Reunindo_Hist.C3.B3rias"
             },
             {
               "nome": "Abastecimento de Água",
-              "tarefa": "Comprar o Filtro de Água com o Vendedor em Rachel (103/141), clicar no Barril (104/235) e entregar o Balde",
+              "tarefa": "Comprar o Filtro de Água com o Vendedor em Rachel /navi rachel 103/141, clicar no Barril /navi rachel 104/235 e entregar o Balde",
               "itens": "",
               "recompensa": "3 Fragmento de Ametista (+1) · Rep. +30",
               "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Aldeia#Abastecimento_de_.C3.81gua"
             },
             {
               "nome": "Onde Fica Minha Casa",
-              "tarefa": "Coletar 1 Aço e 10 Cristal Sólido (cai do Lobo Cinzento)",
+              "tarefa": "Coletar 1 Aço e 10 Cristal Sólido (cai do Lobo Cinzento) · /navi wolfvill 171/253",
               "itens": "1 × {{Aço}} · 10 × {{Cristal Sólido}}",
               "recompensa": "3 Fragmento de Ametista · Rep. +30",
               "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Aldeia#Onde_Fica_Minha_Casa"
             },
             {
               "nome": "Pão Nosso de Cada Dia",
-              "tarefa": "Clique nas Armadilhas da Floresta Cinzenta (1) e colete 5 Coisas Presas (Animal, Bichinho ou Fruta Presa)",
+              "tarefa": "Clique nas Armadilhas da Floresta Cinzenta (1) e colete 5 Coisas Presas (Animal, Bichinho ou Fruta Presa) · /navi wolfvill 202/166",
               "itens": "5 de: {{Animal Preso}} · {{Bichinho Preso}} · {{Fruta Presa}}",
               "recompensa": "3 Fragmento de Ametista · Rep. +30",
               "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Aldeia#P.C3.A3o_Nosso_de_Cada_Dia"
             },
             {
               "nome": "Labirinto de Oz — 20 Sapo Cinzento",
-              "tarefa": "Eliminar 20 Sapo Cinzento",
+              "tarefa": "Eliminar 20 Sapo Cinzento · /navi wolfvill 143/113",
               "itens": "",
               "recompensa": "3 Fragmento de Ametista · Rep. +30",
               "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Aldeia#Labirinto_de_Oz"
             },
             {
               "nome": "Labirinto de Oz — 20 Molares de Fogo (Nv. 200+)",
-              "tarefa": "Eliminar 20 Molares de Fogo",
+              "tarefa": "Eliminar 20 Molares de Fogo · /navi wolfvill 143/113",
               "itens": "",
               "recompensa": "3 Fragmento de Ametista · Rep. +30",
               "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Aldeia#Labirinto_de_Oz"
             },
             {
               "nome": "Não Consigo Dormir",
-              "tarefa": "Eliminar 30 Gavião Ardente",
+              "tarefa": "Eliminar 30 Gavião Ardente · /navi wolfvill 147/97",
               "itens": "",
               "recompensa": "3 Fragmento de Ametista (+1) · Rep. +30",
               "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Aldeia#N.C3.A3o_Consigo_Dormir"
             },
             {
               "nome": "Pastor Inesperado",
-              "tarefa": "Clicar no Capim (138/106) e eliminar 20 Cinzaring",
+              "tarefa": "Clicar no Capim /navi wolfvill 138/106 e eliminar 20 Cinzaring",
               "itens": "",
               "recompensa": "3 Fragmento de Ametista (+1) · Rep. +30",
               "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Aldeia#Pastor_Inesperado"
             },
             {
               "nome": "Torne a Floresta mais Segura",
-              "tarefa": "Eliminar 30 monstros na Floresta Cinzenta (1)",
+              "tarefa": "Eliminar 30 monstros na Floresta Cinzenta (1) · /navi gw_fild01 32/101",
               "itens": "",
               "recompensa": "3 Fragmento de Ametista · Rep. +30",
               "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Aldeia#Torne_a_Floresta_mais_Segura"
@@ -3271,7 +3271,7 @@
           "diarias": [
             {
               "nome": "Observando a Situação",
-              "tarefa": "Conversar com os NPCs marcados no minimapa (locais aleatórios por dia)",
+              "tarefa": "Conversar com os NPCs marcados no minimapa (locais aleatórios por dia) · /navi rachel 155/236",
               "itens": "",
               "recompensa": "3 Fragmento de Ametista",
               "linkBrowiki": "https://browiki.org/wiki/Aventuras_na_Aldeia#Observando_a_Situa.C3.A7.C3.A3o",
@@ -3337,7 +3337,7 @@
           "diarias": [
             {
               "nome": "Purificação do Santuário",
-              "tarefa": "Aceitar as 2 missões com o Sacerdote e concluir a instância",
+              "tarefa": "Aceitar as 2 missões com o Sacerdote e concluir a instância · /navi rachel 169/245",
               "itens": "",
               "recompensa": "8 Fragmento de Ametista (4 + 4)",
               "obs": "Grupo de 1+ pessoas; reset às 4h — passo a passo na aba Guia de Episódio, S1",
@@ -3345,7 +3345,7 @@
             },
             {
               "nome": "Mansão da Desilusão — Normal",
-              "tarefa": "Instância no menu de instâncias (grupo de 2+ pessoas)",
+              "tarefa": "Instância no menu de instâncias (grupo de 2+ pessoas) · /navi wolfvill 79/260",
               "itens": "",
               "recompensa": "8 (+2) Fragmento de Ametista · 10% de chance da Chave da Mansão da Desilusão",
               "obs": "Bônus (+2) com Reputação nv. 5+; passo a passo na aba Guia de Episódio, S2",
@@ -3353,7 +3353,7 @@
             },
             {
               "nome": "Mansão da Desilusão — Difícil",
-              "tarefa": "Instância no menu de instâncias (Nv. 200; cada membro com 1 Chave da Mansão)",
+              "tarefa": "Instância no menu de instâncias (Nv. 200; cada membro com 1 Chave da Mansão) · /navi wolfvill 79/260",
               "itens": "1 × {{Chave da Mansão da Desilusão}} por membro",
               "recompensa": "10 (+3) Fragmento de Ametista",
               "obs": "A Chave só cai no Normal (10%); no Difícil não é obtida",
@@ -4120,91 +4120,91 @@
           "diarias": [
             {
               "nome": "Ajudar Moryara com os Peixes",
-              "tarefa": "Derrotar 20 Alga Brilhante (caçada, não consome item)",
+              "tarefa": "Derrotar 20 Alga Brilhante (caçada, não consome item) · /navi jor_tail 48/241",
               "itens": "",
               "recompensa": "2 Pétalas · Rep. +5",
               "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#Ajuda_na_pesca_de_Moryara"
             },
             {
               "nome": "Procurando o Esconderijo Subterrâneo",
-              "tarefa": "Enterrar 10 Antenas de Alta Sensibilidade (entregues pela própria diária) nos pontos de jor_back2 e jor_back3",
+              "tarefa": "Enterrar 10 Antenas de Alta Sensibilidade (entregues pela própria diária) nos pontos de jor_back2 e jor_back3 · /navi icecastle 27/126",
               "itens": "{{Antena de Alta Sensibilidade}}",
               "recompensa": "2 Pétalas · Rep. +5",
               "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#Procurando_o_Esconderijo_Subterr.C3.A2neo"
             },
             {
               "nome": "Proibido Alimentar",
-              "tarefa": "Recuperar 1 Ração de Monstro na Planície de Escamas Congeladas",
+              "tarefa": "Recuperar 1 Ração de Monstro na Planície de Escamas Congeladas · /navi icecastle 97/177",
               "itens": "1 × {{Ração para Monstros}}",
               "recompensa": "2 Pétalas · Rep. +5",
               "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#N.C3.A3o_Alimente_os_Animais"
             },
             {
               "nome": "Almoço com Zoryara",
-              "tarefa": "Entregar 15 Casco Fino e Resistente",
+              "tarefa": "Entregar 15 Casco Fino e Resistente · /navi icas_in 241/66",
               "itens": "15 × {{Casco Fino e Resistente}}",
               "recompensa": "2 Pétalas · Rep. +5",
               "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#Um_agrad.C3.A1vel_momento_de_Jeomsim"
             },
             {
               "nome": "O Dia de Friederike",
-              "tarefa": "Derrotar 10 Rgan Primitivo e 10 Rgan Ínfimo; coletar 10 Núcleo Mágico Rgan que caem na caçada",
+              "tarefa": "Derrotar 10 Rgan Primitivo e 10 Rgan Ínfimo; coletar 10 Núcleo Mágico Rgan que caem na caçada · /navi icas_in 32/123",
               "itens": "10 × {{Núcleo Mágico Rgan}}",
               "recompensa": "2 Pétalas · Rep. +5",
               "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#.3F.3F.3F"
             },
             {
               "nome": "Obtenção de Materiais de Pesquisa",
-              "tarefa": "Levar 10 Núcleos de Baixa Qualidade à Friederike (icas_in 32/123) → 1 Purificado, e entregar 3 Purificados",
+              "tarefa": "Levar 10 Núcleos de Baixa Qualidade à Friederike /navi icas_in 32/123 → 1 Purificado, e entregar 3 Purificados · /navi icas_in 33/56",
               "itens": "30 × {{Núcleo Mágico Rgan de Baixa Qualidade}} → 3 × {{Núcleo Mágico Rgan Purificado}}",
               "recompensa": "2 Pétalas · Rep. +5",
               "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#Obten.C3.A7.C3.A3o_de_Materiais_de_Pesquisa"
             },
             {
               "nome": "Diversão às Escondidas",
-              "tarefa": "Entregar 10 de uma das penas aceitas (serve qualquer tipo)",
+              "tarefa": "Entregar 10 de uma das penas aceitas (serve qualquer tipo) · /navi icas_in 33/56",
               "itens": "10 de: {{Plumas de Ave}} · {{Pena Macia}} · {{Pluma Arredondada}} · {{Pluma Flamejante}} · {{Pena Vermelha}} · {{Pena de Cendrawasih}} · {{Pena de Grand Peco}} · {{Pena Azul}} · {{Pena de Harpia}}",
               "recompensa": "2 Pétalas · Rep. +5",
               "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#Divers.C3.A3o_.C3.A0s_Escondidas"
             },
             {
               "nome": "Precisa de uma Geladeira?",
-              "tarefa": "Derrotar 20 monstros na Geleira de Escamas Congeladas e coletar 10 Carne Congelada",
+              "tarefa": "Derrotar 20 monstros na Geleira de Escamas Congeladas e coletar 10 Carne Congelada · /navi icas_in 28/119",
               "itens": "10 × {{Carne Congelada}}",
               "recompensa": "2 Pétalas · Rep. +5",
               "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#Precisa_de_uma_Geladeira.3F_.2F_Ferramenta_Crocante"
             },
             {
               "nome": "Ferramenta Crocante",
-              "tarefa": "Verificar as Armadilhas Congeladas",
+              "tarefa": "Verificar as Armadilhas Congeladas · /navi icas_in 28/119",
               "itens": "",
               "recompensa": "2 Pétalas · Rep. +5",
               "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#Precisa_de_uma_Geladeira.3F_.2F_Ferramenta_Crocante"
             },
             {
               "nome": "Um lugar que Merece ser Abandonado (1F, Nv. 220+)",
-              "tarefa": "Derrotar 40 monstros no 1º andar do Poço das Profundezas e coletar 20 Carne Congelada",
+              "tarefa": "Derrotar 40 monstros no 1º andar do Poço das Profundezas e coletar 20 Carne Congelada · /navi icas_in 27/116",
               "itens": "20 × {{Carne Congelada}}",
               "recompensa": "2 Pétalas · Rep. +5",
               "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#Um_lugar_que_Merece_ser_Abandonado_.2F_Cavar_e_Cavar"
             },
             {
               "nome": "Um lugar que Merece ser Abandonado (2F, Nv. 240+)",
-              "tarefa": "Derrotar 40 monstros no 2º andar do Poço das Profundezas e coletar 20 Carne Congelada",
+              "tarefa": "Derrotar 40 monstros no 2º andar do Poço das Profundezas e coletar 20 Carne Congelada · /navi icas_in 27/116",
               "itens": "20 × {{Carne Congelada}}",
               "recompensa": "2 Pétalas · Rep. +5",
               "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#Um_lugar_que_Merece_ser_Abandonado_.2F_Cavar_e_Cavar"
             },
             {
               "nome": "Cavar e Cavar",
-              "tarefa": "Fale com Surr (icas_in 27/116), entre no Poço das Profundezas e fale com Alf (jor_ab01 115/14); investigue os rastros indicados pela missão nos 2 andares e retorne a Surr",
+              "tarefa": "Fale com Surr /navi icas_in 27/116, entre no Poço das Profundezas e fale com Alf /navi jor_ab01 115/14; investigue os rastros indicados pela missão nos 2 andares e retorne a Surr",
               "itens": "",
               "recompensa": "2 Pétalas · Rep. +5",
               "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#Um_lugar_que_Merece_ser_Abandonado_.2F_Cavar_e_Cavar"
             },
             {
               "nome": "Busca por Desaparecidos (Miriam)",
-              "tarefa": "Fale com Miriam, escolha um dos dois locais (Geleira ou Planície de Escamas Congeladas), procure o desaparecido no fosso indicado e entregue a missão a Maram",
+              "tarefa": "Fale com Miriam, escolha um dos dois locais (Geleira ou Planície de Escamas Congeladas), procure o desaparecido no fosso indicado e entregue a missão a Maram · /navi icas_in 48/252",
               "itens": "",
               "recompensa": "2 Pétalas · Rep. +5",
               "obs": "Requisito: secundária Procura-se Ajuda; o local de busca alterna",
@@ -4217,7 +4217,7 @@
           "diarias": [
             {
               "nome": "Busca por Desaparecidos (refeição do Lunch)",
-              "tarefa": "Entregar 10 de um dos itens do cardápio",
+              "tarefa": "Entregar 10 de um dos itens do cardápio · /navi jor_back2 250/30",
               "itens": "10 de: {{Jarro de Nuvem}} · {{Jarro de Saquê}} · {{Pedaço de Bambu}} · {{Pena de Cendrawasih}} · {{Cesto de Palha}} · {{Cauda de Gabiru}} · {{Pilão Yaga}} · {{Dentadura da Máscara do Dragão}} · {{Jejellopy}} · {{Pele de Leopardo}}",
               "recompensa": "2 Pétalas · Inclui 1 {{Disfarce de Rgan}}",
               "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#Busca_por_Desaparecidos"
@@ -4229,35 +4229,35 @@
           "diarias": [
             {
               "nome": "Por um Trabalho Mais Seguro",
-              "tarefa": "Derrotar 20 Calamaring e 20 Limacina",
+              "tarefa": "Derrotar 20 Calamaring e 20 Limacina · /navi jor_nest 257/26",
               "itens": "",
               "recompensa": "2 Pétalas",
               "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#Por_um_Trabalho_Seguro"
             },
             {
               "nome": "Sacerdote, Tende Piedade",
-              "tarefa": "Entregar 30 {{Casco Rgan}}",
+              "tarefa": "Entregar 30 {{Casco Rgan}} · /navi jor_nest 235/57",
               "itens": "30 × {{Casco Rgan}}",
               "recompensa": "2 Pétalas",
               "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#Sacerdote.2C_tenha_piedade.3F.3F"
             },
             {
               "nome": "Passatempo Refinado",
-              "tarefa": "Entregar 10 de cada: Casco Fino e Resistente, Flor-Sino de Isca, Calapi e Líquido Fluorescente",
+              "tarefa": "Entregar 10 de cada: Casco Fino e Resistente, Flor-Sino de Isca, Calapi e Líquido Fluorescente · /navi jor_nest 37/75",
               "itens": "10 × {{Casco Fino e Resistente}} · 10 × {{Flor-Sino de Isca}} · 10 × {{Calapi}} · 10 × {{Líquido Fluorescente}}",
               "recompensa": "2 Pétalas",
               "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#Passatempo_Refinado"
             },
             {
               "nome": "Nossas Preciosas Provisões",
-              "tarefa": "Derrotar 30 Rgan Primitivo e 30 Rgan Ínfimo; coletar 30 Núcleos Mágicos Rgan de Baixa Qualidade",
+              "tarefa": "Derrotar 30 Rgan Primitivo e 30 Rgan Ínfimo; coletar 30 Núcleos Mágicos Rgan de Baixa Qualidade · /navi jor_nest 257/26",
               "itens": "30 × {{Núcleo Mágico Rgan de Baixa Qualidade}}",
               "recompensa": "2 Pétalas",
               "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#Nosso_Precioso_Alimento"
             },
             {
               "nome": "Rgan que Dá Ordens",
-              "tarefa": "Derrotar 20 Rgan Primitivo",
+              "tarefa": "Derrotar 20 Rgan Primitivo · /navi jor_nest 239/244",
               "itens": "",
               "recompensa": "2 Pétalas",
               "linkBrowiki": "https://browiki.org/wiki/Miss%C3%B5es_Di%C3%A1rias_de_Issgard#Rgan_que_D.C3.A1_Ordens"
@@ -4269,7 +4269,7 @@
           "diarias": [
             {
               "nome": "Simulação de Batalha",
-              "tarefa": "Instância no menu de Issgard; a entrada consome os materiais do lobby",
+              "tarefa": "Instância no menu de Issgard; a entrada consome os materiais do lobby · /navi jor_nest 65/259",
               "itens": "4 × {{Pétala de Flor Invernal}} · 1 × {{Minério Mágico de Flor Invernal}}",
               "linkBrowiki": "https://browiki.org/wiki/Batalha_de_Simula%C3%A7%C3%A3o"
             }
