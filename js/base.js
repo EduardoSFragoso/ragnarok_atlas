@@ -10,6 +10,7 @@ const DATA_FILES = {
     itemIds: "data/itens_divine_pride.json",
     reformaPagina: "data/reforma_pagina.json",
     livrosFantasticos: "data/livros_fantasticos.json",
+    booster: "data/encantos_booster.json",
     fides: "data/reforma_fides.json",
     guia: "data/guia_episodio.json",
     recompensas: "data/recompensas_episodio.json",
