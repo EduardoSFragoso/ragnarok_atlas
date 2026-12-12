@@ -638,22 +638,6 @@ const UI = {
         "livros.notasH": "Notas de catalogação",
         "livros.notasP":
             "Ressalvas da pesquisa sobre as obras — não são informação oficial do jogo: numeração inferida dos posts kRO, tema do conto original e particularidades por obra.",
-        "nav.booster": "Encantamentos do Booster",
-        "crumb.booster": "ENCANTAMENTOS DO BOOSTER",
-        "inicio.card.booster.t": "Encantamentos do Booster",
-        "inicio.card.booster.d": "Pedras visuais do Booster Costume Enchant: classe, genéricas, premium e caixotes.",
-        "booster.eyebrow": "Evento de Evolução",
-        "booster.h": "Encantamentos do Booster",
-        "booster.subtitulo":
-            "Pedras Visuais do Booster Costume Enchant: encante a Mochila Estudantil e as toucas com pedras de classe, genéricas e premium (Dual).",
-        "booster.countPill": "{n} pedras catalogadas",
-        "booster.colPedra": "Pedra",
-        "booster.colEfeito": "Efeito",
-        "booster.colCaixa": "Caixote",
-        "booster.colConteudo": "Conteúdo",
-        "booster.secaoCaixasH": "Caixotes de pedras",
-        "booster.secaoCaixasP": "Cada caixote gera uma pedra aleatória da série indicada.",
-        "booster.secaoFontesH": "Fontes",
     },
     en: {
         "nav.inicio": "Overview",
@@ -1321,22 +1305,6 @@ const UI = {
         "livros.notasP":
             "Research caveats about the stories — not official in-game information: numbering inferred from the kRO posts, theme of the original tale and per-story quirks.",
         "livros.secaoFontesH": "Sources",
-        "nav.booster": "Booster Enchants",
-        "crumb.booster": "BOOSTER ENCHANTS",
-        "inicio.card.booster.t": "Booster Enchants",
-        "inicio.card.booster.d": "Visual stones from the Booster Costume Enchant: class, generic, premium and boxes.",
-        "booster.eyebrow": "Evolution Event",
-        "booster.h": "Booster Enchants",
-        "booster.subtitulo":
-            "Visual Stones from the Booster Costume Enchant: enchant the School Bag and headgears with class, generic and premium (Dual) stones.",
-        "booster.countPill": "{n} catalogued stones",
-        "booster.colPedra": "Stone",
-        "booster.colEfeito": "Effect",
-        "booster.colCaixa": "Box",
-        "booster.colConteudo": "Contents",
-        "booster.secaoCaixasH": "Stone boxes",
-        "booster.secaoCaixasP": "Each box generates a random stone from the indicated series.",
-        "booster.secaoFontesH": "Sources",
     },
 };
 
