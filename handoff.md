@@ -293,6 +293,9 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   correto do sistema (Conjuração fixa -0,5 s). Os conjuntos do iRO às vezes citam nomes legacy
   ("Creator Stone II", "Clown Gypsy Stone II"): os links do EN apontam para os nomes oficiais atuais do iRO
   catalogados ("Biochemist Stone II", "Minstrel/Gypsy Stone II").
+- Exclusividade (confirmada pelo dono, 2026-12-12, contra o Browiki "Evento de Evolução"): as pedras **não
+  podem ser trocadas nem vendidas** e só se encaixam nos visuais do evento (Mochila Estudantil e toucas);
+  registrado nas `notas` pt/EN dos JSONs.
 - View `js/booster.js` (`boosterView`), registrada em `DATA_FILES` (`db.booster`), nav `data-view="booster"`
   (após Encantamentos), card na visão geral e entrada na guarda de carga (`app.js`). Carregada após `guia.js`
   (usa `richText` de lá). Whitelist: +153 nomes pt e +153 EN em `data/itens_divine_pride.json` /
