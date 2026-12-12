@@ -40,7 +40,6 @@ function landing() {
             ["diarias", "⟳", "inicio.card.diarias.t", "inicio.card.diarias.d"],
             ["equipamentos", "◈", "inicio.card.equipamentos.t", "inicio.card.equipamentos.d"],
             ["encantamentos", "✳", "inicio.card.encantamentos.t", "inicio.card.encantamentos.d"],
-            ["booster", "✦", "inicio.card.booster.t", "inicio.card.booster.d"],
             ["custos", "◇", "inicio.card.custos.t", "inicio.card.custos.d"],
             ["reformas", "↗", "inicio.card.reformas.t", "inicio.card.reformas.d"],
             ["livros", "❂", "inicio.card.livros.t", "inicio.card.livros.d"],
@@ -145,7 +144,6 @@ function render() {
             );
         else if (currentView === "reformas") defineHTML(host, seguro(reformView, "reforma"));
         else if (currentView === "livros") defineHTML(host, seguro(booksView, "livros fantásticos"));
-        else if (currentView === "booster") defineHTML(host, seguro(boosterView, "encantamentos do booster"));
         else if (currentView === "grau") defineHTML(host, seguro(upgradesView, "grau & refinamento"));
         else if (currentView === "reciclagem") defineHTML(host, seguro(recycleView, "reciclagem"));
         else if (currentView === "calculadoras") defineHTML(host, seguro(calcView, "calculadoras"));

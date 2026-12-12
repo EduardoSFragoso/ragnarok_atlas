@@ -35,7 +35,6 @@ O `index.html` carrega estes scripts, com `defer`, **nesta ordem** (eles são sc
 | 7   | `js/refino-grau.js`  | páginas de Refinamento e Grau                                                                                                                                                   |
 | 8   | `js/reforma.js`      | página de Reforma e seções recolhíveis                                                                                                                                          |
 | 8b  | `js/livros.js`       | página Livros Fantásticos (VR-Books): obras, moedas, buffs, cartões, loja e minimis                                                                                             |
-| 8c  | `js/booster.js`      | página Encantamentos do Booster: pedras visuais de classe, genéricas, premium e caixotes                                                                                        |
 | 9   | `js/guia.js`         | Guia de Episódio, `richText`, botão de copiar `/navi`                                                                                                                           |
 | 10  | `js/telas.js`        | navegação (`setView`), `render()`, eventos do conteúdo                                                                                                                          |
 | 11  | `js/ui.js`           | busca global, menu móvel, tema claro/escuro                                                                                                                                     |
@@ -272,32 +271,6 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   Fantástico" 1000925, "Adesivo de Navi" 1000926, "Conjunto de Bule e Xícara" 1000936, "Registro de Fuga de um
   Cientista" 101391) — adotá-los ou manter as traduções próprias é decisão em aberto.
 - Teste novo em `tools/site.test.mjs` cobre a página em pt e EN (títulos, link de ID e ícone).
-
-### 3.5c Página Encantamentos do Booster — `data/encantos_booster.json` + `js/booster.js`
-
-- Catálogo das Pedras Visuais do **Booster Costume Enchant** (Evento de Evolução bRO/LATAM): 145 pedras
-  (33 de capa na seção "Capa", 29 de topo, 29 de meio, 29 de baixo, 17 genéricas, 8 premium Dual) + 8 caixotes.
-  Fonte: doc de catalogação do RagnaPlace LATAM; ids e efeitos conferidos ficha a ficha no Divine Pride
-  (caches descartáveis em `tools/cache/dp_booster_lote*.json` / `dp_booster_resumo.txt`, não versionados).
-- Estrutura do JSON (livre, sem schema no `validar_dados.mjs`): `notas[]`, `caixas[] {nome,id,conteudo}`,
-  `secoes[] {id,titulo,subtitulo,pedras[] {nome,efeito}}`, `fontes[]`. Efeitos usam `richText`:
-  `{{Pedra de X}}` vira link do DP (só pedras catalogadas — Mortal 1 e EXP Meio/Baixo ficam em texto plano) e
-  `[Skill]` fica em texto plano.
-- PT = nomes/efeitos oficiais do RagnaPlace LATAM, verbatim do doc (abreviações de conjunto expandidas:
-  AE = Atirador de Elite, MF = Mestre-Ferreiro, SS = Sumo Sacerdote). EN = nomes oficiais do iRO
-  (incluindo divergências do iRO: "Genetic Stone (Garment)" para o que o LATAM chama de Bioquímico, e
-  efeitos traduzidos de forma enxuta a partir das fichas).
-- Particularidades confirmadas no DP: 29359 tem nome iRO duplicado de 25304 ("Critical Stone (Upper)") —
-  no site o EN usa o título da ficha **"Fatal (Upper)"** (resource `Fatal_Top`) e o PT segue o LATAM "Mortal 2";
-  25067 ("Casting Stone (Garment)") tem descrição trocada na DP ("increases health") — pt/EN usam o efeito
-  correto do sistema (Conjuração fixa -0,5 s). Os conjuntos do iRO às vezes citam nomes legacy
-  ("Creator Stone II", "Clown Gypsy Stone II"): os links do EN apontam para os nomes oficiais atuais do iRO
-  catalogados ("Biochemist Stone II", "Minstrel/Gypsy Stone II").
-- View `js/booster.js` (`boosterView`), registrada em `DATA_FILES` (`db.booster`), nav `data-view="booster"`
-  (após Encantamentos), card na visão geral e entrada na guarda de carga (`app.js`). Carregada após `guia.js`
-  (usa `richText` de lá). Whitelist: +153 nomes pt e +153 EN em `data/itens_divine_pride.json` /
-  `data/en/itens_divine_pride.json`; 153 ícones novos em `assets/icons/` via `tools/baixar_icones.py`.
-- Teste novo em `tools/site.test.mjs` cobre a página em pt e EN (título, pedra com link de ID e ícone, caixote).
 
 ### 3.6 Injeção de HTML e API de DOM
 

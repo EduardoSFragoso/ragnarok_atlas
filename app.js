@@ -27,7 +27,6 @@ const ARQUIVOS_DA_CARGA = [
     ["reforma", () => [reformView]],
     ["livros", () => [booksView]],
     ["guia", () => [guideView, richText, naviBtn]],
-    ["booster", () => [boosterView]],
     ["telas", () => [setView, render, bindContent, viewDoHash]],
 ];
 
