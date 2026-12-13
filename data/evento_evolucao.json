@@ -1,0 +1,1070 @@
+{
+    "notas": [
+        "Evento temporário! Ele será encerrado dia 04.01.2027. Durante o período do evento, você poderá solicitar uma Caixa Evolutiva para receber vários itens de apoio. A inscrição é feita na opção \"Peça seu Personagem\".",
+        "- Você só pode participar se possuir ao menos 1 personagem já criado na sua conta.\n- O personagem aparece em até 10 minutos; caso não receba nenhum, feche o jogo e reabra para verificar.\n- Se você estiver logado em vários navegadores ao mesmo tempo, o personagem pode ser concedido a uma conta diferente daquela usada na inscrição.\n- Caso esteja também usando outra conta em um navegador diferente, faça primeiro o logout de todos os navegadores e inicie a sessão novamente em apenas um navegador antes de se inscrever.\n- Personagens concedidos devido a uma inscrição incorreta não poderão ser excluídos, substituídos ou concedidos novamente.\n- Caso todos os slots de personagem estejam ocupados, o personagem não será concedido."
+    ],
+    "sino": {
+        "notas": [
+            "Personagens criados receberão uma Caixa que fornece o {{Sino de Apoio}}. Ele invocará a Secretária Lenore, que fornece diversas comodidades ao personagem:",
+            "- Loja de Apoio\n- Missões de Apoio\n- Encantamento (a partir do nv.100)\n- Usar Cupom de Nível: algumas Caixas Evolutivas fornecem cupons para pular níveis de base\n- Preciso de Ajuda: fornece informações e teleporte para o Centro de Apoio\n- Aprimorar Sino: adquire o {{Sino de Apoio Premium}} ao custo de 150x {{MiauMiau}}",
+            "O Sino Premium fornece mais vantagens que o comum."
+        ],
+        "caixas": [
+            {
+                "titulo": "Pacote Mega Evolução",
+                "conteudo": [
+                    "1 {{Caixa Evolutiva (nv.100)}}",
+                    "1 {{Sino de Apoio}}",
+                    "1 {{Caixa Evolutiva (nv.1)}}",
+                    "10 {{Ticket de Reset (Atributos)}}",
+                    "10 {{Ticket de Reset (Habilidades)}}",
+                    "1 {{Tiara de Rideword}}",
+                    "1 {{Caixa de Armaduras de Apoio}}",
+                    "1 {{Booster Weapon Exchange}}",
+                    "1 {{(Evento) Passe do Episódio 16}}",
+                    "1 {{Booster Refiner +13}}"
+                ]
+            }
+        ]
+    },
+    "centro": {
+        "notas": [
+            "NPCs de serviço estão localizados no prédio central de Prontera (prontera 136, 186)."
+        ],
+        "npcs": [
+            {
+                "nome": "Agente de Classe",
+                "local": "prt_in 34, 95",
+                "desc": "Garante a mudança rápida de classe para Classes 1, 2 e 3. Todos os requisitos de mudança de classe deverão ser obedecidos.\nVocê deve fazer a transcendência através do {{Livro de Ymir}} normalmente, seja pagando ou pela quest.\n- Classe 1-T: dirija-se à Guilda de Classe 1 (localizações abaixo); em seguida, fale com o Agente de Classe, que colocará você no nível 65 de base. Fale novamente e irá para o nível 50 de classe.\n- Classe 2-T: fale com o {{Livro de Ymir}} (yuno_in02 93, 205); em seguida, fale com o Agente de Classe, que colocará você no nível 99 de base. Fale novamente e irá para o nível 70 de classe. Fale mais uma vez para virar Terceira Classe de forma instantânea.\n- Classe 4: faça a quest normalmente."
+            },
+            {
+                "nome": "Serviço de Reset",
+                "local": "prt_in 37, 95",
+                "desc": "Reseta atributos ao custo de 1 {{Ticket de Reset (Atributos)}}.\nReseta habilidades ao custo de 1 {{Ticket de Reset (Habilidades)}}."
+            },
+            {
+                "nome": "Comerciante",
+                "local": "prt_in 40, 95",
+                "desc": "Fornece as Armas e os Equipamentos de Apoio (veja a seção Equipamentos)."
+            }
+        ],
+        "guildas": [
+            {
+                "nome": "Espadachins T.",
+                "local": "izlude_in 74, 172"
+            },
+            {
+                "nome": "Magos T.",
+                "local": "geffen_in 164, 124"
+            },
+            {
+                "nome": "Arqueiros T.",
+                "local": "payon_in02 64, 71"
+            },
+            {
+                "nome": "Mercadores T.",
+                "local": "alberta_in 56, 43"
+            },
+            {
+                "nome": "Noviços T.",
+                "local": "prt_church 184, 41"
+            },
+            {
+                "nome": "Gatunos T.",
+                "local": "moc_prydb1 45, 131"
+            }
+        ]
+    },
+    "missoes": {
+        "notas": [
+            "Todas as missões não são diárias: só podem ser feitas uma única vez (mesmo após renascer)."
+        ],
+        "caca": [
+            {
+                "nv": "1",
+                "monstros": "10x Fabre",
+                "expBase": "3.159",
+                "expClasse": "1.299"
+            },
+            {
+                "nv": "11",
+                "monstros": "10x Esporo; 10x Jiboia; 10x Rabo-de-Verme",
+                "expBase": "10.760",
+                "expClasse": "7.378"
+            },
+            {
+                "nv": "20",
+                "monstros": "30x Besouro-Ladrão Fêmea; 30x Besouro-Ladrão Macho; 20x Esporo Venenoso",
+                "expBase": "39.420",
+                "expClasse": "10.260"
+            },
+            {
+                "nv": "35",
+                "monstros": "30x Martin; 30x Esqueleto Operário; 10x Giearth",
+                "expBase": "47.980",
+                "expClasse": "36.738"
+            },
+            {
+                "nv": "50",
+                "monstros": "30x Peixe-Espada; 30x Tritão; 30x Strouf",
+                "expBase": "94.380",
+                "expClasse": "36.740"
+            },
+            {
+                "nv": "65",
+                "monstros": "30x Munak; 30x Bongun; 40x Sohee",
+                "expBase": "114.540",
+                "expClasse": "94.760"
+            },
+            {
+                "nv": "80",
+                "monstros": "20x Relógio; 20x Punk; 20x Rideword",
+                "expBase": "165.060",
+                "expClasse": "150.840"
+            }
+        ],
+        "desafio": [
+            {
+                "faixa": "80 a 150",
+                "linhas": [
+                    {
+                        "nv": "80",
+                        "missao": "Completar Quarto Crescente (Fácil)",
+                        "recompensas": [
+                            "1 {{[Apoio] Certificado de Missão}}",
+                            "3 {{Sonho Congelado}}"
+                        ]
+                    },
+                    {
+                        "nv": "90",
+                        "missao": "Completar Torneio de Magia",
+                        "recompensas": [
+                            "1 {{[Apoio] Certificado de Missão}}",
+                            "50 {{Moeda Mágica de Geffen}}"
+                        ]
+                    },
+                    {
+                        "nv": "100",
+                        "missao": "Completar Memórias de Sarah",
+                        "recompensas": [
+                            "1 {{[Apoio] Certificado de Missão}}"
+                        ]
+                    },
+                    {
+                        "nv": "100",
+                        "missao": "Registrar-se na Agência Ilusional",
+                        "recompensas": [
+                            "1 {{[Apoio] Certificado de Missão}}"
+                        ]
+                    },
+                    {
+                        "nv": "100",
+                        "missao": "Investigação na Ilusão da Lua",
+                        "recompensas": [
+                            "1 {{[Apoio] Certificado de Missão}}",
+                            "2 {{Pedra Ilusional}}"
+                        ]
+                    },
+                    {
+                        "nv": "120",
+                        "missao": "Investigação na Ilusão do Gelo",
+                        "recompensas": [
+                            "1 {{[Apoio] Certificado de Missão}}",
+                            "2 {{Pedra Ilusional}}"
+                        ]
+                    },
+                    {
+                        "nv": "120",
+                        "missao": "Completar Palácio das Mágoas",
+                        "recompensas": [
+                            "1 {{[Apoio] Certificado de Missão}}",
+                            "25 {{Fragmento de Cinzas}}"
+                        ]
+                    },
+                    {
+                        "nv": "130",
+                        "missao": "Completar Maldição de Glastheim",
+                        "recompensas": [
+                            "1 {{[Apoio] Certificado de Missão}}",
+                            "25 {{Cristal Temporal}}",
+                            "10 {{Mana Coagulada}}"
+                        ]
+                    },
+                    {
+                        "nv": "130",
+                        "missao": "Investigação na Ilusão do Vampiro",
+                        "recompensas": [
+                            "1 {{[Apoio] Certificado de Missão}}",
+                            "2 {{Pedra Ilusional}}"
+                        ]
+                    },
+                    {
+                        "nv": "150",
+                        "missao": "Investigação na Ilusão da Tartaruga",
+                        "recompensas": [
+                            "1 {{[Apoio] Certificado de Missão}}",
+                            "2 {{Pedra Ilusional}}"
+                        ]
+                    },
+                    {
+                        "nv": "150",
+                        "missao": "Investigação na Ilusão do Ursinho",
+                        "recompensas": [
+                            "1 {{[Apoio] Certificado de Missão}}",
+                            "2 {{Pedra Ilusional}}"
+                        ]
+                    }
+                ]
+            },
+            {
+                "faixa": "160 a 240",
+                "linhas": [
+                    {
+                        "nv": "160",
+                        "missao": "Investigação na Ilusão das Gêmeas",
+                        "recompensas": [
+                            "1 {{[Apoio] Certificado de Missão}}",
+                            "2 {{Pedra Ilusional}}"
+                        ]
+                    },
+                    {
+                        "nv": "160",
+                        "missao": "Investigação na Ilusão de Luanda",
+                        "recompensas": [
+                            "1 {{[Apoio] Certificado de Missão}}",
+                            "2 {{Pedra Ilusional}}"
+                        ]
+                    },
+                    {
+                        "nv": "160",
+                        "missao": "Completar Glastheim Sombria",
+                        "recompensas": [
+                            "1 {{[Apoio] Certificado de Missão}}",
+                            "25 {{Cristal Temporal}}",
+                            "10 {{Mana Sombria}}"
+                        ]
+                    },
+                    {
+                        "nv": "170",
+                        "missao": "Investigação na Ilusão do Labirinto",
+                        "recompensas": [
+                            "1 {{[Apoio] Certificado de Missão}}"
+                        ]
+                    },
+                    {
+                        "nv": "170",
+                        "missao": "Completar Ruína de Glastheim",
+                        "recompensas": [
+                            "1 {{[Apoio] Certificado de Missão}}",
+                            "50 {{Gema Corrompida}}"
+                        ]
+                    },
+                    {
+                        "nv": "170",
+                        "missao": "Completar Edda do Biolaboratório",
+                        "recompensas": [
+                            "1 {{[Apoio] Certificado de Missão}}",
+                            "30 {{Fragmento de Experimento}}",
+                            "10 {{Arquivos de Biopesquisa}}"
+                        ]
+                    },
+                    {
+                        "nv": "170",
+                        "missao": "Completar Glastheim Infernal",
+                        "recompensas": [
+                            "2 {{[Apoio] Certificado de Missão}}",
+                            "2 {{Gema Temporal}}",
+                            "1 {{Poder Temporal}}"
+                        ]
+                    },
+                    {
+                        "nv": "180",
+                        "missao": "Investigação na Ilusão do Mar",
+                        "recompensas": [
+                            "1 {{[Apoio] Certificado de Missão}}",
+                            "2 {{Pedra Ilusional}}"
+                        ]
+                    },
+                    {
+                        "nv": "210",
+                        "missao": "Ir até o round 3 da Arena Noturna",
+                        "recompensas": [
+                            "2 {{[Apoio] Certificado de Missão}}",
+                            "2 {{Moeda Noturna de Geffen}}"
+                        ]
+                    },
+                    {
+                        "nv": "220",
+                        "missao": "Completar Mausoléu das Mágoas",
+                        "recompensas": [
+                            "2 {{[Apoio] Certificado de Missão}}",
+                            "20 {{Mineas}}"
+                        ]
+                    },
+                    {
+                        "nv": "240",
+                        "missao": "Completar Torre da Constelação",
+                        "recompensas": [
+                            "3 {{[Apoio] Certificado de Missão}}"
+                        ]
+                    }
+                ]
+            }
+        ],
+        "marcos_notas": [
+            "Quando atingir certos níveis, você recebe recompensas: basta invocar Lenore que elas serão entregues ao falar com ela. As recompensas do Sino Premium são adicionais às do Sino Comum."
+        ],
+        "marcos": [
+            {
+                "nv": "130",
+                "missao": "Completar EP 17.1",
+                "exp": "EXP base 8.056.742",
+                "comum": [
+                    "5 {{Ticket de Ilusión}}"
+                ],
+                "premium": [
+                    "80 {{Núcleo COR}}",
+                    "50 {{Chip Misterioso}}"
+                ]
+            },
+            {
+                "nv": "160",
+                "missao": "Completar EP 17.2",
+                "exp": "EXP base 18.517.460",
+                "comum": [
+                    "110 {{Vale Varmida}}"
+                ],
+                "premium": [
+                    "5 {{Ticket de Automatron}}"
+                ]
+            },
+            {
+                "nv": "180",
+                "missao": "Completar EP 18",
+                "exp": "EXP base 844.635.696",
+                "comum": [],
+                "premium": [
+                    "660 {{Fragmento de Ametista}}"
+                ]
+            },
+            {
+                "nv": "210",
+                "missao": "Completar EP 19",
+                "exp": "EXP base 2.604.376.656",
+                "comum": [],
+                "premium": [
+                    "370 {{Pétala de Flor Invernal}}"
+                ]
+            },
+            {
+                "nv": "230",
+                "missao": "Atingir o nível 230",
+                "exp": "",
+                "comum": [
+                    "1 {{Recompensa de Apoio}}"
+                ],
+                "premium": [
+                    "1 {{Recompensa de Apoio Premium}}"
+                ]
+            },
+            {
+                "nv": "250",
+                "missao": "Atingir o nível 250",
+                "exp": "",
+                "comum": [
+                    "1 {{Recompensa de Apoio Premium}}",
+                    "10 {{[Apoio] Certificado de Missão}}"
+                ],
+                "premium": [
+                    "1 {{Melhoria de Carga}}"
+                ]
+            }
+        ]
+    },
+    "equipamentos_extra": {
+        "notas": [
+            "Adquiridos com o Comerciante (prt_in 40, 95).\n- Armas de Apoio: custam 1x {{Booster Weapon Exchange}} cada arma\n- Equipamentos Sombrios (Manoplas): custam 15x {{Moeda de Apoio}} cada peça\n- Equipamentos [Apoio] Ilusión: custam 1x {{Ticket de Ilusión}} cada peça\n- Equipamentos [Apoio] Automatron: custam 1x {{Ticket de Automatron}} cada peça"
+        ],
+        "manoplas": [
+            {
+                "classe": "Cavaleiros Rúnicos",
+                "nome": "Manopla Sombria de Apoio Rúnico",
+                "id": 24589
+            },
+            {
+                "classe": "Guardiões Reais",
+                "nome": "Manopla Sombria de Apoio Real",
+                "id": 24590
+            },
+            {
+                "classe": "Arcanos",
+                "nome": "Manopla Sombria de Apoio Arcano",
+                "id": 24595
+            },
+            {
+                "classe": "Feiticeiros",
+                "nome": "Manopla Sombria de Apoio Mágico",
+                "id": 24596
+            },
+            {
+                "classe": "Sentinelas",
+                "nome": "Manopla Sombria de Apoio Certeiro",
+                "id": 24599
+            },
+            {
+                "classe": "Trovadores",
+                "nome": "Manopla Sombria de Apoio Musical",
+                "id": 24600
+            },
+            {
+                "classe": "Musas",
+                "nome": "Manopla Sombria de Apoio Musical",
+                "id": 24600
+            },
+            {
+                "classe": "Mecânicos",
+                "nome": "Manopla Sombria de Apoio Mecânico",
+                "id": 24591
+            },
+            {
+                "classe": "Bioquímicos",
+                "nome": "Manopla Sombria de Apoio Químico",
+                "id": 24592
+            },
+            {
+                "classe": "Sicários",
+                "nome": "Manopla Sombria de Apoio Mortal",
+                "id": 24593
+            },
+            {
+                "classe": "Renegados",
+                "nome": "Manopla Sombria de Apoio Sinistro",
+                "id": 24594
+            },
+            {
+                "classe": "Arcebispos",
+                "nome": "Manopla Sombria de Apoio Divino",
+                "id": 24597
+            },
+            {
+                "classe": "Shuras",
+                "nome": "Manopla Sombria de Apoio Corporal",
+                "id": 24598
+            },
+            {
+                "classe": "Mestres Estelares",
+                "nome": "Manopla Sombria de Apoio Estelar",
+                "id": 24740
+            },
+            {
+                "classe": "Ceifadores de Almas",
+                "nome": "Manopla Sombria de Apoio Xamânico",
+                "id": 24743
+            },
+            {
+                "classe": "Insurgentes",
+                "nome": "Manopla Sombria de Apoio Rebelde",
+                "id": 24742
+            },
+            {
+                "classe": "Kagerou / Oboro",
+                "nome": "Manopla Sombria de Apoio Ninja",
+                "id": 24741
+            },
+            {
+                "classe": "Superaprendizes",
+                "nome": "Manopla Sombria de Apoio Aprendiz",
+                "id": 24744
+            },
+            {
+                "classe": "Invocadores",
+                "nome": "Manopla Sombria de Apoio Doram",
+                "id": 24739
+            }
+        ],
+        "pecas": [
+            {
+                "sistema": "ilusion",
+                "nome": "(Apoio) Colete Ilusión A",
+                "grupo": "Armadura",
+                "id": 450147
+            },
+            {
+                "sistema": "ilusion",
+                "nome": "(Apoio) Colete Ilusión B",
+                "grupo": "Armadura",
+                "id": 450148
+            },
+            {
+                "sistema": "ilusion",
+                "nome": "(Apoio) Motor Ilusión A",
+                "grupo": "Capa",
+                "id": 480062
+            },
+            {
+                "sistema": "ilusion",
+                "nome": "(Apoio) Motor Ilusión B",
+                "grupo": "Capa",
+                "id": 480063
+            },
+            {
+                "sistema": "ilusion",
+                "nome": "(Apoio) Perna Ilusión A",
+                "grupo": "Calçado",
+                "id": 470054
+            },
+            {
+                "sistema": "ilusion",
+                "nome": "(Apoio) Perna Ilusión B",
+                "grupo": "Calçado",
+                "id": 470055
+            },
+            {
+                "sistema": "ilusion",
+                "nome": "(Apoio) Turbina Ilusión A",
+                "grupo": "Acessório Direito",
+                "id": 32207
+            },
+            {
+                "sistema": "ilusion",
+                "nome": "(Apoio) Soquete Ilusión A",
+                "grupo": "Acessório Direito",
+                "id": 32209
+            },
+            {
+                "sistema": "ilusion",
+                "nome": "(Apoio) Turbina Ilusión B",
+                "grupo": "Acessório Esquerdo",
+                "id": 32208
+            },
+            {
+                "sistema": "ilusion",
+                "nome": "(Apoio) Soquete Ilusión B",
+                "grupo": "Acessório Esquerdo",
+                "id": 32210
+            },
+            {
+                "sistema": "ilusion",
+                "nome": "Refinador Ilusión +10",
+                "grupo": "Cubo de refino",
+                "id": 100341
+            },
+            {
+                "sistema": "automatron",
+                "nome": "(Apoio) Colete Automatron A",
+                "grupo": "Armadura",
+                "id": 450127
+            },
+            {
+                "sistema": "automatron",
+                "nome": "(Apoio) Colete Automatron B",
+                "grupo": "Armadura",
+                "id": 450128
+            },
+            {
+                "sistema": "automatron",
+                "nome": "(Apoio) Motor Automatron A",
+                "grupo": "Capa",
+                "id": 480020
+            },
+            {
+                "sistema": "automatron",
+                "nome": "(Apoio) Motor Automatron B",
+                "grupo": "Capa",
+                "id": 480021
+            },
+            {
+                "sistema": "automatron",
+                "nome": "(Apoio) Perna Automatron A",
+                "grupo": "Calçado",
+                "id": 470022
+            },
+            {
+                "sistema": "automatron",
+                "nome": "(Apoio) Perna Automatron B",
+                "grupo": "Calçado",
+                "id": 470023
+            },
+            {
+                "sistema": "automatron",
+                "nome": "(Apoio) Turbina Automatron A",
+                "grupo": "Acessório Direito",
+                "id": 490024
+            },
+            {
+                "sistema": "automatron",
+                "nome": "(Apoio) Soquete Automatron A",
+                "grupo": "Acessório Direito",
+                "id": 490026
+            },
+            {
+                "sistema": "automatron",
+                "nome": "(Apoio) Turbina Automatron B",
+                "grupo": "Acessório Esquerdo",
+                "id": 490025
+            },
+            {
+                "sistema": "automatron",
+                "nome": "(Apoio) Soquete Automatron B",
+                "grupo": "Acessório Esquerdo",
+                "id": 490027
+            },
+            {
+                "sistema": "automatron",
+                "nome": "Refinador Automatron +11",
+                "grupo": "Cubo de refino",
+                "id": 101455
+            }
+        ]
+    },
+    "encantamento": {
+        "visuais": {
+            "notas": [
+                "Os visuais do evento podem receber encantamentos pela Lenore invocada pelo Sino, apenas em personagens de nível 100 ou maior.",
+                "Somente os visuais iniciais podem ser encantados: Mochila Estudantil e as Toucas.",
+                "O custo é de 1x {{Booster Costume Enchanter}} por encantamento, com opções de encantos de classe.",
+                "A versão {{[Apoio] Encantador de Visual Premium}} também fornece outras opções de encanto além das de classe."
+            ]
+        },
+        "ilusion": {
+            "npc": "sp_cor 98, 136",
+            "notas": [
+                "Equipamentos [Apoio] Ilusión recebem encantos com o Encantador (sp_cor 98, 136).",
+                "Ordem de encantamento: Slot 4 → Slot 3 → Slot 2. Não é possível resetar os encantamentos.",
+                "O custo de cada encanto é de 15x {{Chip Misterioso}} e 5x {{Núcleo COR}}."
+            ],
+            "pecas": [
+                {
+                    "peca": "Armadura",
+                    "nomes": "(Apoio) Colete Ilusión A / (Apoio) Colete Ilusión B",
+                    "slots": {
+                        "4": [
+                            "N-DEF",
+                            "N-DEFM",
+                            "S-ATQ",
+                            "S-ATQM",
+                            "S-Tiro"
+                        ],
+                        "3": [
+                            "N-DEF",
+                            "N-DEFM",
+                            "S-ATQ",
+                            "S-ATQM",
+                            "S-Tiro"
+                        ],
+                        "2": [
+                            "N-DEF",
+                            "N-DEFM",
+                            "U-Pós"
+                        ]
+                    }
+                },
+                {
+                    "peca": "Capa",
+                    "nomes": "(Apoio) Motor Ilusión A / (Apoio) Motor Ilusión B",
+                    "slots": {
+                        "4": [
+                            "N-DEF",
+                            "N-DEFM",
+                            "S-Rapidez",
+                            "S-Magia",
+                            "S-CRIT"
+                        ],
+                        "3": [
+                            "N-DEF",
+                            "N-DEFM",
+                            "S-Rapidez",
+                            "S-Magia",
+                            "S-CRIT"
+                        ],
+                        "2": [
+                            "N-DEF",
+                            "N-DEFM",
+                            "U-Total"
+                        ]
+                    }
+                },
+                {
+                    "peca": "Calçado",
+                    "nomes": "(Apoio) Perna Ilusión A / (Apoio) Perna Ilusión B",
+                    "slots": {
+                        "4": [
+                            "N-DEF",
+                            "N-DEFM",
+                            "S-SPMax",
+                            "S-HPMax",
+                            "S-Cura"
+                        ],
+                        "3": [
+                            "N-DEF",
+                            "N-DEFM",
+                            "S-SPMax",
+                            "S-HPMax",
+                            "S-Cura"
+                        ],
+                        "2": [
+                            "N-DEF",
+                            "N-DEFM",
+                            "U-Fixa"
+                        ]
+                    }
+                },
+                {
+                    "peca": "Acessório Direito",
+                    "nomes": "(Apoio) Turbina Ilusión A / (Apoio) Soquete Ilusión A",
+                    "slots": {
+                        "4": [
+                            "FOR +3",
+                            "AGI +3",
+                            "VIT +3",
+                            "SOR +3",
+                            "Pedra de Encantamento 5",
+                            "Mira Apurada 5"
+                        ],
+                        "3": [
+                            "FOR +3",
+                            "AGI +3",
+                            "VIT +3",
+                            "SOR +3",
+                            "Anti-Atraso 4",
+                            "S-HPR"
+                        ],
+                        "2": [
+                            "FOR +3",
+                            "AGI +3",
+                            "VIT +3",
+                            "SOR +3",
+                            "Fatal 4",
+                            "S-HPR",
+                            "U-Vida",
+                            "U-Mental"
+                        ]
+                    }
+                },
+                {
+                    "peca": "Acessório Esquerdo",
+                    "nomes": "(Apoio) Turbina Ilusión B / (Apoio) Soquete Ilusión B",
+                    "slots": {
+                        "4": [
+                            "INT +3",
+                            "DES +3",
+                            "VIT +3",
+                            "SOR +3",
+                            "Pedra de Encantamento 5",
+                            "Mira Apurada 5"
+                        ],
+                        "3": [
+                            "INT +3",
+                            "DES +3",
+                            "VIT +3",
+                            "SOR +3",
+                            "Anti-Atraso 4",
+                            "S-SPR"
+                        ],
+                        "2": [
+                            "INT +3",
+                            "DES +3",
+                            "VIT +3",
+                            "SOR +3",
+                            "Fatal 4",
+                            "S-SPR",
+                            "U-Alma",
+                            "U-Mana"
+                        ]
+                    }
+                }
+            ]
+        },
+        "automatron": {
+            "npc": "ba_maison 136, 103",
+            "notas": [
+                "Equipamentos [Apoio] Automatron recebem encantos com o Encantador (ba_maison 136, 103), com os mesmos módulos dos Equipamentos Automatron.",
+                "Ordem de encantamento: Slot 4 → Slot 3 → Slot 2. Não é possível resetar os encantamentos.",
+                "O custo de cada encanto é de 25x {{Vale Varmida}}."
+            ],
+            "pecas": [
+                {
+                    "peca": "Armadura",
+                    "nomes": "(Apoio) Colete Automatron A / (Apoio) Colete Automatron B",
+                    "slots": {
+                        "4": [
+                            "B-DEF",
+                            "B-DEFM",
+                            "M-ATQ",
+                            "M-ATQM",
+                            "M-Tiro",
+                            "P-Mágico",
+                            "P-Bárbaro",
+                            "P-Artilheiro",
+                            "P-Crítico",
+                            "P-Curandeiro",
+                            "P-Pós",
+                            "P-Espelho"
+                        ],
+                        "3": [
+                            "B-DEF",
+                            "B-DEFM",
+                            "M-ATQ",
+                            "M-ATQM",
+                            "M-Tiro",
+                            "H-Dragão",
+                            "H-Rúnico",
+                            "H-Lança",
+                            "H-Escudo",
+                            "H-Hoplita",
+                            "H-Domini",
+                            "H-Canhão",
+                            "H-Robô",
+                            "H-Machado",
+                            "H-Carrinho",
+                            "H-Planta",
+                            "H-Química",
+                            "H-Lâminas",
+                            "H-Loki",
+                            "H-Duelista",
+                            "H-Ofensiva",
+                            "H-Desejo",
+                            "H-Triplo",
+                            "H-Místico",
+                            "H-Arcanista",
+                            "H-Neutral",
+                            "H-Elemental",
+                            "H-Psíquico",
+                            "H-Feitiço",
+                            "H-Exorcismo",
+                            "H-Sagrado",
+                            "H-Santo",
+                            "H-Lutador",
+                            "H-Corporal",
+                            "H-Combo",
+                            "H-Bomba",
+                            "H-Atirador",
+                            "H-Flecha",
+                            "H-Canção",
+                            "H-Musical",
+                            "H-Temporal",
+                            "H-Solar",
+                            "H-Lunar",
+                            "H-Estelar",
+                            "H-Almas",
+                            "H-Espírito",
+                            "H-Necro",
+                            "H-Revólver",
+                            "H-Granada",
+                            "H-Espingarda",
+                            "H-Ninpou",
+                            "H-Taijutsu",
+                            "H-Mahou",
+                            "H-Maré",
+                            "H-Selva",
+                            "H-Fauna",
+                            "Automatic Orb (Chop Chop Slash)",
+                            "Automatic Orb (Gust Hail)",
+                            "Automatic Orb (Nature)"
+                        ],
+                        "2": [
+                            "B-DEF",
+                            "B-DEFM",
+                            "P-Híbrido",
+                            "H-Dragão",
+                            "H-Rúnico",
+                            "H-Lança",
+                            "H-Escudo",
+                            "H-Hoplita",
+                            "H-Domini",
+                            "H-Canhão",
+                            "H-Robô",
+                            "H-Machado",
+                            "H-Carrinho",
+                            "H-Planta",
+                            "H-Química",
+                            "H-Lâminas",
+                            "H-Loki",
+                            "H-Duelista",
+                            "H-Ofensiva",
+                            "H-Desejo",
+                            "H-Triplo",
+                            "H-Místico",
+                            "H-Arcanista",
+                            "H-Neutral",
+                            "H-Elemental",
+                            "H-Psíquico",
+                            "H-Feitiço",
+                            "H-Exorcismo",
+                            "H-Sagrado",
+                            "H-Santo",
+                            "H-Lutador",
+                            "H-Corporal",
+                            "H-Combo",
+                            "H-Bomba",
+                            "H-Atirador",
+                            "H-Flecha",
+                            "H-Canção",
+                            "H-Musical",
+                            "H-Temporal",
+                            "H-Solar",
+                            "H-Lunar",
+                            "H-Estelar",
+                            "H-Almas",
+                            "H-Espírito",
+                            "H-Necro",
+                            "H-Revólver",
+                            "H-Granada",
+                            "H-Espingarda",
+                            "H-Ninpou",
+                            "H-Taijutsu",
+                            "H-Mahou",
+                            "H-Maré",
+                            "H-Selva",
+                            "H-Fauna",
+                            "Automatic Orb (Chop Chop Slash)",
+                            "Automatic Orb (Gust Hail)",
+                            "Automatic Orb (Nature)"
+                        ]
+                    }
+                },
+                {
+                    "peca": "Capa",
+                    "nomes": "(Apoio) Motor Automatron A / (Apoio) Motor Automatron B",
+                    "slots": {
+                        "4": [
+                            "B-DEF",
+                            "B-DEFM",
+                            "M-Rapidez",
+                            "M-Magia",
+                            "M-CRIT"
+                        ],
+                        "3": [
+                            "B-DEF",
+                            "B-DEFM",
+                            "M-Rapidez",
+                            "M-Magia",
+                            "M-CRIT"
+                        ],
+                        "2": [
+                            "B-DEF",
+                            "B-DEFM",
+                            "P-Total",
+                            "P-Dano",
+                            "P-Refletor"
+                        ]
+                    }
+                },
+                {
+                    "peca": "Calçado",
+                    "nomes": "(Apoio) Perna Automatron A / (Apoio) Perna Automatron B",
+                    "slots": {
+                        "4": [
+                            "B-DEF",
+                            "B-DEFM",
+                            "M-HPMax",
+                            "M-SPMax",
+                            "M-Cura"
+                        ],
+                        "3": [
+                            "B-DEF",
+                            "B-DEFM",
+                            "M-HPMax",
+                            "M-SPMax",
+                            "M-Cura",
+                            "P-Robusto"
+                        ],
+                        "2": [
+                            "B-DEF",
+                            "B-DEFM",
+                            "P-Fixa",
+                            "F-Eternidade",
+                            "F-Sortilégio",
+                            "F-Astúcia",
+                            "F-Superpoder",
+                            "F-Lampejo",
+                            "F-Fortuna"
+                        ]
+                    }
+                },
+                {
+                    "peca": "Acessório Direito",
+                    "nomes": "(Apoio) Turbina Automatron A / (Apoio) Soquete Automatron A",
+                    "slots": {
+                        "4": [
+                            "B-VIT",
+                            "B-SOR",
+                            "M-Encanto",
+                            "M-Mira"
+                        ],
+                        "3": [
+                            "B-VIT",
+                            "B-SOR",
+                            "B-FOR",
+                            "B-AGI",
+                            "M-HPR",
+                            "M-Atraso"
+                        ],
+                        "2": [
+                            "B-VIT",
+                            "B-SOR",
+                            "B-FOR",
+                            "B-AGI",
+                            "M-HPR",
+                            "M-Fatal",
+                            "P-Vida",
+                            "P-Mental",
+                            "P-Geral"
+                        ]
+                    }
+                },
+                {
+                    "peca": "Acessório Esquerdo",
+                    "nomes": "(Apoio) Turbina Automatron B / (Apoio) Soquete Automatron B",
+                    "slots": {
+                        "4": [
+                            "B-VIT",
+                            "B-SOR",
+                            "M-Encanto",
+                            "M-Mira"
+                        ],
+                        "3": [
+                            "B-VIT",
+                            "B-SOR",
+                            "B-INT",
+                            "B-DES",
+                            "M-SPR",
+                            "M-Atraso"
+                        ],
+                        "2": [
+                            "B-VIT",
+                            "B-SOR",
+                            "B-INT",
+                            "B-DES",
+                            "M-SPR",
+                            "M-Fatal",
+                            "P-Alma",
+                            "P-Mana",
+                            "P-Geral"
+                        ]
+                    }
+                }
+            ]
+        },
+        "armas": {
+            "notas": [
+                "As Armas de Apoio podem ser encantadas pela Lenore invocada pelo Sino.",
+                "Encantar o slot 4 custa 180x {{Moeda de Apoio}}; encantar o slot 3 custa 80x {{Moeda de Apoio}}.",
+                "Atenção: a bROWiki lista os pools como slot 3 e slot 4, mas no LATAM as armas de Apoio têm os slots 2 e 3. Confirme no jogo qual slot corresponde a cada pool."
+            ],
+            "pools": {
+                "3": [
+                    "{{Pedra do Guerreiro 5}}",
+                    "{{Mira Apurada 5}}",
+                    "{{Pedra do Mágico 5}}"
+                ],
+                "4": [
+                    "{{Pedra de Crítico 5}}",
+                    "{{Pedra da Precisão 5}}",
+                    "{{Anti-Atraso 5}}",
+                    "{{Pedra da Variação 5}}"
+                ]
+            }
+        }
+    }
+}

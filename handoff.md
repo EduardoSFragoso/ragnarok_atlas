@@ -331,8 +331,9 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   Hammer, "Costume | Aura of Light and Darkness" 20). Itens das lojas têm link+ícone por ID
   (`itemLinkById`, IDs do CSV do dono/Browiki) e os detalhes usam `richText` (bullets nas listas
   [Choose One]). `equipamentos` virou `{"abas": [{id: "armas"|"capa"|"cabeca", itens[] {nome,id}}]}`,
-  renderizado em **abas** (`booster-aba`/`booster-aba-lista`, listener em `js/telas.js`; rótulos
-  `booster.aba.*` em `js/i18n.js`). A página tem **sumário de âncoras** no topo (`boosterSumario`, mesmo
+  renderizado em **abas** (grupo `booster-equip`, painéis `data-aba-painel` — veja §3.5d; rótulos
+  `booster.aba.*` em `js/i18n.js`); `boosterPaineis` acrescenta a essas abas as de **manoplas** e peças
+  **Ilusión/Automatron** vindas de `db.evento` (`equipamentos_extra`). A página tem **sumário de âncoras** no topo (`boosterSumario`, mesmo
   padrão do guia): ids `booster-secao-<id>` nas seções, `booster-lojas` e `booster-equipamentos` nos
   painéis. As duas caixas
   de visual NÃO são exclusivas premium e entregam visuais
@@ -345,13 +346,14 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
 - `js/booster.js` (`boosterSecao`) renderiza 3 colunas: item do ID principal (`itemLink`), pedra física
   (`itemLinkById(p.pedraId, p.pedra)` ou "—") e efeito em **bullets** (`boosterEfeitoBullets` quebra o texto em
   frases — "Conjunto/Set" abre item, continuação de conjunto entra no item dele, abreviações máx./nv./Lv. não
-  fecham frase — e cada frase vira `<li>` com `richText`). A página tem **dois filtros selecionáveis**
-  (`#boosterFiltroClasse` e `#boosterFiltroSlot` em `.toolbar`): classe deriva das famílias das pedras
+  fecham frase — e cada frase vira `<li>` com `richText`). O filtro por **slot foi substituído pelas abas de
+  slot dentro da aba "Visuais" dos encantamentos** (§3.5d) — só resta o **filtro por classe**
+  (`#boosterFiltroClasse`, agora dentro do painel Visuais): classe deriva das famílias das pedras
   (`boosterFamilia` tira o slot entre parênteses e a versão "II"/número — "Paladino II (Meio)" e
   "Paladino (Meio)" filtram juntas) via `data-classe` na linha; o dropdown lista SÓ classes de personagem
-  (derivadas das seções capa/topo/meio/baixo — uma opção por classe, sem pedras genéricas nem armas de apoio); slot usa grupos de seção
-  (`data-slot-grupo`: capa/topo/meio/baixo/premium/armas) comparado em `filtrarBooster` (`js/telas.js`),
-  que esconde linhas fora do recorte e seções sem linhas visíveis, com estado vazio (`#boosterVazio`). `itemIconById`/`itemLinkById` (`js/base.js`)
+  (derivadas das seções capa/topo/meio/baixo — uma opção por classe, sem pedras genéricas nem armas de apoio);
+  `filtrarBooster` (`js/telas.js`) esconde linhas fora do recorte e seções sem linhas visíveis, com estado
+  vazio (`#boosterVazio`). `itemIconById`/`itemLinkById` (`js/base.js`)
   criam link/ícone por ID explícito, **bypassando a whitelist**: nomes de pedra colidem com cards no EN
   (ex. "Champion Stone (Upper)" é pedra 25409 e card 29423). Rótulos em `js/i18n.js`: `booster.colPedra`
   ("Card/Pedra" / "Card/Stone") e `booster.colPedraFisica` ("Pedra física" / "Physical stone").
@@ -369,6 +371,51 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   8 caixotes (100465, 100495-100501).
 - Teste atualizado em `tools/site.test.mjs` cobre a página em pt e EN (título, entrada com card 29518 +
   pedra 25711, lacuna preenchida card 310187 + pedra 1000218, ausência de caixotes, EN via card 29423).
+
+### 3.5d Página Evento Booster — restante do evento — `data/evento_evolucao.json` + `js/booster.js`
+
+- A página **Evento Booster** virou a página do evento inteiro (fonte: bROWiki "Evento de Evolução", HTML
+  salvo pelo dono). `boosterView` (js/booster.js) monta, na ordem: cabeçalho + notas (do evento e do
+  encantos_booster) → sumário de âncoras → **Sino** (`booster-sino`) → **Centro** (`booster-centro`) →
+  **Missões** (`booster-missoes`: caça, desafio em 2 faixas, marcos) → **Encantamentos** (`booster-encantamento`)
+  → lojas/equipamentos (§3.5c, no FIM). Dados em `data/evento_evolucao.json` (pt) e
+  `data/en/evento_evolucao.json` (en), registrados como `evento` em `DATA_FILES` (`db.evento`).
+- **Encantamentos em 4 abas** (grupo `booster-enc`): Visuais | Ilusión | Automatron | Armas de Apoio.
+    - Visuais: as seções de pedras do §3.5c vivem aqui, em **6 abas por slot** (grupo `booster-slots`:
+      capa | topo | meio | baixo | premium | armas; as seções topo1/topo2 — e meio/baixo I/II — ficam juntas
+      na mesma aba; o filtro por slot foi removido, a aba faz esse papel; o filtro por CLASSE ficou e mora no
+      painel Visuais).
+    - Ilusión/Automatron: notas, NPC (`sp_cor 98, 136` / `ba_maison 136, 103`) e tabela de pools por peça com
+      colunas Slot 4/3/2 (células em `<ul class="booster-pool">`). Os módulos (N-DEF, H-_, B-_, P-_, F-_,
+      Automatic Orb…) são TEXTO PLANO (módulos de encanto, não itens); os poucos que são itens usam `{{...}}`
+      (ex.: `{{Pedra de Encantamento 5}}` 4826, `{{Anti-Atraso 4}}` 4881, `{{Fatal 4}}` 4866).
+    - Armas de Apoio: custos (180x/80x {{Moeda de Apoio}}) e pools de slot. **Divergência em aberto**: a bROWiki
+      lista os pools como slot 3/slot 4, mas no LATAM as armas têm slots 2 e 3 (o dono confirmou 2 e 3); a página
+      transcreve a wiki e traz uma nota avisando para confirmar in-game.
+- **Abas genéricas**: botões num contêiner `data-aba-grupo="<grupo>"`, painéis
+  `data-aba-painel="<grupo>-<aba>"` (`boosterAbaBotoes`/`boosterAbaPainel` em js/booster.js). O listener em
+  `js/telas.js` só mexe nos botões e painéis do MESMO grupo (chave `<grupo>-<aba>`); grupos usados hoje:
+  `booster-enc`, `booster-slots`, `booster-equip`. O antigo `data-aba-lista` saiu.
+- **Lojas** (`data/encantos_booster.json`): a "Loja de moeda" ganhou os 3 itens premium (Visual de Apoio
+  Selecionável 30, Mochila de Apoio Selecionável 50, [Apoio] Encantador de Visual Premium 20 — detalhe
+  "Exclusivo para o Premium.") e entrou a loja **"Serviço de Troca"** (moeda 101453; cupons de nível 80/90/
+  150/170/230 a 1 e Moeda de Apoio a 50; campo `nota` da loja avisa que exige o episódio Issgard concluído —
+  `tabelaLoja` renderiza `loja.nota`).
+- **IDs/whitelist**: caça de IDs feita com latamro.com (`idx-itens.json`, nomes pt do cliente LATAM) + tooltips
+  do DP; resultado documentado em `tools/cache/ids_evento_evolucao.json` (68 itens + alternativas + 3 não
+  achados). Whitelist pt/en: +~70 nomes novos (Sino 100337, Premium 101473, Caixa Evolutiva 100029/100036,
+  cupons 1002046/47/1000991-93, manoplas 24589-24744, peças Ilusión/Automatron 450127-490027,
+  Recompensa de Apoio 100347, Melhoria de Carga 200584 etc.). **Sem ID (fica como link de busca)**:
+  MiauMiau (6909 é outro item, Nyangvine Fruit), Recompensa de Apoio Premium, Ticket de Automatron e
+  Livro de Ymir (não achados no DP/LATAM). Ícones: 56 novos via `tools/baixar_icones.py`.
+- EN (`data/en/evento_evolucao.json`): prosa traduzida; nomes de itens = whitelist EN (nomes iRO/DP
+  verbatim); monstros da caça traduzidos (Fabre, Spore, Worm Tail…); nomes de missões/instâncias traduzidos
+  de memória iRO (Illusion of Moon/Ice/Vampire/Turtle/Twins/Luanda/Labyrinth/Sea, Old/Cursed/Infernal
+  Glastheim, Biolab Edda, Palace of Sorrow, Mausoleum of Sorrow, Tower of Constellation) — **revisar contra o
+  cliente antes de confiar 100%**. Guildas "T." = "G." (transcendent).
+- Testes (`tools/site.test.mjs`): o teste da página cobre ordem das seções, sumário, 4 abas de encantamento +
+  pools, abas de slot + filtro de classe (sem `#boosterFiltroSlot`), Serviço de Troca/premium exclusivo,
+  abas de equipamentos com manoplas/Ilusión/Automatron e a troca pt→EN.
 
 ### 3.6 Injeção de HTML e API de DOM
 
