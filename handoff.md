@@ -275,29 +275,42 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
 
 ### 3.5c Página Encantamentos do Booster — `data/encantos_booster.json` + `js/booster.js`
 
-- Catálogo das Pedras Visuais do **Booster Costume Enchant** (Evento de Evolução bRO/LATAM): 145 pedras
-  (33 de capa na seção "Capa", 29 de topo, 29 de meio, 29 de baixo, 17 genéricas, 8 premium Dual) + 8 caixotes.
-  Fonte: doc de catalogação do RagnaPlace LATAM; ids e efeitos conferidos ficha a ficha no Divine Pride
-  (caches descartáveis em `tools/cache/dp_booster_lote*.json` / `dp_booster_resumo.txt`, não versionados).
+- Catálogo do **Booster Costume Enchant** (Evento de Evolução bRO/LATAM), design "card como principal": cada
+  entrada é o **card** de classe quando ele existe (88), com a **pedra física anotada** ao lado; sem card, o ID
+  principal é a própria pedra (53: as 9 clássicas 1000xxx, 25067, 310325-330, 1000528-30 e as 5 Duals 1000523-27).
+  Total de 147 entradas (140 pedras de costume + 7 armas de apoio) + 8 caixotes. Fonte: varredura exaustiva
+  DP/RagnaPlace da faixa 29000-29790 (cards) e catálogo LATAM (pedras); efeitos conferidos ficha a ficha no DP.
 - Estrutura do JSON (livre, sem schema no `validar_dados.mjs`): `notas[]`, `caixas[] {nome,id,conteudo}`,
-  `secoes[] {id,titulo,subtitulo,pedras[] {nome,efeito}}`, `fontes[]`. Efeitos usam `richText`:
-  `{{Pedra de X}}` vira link do DP (só pedras catalogadas — Mortal 1 e EXP Meio/Baixo ficam em texto plano) e
-  `[Skill]` fica em texto plano.
-- PT = nomes/efeitos oficiais do RagnaPlace LATAM, verbatim do doc (abreviações de conjunto expandidas:
-  AE = Atirador de Elite, MF = Mestre-Ferreiro, SS = Sumo Sacerdote). EN = nomes oficiais do iRO
-  (incluindo divergências do iRO: "Genetic Stone (Garment)" para o que o LATAM chama de Bioquímico, e
-  efeitos traduzidos de forma enxuta a partir das fichas).
-- Particularidades confirmadas no DP: 29359 tem nome iRO duplicado de 25304 ("Critical Stone (Upper)") —
-  no site o EN usa o título da ficha **"Fatal (Upper)"** (resource `Fatal_Top`) e o PT segue o LATAM "Mortal 2";
-  25067 ("Casting Stone (Garment)") tem descrição trocada na DP ("increases health") — pt/EN usam o efeito
-  correto do sistema (Conjuração fixa -0,5 s). Os conjuntos do iRO às vezes citam nomes legacy
-  ("Creator Stone II", "Clown Gypsy Stone II"): os links do EN apontam para os nomes oficiais atuais do iRO
-  catalogados ("Biochemist Stone II", "Minstrel/Gypsy Stone II").
-- View `js/booster.js` (`boosterView`), registrada em `DATA_FILES` (`db.booster`), nav `data-view="booster"`
-  (após Encantamentos), card na visão geral e entrada na guarda de carga (`app.js`). Carregada após `guia.js`
-  (usa `richText` de lá). Whitelist: +153 nomes pt e +153 EN em `data/itens_divine_pride.json` /
-  `data/en/itens_divine_pride.json`; 153 ícones novos em `assets/icons/` via `tools/baixar_icones.py`.
-- Teste novo em `tools/site.test.mjs` cobre a página em pt e EN (título, pedra com link de ID e ícone, caixote).
+  `secoes[] {id,titulo,subtitulo,pedras[] {nome,id,pedra?,pedraId?,efeito}}`, `fontes[]`. `id` é o ID principal
+  (card, ou a pedra quando não há card); `pedra`/`pedraId` descrevem a pedra física e só existem quando `id` é
+  card. Efeitos são o texto **da pedra** (os cards têm conjuntos próprios no DP que são ruído de import —
+  ignorados) e usam `richText`: `[Skill]` fica em texto plano, `{{Nome}}` vira link do DP.
+- Seções: capa 33, topo1/topo2/meio1/meio2/baixo1/baixo2 (15/14 cada — classe I e II), variavel 3, critico 3,
+  propriedade 3, corpo 3, alcance 3, premium 5 (Duals) e armas3/armas4 (armas de apoio, obtidas na Lenore do
+  Sino por 80x/180x {{Moeda de Apoio}}). Genéricas só na premium; EXP ficou fora do catálogo.
+- Particularidades confirmadas no DP: 29156/29158 ("Variável -3%" Topo/Baixo) descobertos na faixa 29000-29169
+  pelos conjuntos com a touca #300713 (29157/Meio não existe); 29359 tem nome iRO duplicado do 25304
+  ("Critical Stone (Upper)") — o catálogo funde os dois no card 29359 e o EN usa o título "Fatal (Upper)";
+  25067 ("Casting Stone (Garment)") tem descrição trocada na DP ("increases health") — usa-se o efeito correto
+  do sistema (Conjuração fixa -0,5 s); 25060 (Mortal 1) não tem conjunto no DP — efeito é só "Dano crítico +3%.".
+  PT = nomes LATAM verbatim; EN = iRO verbatim (espaçamentos inconsistentes preservados, ex.
+  "Champion Stone (Upper)" vs "Biochemist Stone(Upper)").
+- Notas da capa citam as lojas: {{Moeda de Apoio}} (1000254) e {{[Apoio] Certificado de Missão}} (1000984);
+  Souvenir = loja normal, Premium = loja premium, Refiner = pedra +13.
+- `js/booster.js` (`boosterSecao`) renderiza 3 colunas: item do ID principal (`itemLink`), pedra física
+  (`itemLinkById(p.pedraId, p.pedra)` ou "—") e efeito (`richText`). `itemIconById`/`itemLinkById` (`js/base.js`)
+  criam link/ícone por ID explícito, **bypassando a whitelist**: nomes de pedra colidem com cards no EN
+  (ex. "Champion Stone (Upper)" é pedra 25409 e card 29423). Rótulos em `js/i18n.js`: `booster.colPedra`
+  ("Card/Pedra" / "Card/Stone") e `booster.colPedraFisica` ("Pedra física" / "Physical stone").
+- View registrada em `DATA_FILES` (`db.booster`), nav `data-view="booster"` (após Encantamentos), card na visão
+  geral e entrada na guarda de carga (`app.js`). Carregada após `guia.js` (usa `richText` de lá).
+- Whitelist: -153 nomes antigos de pedras/caixotes e +157 novos (140 nomes de entrada -> IDs principais,
+  8 caixotes, moeda, certificado, 7 armas de apoio) em `data/itens_divine_pride.json` /
+  `data/en/itens_divine_pride.json`; 96 ícones novos via `tools/baixar_icones.py` + `25060.png` baixado à mão
+  (fora da whitelist, referenciado só por `itemLinkById`). Removidos do catálogo antigo: 25170, 25171,
+  1000520/21/22 e a dup "Mortal 2" (fundida em 25304).
+- Teste atualizado em `tools/site.test.mjs` cobre a página em pt e EN (título, entrada com card 29518 +
+  pedra 25711, caixote, EN via card 29423).
 
 ### 3.6 Injeção de HTML e API de DOM
 

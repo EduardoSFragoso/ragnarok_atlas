@@ -647,7 +647,8 @@ const UI = {
         "booster.subtitulo":
             "Pedras Visuais do Booster Costume Enchant: encante a Mochila Estudantil e as toucas com pedras de classe, genéricas e premium (Dual).",
         "booster.countPill": "{n} pedras catalogadas",
-        "booster.colPedra": "Pedra",
+        "booster.colPedra": "Card/Pedra",
+        "booster.colPedraFisica": "Pedra física",
         "booster.colEfeito": "Efeito",
         "booster.colCaixa": "Caixote",
         "booster.colConteudo": "Conteúdo",
@@ -1330,7 +1331,8 @@ const UI = {
         "booster.subtitulo":
             "Visual Stones from the Booster Costume Enchant: enchant the School Bag and headgears with class, generic and premium (Dual) stones.",
         "booster.countPill": "{n} catalogued stones",
-        "booster.colPedra": "Stone",
+        "booster.colPedra": "Card/Stone",
+        "booster.colPedraFisica": "Physical stone",
         "booster.colEfeito": "Effect",
         "booster.colCaixa": "Box",
         "booster.colConteudo": "Contents",

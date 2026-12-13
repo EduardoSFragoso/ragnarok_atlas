@@ -4,10 +4,20 @@
    as geram. Dados em data/encantos_booster.json (db.booster). */
 
 function boosterSecao(secao) {
-    const linhas = (secao.pedras || []).map((p) => [itemLink(p.nome), richText(p.efeito)]);
+    /* Cada pedra é identificada pelo card que o Enchanter exibe (quando existe);
+       a pedra física correspondente entra anotada na 2ª coluna (link por ID). */
+    const linhas = (secao.pedras || []).map((p) => [
+        itemLink(p.nome),
+        p.pedra ? itemLinkById(p.pedraId, p.pedra) : "—",
+        richText(p.efeito),
+    ]);
     return (
         secH(esc(secao.titulo), esc(secao.subtitulo || "")) +
-        tbl(ths([t("booster.colPedra"), t("booster.colEfeito")]), trs(linhas), "grouped-table align-top")
+        tbl(
+            ths([t("booster.colPedra"), t("booster.colPedraFisica"), t("booster.colEfeito")]),
+            trs(linhas),
+            "grouped-table align-top"
+        )
     );
 }
 
