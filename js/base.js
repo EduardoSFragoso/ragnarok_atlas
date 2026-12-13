@@ -11,6 +11,7 @@ const DATA_FILES = {
     reformaPagina: "data/reforma_pagina.json",
     livrosFantasticos: "data/livros_fantasticos.json",
     booster: "data/encantos_booster.json",
+    evento: "data/evento_evolucao.json",
     fides: "data/reforma_fides.json",
     guia: "data/guia_episodio.json",
     recompensas: "data/recompensas_episodio.json",

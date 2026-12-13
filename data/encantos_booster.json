@@ -1128,6 +1128,24 @@
                     "id": 101457,
                     "custo": "300",
                     "detalhe": "Entrega um destes visuais (Baixo):\n- {{Booster Scarf A-type}}\n- {{Booster Scarf B-type}}\n- {{Booster Scarf C-type}}"
+                },
+                {
+                    "nome": "Visual de Apoio Selecionável",
+                    "id": 101458,
+                    "custo": "30",
+                    "detalhe": "Exclusivo para o Premium."
+                },
+                {
+                    "nome": "Mochila de Apoio Selecionável",
+                    "id": 101459,
+                    "custo": "50",
+                    "detalhe": "Exclusivo para o Premium."
+                },
+                {
+                    "nome": "[Apoio] Encantador de Visual Premium",
+                    "id": 1000995,
+                    "custo": "20",
+                    "detalhe": "Exclusivo para o Premium."
                 }
             ]
         },
@@ -1158,6 +1176,43 @@
                     "custo": "20"
                 }
             ]
+        },
+        {
+            "nome": "Serviço de Troca",
+            "moedaId": 101453,
+            "itens": [
+                {
+                    "nome": "Cupom de Nível 80",
+                    "id": 1002046,
+                    "custo": "1"
+                },
+                {
+                    "nome": "Cupom de Nível 90",
+                    "id": 1002047,
+                    "custo": "1"
+                },
+                {
+                    "nome": "Cupom de Nível 150",
+                    "id": 1000991,
+                    "custo": "1"
+                },
+                {
+                    "nome": "Cupom de Nível 170",
+                    "id": 1000992,
+                    "custo": "1"
+                },
+                {
+                    "nome": "Cupom de Nível 230",
+                    "id": 1000993,
+                    "custo": "1"
+                },
+                {
+                    "nome": "Moeda de Apoio",
+                    "id": 1000254,
+                    "custo": "50"
+                }
+            ],
+            "nota": "Só está disponível para personagens que completaram o episódio Issgard."
         }
     ],
     "equipamentos": {

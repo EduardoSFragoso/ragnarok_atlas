@@ -1,8 +1,10 @@
 /* ===== Ragnarök Atlas — js/booster.js =====
-   Página Evento Booster (Booster Costume Enchant do Evento de
-   Evolução): pedras visuais de classe, genéricas e premium, com o card como
-   item principal e a pedra física anotada. Dados em
-   data/encantos_booster.json (db.booster). */
+   Página Evento Booster (Evento de Evolução): Sino de Apoio, Centro de
+   Serviços, missões, encantamentos (visuais, Ilusión, Automatron e Armas de
+   Apoio), lojas e equipamentos. As pedras visuais do Booster Costume Enchant
+   ficam na aba "Visuais" dos encantamentos. Dados em
+   data/encantos_booster.json (db.booster) e data/evento_evolucao.json
+   (db.evento). */
 
 /* Frases de efeito viram bullets. "Conjunto…"/"Set with…" iniciam item
    próprio; frase que não inicia um conjunto e vem depois de um entra como
@@ -11,7 +13,7 @@
 const RE_BOOSTER_ABREV = /(?:máx|nv|Lv)\.$/i;
 const RE_BOOSTER_CONJUNTO = /^(?:Conjunto|Set with)\b/;
 
-/* Grupo de slot de cada seção (filtro selecionável por slot). */
+/* Grupo de slot de cada seção de pedras (abas da aba "Visuais"). */
 const RE_BOOSTER_GRUPO_SLOT = {
     capa: "capa",
     topo1: "topo",
@@ -24,6 +26,9 @@ const RE_BOOSTER_GRUPO_SLOT = {
     armas2: "armas",
     armas3: "armas",
 };
+
+/* Ordem das abas de slot dos visuais (a mesma do filtro antigo). */
+const BOOSTER_ABAS_SLOT = ["capa", "topo", "meio", "baixo", "premium", "armas"];
 
 /* Família da pedra para o filtro por classe: tira o slot entre parênteses
    (pt e EN) e a versão ("II", número) — "Paladino II (Meio)" e
@@ -82,9 +87,8 @@ function boosterSecao(secao) {
     );
 }
 
-/* Opções dos selects de filtro: classes derivadas APENAS das pedras de
-   classe (capa/topo/meio/baixo — uma opção por classe, juntando as versões
-   I/II); slots presentes nas seções. */
+/* Opções do filtro de classe: classes derivadas APENAS das pedras de classe
+   (capa/topo/meio/baixo — uma opção por classe, juntando as versões I/II). */
 function boosterOpcoesClasse(secoes) {
     const familias = new Set(
         secoes
@@ -92,10 +96,6 @@ function boosterOpcoesClasse(secoes) {
             .flatMap((s) => (s.pedras || []).map((p) => boosterFamilia(p.nome)))
     );
     return [...familias].sort((a, b) => a.localeCompare(b, localeAtual()));
-}
-
-function boosterOpcoesSlot(secoes) {
-    return [...new Set(secoes.map((s) => RE_BOOSTER_GRUPO_SLOT[s.id]).filter(Boolean))];
 }
 
 function boosterSelect(id, rotulo, opcoes, rotuloTodas) {
@@ -108,12 +108,269 @@ function boosterSelect(id, rotulo, opcoes, rotuloTodas) {
     );
 }
 
-/* Navegação por âncoras: seções de pedras, lojas e equipamentos. */
-function boosterSumario(secoes, dados) {
+/* ===== Seções do evento (data/evento_evolucao.json, db.evento) ===== */
+
+function boosterNotas(notas) {
+    return (notas || []).map((n) => `<p>${richText(n)}</p>`).join("");
+}
+
+function boosterSino(ev) {
+    const sino = ev.sino || {};
+    return (
+        `<section id="booster-sino"><h2>${esc(t("booster.sinoH"))}</h2>` +
+        `<div class="panel-note">${boosterNotas(sino.notas)}</div>` +
+        (sino.caixas || [])
+            .map(
+                (c) =>
+                    `<h3>${esc(c.titulo)}</h3>` +
+                    `<ul class="obs-list">${(c.conteudo || []).map((x) => `<li>${richText(x)}</li>`).join("")}</ul>`
+            )
+            .join("") +
+        `</section>`
+    );
+}
+
+function boosterCentro(ev) {
+    const centro = ev.centro || {};
+    const npcs = (centro.npcs || []).length
+        ? `<h3>${esc(t("booster.npcsH"))}</h3>` +
+          tbl(
+              ths([t("comum.item"), t("booster.colLocal"), t("booster.colDesc")]),
+              (centro.npcs || [])
+                  .map((n) => `<tr><td>${esc(n.nome)}</td><td>${esc(n.local)}</td><td>${richText(n.desc)}</td></tr>`)
+                  .join(""),
+              "grouped-table align-top"
+          )
+        : "";
+    const guildas = (centro.guildas || []).length
+        ? `<h3>${esc(t("booster.guildasH"))}</h3>` +
+          tbl(
+              ths([t("comum.item"), t("booster.colLocal")]),
+              (centro.guildas || []).map((g) => `<tr><td>${esc(g.nome)}</td><td>${esc(g.local)}</td></tr>`).join(""),
+              "grouped-table"
+          )
+        : "";
+    return (
+        `<section id="booster-centro"><h2>${esc(t("booster.centroH"))}</h2>` +
+        `<div class="panel-note">${boosterNotas(centro.notas)}</div>` +
+        npcs +
+        guildas +
+        `</section>`
+    );
+}
+
+function boosterMissoes(ev) {
+    const missoes = ev.missoes || {};
+    const tabelaDesafio = (faixa) =>
+        `<h3>${esc(faixa.faixa)}</h3>` +
+        tbl(
+            ths([t("booster.colNv"), t("booster.colMissao"), t("booster.colRecompensas")]),
+            (faixa.linhas || [])
+                .map(
+                    (l) =>
+                        `<tr><td>${esc(l.nv)}</td><td>${esc(l.missao)}</td>` +
+                        `<td><ul class="obs-list">${(l.recompensas || [])
+                            .map((r) => `<li>${richText(r)}</li>`)
+                            .join("")}</ul></td></tr>`
+                )
+                .join(""),
+            "grouped-table align-top"
+        );
+    const tabelaMarcos = () =>
+        tbl(
+            ths([
+                t("booster.colNv"),
+                t("booster.colMissao"),
+                t("booster.colExp"),
+                t("booster.colComum"),
+                t("booster.colPremium"),
+            ]),
+            (missoes.marcos || [])
+                .map(
+                    (m) =>
+                        `<tr><td>${esc(m.nv)}</td><td>${esc(m.missao)}</td><td>${esc(m.exp)}</td>` +
+                        `<td><ul class="obs-list">${(m.comum || []).map((r) => `<li>${richText(r)}</li>`).join("")}</ul></td>` +
+                        `<td><ul class="obs-list">${(m.premium || []).map((r) => `<li>${richText(r)}</li>`).join("")}</ul></td></tr>`
+                )
+                .join(""),
+            "grouped-table align-top"
+        );
+    return (
+        `<section id="booster-missoes"><h2>${esc(t("booster.missoesH"))}</h2>` +
+        `<div class="panel-note">${boosterNotas(missoes.notas)}</div>` +
+        ((missoes.caca || []).length
+            ? `<h3>${esc(t("booster.cacaH"))}</h3>` +
+              tbl(
+                  ths([
+                      t("booster.colNv"),
+                      t("booster.colMonstros"),
+                      t("booster.colExpBase"),
+                      t("booster.colExpClasse"),
+                  ]),
+                  (missoes.caca || [])
+                      .map(
+                          (c) =>
+                              `<tr><td>${esc(c.nv)}</td><td>${esc(c.monstros)}</td><td>${esc(c.expBase)}</td><td>${esc(
+                                  c.expClasse
+                              )}</td></tr>`
+                      )
+                      .join(""),
+                  "grouped-table"
+              )
+            : "") +
+        (missoes.desafio || []).map(tabelaDesafio).join("") +
+        ((missoes.marcos || []).length
+            ? `<h3>${esc(t("booster.marcosH"))}</h3>` +
+              `<div class="panel-note">${boosterNotas(missoes.marcos_notas)}</div>` +
+              tabelaMarcos()
+            : "") +
+        `</section>`
+    );
+}
+
+/* Tabela de pools por slot dos equipamentos Ilusión/Automatron: uma linha por
+   peça, células com a lista de módulos do slot. */
+function boosterTabelaPools(pecas) {
+    return tbl(
+        ths([
+            t("booster.colPeca"),
+            t("booster.colSlot", { n: 4 }),
+            t("booster.colSlot", { n: 3 }),
+            t("booster.colSlot", { n: 2 }),
+        ]),
+        (pecas || [])
+            .map(
+                (p) =>
+                    `<tr><td>${esc(p.nomes)}</td>` +
+                    ["4", "3", "2"]
+                        .map(
+                            (s) =>
+                                `<td><ul class="obs-list booster-pool">${((p.slots || {})[s] || [])
+                                    .map((m) => `<li>${richText(m)}</li>`)
+                                    .join("")}</ul></td>`
+                        )
+                        .join("") +
+                    `</tr>`
+            )
+            .join(""),
+        "grouped-table align-top"
+    );
+}
+
+function boosterPainelSistema(sis) {
+    return (
+        `<div class="panel-note">${boosterNotas(sis.notas)}</div>` +
+        (sis.npc ? `<p class="booster-npc">${esc(t("booster.npc"))}: <code>${esc(sis.npc)}</code></p>` : "") +
+        boosterTabelaPools(sis.pecas)
+    );
+}
+
+/* ===== Abas genéricas =====
+   Botões num contêiner data-aba-grupo; painéis com data-aba-painel="<grupo>-<id>".
+   O binding está em telas.js (bindContent). */
+
+function boosterAbaBotoes(grupo, definicoes) {
+    return (
+        `<div class="booster-abas" data-aba-grupo="${esc(grupo)}">` +
+        definicoes
+            .map(
+                (d, i) =>
+                    `<button type="button" class="booster-aba${i === 0 ? " ativa" : ""}" data-aba="${esc(d.id)}"` +
+                    ` aria-pressed="${i === 0}">${esc(d.rotulo)}</button>`
+            )
+            .join("") +
+        `</div>`
+    );
+}
+
+function boosterAbaPainel(grupo, id, conteudo, oculto) {
+    return `<div class="booster-aba-painel" data-aba-painel="${esc(grupo)}-${esc(id)}"${oculto ? " hidden" : ""}>${conteudo}</div>`;
+}
+
+/* ===== Encantamentos =====
+   Quatro abas: Visuais (pedras, com abas por slot), Ilusión, Automatron e
+   Armas de Apoio. O filtro por classe só afeta as pedras da aba Visuais. */
+
+function boosterPainelVisuais(ev, secoes) {
+    const abasSlot = BOOSTER_ABAS_SLOT.filter((g) => secoes.some((s) => RE_BOOSTER_GRUPO_SLOT[s.id] === g));
+    const painel =
+        `<div class="toolbar">` +
+        boosterSelect(
+            "boosterFiltroClasse",
+            t("booster.filtroClasse"),
+            boosterOpcoesClasse(secoes).map((c) => [c, c]),
+            t("booster.filtroTodasClasse")
+        ) +
+        `</div>` +
+        boosterAbaBotoes(
+            "booster-slots",
+            abasSlot.map((g) => ({ id: g, rotulo: t(`booster.slot.${g}`) }))
+        ) +
+        abasSlot
+            .map((g, i) =>
+                boosterAbaPainel(
+                    "booster-slots",
+                    g,
+                    secoes
+                        .filter((s) => RE_BOOSTER_GRUPO_SLOT[s.id] === g)
+                        .map(boosterSecao)
+                        .join(""),
+                    i !== 0
+                )
+            )
+            .join("");
+    return painel;
+}
+
+function boosterPainelArmas(enc) {
+    const armas = enc.armas || {};
+    const pools = armas.pools || {};
+    return (
+        `<div class="panel-note">${boosterNotas(armas.notas)}</div>` +
+        tbl(
+            ths([t("booster.colSlot", { n: 3 }), t("booster.colSlot", { n: 4 })]),
+            `<tr>` +
+                ["3", "4"]
+                    .map(
+                        (s) =>
+                            `<td><ul class="obs-list booster-pool">${(pools[s] || [])
+                                .map((m) => `<li>${richText(m)}</li>`)
+                                .join("")}</ul></td>`
+                    )
+                    .join("") +
+                `</tr>`,
+            "grouped-table align-top"
+        )
+    );
+}
+
+function boosterEncantamento(ev, secoes) {
+    const enc = ev.encantamento || {};
+    const abas = [
+        { id: "visuais", rotulo: t("booster.tab.visuais"), conteudo: boosterPainelVisuais(ev, secoes) },
+        { id: "ilusion", rotulo: t("booster.tab.ilusion"), conteudo: boosterPainelSistema(enc.ilusion || {}) },
+        { id: "automatron", rotulo: t("booster.tab.automatron"), conteudo: boosterPainelSistema(enc.automatron || {}) },
+        { id: "armas", rotulo: t("booster.tab.armas"), conteudo: boosterPainelArmas(enc) },
+    ];
+    return (
+        `<section id="booster-encantamento"><h2>${esc(t("booster.encH"))}</h2>` +
+        boosterAbaBotoes("booster-enc", abas) +
+        abas.map((a, i) => boosterAbaPainel("booster-enc", a.id, a.conteudo, i !== 0)).join("") +
+        `</section>`
+    );
+}
+
+/* ===== Navegação por âncoras: seções do evento, lojas e equipamentos. ===== */
+function boosterSumario(ev, temSecoes) {
     const itens = [
-        ...secoes.map((s) => [`booster-secao-${s.id}`, s.titulo]),
-        ...((dados.lojas || []).length ? [["booster-lojas", t("booster.lojasH")]] : []),
-        ...(((dados.equipamentos || {}).abas || []).length ? [["booster-equipamentos", t("booster.equipH")]] : []),
+        ...(ev.sino ? [["booster-sino", t("booster.sinoH")]] : []),
+        ...(ev.centro ? [["booster-centro", t("booster.centroH")]] : []),
+        ...(ev.missoes ? [["booster-missoes", t("booster.missoesH")]] : []),
+        ...(ev.encantamento || temSecoes ? [["booster-encantamento", t("booster.encH")]] : []),
+        ...((ev.lojas || (db.booster || {}).lojas || []).length ? [["booster-lojas", t("booster.lojasH")]] : []),
+        ...(((db.booster || {}).equipamentos?.abas || []).length || (ev.equipamentos_extra || {}).manoplas
+            ? [["booster-equipamentos", t("booster.equipH")]]
+            : []),
     ];
     return `<nav class="guide-sumario"><b>${esc(t("booster.nestaPagina"))}</b><ul>${itens
         .map(([href, label]) => `<li><a href="#${href}">${esc(label)}</a></li>`)
@@ -121,14 +378,28 @@ function boosterSumario(secoes, dados) {
 }
 
 /* Lojas e equipamentos no fim da página. Custo mostra só o número com o
-   ícone da moeda da loja (moedaId); equipamentos ficam em abas (armas, capa
-   e cabeça) com a lista completa de itens. */
+   ícone da moeda da loja (moedaId); equipamentos ficam em abas (armas, capa,
+   cabeça, manoplas e peças Ilusión/Automatron) com a lista completa. */
 function boosterPaineis(dados) {
+    const ev = db.evento || {};
+    const extras = ev.equipamentos_extra || {};
     const lojas = dados.lojas || [];
-    const abas = dados.equipamentos?.abas || [];
+    const abas = [
+        ...(dados.equipamentos?.abas || []),
+        ...((extras.manoplas || []).length
+            ? [{ id: "manoplas", itens: extras.manoplas.map((m) => ({ nome: m.nome, id: m.id })) }]
+            : []),
+        ...["ilusion", "automatron"]
+            .filter((sis) => (extras.pecas || []).some((p) => p.sistema === sis))
+            .map((sis) => ({
+                id: sis,
+                itens: extras.pecas.filter((p) => p.sistema === sis).map((p) => ({ nome: p.nome, id: p.id })),
+            })),
+    ];
     if (!lojas.length && !abas.length) return "";
     const tabelaLoja = (loja) =>
         `<h3>${esc(loja.nome)}</h3>` +
+        (loja.nota ? `<p class="booster-npc">${richText(loja.nota)}</p>` : "") +
         tbl(
             ths([t("comum.item"), t("booster.colCusto"), t("booster.colDetalhe")]),
             (loja.itens || [])
@@ -148,21 +419,20 @@ function boosterPaineis(dados) {
         : "";
     const painelEquip = abas.length
         ? `<section class="booster-painel" id="booster-equipamentos"><h2>${esc(t("booster.equipH"))}</h2>` +
-          `<div class="booster-abas">` +
+          boosterAbaBotoes(
+              "booster-equip",
+              abas.map((aba) => ({ id: aba.id, rotulo: t(`booster.aba.${aba.id}`) }))
+          ) +
           abas
-              .map(
-                  (aba, i) =>
-                      `<button type="button" class="booster-aba${i === 0 ? " ativa" : ""}" data-aba="${esc(aba.id)}"` +
-                      ` aria-pressed="${i === 0}">${esc(t(`booster.aba.${aba.id}`))}</button>`
-              )
-              .join("") +
-          `</div>` +
-          abas
-              .map(
-                  (aba, i) =>
-                      `<ul class="booster-aba-lista" data-aba-lista="${esc(aba.id)}"${i === 0 ? "" : " hidden"}>` +
-                      (aba.itens || []).map((it) => `<li>${itemLinkById(it.id, it.nome)}</li>`).join("") +
-                      `</ul>`
+              .map((aba, i) =>
+                  boosterAbaPainel(
+                      "booster-equip",
+                      aba.id,
+                      `<ul class="obs-list">${(aba.itens || [])
+                          .map((it) => `<li>${itemLinkById(it.id, it.nome)}</li>`)
+                          .join("")}</ul>`,
+                      i !== 0
+                  )
               )
               .join("") +
           `</section>`
@@ -172,34 +442,21 @@ function boosterPaineis(dados) {
 
 function boosterView() {
     const dados = db.booster || {};
+    const ev = db.evento || {};
     const secoes = dados.secoes || [];
     const totalPedras = secoes.reduce((n, s) => n + (s.pedras || []).length, 0);
-    const notas = (dados.notas || []).map((n) => `<p>${richText(n)}</p>`).join("");
-    const rotuloClasse = t("booster.filtroClasse"),
-        rotuloSlot = t("booster.filtroSlot");
     return (
         `<div class="page-head"><div><div class="eyebrow">${esc(t("booster.eyebrow"))}</div>` +
         `<h1 class="page-title">${esc(t("booster.h"))}</h1>` +
         `<p class="page-subtitle">${esc(t("booster.subtitulo"))}</p>` +
         `</div><span class="count-pill">${tf("booster.countPill", { n: totalPedras })}</span></div>` +
-        `<div class="panel-note lg">${notas}</div>` +
-        boosterSumario(secoes, dados) +
+        `<div class="panel-note lg">${boosterNotas(ev.notas)}${boosterNotas(dados.notas)}</div>` +
+        boosterSumario(ev, secoes.length > 0) +
         `${avisoSeFalha("booster")}` +
-        `<div class="toolbar">` +
-        boosterSelect(
-            "boosterFiltroClasse",
-            rotuloClasse,
-            boosterOpcoesClasse(secoes).map((c) => [c, c]),
-            t("booster.filtroTodasClasse")
-        ) +
-        boosterSelect(
-            "boosterFiltroSlot",
-            rotuloSlot,
-            boosterOpcoesSlot(secoes).map((g) => [g, t(`booster.slot.${g}`)]),
-            t("booster.filtroTodosSlot")
-        ) +
-        `</div>` +
-        secoes.map(boosterSecao).join("") +
+        (ev.sino ? boosterSino(ev) : "") +
+        (ev.centro ? boosterCentro(ev) : "") +
+        (ev.missoes ? boosterMissoes(ev) : "") +
+        (ev.encantamento || secoes.length ? boosterEncantamento(ev, secoes) : "") +
         `${boosterPaineis(dados)}` +
         `<p id="boosterVazio" class="panel-note" hidden>${esc(t("tabelas.vazio"))}</p>`
     );

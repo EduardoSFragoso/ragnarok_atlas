@@ -227,33 +227,38 @@ function bindContent() {
        esconde linhas fora do recorte e seções que ficaram sem linhas visíveis. */
     const filtrarBooster = () => {
         const classe = $("#boosterFiltroClasse")?.value ?? "";
-        const slot = $("#boosterFiltroSlot")?.value ?? "";
         let visiveis = 0;
         $$("#content [data-booster-row]").forEach((r) => {
-            const mostra =
-                (!classe || r.dataset.classe === classe) &&
-                (!slot || r.closest("[data-booster-secao]")?.dataset.slotGrupo === slot);
+            const mostra = !classe || r.dataset.classe === classe;
             r.hidden = !mostra;
             if (mostra) visiveis++;
         });
         $$("#content [data-booster-secao]").forEach(
-            (sec) =>
-                (sec.hidden = (classe !== "" || slot !== "") && !sec.querySelector("[data-booster-row]:not([hidden])"))
+            (sec) => (sec.hidden = classe !== "" && !sec.querySelector("[data-booster-row]:not([hidden])"))
         );
         const vazio = $("#boosterVazio");
         if (vazio) vazio.hidden = visiveis > 0;
     };
     $("#boosterFiltroClasse")?.addEventListener("change", filtrarBooster);
-    $("#boosterFiltroSlot")?.addEventListener("change", filtrarBooster);
-    /* Abas dos equipamentos do Booster: só a lista da aba ativa fica visível. */
+    /* Abas da página Booster (encantamentos, slots dos visuais, equipamentos):
+       cada grupo (data-aba-grupo) é independente — só o painel da aba ativa
+       do grupo fica visível (data-aba-painel="<grupo>-<aba>"). */
     $$("#content .booster-aba").forEach((b) =>
         b.addEventListener("click", () => {
-            $$("#content .booster-aba").forEach((x) => {
-                const ativa = x === b;
-                x.classList.toggle("ativa", ativa);
-                x.setAttribute("aria-pressed", String(ativa));
+            const grupo = b.closest("[data-aba-grupo]")?.dataset.abaGrupo;
+            if (!grupo) return;
+            $$("#content [data-aba-grupo]").forEach((g) => {
+                if (g.dataset.abaGrupo !== grupo) return;
+                [...g.querySelectorAll(".booster-aba")].forEach((x) => {
+                    const ativa = x === b;
+                    x.classList.toggle("ativa", ativa);
+                    x.setAttribute("aria-pressed", String(ativa));
+                });
             });
-            $$("#content [data-aba-lista]").forEach((l) => (l.hidden = l.dataset.abaLista !== b.dataset.aba));
+            const chave = `${grupo}-${b.dataset.aba}`;
+            $$("#content [data-aba-painel]").forEach((p) => {
+                if (p.dataset.abaPainel.startsWith(`${grupo}-`)) p.hidden = p.dataset.abaPainel !== chave;
+            });
         })
     );
     bindCalc();

@@ -1562,6 +1562,26 @@ input[type="number"]::-webkit-outer-spin-button {
     break-inside: avoid;
     margin-bottom: 2px;
 }
+/* Painéis de aba (encantamentos, slots dos visuais e equipamentos). */
+.booster-aba-painel[hidden] {
+    display: none;
+}
+/* Pools de módulos dentro das células da tabela de encantamentos. */
+.booster-pool {
+    margin: 0;
+    padding-left: 16px;
+    font-size: 11px;
+    line-height: 1.5;
+    columns: 1;
+}
+/* Linha de localização do NPC de encantamento. */
+.booster-npc {
+    font-size: 12px;
+    margin: 0 0 8px;
+}
+.booster-npc code {
+    font-size: 12px;
+}
 
 /* ===== Fontes e referências ===== */
 .source-grid {

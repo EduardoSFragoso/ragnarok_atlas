@@ -1128,6 +1128,24 @@
                     "id": 101457,
                     "custo": "300",
                     "detalhe": "Gives one of these costumes (Lower):\n- {{Booster Scarf A-type}}\n- {{Booster Scarf B-type}}\n- {{Booster Scarf C-type}}"
+                },
+                {
+                    "nome": "Selectable Support Visual",
+                    "id": 101458,
+                    "custo": "30",
+                    "detalhe": "Premium Bell exclusive."
+                },
+                {
+                    "nome": "Selectable Support Backpack",
+                    "id": 101459,
+                    "custo": "50",
+                    "detalhe": "Premium Bell exclusive."
+                },
+                {
+                    "nome": "[Support] Premium Visual Enchanter",
+                    "id": 1000995,
+                    "custo": "20",
+                    "detalhe": "Premium Bell exclusive."
                 }
             ]
         },
@@ -1158,6 +1176,43 @@
                     "custo": "20"
                 }
             ]
+        },
+        {
+            "nome": "Exchange Service",
+            "moedaId": 101453,
+            "itens": [
+                {
+                    "nome": "Level Up Ticket (80~89)",
+                    "id": 1002046,
+                    "custo": "1"
+                },
+                {
+                    "nome": "Level Up Ticket (90~98)",
+                    "id": 1002047,
+                    "custo": "1"
+                },
+                {
+                    "nome": "Level Skipper (150~169)",
+                    "id": 1000991,
+                    "custo": "1"
+                },
+                {
+                    "nome": "Level Skipper (170~189)",
+                    "id": 1000992,
+                    "custo": "1"
+                },
+                {
+                    "nome": "Level Skipper (230~239)",
+                    "id": 1000993,
+                    "custo": "1"
+                },
+                {
+                    "nome": "Support Coin",
+                    "id": 1000254,
+                    "custo": "50"
+                }
+            ],
+            "nota": "Only available for characters who completed the Issgard episode."
         }
     ],
     "equipamentos": {

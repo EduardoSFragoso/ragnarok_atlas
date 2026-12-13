@@ -1,0 +1,545 @@
+{
+  "itens": [
+    {
+      "nome_pt": "Sino de Apoio",
+      "id": 100337,
+      "nome_en": "Booster Bell",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Sino de Apoio Premium",
+      "id": 101473,
+      "nome_en": "Premium Booster Bell",
+      "confianca": "media",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "MiauMiau",
+      "id": 6909,
+      "nome_en": "Nyangvine Fruit",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Caixa Evolutiva (nv.1)",
+      "id": 100029,
+      "nome_en": "Growth Support Box (Lv.1)",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Caixa Evolutiva (nv.100)",
+      "id": 100036,
+      "nome_en": "부스터 팩(100) [sem tradução EN no DP; Aegis: Booster_Pack_100]",
+      "confianca": "media",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Tiara de Rideword",
+      "id": 19404,
+      "nome_en": "Biting Rideword",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Caixa de Armaduras de Apoio",
+      "id": 101423,
+      "nome_en": "Booster Armor Box",
+      "confianca": "media",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "(Evento) Passe do Episódio 16",
+      "id": 1000283,
+      "nome_en": "(Event) Episode 16 Clear Ticket",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Ticket de Reset (Atributos)",
+      "id": 1002042,
+      "nome_en": "Status Initialization Ticket",
+      "confianca": "media",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Ticket de Reset (Habilidades)",
+      "id": 1002043,
+      "nome_en": "Skill Reset Ticket",
+      "confianca": "media",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Cupom de Nível 80",
+      "id": 1002046,
+      "nome_en": "Level Up Ticket (80~89)",
+      "confianca": "media",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Cupom de Nível 90",
+      "id": 1002047,
+      "nome_en": "Level Up Ticket (90~98)",
+      "confianca": "media",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Cupom de Nível 150",
+      "id": 1000991,
+      "nome_en": "Level Skipper (150~169)",
+      "confianca": "media",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Cupom de Nível 170",
+      "id": 1000992,
+      "nome_en": "Level Skipper (170~189)",
+      "confianca": "media",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Cupom de Nível 230",
+      "id": 1000993,
+      "nome_en": "Level Skipper (230~239)",
+      "confianca": "media",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Recompensa de Apoio",
+      "id": 100347,
+      "nome_en": "2026 Booster Reward",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Melhoria de Carga",
+      "id": 200584,
+      "nome_en": "Weight Improvement",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Sonho Congelado",
+      "id": 23063,
+      "nome_en": "Frozen Dream",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Fragmento de Cinzas",
+      "id": 6672,
+      "nome_en": "Gray Shard",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Cristal Temporal",
+      "id": 6607,
+      "nome_en": "Temporal Crystal",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Gema Corrompida",
+      "id": 25740,
+      "nome_en": "Curse Eroded Gemstone",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Gema Temporal",
+      "id": 25865,
+      "nome_en": "Temporal Gemstone",
+      "confianca": "media",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Poder Temporal",
+      "id": 25866,
+      "nome_en": "Temporal Spell",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Fragmento de Experimento",
+      "id": 25787,
+      "nome_en": "Somatology Experimental Fragment",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Arquivos de Biopesquisa",
+      "id": 25786,
+      "nome_en": "Somatology Research Document",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Moeda Noturna de Geffen",
+      "id": 1000316,
+      "nome_en": "Geffen Arena Coin",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Mineas",
+      "id": 1000367,
+      "nome_en": "Mineas",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Ticket de Ilusión",
+      "id": 1000204,
+      "nome_en": "イルシオンチケット [Ilusion Ticket; sem EN no DP]",
+      "confianca": "media",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Manopla Sombria de Apoio Rúnico",
+      "id": 24589,
+      "nome_en": "Rune Knight Booster Shadow Weapon",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Manopla Sombria de Apoio Real",
+      "id": 24590,
+      "nome_en": "Royal Guard Booster Shadow Weapon",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Manopla Sombria de Apoio Arcano",
+      "id": 24595,
+      "nome_en": "Warlock Booster Shadow Weapon",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Manopla Sombria de Apoio Mágico",
+      "id": 24596,
+      "nome_en": "Sorcerer Booster Shadow Weapon",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Manopla Sombria de Apoio Certeiro",
+      "id": 24599,
+      "nome_en": "Ranger Booster Shadow Weapon",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Manopla Sombria de Apoio Musical",
+      "id": 24600,
+      "nome_en": "Minstrel & Wanderer Booster Shadow Weapon",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Manopla Sombria de Apoio Mecânico",
+      "id": 24591,
+      "nome_en": "Mechanic Booster Shadow Weapon",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Manopla Sombria de Apoio Químico",
+      "id": 24592,
+      "nome_en": "Genetic Booster Shadow Weapon",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Manopla Sombria de Apoio Mortal",
+      "id": 24593,
+      "nome_en": "Guillotine Cross Booster Shadow Weapon",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Manopla Sombria de Apoio Sinistro",
+      "id": 24594,
+      "nome_en": "Shadow Chaser Booster Shadow Weapon",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Manopla Sombria de Apoio Divino",
+      "id": 24597,
+      "nome_en": "Archbishop Booster Shadow Weapon",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Manopla Sombria de Apoio Corporal",
+      "id": 24598,
+      "nome_en": "Sura Booster Shadow Weapon",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Manopla Sombria de Apoio Estelar",
+      "id": 24740,
+      "nome_en": "Star Emperor Booster Shadow Weapon",
+      "confianca": "media",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Manopla Sombria de Apoio Xamânico",
+      "id": 24743,
+      "nome_en": "Soul Reaper Booster Shadow Weapon",
+      "confianca": "media",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Manopla Sombria de Apoio Rebelde",
+      "id": 24742,
+      "nome_en": "Rebellion Booster Shadow Weapon",
+      "confianca": "media",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Manopla Sombria de Apoio Ninja",
+      "id": 24741,
+      "nome_en": "Kagerou & Oboro Booster Shadow Weapon",
+      "confianca": "media",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Manopla Sombria de Apoio Aprendiz",
+      "id": 24744,
+      "nome_en": "Super Novice Booster Shadow Weapon",
+      "confianca": "media",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Manopla Sombria de Apoio Doram",
+      "id": 24739,
+      "nome_en": "Summoner Booster Shadow Weapon",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Peça (Apoio) Colete Ilusión A",
+      "id": 450147,
+      "nome_en": "[Booster] Illusion Armor A",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Peça (Apoio) Colete Ilusión B",
+      "id": 450148,
+      "nome_en": "[Booster] Illusion Armor B",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Peça (Apoio) Motor Ilusión A",
+      "id": 480062,
+      "nome_en": "[Booster] Illusion Engine A",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Peça (Apoio) Motor Ilusión B",
+      "id": 480063,
+      "nome_en": "[Booster] Illusion Engine B",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Peça (Apoio) Perna Ilusión A",
+      "id": 470054,
+      "nome_en": "[Booster] Illusion Leg A",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Peça (Apoio) Perna Ilusión B",
+      "id": 470055,
+      "nome_en": "[Booster] Illusion Leg B",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Peça (Apoio) Turbina Ilusión A",
+      "id": 32207,
+      "nome_en": "Illusion Booster R",
+      "confianca": "media",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Peça (Apoio) Turbina Ilusión B",
+      "id": 32208,
+      "nome_en": "Illusion Booster L",
+      "confianca": "media",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Peça (Apoio) Soquete Ilusión A",
+      "id": 32209,
+      "nome_en": "Illusion Battle Chip R",
+      "confianca": "media",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Peça (Apoio) Soquete Ilusión B",
+      "id": 32210,
+      "nome_en": "Illusion Battle Chip L",
+      "confianca": "media",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Peça (Apoio) Colete Automatron A",
+      "id": 450127,
+      "nome_en": "Automatic Armor A-type",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Peça (Apoio) Colete Automatron B",
+      "id": 450128,
+      "nome_en": "Automatic Armor B-type",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Peça (Apoio) Motor Automatron A",
+      "id": 480020,
+      "nome_en": "Automatic Engine wing A-type",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Peça (Apoio) Motor Automatron B",
+      "id": 480021,
+      "nome_en": "Automatic Engine wing B-type",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Peça (Apoio) Perna Automatron A",
+      "id": 470022,
+      "nome_en": "Automatic Leg A-type",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Peça (Apoio) Perna Automatron B",
+      "id": 470023,
+      "nome_en": "Automatic Leg B-type",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Peça (Apoio) Turbina Automatron A",
+      "id": 490024,
+      "nome_en": "Automatic Booster R",
+      "confianca": "baixa",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Peça (Apoio) Turbina Automatron B",
+      "id": 490025,
+      "nome_en": "Automatic Booster L",
+      "confianca": "baixa",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Peça (Apoio) Soquete Automatron A",
+      "id": 490026,
+      "nome_en": "Automatic Battle Chip R",
+      "confianca": "baixa",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Peça (Apoio) Soquete Automatron B",
+      "id": 490027,
+      "nome_en": "Automatic Battle Chip L",
+      "confianca": "baixa",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Refinador Ilusión +10",
+      "id": 100341,
+      "nome_en": "Illusion Refiner +10",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Refinador Automatron +11",
+      "id": 101455,
+      "nome_en": "[Booster] Automatron Refiner",
+      "confianca": "media",
+      "fonte": "dp"
+    }
+  ],
+  "alternativas": [
+    {
+      "nome_pt": "Tiara de Rideword (alternativa: clássico 'Rideword Hat')",
+      "id": 5208,
+      "nome_en": "Rideword Hat [1]",
+      "confianca": "media",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Passe do Episódio 16 (sem [Evento])",
+      "id": 1000282,
+      "nome_en": "Episode 16 Clear Ticket",
+      "confianca": "alta",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Ticket de Reset (Atributos) — alternativa clássica",
+      "id": 1000967,
+      "nome_en": "Status Reset Ticket",
+      "confianca": "media",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Ticket de Reset (Habilidades) — alternativa clássica",
+      "id": 1000983,
+      "nome_en": "Skill Reset Ticket",
+      "confianca": "media",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Gema Temporal (alternativa antiga)",
+      "id": 9550,
+      "nome_en": "Temporal Gem",
+      "confianca": "baixa",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Refinador de Automatron (sem +11 no nome)",
+      "id": 100252,
+      "nome_en": "Automatic Upgrade Cube",
+      "confianca": "media",
+      "fonte": "dp"
+    },
+    {
+      "nome_pt": "Ticket de Ilusión — variante de troca por série",
+      "id": 1000203,
+      "nome_en": "イルシオンシリーズ選択交換チケット [troca selecionável da série Ilusion; sem EN no DP]",
+      "confianca": "baixa",
+      "fonte": "dp"
+    }
+  ],
+  "nao_achados": [
+    "Recompensa de Apoio Premium (nenhum item com esse nome no cliente LATAM nem no DP; candidatos improváveis: 100050 Goal_Gift_Box [nome KR no DP], 103048 [Not For Sale] Premium Booster Box)",
+    "Ticket de Automatron (não existe item com esse nome/Aegis no cliente LATAM nem no DP; nenhum Aegis combina 'Auto*' com 'Ticket')",
+    "Encantador — NÃO É ITEM: é o NPC de encanto da Ilusión, localizado em sp_cor 98, 136"
+  ],
+  "observacoes": [
+    "IDs e nomes PT confirmados no índice do cliente oficial LATAM (latamro.com, índices idx-itens.json e idx-itens-indisponiveis.json); nome EN de cada id confirmado no Divine Pride via tooltip (server=LATAM).",
+    "Itens marcados 'media' por estarem indisponíveis no LATAM atual (fora do cliente) existem no DP: 101473, 1000991-1000993, 101423, 24740-24744, 101455, 490024-490027.",
+    "100036 (Caixa Evolutiva nv.100), 1000203/1000204 (tickets Ilusion) e 100050 não têm nome EN no DP (aparecem em KR/JP).",
+    "Turbina/Soquete Ilusión (32207-32210) são as versões base — não existe versão '[Apoio]' delas no cliente LATAM; idem Turbina/Soquete Automatron (490024-490027, só no DP, mapeamento A=R / B=L inferido do padrão Ilusión).",
+    "MiauMiau (6909) é um consumível (Nyangvine Fruit), não moeda de cash.",
+    "Cupons de Nível: no cliente LATAM só existem as versões (80~89) e (90~98) [1002046/1002047]; as de 150/170/230 [1000991-1000993] existem no DP mas estão fora do cliente (Aegis Lv_Up_T_150/170/230).",
+    "Passe do Episódio 16: existe também a versão D_ (1001260) além de 1000282/1000283."
+  ]
+}
