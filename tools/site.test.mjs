@@ -320,7 +320,7 @@ describe("página Livros Fantásticos (js/livros.js)", () => {
     });
 });
 
-describe("página Encantamentos do Booster (js/booster.js)", () => {
+describe("página Evento Booster (js/booster.js)", () => {
     test("renderiza em pt e troca para os dados EN com o idioma", async () => {
         const s = await abrir({ acelerarTempo: 20 });
         await esperar(50);
@@ -331,7 +331,7 @@ describe("página Encantamentos do Booster (js/booster.js)", () => {
         /* pt: cabeçalho, seções, card como ID principal com anotação da pedra
            física e efeito com richText (sem caixotes — fora do escopo do
            material do dono). */
-        assert.match(texto, /Encantamentos do Booster/);
+        assert.match(texto, /Evento Booster/);
         assert.match(texto, /Paladino \(Meio\)/);
         assert.match(texto, /Pedra de Paladino \(Meio\)/);
         assert.doesNotMatch(texto, /Caixote de Pedras Visuais/);
@@ -343,6 +343,14 @@ describe("página Encantamentos do Booster (js/booster.js)", () => {
         assert.match(texto, /Pedra de Paladino II \(Topo\)/);
         assert.match(doc.querySelector("#content").innerHTML, /divine-pride\.net\/database\/item\/310187/);
         assert.match(doc.querySelector("#content").innerHTML, /divine-pride\.net\/database\/item\/1000218/);
+        /* Sem fontes na página (diretriz: só na aba Fontes & referências). */
+        assert.doesNotMatch(texto, /RagnaPlace/);
+        /* Painéis lado a lado: lojas do evento e equipamentos encantáveis. */
+        assert.match(doc.querySelector("#content").innerHTML, /booster-paineis/);
+        assert.match(texto, /Lojas do evento/);
+        assert.match(texto, /Equipamentos encantáveis/);
+        assert.match(texto, /Premium Souvenir Box/);
+        assert.match(doc.querySelector("#content").innerHTML, /divine-pride\.net\/database\/item\/1000254/);
         /* Efeito em bullets e filtros selecionáveis (classe e slot). */
         assert.match(doc.querySelector("#content").innerHTML, /<ul class="obs-list"><li>/);
         const selClasse = doc.querySelector("#boosterFiltroClasse");
@@ -379,7 +387,7 @@ describe("página Encantamentos do Booster (js/booster.js)", () => {
         s.ev("setView('booster')");
         await esperar(80);
         const textoEn = doc.querySelector("#content").textContent;
-        assert.match(textoEn, /Booster Enchants/);
+        assert.match(textoEn, /Booster Event/);
         assert.match(textoEn, /Champion Stone \(Upper\)/);
         assert.match(doc.querySelector("#content").innerHTML, /divine-pride\.net\/database\/item\/29423/);
         doc.querySelector("#langToggle").click(); // deixa o estado pt para os testes seguintes

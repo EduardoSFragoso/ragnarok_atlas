@@ -1,11 +1,8 @@
 {
     "notas": [
-        "Catalogue of the Visual Stones from the Booster Costume Enchant, the official costume enchanting system used in the bRO/LATAM Evolution Event. Class and skill names follow iRO (Divine Pride); the Portuguese version follows RagnaPlace LATAM, so names may differ between languages.",
-        "Enchantable costumes: the School Bag (garment stones, slot 4) and headgears (Upper = slot 1, Middle = slot 2, Lower = slot 3). Dual stones go into the premium slot of the School Bag and headgears, via the Premium Costume Enchanter (requires the premium ticket).",
+        "Catalogue of the Visual Stones from the Booster Costume Enchant, the official costume enchanting system used in the bRO/LATAM Evolution Event.",
         "Each entry uses the card shown by the Enchanter as its main identifier (when one exists); the corresponding physical stone is noted in the next column. EXP stones are not in the event Enchanter pools and stay out of this catalogue.",
-        "Generic stones (Critical, Variable Casting, Magic Power, Melee, Range, Fixed and the Dual stones) only enchant PREMIUM costumes; class stones (I and II) enchant normal costumes.",
-        "Event shops: the {{Booster Coin}} shop sells the Booster Costume Enchanter (10), the Booster Refiner +13 (15), the Souvenir Box (150 — NORMAL costume version) and the Premium Souvenir Box (300 — PREMIUM version); the mission shop exchanges rewards for the {{[Booster] Mission Certificate}}.",
-        "Support Weapons are enchanted separately, by the Bell Lenore: the 1st enchant costs 80x {{Booster Coin}} (slot 2) and the 2nd, 180x (slot 3)."
+        "Generic stones (Critical, Variable Casting, Magic Power, Melee, Range, Fixed and the Dual stones) only enchant PREMIUM costumes; class stones (I and II) enchant normal costumes."
     ],
     "secoes": [
         {
@@ -1092,6 +1089,50 @@
                     "efeito": "Reduces variable casting time by 10%."
                 }
             ]
+        }
+    ],
+    "lojas": [
+        {
+            "loja": "Booster Costume Enchanter",
+            "custo": "10x {{Booster Coin}}",
+            "detalhe": "Enchants the costume with the class and generic stones."
+        },
+        {
+            "loja": "Booster Refiner +13",
+            "custo": "15x {{Booster Coin}}",
+            "detalhe": "Refines the costume to +13."
+        },
+        {
+            "loja": "Souvenir Box",
+            "custo": "150x {{Booster Coin}}",
+            "detalhe": "Generates the NORMAL version of the costume."
+        },
+        {
+            "loja": "Premium Souvenir Box",
+            "custo": "300x {{Booster Coin}}",
+            "detalhe": "Generates the PREMIUM version of the costume."
+        },
+        {
+            "loja": "Mission shop",
+            "custo": "—",
+            "detalhe": "Exchanges rewards for the {{[Booster] Mission Certificate}}."
+        }
+    ],
+    "equipamentos": [
+        {
+            "nome": "School Bag",
+            "slots": "Garment (slot 4)",
+            "detalhe": "Dual stones go into the premium slot, via the Premium Costume Enchanter (requires the premium ticket)."
+        },
+        {
+            "nome": "Headgears",
+            "slots": "Upper (slot 1), Middle (slot 2), Lower (slot 3)",
+            "detalhe": "Dual stones go into the premium slot, via the Premium Costume Enchanter (requires the premium ticket)."
+        },
+        {
+            "nome": "Support Weapons",
+            "slots": "Slot 2 and Slot 3",
+            "detalhe": "Enchanted by the Bell Lenore: 80x {{Booster Coin}} for the 1st enchant and 180x for the 2nd."
         }
     ]
 }

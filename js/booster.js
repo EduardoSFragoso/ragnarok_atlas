@@ -1,5 +1,5 @@
 /* ===== Ragnarök Atlas — js/booster.js =====
-   Página Encantamentos do Booster (Booster Costume Enchant do Evento de
+   Página Evento Booster (Booster Costume Enchant do Evento de
    Evolução): pedras visuais de classe, genéricas e premium, com o card como
    item principal e a pedra física anotada. Dados em
    data/encantos_booster.json (db.booster). */
@@ -103,6 +103,40 @@ function boosterSelect(id, rotulo, opcoes, rotuloTodas) {
     );
 }
 
+/* Painéis lado a lado: lojas do evento e equipamentos encantáveis
+   (conteúdo que antes era nota corrida). */
+function boosterPaineis(dados) {
+    const lojas = (dados.lojas || []).map((l) => [richText(l.loja), richText(l.custo), richText(l.detalhe)]);
+    const equipamentos = (dados.equipamentos || []).map((e) => [
+        richText(e.nome),
+        richText(e.slots),
+        richText(e.detalhe),
+    ]);
+    if (!lojas.length && !equipamentos.length) return "";
+    return (
+        `<div class="booster-paineis">` +
+        (lojas.length
+            ? `<section class="booster-painel"><h2>${esc(t("booster.lojasH"))}</h2>` +
+              tbl(
+                  ths([t("booster.colLoja"), t("booster.colCusto"), t("booster.colDetalhe")]),
+                  trs(lojas),
+                  "grouped-table align-top"
+              ) +
+              `</section>`
+            : "") +
+        (equipamentos.length
+            ? `<section class="booster-painel"><h2>${esc(t("booster.equipH"))}</h2>` +
+              tbl(
+                  ths([t("booster.colEquip"), t("booster.colSlots"), t("booster.colDetalhe")]),
+                  trs(equipamentos),
+                  "grouped-table align-top"
+              ) +
+              `</section>`
+            : "") +
+        `</div>`
+    );
+}
+
 function boosterView() {
     const dados = db.booster || {};
     const secoes = dados.secoes || [];
@@ -116,6 +150,7 @@ function boosterView() {
         `<p class="page-subtitle">${esc(t("booster.subtitulo"))}</p>` +
         `</div><span class="count-pill">${tf("booster.countPill", { n: totalPedras })}</span></div>` +
         `<div class="panel-note lg">${notas}</div>` +
+        `${boosterPaineis(dados)}` +
         `${avisoSeFalha("booster")}` +
         `<div class="toolbar">` +
         boosterSelect(

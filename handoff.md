@@ -35,7 +35,7 @@ O `index.html` carrega estes scripts, com `defer`, **nesta ordem** (eles são sc
 | 7   | `js/refino-grau.js`  | páginas de Refinamento e Grau                                                                                                                                                   |
 | 8   | `js/reforma.js`      | página de Reforma e seções recolhíveis                                                                                                                                          |
 | 8b  | `js/livros.js`       | página Livros Fantásticos (VR-Books): obras, moedas, buffs, cartões, loja e minimis                                                                                             |
-| 8c  | `js/booster.js`      | página Encantamentos do Booster: pedras visuais de classe, genéricas e premium                                                                                                  |
+| 8c  | `js/booster.js`      | página Evento Booster: pedras visuais de classe, genéricas e premium, lojas e equipamentos                                                                                      |
 | 9   | `js/guia.js`         | Guia de Episódio, `richText`, botão de copiar `/navi`                                                                                                                           |
 | 10  | `js/telas.js`        | navegação (`setView`), `render()`, eventos do conteúdo                                                                                                                          |
 | 11  | `js/ui.js`           | busca global, menu móvel, tema claro/escuro                                                                                                                                     |
@@ -273,7 +273,7 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   Cientista" 101391) — adotá-los ou manter as traduções próprias é decisão em aberto.
 - Teste novo em `tools/site.test.mjs` cobre a página em pt e EN (títulos, link de ID e ícone).
 
-### 3.5c Página Encantamentos do Booster — `data/encantos_booster.json` + `js/booster.js`
+### 3.5c Página Evento Booster — `data/encantos_booster.json` + `js/booster.js`
 
 - Catálogo do **Booster Costume Enchant** (Evento de Evolução bRO/LATAM), design "card como principal": cada
   entrada é o **card** de classe quando ele existe (140), com a **pedra física anotada** ao lado; sem card, o ID
@@ -314,7 +314,12 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   PT = nomes LATAM verbatim; EN = iRO verbatim (espaçamentos inconsistentes preservados, ex.
   "Champion Stone (Upper)" vs "Biochemist Stone(Upper)").
 - Notas da capa citam as lojas: {{Moeda de Apoio}} (1000254) e {{[Apoio] Certificado de Missão}} (1000984);
-  Souvenir = loja normal, Premium = loja premium, Refiner = pedra +13.
+  Souvenir = loja normal, Premium = loja premium, Refiner = pedra +13. As lojas e os equipamentos encantáveis
+  (Mochila Estudantil, toucas, Armas de Apoio) ficam em **tabelas lado a lado** no topo da página
+  (`boosterPaineis`, dados em `lojas[]` e `equipamentos[]`, layout `.booster-paineis` em `styles.css`),
+  substituindo as notas corridas. A página se chama **Evento Booster** (nav, migalha, card do início e h1;
+  EN "Booster Event") e a nota inicial não cita mais fontes — a atribuição (RagnaPlace LATAM, iRO/DP,
+  verificação in-game) fica só na aba Fontes & referências (`fontes.eventos.*` em `js/i18n.js`).
 - `js/booster.js` (`boosterSecao`) renderiza 3 colunas: item do ID principal (`itemLink`), pedra física
   (`itemLinkById(p.pedraId, p.pedra)` ou "—") e efeito em **bullets** (`boosterEfeitoBullets` quebra o texto em
   frases — "Conjunto/Set" abre item, continuação de conjunto entra no item dele, abreviações máx./nv./Lv. não

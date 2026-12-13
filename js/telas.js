@@ -223,7 +223,7 @@ function bindContent() {
         $$("#recipeRows [data-recipe-row]").forEach((r) => (r.hidden = !r.dataset.search.includes(termo)));
     }, 150);
     $("#recipeSearch")?.addEventListener("input", (e) => filtrarReceitas(e.target.value));
-    /* Filtros da página Encantamentos do Booster (seleção de classe e slot):
+    /* Filtros da página Evento Booster (seleção de classe e slot):
        esconde linhas fora do recorte e seções que ficaram sem linhas visíveis. */
     const filtrarBooster = () => {
         const classe = $("#boosterFiltroClasse")?.value ?? "";
