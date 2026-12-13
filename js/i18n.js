@@ -650,10 +650,6 @@ const UI = {
         "booster.colPedra": "Card/Pedra",
         "booster.colPedraFisica": "Pedra física",
         "booster.colEfeito": "Efeito",
-        "booster.colCaixa": "Caixote",
-        "booster.colConteudo": "Conteúdo",
-        "booster.secaoCaixasH": "Caixotes de pedras",
-        "booster.secaoCaixasP": "Cada caixote gera uma pedra aleatória da série indicada.",
         "booster.secaoFontesH": "Fontes",
     },
     en: {
@@ -1334,10 +1330,6 @@ const UI = {
         "booster.colPedra": "Card/Stone",
         "booster.colPedraFisica": "Physical stone",
         "booster.colEfeito": "Effect",
-        "booster.colCaixa": "Box",
-        "booster.colConteudo": "Contents",
-        "booster.secaoCaixasH": "Stone boxes",
-        "booster.secaoCaixasP": "Each box generates a random stone from the indicated series.",
         "booster.secaoFontesH": "Sources",
     },
 };
