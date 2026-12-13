@@ -928,18 +928,18 @@
                     "efeito": "Variable casting -3%."
                 },
                 {
-                    "nome": "Fixed Casting Decrease",
-                    "id": 29056,
-                    "efeito": "Fixed casting time -0.5 seconds.",
-                    "pedra": "Casting Stone (Garment)",
-                    "pedraId": 25067
-                },
-                {
                     "nome": "Variable Casting Stone",
                     "id": 29358,
                     "pedra": "Variable Casting Stone (Garment)",
                     "pedraId": 25306,
                     "efeito": "Variable casting -10%. Set with {{Reduce Variable Casting(Upper)}} + {{Variable Cast Reduction Middle}} + {{Reduce Variable Casting(Lower)}}: variable casting -5% more."
+                },
+                {
+                    "nome": "Fixed Casting Decrease",
+                    "id": 29056,
+                    "efeito": "Fixed casting time -0.5 seconds.",
+                    "pedra": "Casting Stone (Garment)",
+                    "pedraId": 25067
                 },
                 {
                     "nome": "Magic Power Stone (Upper)",
@@ -1105,12 +1105,12 @@
         {
             "loja": "Souvenir Box",
             "custo": "150x {{Booster Coin}}",
-            "detalhe": "Generates the NORMAL version of the costume."
+            "detalhe": "Delivers one of these visuals: {{Booster Mask A-type}}, {{Booster Mask B-type}} or {{Booster Mask C-type}}."
         },
         {
             "loja": "Premium Souvenir Box",
             "custo": "300x {{Booster Coin}}",
-            "detalhe": "Generates the PREMIUM version of the costume."
+            "detalhe": "Delivers one of these visuals (Garment): {{Booster Scarf A-type}}, {{Booster Scarf B-type}} or {{Booster Scarf C-type}}."
         },
         {
             "loja": "Mission shop",
