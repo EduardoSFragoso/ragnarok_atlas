@@ -338,6 +338,9 @@ describe("página Encantamentos do Booster (js/booster.js)", () => {
         assert.match(doc.querySelector("#content").innerHTML, /divine-pride\.net\/database\/item\/29518/);
         assert.match(doc.querySelector("#content").innerHTML, /divine-pride\.net\/database\/item\/25711/);
         assert.match(doc.querySelector("#content").innerHTML, /assets\/icons\/29518\.png/);
+        /* Efeito em bullets e campo de filtro. */
+        assert.match(doc.querySelector("#content").innerHTML, /<ul class="obs-list"><li>/);
+        assert.ok(doc.querySelector("#boosterFiltro"));
         /* EN: dados de data/en/encantos_booster.json + rótulos EN. */
         doc.querySelector("#langToggle").click();
         await esperar(80);
