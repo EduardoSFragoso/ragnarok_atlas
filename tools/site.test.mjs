@@ -320,6 +320,34 @@ describe("página Livros Fantásticos (js/livros.js)", () => {
     });
 });
 
+describe("página Encantamentos do Booster (js/booster.js)", () => {
+    test("renderiza em pt e troca para os dados EN com o idioma", async () => {
+        const s = await abrir({ acelerarTempo: 20 });
+        await esperar(50);
+        const doc = s.w.document;
+        s.ev("setView('booster')");
+        await esperar(80);
+        const texto = doc.querySelector("#content").textContent;
+        /* pt: cabeçalho, seções e pedra de classe com link e ícone do whitelist. */
+        assert.match(texto, /Encantamentos do Booster/);
+        assert.match(texto, /Pedra de Shura \(Capa\)/);
+        assert.match(texto, /Caixote de Pedras Visuais de Topo I/);
+        assert.match(doc.querySelector("#content").innerHTML, /divine-pride\.net\/database\/item\/25412/);
+        assert.match(doc.querySelector("#content").innerHTML, /assets\/icons\/25412\.png/);
+        /* EN: dados de data/en/encantos_booster.json + rótulos EN. */
+        doc.querySelector("#langToggle").click();
+        await esperar(80);
+        s.ev("setView('booster')");
+        await esperar(80);
+        const textoEn = doc.querySelector("#content").textContent;
+        assert.match(textoEn, /Booster Enchants/);
+        assert.match(textoEn, /Sura Stone \(Garment\)/);
+        assert.match(doc.querySelector("#content").innerHTML, /divine-pride\.net\/database\/item\/25412/);
+        doc.querySelector("#langToggle").click(); // deixa o estado pt para os testes seguintes
+        await esperar(80);
+    });
+});
+
 describe("guarda de carga (app.js)", () => {
     test("site completo: sem caixa de erro e com conteúdo", async () => {
         const s = await abrir();
