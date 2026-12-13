@@ -138,6 +138,22 @@ function itemLabel(name) {
     return UI[lang]?.[`item.${n}`] ?? n;
 }
 
+/** Ícone por ID explícito, sem passar pela whitelist (ex.: pedra física anotada). */
+function itemIconById(id) {
+    if (!/^\d+$/.test(String(id))) return "";
+    return `<img class="item-icon" src="assets/icons/${id}.png" alt="" loading="lazy">`;
+}
+
+/** Link de item por ID explícito com rótulo; bypassa a whitelist (o nome pode
+    colidir com o de um card no EN — ex.: "Champion Stone (Upper)"). */
+function itemLinkById(id, label) {
+    if (!/^\d+$/.test(String(id))) return esc(label ?? "");
+    return (
+        `<a class="item-link" href="https://www.divine-pride.net/database/item/${id}" title="${esc(t("comum.linkDivinePride"))}" target="_blank" rel="noopener noreferrer">` +
+        `${itemIconById(id)}${esc(label)}</a>`
+    );
+}
+
 /** Link de item com ícone (label opcional); nomes genéricos viram texto puro. */
 function itemLink(name, label = null) {
     const n = itemLabel(name);

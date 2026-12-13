@@ -328,12 +328,15 @@ describe("página Encantamentos do Booster (js/booster.js)", () => {
         s.ev("setView('booster')");
         await esperar(80);
         const texto = doc.querySelector("#content").textContent;
-        /* pt: cabeçalho, seções e pedra de classe com link e ícone do whitelist. */
+        /* pt: cabeçalho, seções, card como ID principal com anotação da pedra
+           física, caixote e efeito com richText. */
         assert.match(texto, /Encantamentos do Booster/);
-        assert.match(texto, /Pedra de Shura \(Capa\)/);
+        assert.match(texto, /Paladino \(Meio\)/);
+        assert.match(texto, /Pedra de Paladino \(Meio\)/);
         assert.match(texto, /Caixote de Pedras Visuais de Topo I/);
-        assert.match(doc.querySelector("#content").innerHTML, /divine-pride\.net\/database\/item\/25412/);
-        assert.match(doc.querySelector("#content").innerHTML, /assets\/icons\/25412\.png/);
+        assert.match(doc.querySelector("#content").innerHTML, /divine-pride\.net\/database\/item\/29518/);
+        assert.match(doc.querySelector("#content").innerHTML, /divine-pride\.net\/database\/item\/25711/);
+        assert.match(doc.querySelector("#content").innerHTML, /assets\/icons\/29518\.png/);
         /* EN: dados de data/en/encantos_booster.json + rótulos EN. */
         doc.querySelector("#langToggle").click();
         await esperar(80);
@@ -341,8 +344,8 @@ describe("página Encantamentos do Booster (js/booster.js)", () => {
         await esperar(80);
         const textoEn = doc.querySelector("#content").textContent;
         assert.match(textoEn, /Booster Enchants/);
-        assert.match(textoEn, /Sura Stone \(Garment\)/);
-        assert.match(doc.querySelector("#content").innerHTML, /divine-pride\.net\/database\/item\/25412/);
+        assert.match(textoEn, /Champion Stone \(Upper\)/);
+        assert.match(doc.querySelector("#content").innerHTML, /divine-pride\.net\/database\/item\/29423/);
         doc.querySelector("#langToggle").click(); // deixa o estado pt para os testes seguintes
         await esperar(80);
     });

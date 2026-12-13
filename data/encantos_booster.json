@@ -2,7 +2,10 @@
     "notas": [
         "Catálogo das Pedras Visuais do Booster Costume Enchant, o sistema oficial de encantamento de visuais usado no Evento de Evolução do bRO/LATAM. Nomes de classes e habilidades conforme o RagnaPlace LATAM; a versão em inglês da página usa os nomes oficiais do iRO (Divine Pride) e pode divergir do LATAM.",
         "Visuais encantáveis: Mochila Estudantil (recebe as pedras de capa no slot 4) e toucas (Topo = slot 1, Meio = slot 2, Baixo = slot 3). As pedras Dual entram no slot premium da Mochila e das toucas, via Encantador de Visual Premium (exige o ticket premium).",
-        "Mortal 1 e as pedras de EXP de Meio/Baixo não estão catalogadas nesta página e aparecem como texto simples nos conjuntos."
+        "Cada entrada usa como identificador principal o card que o Enchanter exibe (quando existe); a pedra física correspondente fica anotada na coluna ao lado. As pedras de EXP não estão nos pools do Enchanter do evento e ficam de fora do catálogo.",
+        "As pedras genéricas (Mortal, Variável, Propriedade, Corpo, Alcance, Fixa e as Dual) só encantam visuais na versão PREMIUM; as pedras de classe (I e II) encantam visuais na versão normal.",
+        "Lojas do evento: a loja da {{Moeda de Apoio}} vende o Booster Costume Enchanter (10), o Booster Refiner +13 (15), a Souvenir Box (150 — gera a versão NORMAL do visual) e a Premium Souvenir Box (300 — versão PREMIUM); a loja de missão troca recompensas pela {{[Apoio] Certificado de Missão}}.",
+        "As Armas de Apoio são encantadas à parte, pela Lenore do Sino: o 1º encantamento custa 80x {{Moeda de Apoio}} (slot 3) e o 2º, 180x (slot 4)."
     ],
     "caixas": [
         {
@@ -50,139 +53,218 @@
         {
             "id": "capa",
             "titulo": "Capa (Mochila Estudantil)",
-            "subtitulo": "Slot 4 da Mochila Estudantil: 16 pedras I, 12 II, 2 de classes estendidas e 3 genéricas.",
+            "subtitulo": "Slot 4 da Mochila Estudantil: 12 pedras de classe I, 4 de classes estendidas, 14 de classe II e 3 genéricas.",
             "pedras": [
                 {
-                    "nome": "Pedra de Shura (Capa)",
-                    "efeito": "Dano de [Explosão Espiritual] +15%. Conjunto {{Pedra de Mestre (Topo)}}: +10% adicional. Conjunto {{Pedra de Mestre (Meio)}}: Conjuração fixa de [Zen] -40%. Conjunto {{Pedra de Mestre (Baixo)}}: Ao usar [Explosão Espiritual], 30% de chance de autoconjurar [Zen] nv.1."
+                    "nome": "Shura (Capa)",
+                    "id": 29426,
+                    "pedra": "Pedra de Shura (Capa)",
+                    "pedraId": 25412,
+                    "efeito": "Dano de [Explosão Espiritual] +15%. Conjunto {{Mestre (Topo)}}: +10% adicional. Conjunto {{Mestre (Meio)}}: Conjuração fixa de [Zen] -40%. Conjunto {{Mestre (Baixo)}}: Ao usar [Explosão Espiritual], 30% de chance de autoconjurar [Zen] nv.1."
                 },
                 {
-                    "nome": "Pedra de Sentinela (Capa)",
-                    "efeito": "Dano de [Tempestade de Flechas] +10%. Conjunto {{Pedra de Atirador de Elite (Topo)}}: +15% adicional. Conjunto {{Pedra de Atirador de Elite (Meio)}}: Conjuração variável -10%. Conjunto {{Pedra de Atirador de Elite (Baixo)}}: Ao usar [Caminho do Vento], por 60s Dano físico à distância +5%."
+                    "nome": "Sentinela (Capa)",
+                    "id": 29431,
+                    "pedra": "Pedra de Sentinela (Capa)",
+                    "pedraId": 25416,
+                    "efeito": "Dano de [Tempestade de Flechas] +10%. Conjunto {{Atirador de Elite (Topo)}}: +15% adicional. Conjunto {{Atirador de Elite (Meio)}}: Conjuração variável -10%. Conjunto {{Atirador de Elite (Baixo)}}: Ao usar [Caminho do Vento], por 60s Dano físico à distância +5%."
                 },
                 {
-                    "nome": "Pedra de Feiticeiro (Capa)",
-                    "efeito": "Dano de [Onda Psíquica] +10%. Conjunto {{Pedra de Professor (Topo)}}: +15% adicional. Conjunto {{Pedra de Professor (Meio)}}: Recarga de [Aquecer Terreno] -15s. Conjunto {{Pedra de Professor (Baixo)}}: Recarga de [Onda Psíquica] -2s."
+                    "nome": "Feiticeiro (Capa)",
+                    "id": 29435,
+                    "pedra": "Pedra de Feiticeiro (Capa)",
+                    "pedraId": 25420,
+                    "efeito": "Dano de [Onda Psíquica] +10%. Conjunto {{Professor (Topo)}}: +15% adicional. Conjunto {{Professor (Meio)}}: Recarga de [Aquecer Terreno] -15s. Conjunto {{Professor (Baixo)}}: Recarga de [Onda Psíquica] -2s."
                 },
                 {
-                    "nome": "Pedra de Cavaleiro Rúnico (Capa)",
-                    "efeito": "Dano de [Sopro do Dragão] e [Bafo do Dragão] +10%. Conjunto {{Pedra de Lorde (Topo)}}: +10% adicional. Conjunto {{Pedra de Lorde (Meio)}}: Custo de SP -10%. Conjunto {{Pedra de Lorde (Baixo)}}: Pós-conjuração -5%."
+                    "nome": "Cavaleiro Rúnico (Capa)",
+                    "id": 29463,
+                    "pedra": "Pedra de Cavaleiro Rúnico (Capa)",
+                    "pedraId": 25448,
+                    "efeito": "Dano de [Sopro do Dragão] e [Bafo do Dragão] +10%. Conjunto {{Lorde (Topo)}}: +10% adicional. Conjunto {{Lorde (Meio)}}: Custo de SP -10%. Conjunto {{Lorde (Baixo)}}: Pós-conjuração -5%."
                 },
                 {
-                    "nome": "Pedra de Bioquímico (Capa)",
-                    "efeito": "Dano de [Canhão de Prótons] +10%. Conjunto {{Pedra de Criador (Topo)}}: +15% adicional. Conjunto {{Pedra de Criador (Meio)}}: Recarga de [Grito da Mandrágora] -3s. Conjunto {{Pedra de Criador (Baixo)}}: Dano físico à distância +5%."
+                    "nome": "Bioquímico (Capa)",
+                    "id": 29467,
+                    "pedra": "Pedra de Bioquímico (Capa)",
+                    "pedraId": 25449,
+                    "efeito": "Dano de [Canhão de Prótons] +10%. Conjunto {{Criador (Topo)}}: +15% adicional. Conjunto {{Criador (Meio)}}: Recarga de [Grito da Mandrágora] -3s. Conjunto {{Criador (Baixo)}}: Dano físico à distância +5%."
                 },
                 {
-                    "nome": "Pedra de Arcano (Capa)",
-                    "efeito": "Dano de [Meteoro Escarlate] +10%. Conjunto {{Pedra de Arquimago (Topo)}}: +15% adicional. Conjunto {{Pedra de Arquimago (Meio)}}: A cada 2 níveis de [Dreno de Alma], Conjuração fixa -0,1s. Conjunto {{Pedra de Arquimago (Baixo)}}: Dano mágico Fogo +5%."
+                    "nome": "Arcano (Capa)",
+                    "id": 29471,
+                    "pedra": "Pedra de Arcano (Capa)",
+                    "pedraId": 25456,
+                    "efeito": "Dano de [Meteoro Escarlate] +10%. Conjunto {{Arquimago (Topo)}}: +15% adicional. Conjunto {{Arquimago (Meio)}}: A cada 2 níveis de [Dreno de Alma], Conjuração fixa -0,1s. Conjunto {{Arquimago (Baixo)}}: Dano mágico Fogo +5%."
                 },
                 {
-                    "nome": "Pedra de Renegado (Capa)",
-                    "efeito": "Dano de [Disparo Triplo] +15%. Conjunto {{Pedra de Desordeiro (Topo)}}: +15% adicional. Conjunto {{Pedra de Desordeiro (Meio)}}: Dano físico à distância +10%. Conjunto {{Pedra de Desordeiro (Baixo)}}: Custo de SP de [Disparo Triplo] -10%."
+                    "nome": "Renegado (Capa)",
+                    "id": 29480,
+                    "pedra": "Pedra de Renegado (Capa)",
+                    "pedraId": 25493,
+                    "efeito": "Dano de [Disparo Triplo] +15%. Conjunto {{Desordeiro (Topo)}}: +15% adicional. Conjunto {{Desordeiro (Meio)}}: Dano físico à distância +10%. Conjunto {{Desordeiro (Baixo)}}: Custo de SP de [Disparo Triplo] -10%."
                 },
                 {
-                    "nome": "Pedra de Mecânico (Capa)",
-                    "efeito": "Dano de [Fúria do Furacão] +15%. Conjunto {{Pedra de Mestre-Ferreiro (Topo)}}: 2% de chance de converter 1% do dano físico em SP. Conjunto {{Pedra de Mestre-Ferreiro (Meio)}}: Recarga de [Fúria do Furacão] -1s. Conjunto {{Pedra de Mestre-Ferreiro (Baixo)}}: +15% adicional."
+                    "nome": "Mecânico (Capa)",
+                    "id": 29484,
+                    "pedra": "Pedra de Mecânico (Capa)",
+                    "pedraId": 25497,
+                    "efeito": "Dano de [Fúria do Furacão] +15%. Conjunto {{Mestre-Ferreiro (Topo)}}: 2% de chance de converter 1% do dano físico em SP. Conjunto {{Mestre-Ferreiro (Meio)}}: Recarga de [Fúria do Furacão] -1s. Conjunto {{Mestre-Ferreiro (Baixo)}}: +15% adicional."
                 },
                 {
-                    "nome": "Pedra de Músicos (Capa)",
-                    "efeito": "Dano de [Tempestade de Flechas] +15%. Conjunto {{Pedra de Artistas (Topo)}}: +15% adicional. Conjunto {{Pedra de Artistas (Meio)}}: Recarga de [Tempestade de Flechas] -1s. Conjunto {{Pedra de Artistas (Baixo)}}: Conjuração fixa -0,5s."
+                    "nome": "Músicos (Capa)",
+                    "id": 29488,
+                    "pedra": "Pedra de Músicos (Capa)",
+                    "pedraId": 25501,
+                    "efeito": "Dano de [Tempestade de Flechas] +15%. Conjunto {{Artistas (Topo)}}: +15% adicional. Conjunto {{Artistas (Meio)}}: Recarga de [Tempestade de Flechas] -1s. Conjunto {{Artistas (Baixo)}}: Conjuração fixa -0,5s."
                 },
                 {
-                    "nome": "Pedra de Arcebispo (Capa)",
-                    "efeito": "Dano de [Adoramus] +15%. Conjunto {{Pedra de Sumo Sacerdote (Topo)}}: +15% adicional. Conjunto {{Pedra de Sumo Sacerdote (Meio)}}: Recarga de [Adoramus] -1s. Conjunto {{Pedra de Sumo Sacerdote (Baixo)}}: Conjuração fixa -0,5s."
+                    "nome": "Arcebispo (Capa)",
+                    "id": 29516,
+                    "pedra": "Pedra de Arcebispo (Capa)",
+                    "pedraId": 25709,
+                    "efeito": "Dano de [Adoramus] +15%. Conjunto {{Sumo Sacerdote (Topo)}}: +15% adicional. Conjunto {{Sumo Sacerdote (Meio)}}: Recarga de [Adoramus] -1s. Conjunto {{Sumo Sacerdote (Baixo)}}: Conjuração fixa -0,5s."
                 },
                 {
-                    "nome": "Pedra de Guardião Real (Capa)",
-                    "efeito": "Dano de [Toque do Oblívio] +15%. Conjunto {{Pedra de Paladino (Topo)}}: 2% de chance de converter 1% do dano físico em SP. Conjunto {{Pedra de Paladino (Meio)}}: Recarga de [Disparo Perfurante] -0,5s. Conjunto {{Pedra de Paladino (Baixo)}}: +15% adicional."
+                    "nome": "Guardião Real (Capa)",
+                    "id": 29520,
+                    "pedra": "Pedra de Guardião Real (Capa)",
+                    "pedraId": 25713,
+                    "efeito": "Dano de [Toque do Oblívio] +15%. Conjunto {{Paladino (Topo)}}: 2% de chance de converter 1% do dano físico em SP. Conjunto {{Paladino (Meio)}}: Recarga de [Disparo Perfurante] -0,5s. Conjunto {{Paladino (Baixo)}}: +15% adicional."
                 },
                 {
-                    "nome": "Pedra de Sicário (Capa)",
-                    "efeito": "Dano de [Lâminas de Loki] +15%. Conjunto {{Pedra de Algoz (Topo)}}: 2% de chance de converter 1% do dano físico em SP. Conjunto {{Pedra de Algoz (Meio)}}: Dano de [Castigo de Loki] +15%. Conjunto {{Pedra de Algoz (Baixo)}}: +15% adicional."
+                    "nome": "Sicário (Capa)",
+                    "id": 29524,
+                    "pedra": "Pedra de Sicário (Capa)",
+                    "pedraId": 25717,
+                    "efeito": "Dano de [Lâminas de Loki] +15%. Conjunto {{Algoz (Topo)}}: 2% de chance de converter 1% do dano físico em SP. Conjunto {{Algoz (Meio)}}: Dano de [Castigo de Loki] +15%. Conjunto {{Algoz (Baixo)}}: +15% adicional."
                 },
                 {
-                    "nome": "Pedra de Kagerou (Capa)",
-                    "efeito": "Dano de [Turbilhão de Pétalas] +25%. Conjunto {{Pedra de Ninja (Topo)}}: Dano de [Impacto Cruzado] +25%. Conjunto {{Pedra de Ninja (Meio)}}: Dano de [Kunai Explosiva] +25%. Conjunto {{Pedra de Ninja (Baixo)}}: 1% de chance de converter 1% do dano físico em SP."
+                    "nome": "Kagerou (Capa)",
+                    "id": 29662,
+                    "pedra": "Pedra de Kagerou (Capa)",
+                    "pedraId": 25853,
+                    "efeito": "Dano de [Turbilhão de Pétalas] +25%. Conjunto {{Ninja (Topo)}}: Dano de [Impacto Cruzado] +25%. Conjunto {{Ninja (Meio)}}: Dano de [Kunai Explosiva] +25%. Conjunto {{Ninja (Baixo)}}: 1% de chance de converter 1% do dano físico em SP."
                 },
                 {
-                    "nome": "Pedra de Oboro (Capa)",
-                    "efeito": "Dano de [Pétalas Flamejantes] +20%. Conjunto {{Pedra de Ninja (Topo)}}: Dano de [Dragão Explosivo], [Grande Floco de Neve] e [Brisa Cortante] +30%. Conjunto {{Pedra de Ninja (Meio)}}: Dano de [Lança Congelante] e [Lâmina de Vento] +30%. Conjunto {{Pedra de Ninja (Baixo)}}: Conjuração variável -15%."
+                    "nome": "Oboro (Capa)",
+                    "id": 29663,
+                    "pedra": "Pedra de Oboro (Capa)",
+                    "pedraId": 25854,
+                    "efeito": "Dano de [Pétalas Flamejantes] +20%. Conjunto {{Ninja (Topo)}}: Dano de [Dragão Explosivo], [Grande Floco de Neve] e [Brisa Cortante] +30%. Conjunto {{Ninja (Meio)}}: Dano de [Lança Congelante] e [Lâmina de Vento] +30%. Conjunto {{Ninja (Baixo)}}: Conjuração variável -15%."
                 },
                 {
-                    "nome": "Pedra de Insurgente (Capa)",
-                    "efeito": "Dano de [Execução] e [Expurgar] +20%. Conjunto {{Pedra de Justiceiro (Topo)}}: [Expurgar] +15% adicional. Conjunto {{Pedra de Justiceiro (Meio)}}: [Execução] +20% adicional. Conjunto {{Pedra de Justiceiro (Baixo)}}: Dano de [Tiro Neutralizante] +25%."
+                    "nome": "Insurgente (Capa)",
+                    "id": 29667,
+                    "pedra": "Pedra de Insurgente (Capa)",
+                    "pedraId": 25858,
+                    "efeito": "Dano de [Execução] e [Expurgar] +20%. Conjunto {{Justiceiro (Topo)}}: [Expurgar] +15% adicional. Conjunto {{Justiceiro (Meio)}}: [Execução] +20% adicional. Conjunto {{Justiceiro (Baixo)}}: Dano de [Tiro Neutralizante] +25%."
                 },
                 {
-                    "nome": "Pedra de Invocador (Capa)",
-                    "efeito": "Dano de [Chilique de Picky] e [Meteoros de Nepeta] +20%. Conjunto {{Pedra de Invocador (Topo)}}: Dano de [Lança Gateira] e [Cometas Lunáticos] +20%. Conjunto {{Pedra de Invocador (Meio)}}: Recarga de [Ataque Selvagem] -1s. Conjunto {{Pedra de Invocador (Baixo)}}: Recarga de [Meteoros de Nepeta] -1s."
+                    "nome": "Invocador (Capa)",
+                    "id": 29671,
+                    "pedra": "Pedra de Invocador (Capa)",
+                    "pedraId": 25862,
+                    "efeito": "Dano de [Chilique de Picky] e [Meteoros de Nepeta] +20%. Conjunto {{Invocador (Topo)}}: Dano de [Lança Gateira] e [Cometas Lunáticos] +20%. Conjunto {{Invocador (Meio)}}: Recarga de [Ataque Selvagem] -1s. Conjunto {{Invocador (Baixo)}}: Recarga de [Meteoros de Nepeta] -1s."
                 },
                 {
-                    "nome": "Pedra de Shura II (Capa)",
-                    "efeito": "Dano de [Pancada Corporal] +15%. Conjunto {{Pedra de Mestre II (Topo)}}: Dano de [Garra de Tigre] +15%. Conjunto {{Pedra de Mestre II (Meio)}}: HP máx. +10%. Conjunto {{Pedra de Mestre II (Baixo)}}: Dano de [Garra de Tigre] +15%."
+                    "nome": "Shura II (Capa)",
+                    "id": 29427,
+                    "pedra": "Pedra de Shura II (Capa)",
+                    "pedraId": 25797,
+                    "efeito": "Dano de [Pancada Corporal] +15%. Conjunto {{Mestre II (Topo)}}: Dano de [Garra de Tigre] +15%. Conjunto {{Mestre II (Meio)}}: HP máx. +10%. Conjunto {{Mestre II (Baixo)}}: Dano de [Garra de Tigre] +15%."
                 },
                 {
-                    "nome": "Pedra de Feiticeiro II (Capa)",
-                    "efeito": "Dano de [Pó de Diamante] +15%. Conjunto {{Pedra de Professor II (Topo)}}: +10% adicional. Conjunto {{Pedra de Professor II (Meio)}}: Dano de [Castigo de Nerthus] +25%. Conjunto {{Pedra de Professor II (Baixo)}}: Recarga de [Lanças dos Aesir] -1s."
+                    "nome": "Feiticeiro II (Capa)",
+                    "id": 29614,
+                    "pedra": "Pedra de Feiticeiro II (Capa)",
+                    "pedraId": 25801,
+                    "efeito": "Dano de [Pó de Diamante] +15%. Conjunto {{Professor II (Topo)}}: +10% adicional. Conjunto {{Professor II (Meio)}}: Dano de [Castigo de Nerthus] +25%. Conjunto {{Professor II (Baixo)}}: Recarga de [Lanças dos Aesir] -1s."
                 },
                 {
-                    "nome": "Pedra de Renegado II (Capa)",
-                    "efeito": "Dano de [Ofensiva Fatal] +15%. Conjunto {{Pedra de Desordeiro II (Topo)}}: +10% adicional. Conjunto {{Pedra de Desordeiro II (Meio)}}: Custo de SP de [Ofensiva Fatal] -10%. Conjunto {{Pedra de Desordeiro II (Baixo)}}: 1% de chance de converter 1% do dano físico em SP."
+                    "nome": "Renegado II (Capa)",
+                    "id": 29618,
+                    "pedra": "Pedra de Renegado II (Capa)",
+                    "pedraId": 25805,
+                    "efeito": "Dano de [Ofensiva Fatal] +15%. Conjunto {{Desordeiro II (Topo)}}: +10% adicional. Conjunto {{Desordeiro II (Meio)}}: Custo de SP de [Ofensiva Fatal] -10%. Conjunto {{Desordeiro II (Baixo)}}: 1% de chance de converter 1% do dano físico em SP."
                 },
                 {
                     "nome": "Pedra de Sentinela II (Capa)",
+                    "id": 1000011,
                     "efeito": "Dano de [Disparo Certeiro] +15%. Conjunto {{Pedra de Atirador de Elite II (Topo)}}: +15% adicional. Conjunto {{Pedra de Atirador de Elite II (Meio)}}: Conjuração variável de [Disparo Certeiro] -1s. Conjunto {{Pedra de Atirador de Elite II (Baixo)}}: Recarga de [Ilimitar] -45s."
                 },
                 {
                     "nome": "Pedra de Mecânico II (Capa)",
+                    "id": 1000015,
                     "efeito": "Dano de [Canhão] +15%. Conjunto {{Pedra de Mestre-Ferreiro II (Topo)}}: Dano físico à distância +10%. Conjunto {{Pedra de Mestre-Ferreiro II (Meio)}}: Dano de [Metralhadora] +20%. Conjunto {{Pedra de Mestre-Ferreiro II (Baixo)}}: Dano de [Punho Foguete] +20%."
                 },
                 {
                     "nome": "Pedra de Arcebispo II (Capa)",
+                    "id": 1000019,
                     "efeito": "Dano de [Judex] +15%. Conjunto {{Pedra de Sumo Sacerdote II (Topo)}}: +15% adicional. Conjunto {{Pedra de Sumo Sacerdote II (Meio)}}: Custo de SP de [Judex] -10%. Conjunto {{Pedra de Sumo Sacerdote II (Baixo)}}: Dano mágico Sagrado +10%."
                 },
                 {
                     "nome": "Pedra de Arcano II (Capa)",
+                    "id": 1000213,
                     "efeito": "Dano de [Cometa] +15%. Conjunto {{Pedra de Arquimago II (Topo)}}: +15% adicional. Conjunto {{Pedra de Arquimago II (Meio)}}: A cada 2 níveis de [Amplificação Mística], Conjuração fixa -0,1s. Conjunto {{Pedra de Arquimago II (Baixo)}}: Dano mágico Neutro +5%."
                 },
                 {
                     "nome": "Pedra de Guardião Real II (Capa)",
+                    "id": 1000217,
                     "efeito": "Dano de [Luz da Criação] +15%. Conjunto {{Pedra de Paladino II (Topo)}}: A cada 2 níveis de [Bloqueio], Conjuração fixa -0,1s. Conjunto {{Pedra de Paladino II (Meio)}}: Dano mágico Sagrado +5%. Conjunto {{Pedra de Paladino II (Baixo)}}: +15% adicional."
                 },
                 {
                     "nome": "Pedra de Sicário II (Capa)",
+                    "id": 1000221,
                     "efeito": "Dano crítico +15%. Ao aprender [Perícia com Katar] nv.10, habilita [Ataque Duplo] nv.3 ou o maior aprendido. Conjunto {{Pedra de Algoz II (Topo)}}: Dano físico +5% e Dano crítico +15% adicional. Conjunto {{Pedra de Algoz II (Meio)}}: Dano de [Retaliação] +20%. Conjunto {{Pedra de Algoz II (Baixo)}}: Pós-conjuração -5%."
                 },
                 {
                     "nome": "Pedra de Cavaleiro Rúnico II (Capa)",
+                    "id": 1000296,
                     "efeito": "Dano de [Impacto Flamejante] +15%. Conjunto {{Pedra de Lorde II (Topo)}}: Dano de [Onda de Choque] +20%. Conjunto {{Pedra de Lorde II (Meio)}}: [Impacto Flamejante] +10% adicional. Conjunto {{Pedra de Lorde II (Baixo)}}: Dano de [Lança das Mil Pontas] +30%."
                 },
                 {
                     "nome": "Pedra de Bioquímico II (Capa)",
+                    "id": 1000300,
                     "efeito": "Dano de [Erva Daninha] +20%. Conjunto {{Pedra de Criador II (Topo)}}: Recarga de [Tornado de Carrinho] -0,7s. Conjunto {{Pedra de Criador II (Meio)}}: Dano de [Esporo Explosivo] +20%. Conjunto {{Pedra de Criador II (Baixo)}}: A cada 2 níveis de [Bomba Ácida], Conjuração fixa -0,1s."
                 },
                 {
                     "nome": "Pedra de Músicos II (Capa)",
+                    "id": 1000304,
                     "efeito": "Dano de [Ressonância] +15%. Conjunto {{Pedra de Artistas II (Topo)}}: +10% adicional. Conjunto {{Pedra de Artistas II (Meio)}}: Custo de SP de [Ressonância] e [Ruído Estridente] -20%. Conjunto {{Pedra de Artistas II (Baixo)}}: Dano de [Ruído Estridente] +20%."
                 },
                 {
-                    "nome": "Pedra de Ceifador de Alma (Capa)",
-                    "efeito": "Dano de [Eswhoo] +20%. Conjunto {{Pedra de Espiritualista (Topo)}}: +20% adicional. Conjunto {{Pedra de Espiritualista (Meio)}}: Dano de [Espa] +20%. Conjunto {{Pedra de Espiritualista (Baixo)}}: Conjuração fixa -0,5s."
+                    "nome": "Ceifador de Alma (Capa)",
+                    "id": 29654,
+                    "pedra": "Pedra de Ceifador de Alma (Capa)",
+                    "pedraId": 25842,
+                    "efeito": "Dano de [Eswhoo] +20%. Conjunto {{Espiritualista (Topo)}}: +20% adicional. Conjunto {{Espiritualista (Meio)}}: Dano de [Espa] +20%. Conjunto {{Espiritualista (Baixo)}}: Conjuração fixa -0,5s."
                 },
                 {
-                    "nome": "Pedra de Mestre Estelar (Capa)",
-                    "efeito": "Dano de [Chuva Estelar], [Explosão Solar] e [Chute Lunar] +20%. Conjunto {{Pedra de Mestre Taekwon (Topo)}}: [Explosão Solar] +15% adicional. Conjunto {{Pedra de Mestre Taekwon (Meio)}}: [Chuva Estelar] +15% adicional. Conjunto {{Pedra de Mestre Taekwon (Baixo)}}: 1% de chance de converter 1% do dano físico em SP."
+                    "nome": "Mestre Estelar (Capa)",
+                    "id": 29658,
+                    "pedra": "Pedra de Mestre Estelar (Capa)",
+                    "pedraId": 25849,
+                    "efeito": "Dano de [Chuva Estelar], [Explosão Solar] e [Chute Lunar] +20%. Conjunto {{Mestre Taekwon (Topo)}}: [Explosão Solar] +15% adicional. Conjunto {{Mestre Taekwon (Meio)}}: [Chuva Estelar] +15% adicional. Conjunto {{Mestre Taekwon (Baixo)}}: 1% de chance de converter 1% do dano físico em SP."
                 },
                 {
                     "nome": "Pedra de Fixa -0,5 (Capa)",
+                    "id": 25067,
                     "efeito": "Conjuração fixa -0,5 segundos."
                 },
                 {
-                    "nome": "Pedra de Variável -10% (Capa)",
-                    "efeito": "Conjuração variável -10%. Conjunto {{Pedra de Variável -3% (Topo)}} + {{Pedra de Variável -3% (Meio)}} + {{Pedra de Variável -3% (Baixo)}}: Conjuração variável -5% adicional."
+                    "nome": "Variável -10% (Capa)",
+                    "id": 29358,
+                    "pedra": "Pedra de Variável -10% (Capa)",
+                    "pedraId": 25306,
+                    "efeito": "Conjuração variável -10%. Conjunto {{Variável -3% (Topo)}} + {{Pedra de Variável -3% (Meio)}} + {{Variável -3% (Baixo)}}: Conjuração variável -5% adicional."
                 },
                 {
-                    "nome": "Pedra de Mortal 4 (Capa)",
-                    "efeito": "Dano crítico +20%. Conjunto Mortal 1 + Mortal 2 + Mortal 3: CRÍT +10."
+                    "nome": "Mortal 4",
+                    "id": 29361,
+                    "pedra": "Pedra de Mortal 4 (Capa)",
+                    "pedraId": 25303,
+                    "efeito": "Dano crítico +20%. Conjunto {{Mortal 1}} + {{Mortal 2}} + {{Mortal 3}}: CRÍT +10."
                 }
             ]
         },
@@ -192,63 +274,108 @@
             "subtitulo": "15 pedras: classes transcendentais + Ninja, Justiceiro e Invocador.",
             "pedras": [
                 {
-                    "nome": "Pedra de Mestre (Topo)",
+                    "nome": "Mestre (Topo)",
+                    "id": 29423,
+                    "pedra": "Pedra de Mestre (Topo)",
+                    "pedraId": 25409,
                     "efeito": "A cada nível de [Punhos de Ferro]: ATQ +2."
                 },
                 {
-                    "nome": "Pedra de Atirador de Elite (Topo)",
+                    "nome": "Atirador de Elite (Topo)",
+                    "id": 29428,
+                    "pedra": "Pedra de Atirador de Elite (Topo)",
+                    "pedraId": 25413,
                     "efeito": "A cada nível de [Garras de Aço]: ATQ +2."
                 },
                 {
-                    "nome": "Pedra de Professor (Topo)",
+                    "nome": "Professor (Topo)",
+                    "id": 29432,
+                    "pedra": "Pedra de Professor (Topo)",
+                    "pedraId": 25417,
                     "efeito": "A cada nível de [Estudo de Livros]: Velocidade de ataque +1%."
                 },
                 {
-                    "nome": "Pedra de Lorde (Topo)",
+                    "nome": "Lorde (Topo)",
+                    "id": 29460,
+                    "pedra": "Pedra de Lorde (Topo)",
+                    "pedraId": 25445,
                     "efeito": "A cada nível de [Perícia com Lança]: ATQ +2."
                 },
                 {
-                    "nome": "Pedra de Criador (Topo)",
+                    "nome": "Criador (Topo)",
+                    "id": 29464,
+                    "pedra": "Pedra de Criador (Topo)",
+                    "pedraId": 25450,
                     "efeito": "A cada nível de [Pesquisa de Poções]: ATQ +2."
                 },
                 {
-                    "nome": "Pedra de Arquimago (Topo)",
+                    "nome": "Arquimago (Topo)",
+                    "id": 29468,
+                    "pedra": "Pedra de Arquimago (Topo)",
+                    "pedraId": 25453,
                     "efeito": "A cada nível de [Amplificação Mística]: ATQM +2."
                 },
                 {
-                    "nome": "Pedra de Desordeiro (Topo)",
+                    "nome": "Desordeiro (Topo)",
+                    "id": 29477,
+                    "pedra": "Pedra de Desordeiro (Topo)",
+                    "pedraId": 25490,
                     "efeito": "A cada nível de [Plágio]: ATQ +2."
                 },
                 {
-                    "nome": "Pedra de Mestre-Ferreiro (Topo)",
+                    "nome": "Mestre-Ferreiro (Topo)",
+                    "id": 29481,
+                    "pedra": "Pedra de Mestre-Ferreiro (Topo)",
+                    "pedraId": 25494,
                     "efeito": "A cada nível de [Perícia em Armamento]: ATQ +2."
                 },
                 {
-                    "nome": "Pedra de Artistas (Topo)",
+                    "nome": "Artistas (Topo)",
+                    "id": 29485,
+                    "pedra": "Pedra de Artistas (Topo)",
+                    "pedraId": 25498,
                     "efeito": "A cada nível de [Lições de Música] ou [Lições de Dança]: ATQ +2."
                 },
                 {
-                    "nome": "Pedra de Sumo Sacerdote (Topo)",
+                    "nome": "Sumo Sacerdote (Topo)",
+                    "id": 29513,
+                    "pedra": "Pedra de Sumo Sacerdote (Topo)",
+                    "pedraId": 25706,
                     "efeito": "A cada nível de [Meditatio]: Efetividade de cura +1%."
                 },
                 {
-                    "nome": "Pedra de Paladino (Topo)",
+                    "nome": "Paladino (Topo)",
+                    "id": 29517,
+                    "pedra": "Pedra de Paladino (Topo)",
+                    "pedraId": 25710,
                     "efeito": "A cada 2 níveis de [Fé]: HP máx. +1%."
                 },
                 {
-                    "nome": "Pedra de Algoz (Topo)",
+                    "nome": "Algoz (Topo)",
+                    "id": 29521,
+                    "pedra": "Pedra de Algoz (Topo)",
+                    "pedraId": 25714,
                     "efeito": "A cada nível de [Perícia com Katar]: ATQ +2."
                 },
                 {
-                    "nome": "Pedra de Ninja (Topo)",
+                    "nome": "Ninja (Topo)",
+                    "id": 29659,
+                    "pedra": "Pedra de Ninja (Topo)",
+                    "pedraId": 25850,
                     "efeito": "A cada nível de [Perícia Ninja]: ATQ e ATQM +2."
                 },
                 {
-                    "nome": "Pedra de Justiceiro (Topo)",
+                    "nome": "Justiceiro (Topo)",
+                    "id": 29664,
+                    "pedra": "Pedra de Justiceiro (Topo)",
+                    "pedraId": 25855,
                     "efeito": "A cada nível de [Olhos de Serpente]: ATQ +2."
                 },
                 {
-                    "nome": "Pedra de Invocador (Topo)",
+                    "nome": "Invocador (Topo)",
+                    "id": 29668,
+                    "pedra": "Pedra de Invocador (Topo)",
+                    "pedraId": 25859,
                     "efeito": "A cada nível de [Arranhar]: ATQ e ATQM +7."
                 }
             ]
@@ -259,59 +386,83 @@
             "subtitulo": "14 pedras, incluindo as de versão I de Espiritualista e Mestre Taekwon (não existem II delas).",
             "pedras": [
                 {
-                    "nome": "Pedra de Mestre II (Topo)",
+                    "nome": "Mestre II (Topo)",
+                    "id": 29613,
+                    "pedra": "Pedra de Mestre II (Topo)",
+                    "pedraId": 25800,
                     "efeito": "Dano de [Combo Esmagador] +15%."
                 },
                 {
-                    "nome": "Pedra de Professor II (Topo)",
+                    "nome": "Professor II (Topo)",
+                    "id": 29617,
+                    "pedra": "Pedra de Professor II (Topo)",
+                    "pedraId": 25804,
                     "efeito": "Dano de [Coluna de Pedra] e [Fúria da Terra] +20%."
                 },
                 {
-                    "nome": "Pedra de Desordeiro II (Topo)",
+                    "nome": "Desordeiro II (Topo)",
+                    "id": 29621,
+                    "pedra": "Pedra de Desordeiro II (Topo)",
+                    "pedraId": 25808,
                     "efeito": "A cada nível de [Mãos Leves]: ATQ +2."
                 },
                 {
-                    "nome": "Pedra de Espiritualista (Topo)",
+                    "nome": "Espiritualista (Topo)",
+                    "id": 29651,
+                    "pedra": "Pedra de Espiritualista (Topo)",
+                    "pedraId": 25843,
                     "efeito": "A cada nível de [Retiro Rápido]: ATQM +2."
                 },
                 {
-                    "nome": "Pedra de Mestre Taekwon (Topo)",
+                    "nome": "Mestre Taekwon (Topo)",
+                    "id": 29655,
+                    "pedra": "Pedra de Mestre Taekwon (Topo)",
+                    "pedraId": 25846,
                     "efeito": "A cada nível de [Trégua Rápida]: ATQ +2."
                 },
                 {
                     "nome": "Pedra de Atirador de Elite II (Topo)",
+                    "id": 1000008,
                     "efeito": "A cada 2 níveis de [Caminho do Vento]: Velocidade de ataque +1%."
                 },
                 {
                     "nome": "Pedra de Mestre-Ferreiro II (Topo)",
+                    "id": 1000012,
                     "efeito": "A cada nível de [Força Violentíssima]: Recarga de [Arremesso de Machado] -0,1 segundo."
                 },
                 {
                     "nome": "Pedra de Sumo Sacerdote II (Topo)",
+                    "id": 1000016,
                     "efeito": "Dano de [Magnus Exorcismus] +15%."
                 },
                 {
                     "nome": "Pedra de Arquimago II (Topo)",
+                    "id": 1000214,
                     "efeito": "Dano de [Chuva de Meteoros] +20%."
                 },
                 {
                     "nome": "Pedra de Paladino II (Topo)",
+                    "id": 1000218,
                     "efeito": "A cada nível de [Fé]: Conjuração variável -1%."
                 },
                 {
                     "nome": "Pedra de Algoz II (Topo)",
+                    "id": 1000222,
                     "efeito": "A cada nível de [Destruidor de Almas]: Pós-conjuração -1%."
                 },
                 {
                     "nome": "Pedra de Lorde II (Topo)",
+                    "id": 1000297,
                     "efeito": "A cada nível de [Perfurar em Espiral]: Dano físico à distância +1%."
                 },
                 {
                     "nome": "Pedra de Criador II (Topo)",
+                    "id": 1000301,
                     "efeito": "A cada nível de [Invocar Monstro Planta]: Dano físico contra todos os tamanhos +1%."
                 },
                 {
                     "nome": "Pedra de Artistas II (Topo)",
+                    "id": 1000305,
                     "efeito": "Dano de [Vulcão de Flechas] +15%."
                 }
             ]
@@ -322,63 +473,108 @@
             "subtitulo": "15 pedras: classes transcendentais + Ninja, Justiceiro e Invocador.",
             "pedras": [
                 {
-                    "nome": "Pedra de Mestre (Meio)",
+                    "nome": "Mestre (Meio)",
+                    "id": 29424,
+                    "pedra": "Pedra de Mestre (Meio)",
+                    "pedraId": 25410,
                     "efeito": "A cada nível de [Cair das Pétalas]: Precisão +2."
                 },
                 {
-                    "nome": "Pedra de Atirador de Elite (Meio)",
+                    "nome": "Atirador de Elite (Meio)",
+                    "id": 29429,
+                    "pedra": "Pedra de Atirador de Elite (Meio)",
+                    "pedraId": 25414,
                     "efeito": "Conjuração fixa de [Tiro Preciso] -0,5 segundos."
                 },
                 {
-                    "nome": "Pedra de Professor (Meio)",
+                    "nome": "Professor (Meio)",
+                    "id": 29433,
+                    "pedra": "Pedra de Professor (Meio)",
+                    "pedraId": 25418,
                     "efeito": "Conjuração fixa de [Lanças Duplas] -0,4 segundos."
                 },
                 {
-                    "nome": "Pedra de Lorde (Meio)",
+                    "nome": "Lorde (Meio)",
+                    "id": 29461,
+                    "pedra": "Pedra de Lorde (Meio)",
+                    "pedraId": 25446,
                     "efeito": "Dano de [Perfurar em Espiral] +15%."
                 },
                 {
-                    "nome": "Pedra de Criador (Meio)",
+                    "nome": "Criador (Meio)",
+                    "id": 29465,
+                    "pedra": "Pedra de Criador (Meio)",
+                    "pedraId": 25451,
                     "efeito": "A cada nível de [Arremessar Poção]: Efetividade de cura +2%."
                 },
                 {
-                    "nome": "Pedra de Arquimago (Meio)",
+                    "nome": "Arquimago (Meio)",
+                    "id": 29469,
+                    "pedra": "Pedra de Arquimago (Meio)",
+                    "pedraId": 25454,
                     "efeito": "Dano de [Chuva de Meteoros] +20%."
                 },
                 {
-                    "nome": "Pedra de Desordeiro (Meio)",
+                    "nome": "Desordeiro (Meio)",
+                    "id": 29478,
+                    "pedra": "Pedra de Desordeiro (Meio)",
+                    "pedraId": 25491,
                     "efeito": "A cada nível de [Olhos de Águia]: Precisão +2."
                 },
                 {
-                    "nome": "Pedra de Mestre-Ferreiro (Meio)",
+                    "nome": "Mestre-Ferreiro (Meio)",
+                    "id": 29482,
+                    "pedra": "Pedra de Mestre-Ferreiro (Meio)",
+                    "pedraId": 25495,
                     "efeito": "A cada nível de [Resistência ao Fogo]: Precisão +3."
                 },
                 {
-                    "nome": "Pedra de Artistas (Meio)",
+                    "nome": "Artistas (Meio)",
+                    "id": 29486,
+                    "pedra": "Pedra de Artistas (Meio)",
+                    "pedraId": 25499,
                     "efeito": "Dano de [Estilingue] e [Flecha Melódica] +20%."
                 },
                 {
-                    "nome": "Pedra de Sumo Sacerdote (Meio)",
+                    "nome": "Sumo Sacerdote (Meio)",
+                    "id": 29514,
+                    "pedra": "Pedra de Sumo Sacerdote (Meio)",
+                    "pedraId": 25707,
                     "efeito": "A cada nível de [Perícia com Maça]: Dano crítico +2%."
                 },
                 {
-                    "nome": "Pedra de Paladino (Meio)",
+                    "nome": "Paladino (Meio)",
+                    "id": 29518,
+                    "pedra": "Pedra de Paladino (Meio)",
+                    "pedraId": 25711,
                     "efeito": "A cada 2 níveis de [Perícia com Lança]: Dano físico à distância +1%."
                 },
                 {
-                    "nome": "Pedra de Algoz (Meio)",
+                    "nome": "Algoz (Meio)",
+                    "id": 29522,
+                    "pedra": "Pedra de Algoz (Meio)",
+                    "pedraId": 25715,
                     "efeito": "A cada nível de [Perícia com Mão Esquerda]: Precisão +2."
                 },
                 {
-                    "nome": "Pedra de Ninja (Meio)",
+                    "nome": "Ninja (Meio)",
+                    "id": 29660,
+                    "pedra": "Pedra de Ninja (Meio)",
+                    "pedraId": 25851,
                     "efeito": "Dano de [Arremessar Huuma] +20%."
                 },
                 {
-                    "nome": "Pedra de Justiceiro (Meio)",
+                    "nome": "Justiceiro (Meio)",
+                    "id": 29665,
+                    "pedra": "Pedra de Justiceiro (Meio)",
+                    "pedraId": 25856,
                     "efeito": "Dano de [Desperado] +20%."
                 },
                 {
-                    "nome": "Pedra de Invocador (Meio)",
+                    "nome": "Invocador (Meio)",
+                    "id": 29669,
+                    "pedra": "Pedra de Invocador (Meio)",
+                    "pedraId": 25860,
                     "efeito": "Dano de [Cometas Lunáticos] +20%."
                 }
             ]
@@ -389,59 +585,83 @@
             "subtitulo": "14 pedras, incluindo as de versão I de Espiritualista e Mestre Taekwon (não existem II delas).",
             "pedras": [
                 {
-                    "nome": "Pedra de Mestre II (Meio)",
+                    "nome": "Mestre II (Meio)",
+                    "id": 29612,
+                    "pedra": "Pedra de Mestre II (Meio)",
+                    "pedraId": 25799,
                     "efeito": "Dano de [O Último Dragão] +15%."
                 },
                 {
-                    "nome": "Pedra de Professor II (Meio)",
+                    "nome": "Professor II (Meio)",
+                    "id": 29616,
+                    "pedra": "Pedra de Professor II (Meio)",
+                    "pedraId": 25803,
                     "efeito": "Dano de [Lanças de Fogo], [Lanças de Gelo] e [Relâmpago] +20%."
                 },
                 {
-                    "nome": "Pedra de Desordeiro II (Meio)",
+                    "nome": "Desordeiro II (Meio)",
+                    "id": 29620,
+                    "pedra": "Pedra de Desordeiro II (Meio)",
+                    "pedraId": 25807,
                     "efeito": "Dano de [Apunhalar] +15%."
                 },
                 {
-                    "nome": "Pedra de Espiritualista (Meio)",
+                    "nome": "Espiritualista (Meio)",
+                    "id": 29652,
+                    "pedra": "Pedra de Espiritualista (Meio)",
+                    "pedraId": 25844,
                     "efeito": "Dano de [Esma] +20%."
                 },
                 {
-                    "nome": "Pedra de Mestre Taekwon (Meio)",
+                    "nome": "Mestre Taekwon (Meio)",
+                    "id": 29656,
+                    "pedra": "Pedra de Mestre Taekwon (Meio)",
+                    "pedraId": 25847,
                     "efeito": "Conjuração fixa de [Oposição Solar, Lunar e Estelar] e [Percepção Solar, Lunar e Estelar] -50%."
                 },
                 {
                     "nome": "Pedra de Atirador de Elite II (Meio)",
+                    "id": 1000009,
                     "efeito": "A cada 2 níveis de [Flagelo das Feras]: Dano físico à distância +1%."
                 },
                 {
                     "nome": "Pedra de Mestre-Ferreiro II (Meio)",
+                    "id": 1000013,
                     "efeito": "Dano de [Choque do Carrinho] +15%."
                 },
                 {
                     "nome": "Pedra de Sumo Sacerdote II (Meio)",
+                    "id": 1000017,
                     "efeito": "A cada nível de [Assumptio]: Dano mágico de propriedade Sagrado +1%."
                 },
                 {
                     "nome": "Pedra de Arquimago II (Meio)",
+                    "id": 1000215,
                     "efeito": "A cada nível de [Campo Gravitacional]: Dano mágico de propriedade Neutro +2%."
                 },
                 {
                     "nome": "Pedra de Paladino II (Meio)",
+                    "id": 1000219,
                     "efeito": "Dano de [Gloria Domini] +20%."
                 },
                 {
                     "nome": "Pedra de Algoz II (Meio)",
+                    "id": 1000223,
                     "efeito": "Dano de [Lâminas Destruidoras] +20%."
                 },
                 {
                     "nome": "Pedra de Lorde II (Meio)",
+                    "id": 1000298,
                     "efeito": "Dano de [Impacto de Tyr] +20%."
                 },
                 {
                     "nome": "Pedra de Criador II (Meio)",
+                    "id": 1000302,
                     "efeito": "Dano de [Bomba Ácida] +25%."
                 },
                 {
                     "nome": "Pedra de Artistas II (Meio)",
+                    "id": 1000306,
                     "efeito": "A cada nível de [Flecha Melódica] ou [Estilingue]: Dano mágico de propriedade Neutro +1%."
                 }
             ]
@@ -452,63 +672,108 @@
             "subtitulo": "15 pedras: classes transcendentais + Ninja, Justiceiro e Invocador.",
             "pedras": [
                 {
-                    "nome": "Pedra de Mestre (Baixo)",
+                    "nome": "Mestre (Baixo)",
+                    "id": 29425,
+                    "pedra": "Pedra de Mestre (Baixo)",
+                    "pedraId": 25411,
                     "efeito": "Dano de [Combo Quádruplo] +20%."
                 },
                 {
-                    "nome": "Pedra de Atirador de Elite (Baixo)",
+                    "nome": "Atirador de Elite (Baixo)",
+                    "id": 29430,
+                    "pedra": "Pedra de Atirador de Elite (Baixo)",
+                    "pedraId": 25415,
                     "efeito": "Dano de [Chuva de Flechas] +20%."
                 },
                 {
-                    "nome": "Pedra de Professor (Baixo)",
+                    "nome": "Professor (Baixo)",
+                    "id": 29434,
+                    "pedra": "Pedra de Professor (Baixo)",
+                    "pedraId": 25419,
                     "efeito": "Dano de [Lanças de Fogo], [Lanças de Gelo] e [Relâmpago] +20%."
                 },
                 {
-                    "nome": "Pedra de Lorde (Baixo)",
+                    "nome": "Lorde (Baixo)",
+                    "id": 29462,
+                    "pedra": "Pedra de Lorde (Baixo)",
+                    "pedraId": 25447,
                     "efeito": "A cada nível de [Perícia em Montaria]: Velocidade de ataque +1%."
                 },
                 {
-                    "nome": "Pedra de Criador (Baixo)",
+                    "nome": "Criador (Baixo)",
+                    "id": 29466,
+                    "pedra": "Pedra de Criador (Baixo)",
+                    "pedraId": 25452,
                     "efeito": "Dano de [Terror Ácido] +20%."
                 },
                 {
-                    "nome": "Pedra de Arquimago (Baixo)",
+                    "nome": "Arquimago (Baixo)",
+                    "id": 29470,
+                    "pedra": "Pedra de Arquimago (Baixo)",
+                    "pedraId": 25455,
                     "efeito": "Dano de [Coluna de Fogo] +20%."
                 },
                 {
-                    "nome": "Pedra de Desordeiro (Baixo)",
+                    "nome": "Desordeiro (Baixo)",
+                    "id": 29479,
+                    "pedra": "Pedra de Desordeiro (Baixo)",
+                    "pedraId": 25492,
                     "efeito": "Dano de [Ataque Surpresa] +20%."
                 },
                 {
-                    "nome": "Pedra de Mestre-Ferreiro (Baixo)",
+                    "nome": "Mestre-Ferreiro (Baixo)",
+                    "id": 29483,
+                    "pedra": "Pedra de Mestre-Ferreiro (Baixo)",
+                    "pedraId": 25496,
                     "efeito": "Dano de [Choque de Carrinho] +20%."
                 },
                 {
-                    "nome": "Pedra de Artistas (Baixo)",
+                    "nome": "Artistas (Baixo)",
+                    "id": 29487,
+                    "pedra": "Pedra de Artistas (Baixo)",
+                    "pedraId": 25500,
                     "efeito": "Dano de [Vulcão de Flechas] +20%."
                 },
                 {
-                    "nome": "Pedra de Sumo Sacerdote (Baixo)",
+                    "nome": "Sumo Sacerdote (Baixo)",
+                    "id": 29515,
+                    "pedra": "Pedra de Sumo Sacerdote (Baixo)",
+                    "pedraId": 25708,
                     "efeito": "Dano de [Magnus Exorcismus] +20%."
                 },
                 {
-                    "nome": "Pedra de Paladino (Baixo)",
+                    "nome": "Paladino (Baixo)",
+                    "id": 29519,
+                    "pedra": "Pedra de Paladino (Baixo)",
+                    "pedraId": 25712,
                     "efeito": "Dano de [Crux Divinum] +20%."
                 },
                 {
-                    "nome": "Pedra de Algoz (Baixo)",
+                    "nome": "Algoz (Baixo)",
+                    "id": 29523,
+                    "pedra": "Pedra de Algoz (Baixo)",
+                    "pedraId": 25716,
                     "efeito": "Dano de [Lâminas Destruidoras] +20%."
                 },
                 {
-                    "nome": "Pedra de Ninja (Baixo)",
+                    "nome": "Ninja (Baixo)",
+                    "id": 29661,
+                    "pedra": "Pedra de Ninja (Baixo)",
+                    "pedraId": 25852,
                     "efeito": "Dano de [Dragão Explosivo], [Grande Floco de Neve] e [Brisa Cortante] +20%."
                 },
                 {
-                    "nome": "Pedra de Justiceiro (Baixo)",
+                    "nome": "Justiceiro (Baixo)",
+                    "id": 29666,
+                    "pedra": "Pedra de Justiceiro (Baixo)",
+                    "pedraId": 25857,
                     "efeito": "A cada 2 níveis de [Reação em Cadeia]: Dano físico à distância +1%."
                 },
                 {
-                    "nome": "Pedra de Invocador (Baixo)",
+                    "nome": "Invocador (Baixo)",
+                    "id": 29670,
+                    "pedra": "Pedra de Invocador (Baixo)",
+                    "pedraId": 25861,
                     "efeito": "Dano de [Lança Gateira] +20%."
                 }
             ]
@@ -519,59 +784,83 @@
             "subtitulo": "14 pedras, incluindo as de versão I de Espiritualista e Mestre Taekwon (não existem II delas).",
             "pedras": [
                 {
-                    "nome": "Pedra de Mestre II (Baixo)",
+                    "nome": "Mestre II (Baixo)",
+                    "id": 29611,
+                    "pedra": "Pedra de Mestre II (Baixo)",
+                    "pedraId": 25798,
                     "efeito": "A cada nível de [Proteção Divina]: ATQ +2."
                 },
                 {
-                    "nome": "Pedra de Professor II (Baixo)",
+                    "nome": "Professor II (Baixo)",
+                    "id": 29615,
+                    "pedra": "Pedra de Professor II (Baixo)",
+                    "pedraId": 25802,
                     "efeito": "A cada nível de [Desejo Arcano]: ATQM +2."
                 },
                 {
-                    "nome": "Pedra de Desordeiro II (Baixo)",
+                    "nome": "Desordeiro II (Baixo)",
+                    "id": 29619,
+                    "pedra": "Pedra de Desordeiro II (Baixo)",
+                    "pedraId": 25806,
                     "efeito": "A cada nível de [Perícia em Esquiva]: Precisão +1."
                 },
                 {
-                    "nome": "Pedra de Espiritualista (Baixo)",
+                    "nome": "Espiritualista (Baixo)",
+                    "id": 29653,
+                    "pedra": "Pedra de Espiritualista (Baixo)",
+                    "pedraId": 25845,
                     "efeito": "A cada nível de [Kaahi]: Conjuração variável -2%."
                 },
                 {
-                    "nome": "Pedra de Mestre Taekwon (Baixo)",
+                    "nome": "Mestre Taekwon (Baixo)",
+                    "id": 29657,
+                    "pedra": "Pedra de Mestre Taekwon (Baixo)",
+                    "pedraId": 25848,
                     "efeito": "A cada nível de [Transmissão Solar, Lunar e Estelar]: Velocidade de ataque +1%."
                 },
                 {
                     "nome": "Pedra de Atirador de Elite II (Baixo)",
+                    "id": 1000010,
                     "efeito": "A cada nível de [Visão Real]: ATQ +2."
                 },
                 {
                     "nome": "Pedra de Mestre-Ferreiro II (Baixo)",
+                    "id": 1000014,
                     "efeito": "A cada nível de [Amplificar Poder]: Dano físico à distância +1%."
                 },
                 {
                     "nome": "Pedra de Sumo Sacerdote II (Baixo)",
+                    "id": 1000018,
                     "efeito": "A cada 2 níveis de [Kyrie Eleison]: Conjuração variável -1%."
                 },
                 {
                     "nome": "Pedra de Arquimago II (Baixo)",
+                    "id": 1000216,
                     "efeito": "A cada nível de [Dreno de Alma]: ATQM +2."
                 },
                 {
                     "nome": "Pedra de Paladino II (Baixo)",
+                    "id": 1000220,
                     "efeito": "A cada nível de [Crux Magnum]: Dano mágico de propriedade Sagrado +1%."
                 },
                 {
                     "nome": "Pedra de Algoz II (Baixo)",
+                    "id": 1000224,
                     "efeito": "A cada nível de [Perícia com Katar Avançada]: Dano físico contra todos os tamanhos +2%."
                 },
                 {
                     "nome": "Pedra de Lorde II (Baixo)",
+                    "id": 1000299,
                     "efeito": "Dano de [Perfurar em Espiral] +20%."
                 },
                 {
                     "nome": "Pedra de Criador II (Baixo)",
+                    "id": 1000303,
                     "efeito": "A cada 2 níveis de [Bomba Ácida]: Dano físico à distância +1%."
                 },
                 {
                     "nome": "Pedra de Artistas II (Baixo)",
+                    "id": 1000307,
                     "efeito": "Dano de [Flecha Melódica] e [Estilingue] +15%."
                 }
             ]
@@ -582,15 +871,22 @@
             "subtitulo": "Família kRO 변동캐스팅 스톤 (CastingStone_*).",
             "pedras": [
                 {
-                    "nome": "Pedra de Variável -3% (Topo)",
-                    "efeito": "Conjuração variável -3%. Conjunto {{Pedra de Variável -3% (Meio)}} + {{Pedra de Variável -3% (Baixo)}}: Conjuração variável -6% adicional."
+                    "nome": "Variável -3% (Topo)",
+                    "id": 29156,
+                    "pedra": "Pedra de Variável -3% (Topo)",
+                    "pedraId": 25172,
+                    "efeito": "Conjuração variável -3%. Conjunto {{Pedra de Variável -3% (Meio)}} + {{Variável -3% (Baixo)}}: Conjuração variável -6% adicional."
                 },
                 {
                     "nome": "Pedra de Variável -3% (Meio)",
+                    "id": 25173,
                     "efeito": "Conjuração variável -3%."
                 },
                 {
-                    "nome": "Pedra de Variável -3% (Baixo)",
+                    "nome": "Variável -3% (Baixo)",
+                    "id": 29158,
+                    "pedra": "Pedra de Variável -3% (Baixo)",
+                    "pedraId": 25174,
                     "efeito": "Conjuração variável -3%."
                 }
             ]
@@ -601,16 +897,25 @@
             "subtitulo": "Família kRO 크리티컬 스톤 (Critical_Stone_* / Fatal_*).",
             "pedras": [
                 {
-                    "nome": "Pedra de Mortal 2 (Topo)",
-                    "efeito": "Dano crítico +3%. Conjunto {{Pedra de Mortal 3 (Baixo)}} + {{Pedra de Mortal 4 (Capa)}}: Dano crítico +6% adicional."
-                },
-                {
-                    "nome": "Pedra de Mortal 3 (Baixo)",
+                    "nome": "Mortal 1",
+                    "id": 29047,
+                    "pedra": "Pedra de Mortal 1 (Meio)",
+                    "pedraId": 25060,
                     "efeito": "Dano crítico +3%."
                 },
                 {
                     "nome": "Mortal 2",
-                    "efeito": "Dano crítico +3%. Conjunto {{Pedra de Mortal 3 (Baixo)}} + {{Pedra de Mortal 4 (Capa)}}: Dano crítico +6% adicional."
+                    "id": 29359,
+                    "pedra": "Pedra de Mortal 2 (Topo)",
+                    "pedraId": 25304,
+                    "efeito": "Dano crítico +3%. Conjunto {{Mortal 3}} + {{Mortal 4}}: Dano crítico +6% adicional."
+                },
+                {
+                    "nome": "Mortal 3",
+                    "id": 29360,
+                    "pedra": "Pedra de Mortal 3 (Baixo)",
+                    "pedraId": 25305,
+                    "efeito": "Dano crítico +3%."
                 }
             ]
         },
@@ -621,14 +926,17 @@
             "pedras": [
                 {
                     "nome": "Pedra de Propriedade (Topo)",
+                    "id": 310325,
                     "efeito": "Dano mágico de todas as propriedades +3%. Conjunto {{Pedra de Propriedade (Meio)}} + {{Pedra de Propriedade (Baixo)}}: Dano mágico de todas as propriedades +6% adicional."
                 },
                 {
                     "nome": "Pedra de Propriedade (Meio)",
+                    "id": 310328,
                     "efeito": "Dano mágico de todas as propriedades +3%."
                 },
                 {
                     "nome": "Pedra de Propriedade (Baixo)",
+                    "id": 310326,
                     "efeito": "Dano mágico de todas as propriedades +3%."
                 }
             ]
@@ -640,14 +948,17 @@
             "pedras": [
                 {
                     "nome": "Corpo (Topo)",
+                    "id": 310327,
                     "efeito": "Dano físico Corpo a Corpo +3%. Conjunto {{Corpo (Meio)}} + {{Corpo (Baixo)}}: Dano físico Corpo a Corpo +6% adicional."
                 },
                 {
                     "nome": "Corpo (Meio)",
+                    "id": 310330,
                     "efeito": "Dano físico Corpo a Corpo +3%."
                 },
                 {
                     "nome": "Corpo (Baixo)",
+                    "id": 310329,
                     "efeito": "Dano físico Corpo a Corpo +3%."
                 }
             ]
@@ -659,30 +970,18 @@
             "pedras": [
                 {
                     "nome": "Alcance (Topo)",
+                    "id": 1000528,
                     "efeito": "Dano físico à distância +3%. Conjunto {{Alcance (Meio)}} + {{Alcance (Baixo)}}: Dano físico à distância +6% adicional."
                 },
                 {
                     "nome": "Alcance (Meio)",
+                    "id": 1000529,
                     "efeito": "Dano físico à distância +3%."
                 },
                 {
                     "nome": "Alcance (Baixo)",
+                    "id": 1000530,
                     "efeito": "Dano físico à distância +3%."
-                }
-            ]
-        },
-        {
-            "id": "outras",
-            "titulo": "Genéricas — outras",
-            "subtitulo": "Fixa de capa e EXP.",
-            "pedras": [
-                {
-                    "nome": "Pedra de Fixa -0,3 (Capa)",
-                    "efeito": "Conjuração fixa -0,3 segundos."
-                },
-                {
-                    "nome": "Pedra de EXP +2% (Topo)",
-                    "efeito": "EXP adquirida por monstros +2%. Conjunto EXP +2% (Meio) + EXP +2% (Baixo): EXP adquirida por monstros +3% adicional."
                 }
             ]
         },
@@ -692,42 +991,85 @@
             "subtitulo": "Slot premium da Mochila Estudantil e das toucas, via Encantador de Visual Premium (exige o ticket premium). Série *_Robe_D (IDs 1000520–1000527).",
             "pedras": [
                 {
-                    "nome": "Pedra de Vel.Atq +1 (Dual)",
-                    "efeito": "Velocidade de ataque +1."
-                },
-                {
-                    "nome": "Pedra de Fixa -0,1 (Dual)",
-                    "efeito": "Conjuração fixa -0,1 segundo. Conjunto {{Pedra de Fixa -0,3 (Capa)}}: Conjuração fixa -0,3 segundos adicional."
-                },
-                {
-                    "nome": "Pedra de Variável -10% (Dual)",
-                    "efeito": "Conjuração variável -5%. Conjunto {{Pedra de Variável -10% (Capa)}}: Conjuração fixa -0,5 segundos."
-                },
-                {
                     "nome": "Pedra de Alcance (Dual)",
+                    "id": 1000523,
                     "efeito": "Dano físico à distância +4%. Conjunto {{Alcance (Topo)}}: Dano físico à distância +2% adicional. Conjunto {{Alcance (Meio)}}: +2% adicional. Conjunto {{Alcance (Baixo)}}: +2% adicional."
                 },
                 {
                     "nome": "Pedra de Corpo (Dual)",
+                    "id": 1000524,
                     "efeito": "Dano físico corpo a corpo +4%. Conjunto {{Corpo (Topo)}}: Dano físico corpo a corpo +2% adicional. Conjunto {{Corpo (Meio)}}: +2% adicional. Conjunto {{Corpo (Baixo)}}: +2% adicional."
                 },
                 {
                     "nome": "Pedra de Absorção de SP (Dual)",
+                    "id": 1000525,
                     "efeito": "1% de chance de converter 1% do dano físico causado em SP."
                 },
                 {
                     "nome": "Pedra de Absorção de HP (Dual)",
+                    "id": 1000526,
                     "efeito": "1% de chance de converter 1% do dano físico causado em HP."
                 },
                 {
                     "nome": "Pedra de Propriedade (Dual)",
+                    "id": 1000527,
                     "efeito": "Dano mágico de todas as propriedades +4%. Conjunto {{Pedra de Propriedade (Topo)}}: Dano mágico de todas as propriedades +2% adicional. Conjunto {{Pedra de Propriedade (Meio)}}: +2% adicional. Conjunto {{Pedra de Propriedade (Baixo)}}: +2% adicional."
+                }
+            ]
+        },
+        {
+            "id": "armas3",
+            "titulo": "Armas de Apoio — Slot 3",
+            "subtitulo": "1º encantamento das Armas de Apoio: 80x {{Moeda de Apoio}} por pedra, com a Lenore do Sino.",
+            "pedras": [
+                {
+                    "nome": "Pedra do Guerreiro 5",
+                    "id": 311388,
+                    "efeito": "Dano físico corpo a corpo +10%."
+                },
+                {
+                    "nome": "Mira Apurada 5",
+                    "id": 4836,
+                    "efeito": "Dano físico à distância +10%."
+                },
+                {
+                    "nome": "Pedra do Mágico 5",
+                    "id": 311393,
+                    "efeito": "Dano mágico de todas as propriedades +10%."
+                }
+            ]
+        },
+        {
+            "id": "armas4",
+            "titulo": "Armas de Apoio — Slot 4",
+            "subtitulo": "2º encantamento das Armas de Apoio: 180x {{Moeda de Apoio}} por pedra, com a Lenore do Sino.",
+            "pedras": [
+                {
+                    "nome": "Pedra de Crítico 5",
+                    "id": 4844,
+                    "efeito": "CRI +15. Precisão +6."
+                },
+                {
+                    "nome": "Pedra da Precisão 5",
+                    "id": 311399,
+                    "efeito": "Precisão +25. Precisão perfeita +15."
+                },
+                {
+                    "nome": "Anti-Atraso 5",
+                    "id": 311394,
+                    "efeito": "Velocidade de ataque +1. Velocidade de ataque +10%."
+                },
+                {
+                    "nome": "Pedra da Variação 5",
+                    "id": 311404,
+                    "efeito": "Conjuração variável -10%."
                 }
             ]
         }
     ],
     "fontes": [
         "RagnaPlace LATAM (ragnaplace.com/pt/ro/latam) — catálogo, nomes e efeitos das pedras (LATAM, dez/2026).",
-        "Divine Pride — IDs e fichas dos itens conferidos em divine-pride.net."
+        "Divine Pride — IDs e fichas dos itens conferidos em divine-pride.net.",
+        "Pools do Enchanter, lojas e efeitos conferidos in-game pelo dono do projeto (dez/2026)."
     ]
 }

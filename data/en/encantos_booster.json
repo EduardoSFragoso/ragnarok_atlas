@@ -2,7 +2,10 @@
     "notas": [
         "Catalogue of the Visual Stones from the Booster Costume Enchant, the official costume enchanting system used in the bRO/LATAM Evolution Event. Class and skill names follow iRO (Divine Pride); the Portuguese version follows RagnaPlace LATAM, so names may differ between languages.",
         "Enchantable costumes: the School Bag (garment stones, slot 4) and headgears (Upper = slot 1, Middle = slot 2, Lower = slot 3). Dual stones go into the premium slot of the School Bag and headgears, via the Premium Costume Enchanter (requires the premium ticket).",
-        "Fatal Stone 1 and the Middle/Lower EXP stones are not catalogued in this page and appear as plain text in set bonuses."
+        "Each entry uses the card shown by the Enchanter as its main identifier (when one exists); the corresponding physical stone is noted in the next column. EXP stones are not in the event Enchanter pools and stay out of this catalogue.",
+        "Generic stones (Critical, Variable Casting, Magic Power, Melee, Range, Fixed and the Dual stones) only enchant PREMIUM costumes; class stones (I and II) enchant normal costumes.",
+        "Event shops: the {{Booster Coin}} shop sells the Booster Costume Enchanter (10), the Booster Refiner +13 (15), the Souvenir Box (150 — NORMAL costume version) and the Premium Souvenir Box (300 — PREMIUM version); the mission shop exchanges rewards for the {{[Booster] Mission Certificate}}.",
+        "Support Weapons are enchanted separately, by the Bell Lenore: the 1st enchant costs 80x {{Booster Coin}} (slot 3) and the 2nd, 180x (slot 4)."
     ],
     "caixas": [
         {
@@ -50,139 +53,218 @@
         {
             "id": "capa",
             "titulo": "Garment (School Bag)",
-            "subtitulo": "School Bag slot 4: 16 class I stones, 12 II, 2 extended classes and 3 generic ones.",
+            "subtitulo": "Slot 4 of the School Bag: 12 class I stones, 4 extended-class stones, 14 class II and 3 generic.",
             "pedras": [
                 {
                     "nome": "Sura Stone (Garment)",
+                    "id": 29426,
+                    "pedra": "Sura Stone (Garment)",
+                    "pedraId": 25412,
                     "efeito": "[Rampage Blast] damage +15%. Set with {{Champion Stone (Upper)}}: an additional +10%. Set with {{Champion Stone (Middle)}}: fixed casting of [Zen] -40%. Set with {{Champion Stone (Lower)}}: when using [Rampage Blast], 30% chance to auto-cast [Zen] Lv. 1."
                 },
                 {
                     "nome": "Ranger Stone (Garment)",
+                    "id": 29431,
+                    "pedra": "Ranger Stone (Garment)",
+                    "pedraId": 25416,
                     "efeito": "[Arrow Storm] damage +10%. Set with {{Sniper Stone (Upper)}}: an additional +15%. Set with {{Sniper Stone (Middle)}}: variable casting -10%. Set with {{Sniper Stone (Lower)}}: when using [Wind Walker], ranged physical damage +5% for 60 seconds."
                 },
                 {
                     "nome": "Sorcerer Stone (Garment)",
+                    "id": 29435,
+                    "pedra": "Sorcerer Stone (Garment)",
+                    "pedraId": 25420,
                     "efeito": "[Psychic Wave] damage +10%. Set with {{Professor Stone (Upper)}}: an additional +15%. Set with {{Professor Stone (Middle)}}: [Warmer] cooldown -15 seconds. Set with {{Professor Stone (Lower)}}: [Psychic Wave] cooldown -2 seconds."
                 },
                 {
                     "nome": "Rune Knight Stone (Garment)",
+                    "id": 29463,
+                    "pedra": "Rune Knight Stone (Garment)",
+                    "pedraId": 25448,
                     "efeito": "[Dragon Breath (Fire)] and [Dragon Breath (Water)] damage +10%. Set with {{Lord Knight Stone (Upper)}}: an additional +10%. Set with {{Lord Knight Stone (Middle)}}: SP cost -10%. Set with {{Lord Knight Stone (Lower)}}: after-cast delay -5%."
                 },
                 {
-                    "nome": "Genetic Stone (Garment)",
-                    "efeito": "[Cart Cannon] damage +10%. Set with {{Biochemist Stone (Upper)}}: an additional +15%. Set with {{Biochemist Stone (Middle)}}: [Mandragora Howl] cooldown -3 seconds. Set with {{Biochemist Stone (Lower)}}: ranged physical damage +5%."
+                    "nome": "Genetic Stone(Garment)",
+                    "id": 29467,
+                    "pedra": "Genetic Stone (Garment)",
+                    "pedraId": 25449,
+                    "efeito": "[Cart Cannon] damage +10%. Set with {{Biochemist Stone(Upper)}}: an additional +15%. Set with {{Biochemist Stone(Middle)}}: [Mandragora Howl] cooldown -3 seconds. Set with {{Biochemist Stone(Lower)}}: ranged physical damage +5%."
                 },
                 {
-                    "nome": "Warlock Stone (Garment)",
-                    "efeito": "[Crimson Rock] damage +10%. Set with {{High Wizard Stone (Upper)}}: an additional +15%. Set with {{High Wizard Stone (Middle)}}: fixed casting -0.1 seconds per 2 levels of [Soul Drain] learned. Set with {{High Wizard Stone (Lower)}}: Fire magic damage +5%."
+                    "nome": "Warlock Stone(Garment)",
+                    "id": 29471,
+                    "pedra": "Warlock Stone (Garment)",
+                    "pedraId": 25456,
+                    "efeito": "[Crimson Rock] damage +10%. Set with {{High Wizard Stone(Upper)}}: an additional +15%. Set with {{High Wizard Stone(Middle)}}: fixed casting -0.1 seconds per 2 levels of [Soul Drain] learned. Set with {{High Wizard Stone(Lower)}}: Fire magic damage +5%."
                 },
                 {
-                    "nome": "Shadow Chaser Stone (Garment)",
-                    "efeito": "[Triangle Shot] damage +15%. Set with {{Stalker Stone (Upper)}}: an additional +15%. Set with {{Stalker Stone (Middle)}}: ranged physical damage +10%. Set with {{Stalker Stone (Lower)}}: [Triangle Shot] SP cost -10%."
+                    "nome": "Shadowchaser Stone(Garment)",
+                    "id": 29480,
+                    "pedra": "Shadow Chaser Stone (Garment)",
+                    "pedraId": 25493,
+                    "efeito": "[Triangle Shot] damage +15%. Set with {{Stalker Stone(Upper)}}: an additional +15%. Set with {{Stalker Stone(Middle)}}: ranged physical damage +10%. Set with {{Stalker Stone(Lower)}}: [Triangle Shot] SP cost -10%."
                 },
                 {
-                    "nome": "Mechanic Stone (Garment)",
-                    "efeito": "[Axe Tornado] damage +15%. Set with {{Mastersmith Stone (Upper)}}: 2% chance to restore 1% of physical damage as SP. Set with {{Mastersmith Stone (Middle)}}: [Axe Tornado] cooldown -1 second. Set with {{Mastersmith Stone (Lower)}}: an additional +15%."
+                    "nome": "Mechanic Stone(Garment)",
+                    "id": 29484,
+                    "pedra": "Mechanic Stone (Garment)",
+                    "pedraId": 25497,
+                    "efeito": "[Axe Tornado] damage +15%. Set with {{Mastersmith Stone(Upper)}}: 2% chance to restore 1% of physical damage as SP. Set with {{Mastersmith Stone(Middle)}}: [Axe Tornado] cooldown -1 second. Set with {{Mastersmith Stone(Lower)}}: an additional +15%."
                 },
                 {
-                    "nome": "Maestro/Wanderer Stone (Garment)",
-                    "efeito": "[Severe Rainstorm] damage +15%. Set with {{Minstrel/Gypsy Stone (Upper)}}: an additional +15%. Set with {{Minstrel/Gypsy Stone (Middle)}}: [Severe Rainstorm] cooldown -1 second. Set with {{Minstrel/Gypsy Stone (Lower)}}: fixed casting -0.5 seconds."
+                    "nome": "Maestro/Wanderer Stone(Garment)",
+                    "id": 29488,
+                    "pedra": "Maestro/Wanderer Stone (Garment)",
+                    "pedraId": 25501,
+                    "efeito": "[Severe Rainstorm] damage +15%. Set with {{Minstrel/Gypsy Stone(Upper)}}: an additional +15%. Set with {{Minstrel/Gypsy Stone(Middle)}}: [Severe Rainstorm] cooldown -1 second. Set with {{Minstrel/Gypsy Stone(Lower)}}: fixed casting -0.5 seconds."
                 },
                 {
-                    "nome": "Arch Bishop Stone (Garment)",
-                    "efeito": "[Adoramus] damage +15%. Set with {{High Priest Stone (Upper)}}: an additional +15%. Set with {{High Priest Stone (Middle)}}: [Adoramus] cooldown -1 second. Set with {{High Priest Stone (Lower)}}: fixed casting -0.5 seconds."
+                    "nome": "Arch Bishop Stone(Garment)",
+                    "id": 29516,
+                    "pedra": "Arch Bishop Stone (Garment)",
+                    "pedraId": 25709,
+                    "efeito": "[Adoramus] damage +15%. Set with {{High Priest Stone(Upper)}}: an additional +15%. Set with {{High Priest Stone(Middle)}}: [Adoramus] cooldown -1 second. Set with {{High Priest Stone(Lower)}}: fixed casting -0.5 seconds."
                 },
                 {
-                    "nome": "Royal Guard Stone (Garment)",
-                    "efeito": "[Vanishing Point] damage +15%. Set with {{Paladin Stone (Upper)}}: 2% chance to restore 1% of physical damage as SP. Set with {{Paladin Stone (Middle)}}: [Cannon Spear] cooldown -0.5 seconds. Set with {{Paladin Stone (Lower)}}: an additional +15%."
+                    "nome": "Royal Guard Stone(Garment)",
+                    "id": 29520,
+                    "pedra": "Royal Guard Stone (Garment)",
+                    "pedraId": 25713,
+                    "efeito": "[Vanishing Point] damage +15%. Set with {{Paladin Stone(Upper)}}: 2% chance to restore 1% of physical damage as SP. Set with {{Paladin Stone(Middle)}}: [Cannon Spear] cooldown -0.5 seconds. Set with {{Paladin Stone(Lower)}}: an additional +15%."
                 },
                 {
-                    "nome": "Guillotine Cross Stone (Garment)",
-                    "efeito": "[Rolling Cutter] damage +15%. Set with {{Assassin Cross Stone (Upper)}}: 2% chance to restore 1% of physical damage as SP. Set with {{Assassin Cross Stone (Middle)}}: [Cross Ripper Slasher] damage +15%. Set with {{Assassin Cross Stone (Lower)}}: an additional +15%."
+                    "nome": "Guillotine Cross Stone(Garment)",
+                    "id": 29524,
+                    "pedra": "Guillotine Cross Stone (Garment)",
+                    "pedraId": 25717,
+                    "efeito": "[Rolling Cutter] damage +15%. Set with {{Assassin Cross Stone(Upper)}}: 2% chance to restore 1% of physical damage as SP. Set with {{Assassin Cross Stone(Middle)}}: [Cross Ripper Slasher] damage +15%. Set with {{Assassin Cross Stone(Lower)}}: an additional +15%."
                 },
                 {
-                    "nome": "Kagerou Stone (Garment)",
-                    "efeito": "[Swirling Petal] damage +25%. Set with {{Ninja Stone (Upper)}}: [Cross Slash] damage +25%. Set with {{Ninja Stone (Middle)}}: [Kunai Explosion] damage +25%. Set with {{Ninja Stone (Lower)}}: 1% chance to restore 1% of physical damage as SP."
+                    "nome": "Kagerou Stone(Garment)",
+                    "id": 29662,
+                    "pedra": "Kagerou Stone (Garment)",
+                    "pedraId": 25853,
+                    "efeito": "[Swirling Petal] damage +25%. Set with {{Ninja Stone(Upper)}}: [Cross Slash] damage +25%. Set with {{Ninja Stone(Middle)}}: [Kunai Explosion] damage +25%. Set with {{Ninja Stone(Lower)}}: 1% chance to restore 1% of physical damage as SP."
                 },
                 {
-                    "nome": "Oboro Stone (Garment)",
-                    "efeito": "[Flaming Petals] damage +20%. Set with {{Ninja Stone (Upper)}}: [Exploding Dragon], [Snow Flake Draft] and [First Wind] damage +30%. Set with {{Ninja Stone (Middle)}}: [Freezing Spear] and [Wind Blade] damage +30%. Set with {{Ninja Stone (Lower)}}: variable casting -15%."
+                    "nome": "Oboro Stone(Garment)",
+                    "id": 29663,
+                    "pedra": "Oboro Stone (Garment)",
+                    "pedraId": 25854,
+                    "efeito": "[Flaming Petals] damage +20%. Set with {{Ninja Stone(Upper)}}: [Exploding Dragon], [Snow Flake Draft] and [First Wind] damage +30%. Set with {{Ninja Stone(Middle)}}: [Freezing Spear] and [Wind Blade] damage +30%. Set with {{Ninja Stone(Lower)}}: variable casting -15%."
                 },
                 {
-                    "nome": "Rebellion Stone (Garment)",
-                    "efeito": "[God's Hammer] and [Round Trip] damage +20%. Set with {{Gunslinger Stone (Upper)}}: [Round Trip] damage +15% more. Set with {{Gunslinger Stone (Middle)}}: [God's Hammer] damage +20% more. Set with {{Gunslinger Stone (Lower)}}: [Vanishing Buster] damage +25%."
+                    "nome": "Rebellion Stone(Garment)",
+                    "id": 29667,
+                    "pedra": "Rebellion Stone (Garment)",
+                    "pedraId": 25858,
+                    "efeito": "[God's Hammer] and [Round Trip] damage +20%. Set with {{Gunslinger Stone(Upper)}}: [Round Trip] damage +15% more. Set with {{Gunslinger Stone(Middle)}}: [God's Hammer] damage +20% more. Set with {{Gunslinger Stone(Lower)}}: [Vanishing Buster] damage +25%."
                 },
                 {
-                    "nome": "Doram Stone (Garment)",
-                    "efeito": "[Picky Peck] and [Catnip Meteor] damage +20%. Set with {{Doram Stone (Upper)}}: [Silvervine Stem Spear] and [Lunatic Carrot Beat] damage +20%. Set with {{Doram Stone (Middle)}}: [Spirit of Savage] cooldown -1 second. Set with {{Doram Stone (Lower)}}: [Catnip Meteor] cooldown -1 second."
+                    "nome": "Doram Stone(Garment)",
+                    "id": 29671,
+                    "pedra": "Doram Stone (Garment)",
+                    "pedraId": 25862,
+                    "efeito": "[Picky Peck] and [Catnip Meteor] damage +20%. Set with {{Doram Stone(Upper)}}: [Silvervine Stem Spear] and [Lunatic Carrot Beat] damage +20%. Set with {{Doram Stone(Middle)}}: [Spirit of Savage] cooldown -1 second. Set with {{Doram Stone(Lower)}}: [Catnip Meteor] cooldown -1 second."
                 },
                 {
-                    "nome": "Sura Stone II (Garment)",
-                    "efeito": "[Knuckle Arrow] damage +15%. Set with {{Champion Stone II (Upper)}}: [Tiger Cannon] damage +15%. Set with {{Champion Stone II (Middle)}}: MaxHP +10%. Set with {{Champion Stone II (Lower)}}: [Tiger Cannon] damage +15%."
+                    "nome": "Sura Stone II(Garment)",
+                    "id": 29427,
+                    "pedra": "Sura Stone II (Garment)",
+                    "pedraId": 25797,
+                    "efeito": "[Knuckle Arrow] damage +15%. Set with {{Champion Stone II(Upper)}}: [Tiger Cannon] damage +15%. Set with {{Champion Stone II(Middle)}}: MaxHP +10%. Set with {{Champion Stone II(Lower)}}: [Tiger Cannon] damage +15%."
                 },
                 {
-                    "nome": "Sorcerer Stone II (Garment)",
-                    "efeito": "[Diamond Dust] damage +15%. Set with {{Scholar Stone II (Upper)}}: an additional +10%. Set with {{Scholar Stone II (Middle)}}: [Earth Grave] damage +25%. Set with {{Scholar Stone II (Lower)}}: [Varetyr Spear] cooldown -1 second."
+                    "nome": "Sorcerer Stone II(Garment)",
+                    "id": 29614,
+                    "pedra": "Sorcerer Stone II (Garment)",
+                    "pedraId": 25801,
+                    "efeito": "[Diamond Dust] damage +15%. Set with {{Scholar Stone II(Upper)}}: an additional +10%. Set with {{Scholar Stone II(Middle)}}: [Earth Grave] damage +25%. Set with {{Scholar Stone II(Lower)}}: [Varetyr Spear] cooldown -1 second."
                 },
                 {
-                    "nome": "Shadow Chaser Stone II (Garment)",
-                    "efeito": "[Fatal Menace] damage +15%. Set with {{Stalker Stone II (Upper)}}: an additional +10%. Set with {{Stalker Stone II (Middle)}}: [Fatal Menace] SP cost -10%. Set with {{Stalker Stone II (Lower)}}: 1% chance to restore 1% of physical damage as SP."
+                    "nome": "Shadow Chaser Stone II(Garment)",
+                    "id": 29618,
+                    "pedra": "Shadow Chaser Stone II (Garment)",
+                    "pedraId": 25805,
+                    "efeito": "[Fatal Menace] damage +15%. Set with {{Stalker Stone II(Upper)}}: an additional +10%. Set with {{Stalker Stone II(Middle)}}: [Fatal Menace] SP cost -10%. Set with {{Stalker Stone II(Lower)}}: 1% chance to restore 1% of physical damage as SP."
                 },
                 {
                     "nome": "Ranger Stone II (Garment)",
+                    "id": 1000011,
                     "efeito": "[Aimed Bolt] damage +15%. Set with {{Sniper Stone II (Upper)}}: an additional +15%. Set with {{Sniper Stone II (Middle)}}: variable casting of [Aimed Bolt] -1 second. Set with {{Sniper Stone II (Lower)}}: [No Limits] cooldown -45 seconds."
                 },
                 {
                     "nome": "Mechanic Stone II (Garment)",
+                    "id": 1000015,
                     "efeito": "[Arm Cannon] damage +15%. Set with {{Mastersmith Stone II (Upper)}}: ranged physical damage +10%. Set with {{Mastersmith Stone II (Middle)}}: [Vulcan Arm] damage +20%. Set with {{Mastersmith Stone II (Lower)}}: [Knuckle Boost] damage +20%."
                 },
                 {
                     "nome": "Arch Bishop Stone II (Garment)",
+                    "id": 1000019,
                     "efeito": "[Judex] damage +15%. Set with {{High Priest Stone II (Upper)}}: an additional +15%. Set with {{High Priest Stone II (Middle)}}: [Judex] SP cost -10%. Set with {{High Priest Stone II (Lower)}}: Holy magic damage +10%."
                 },
                 {
                     "nome": "Warlock Stone II (Garment)",
+                    "id": 1000213,
                     "efeito": "[Comet] damage +15%. Set with {{High Wizard Stone II (Upper)}}: an additional +15%. Set with {{High Wizard Stone II (Middle)}}: fixed casting -0.1 seconds per 2 levels of [Mystical Amplification] learned. Set with {{High Wizard Stone II (Lower)}}: Neutral magic damage +5%."
                 },
                 {
                     "nome": "Royal Guard Stone II (Garment)",
+                    "id": 1000217,
                     "efeito": "[Genesis Ray] damage +15%. Set with {{Paladin Stone II (Upper)}}: fixed casting -0.1 seconds per 2 levels of [Guard] learned. Set with {{Paladin Stone II (Middle)}}: Holy magic damage +5%. Set with {{Paladin Stone II (Lower)}}: [Genesis Ray] damage +15% more."
                 },
                 {
                     "nome": "Guillotine Cross Stone II (Garment)",
+                    "id": 1000221,
                     "efeito": "Critical damage +15%; at [Katar Mastery] Lv. 10, enables [Double Attack] Lv. 3 (or the highest level learned). Set with {{Assassin Cross Stone II (Upper)}}: physical damage +5% and critical damage +15% more. Set with {{Assassin Cross Stone II (Middle)}}: [Counter Slash] damage +20%. Set with {{Assassin Cross Stone II (Lower)}}: global cooldown -5%."
                 },
                 {
                     "nome": "Rune Knight Stone II (Garment)",
+                    "id": 1000296,
                     "efeito": "[Ignition Break] damage +15%. Set with {{Lord Knight Stone II (Upper)}}: [Sonic Wave] damage +20%. Set with {{Lord Knight Stone II (Middle)}}: [Ignition Break] damage +10% more. Set with {{Lord Knight Stone II (Lower)}}: [Hundred Spear] damage +30%."
                 },
                 {
                     "nome": "Genetic Stone II (Garment)",
+                    "id": 1000300,
                     "efeito": "[Crazy Vines] damage +20%. Set with {{Biochemist Stone II (Upper)}}: [Cart Tornado] cooldown -0.7 seconds. Set with {{Biochemist Stone II (Middle)}}: [Spore Explosion] damage +20%. Set with {{Biochemist Stone II (Lower)}}: fixed casting -0.1 seconds per 2 levels of [Acid Bomb] learned."
                 },
                 {
                     "nome": "Maestro/Wanderer Stone II (Garment)",
+                    "id": 1000304,
                     "efeito": "[Reverberation] damage +15%. Set with {{Minstrel/Gypsy Stone II (Upper)}}: an additional +10%. Set with {{Minstrel/Gypsy Stone II (Middle)}}: [Reverberation] and [Metallic Sound] SP cost -20%. Set with {{Minstrel/Gypsy Stone II (Lower)}}: [Metallic Sound] damage +20%."
                 },
                 {
-                    "nome": "Soul Reaper Stone (Garment)",
-                    "efeito": "[Eswhoo] damage +20%. Set with {{Soul Linker Stone (Upper)}}: an additional +20%. Set with {{Soul Linker Stone (Middle)}}: [Esma] damage +20%. Set with {{Soul Linker Stone (Lower)}}: fixed casting -0.5 seconds."
+                    "nome": "Soul Reaper Stone(Garment)",
+                    "id": 29654,
+                    "pedra": "Soul Reaper Stone (Garment)",
+                    "pedraId": 25842,
+                    "efeito": "[Eswhoo] damage +20%. Set with {{Soul Linker Stone(Upper)}}: an additional +20%. Set with {{Soul Linker Stone(Middle)}}: [Esma] damage +20%. Set with {{Soul Linker Stone(Lower)}}: fixed casting -0.5 seconds."
                 },
                 {
-                    "nome": "Star Emperor Stone (Garment)",
-                    "efeito": "[Falling Stars], [Solar Explosion] and [Full Moon Kick] damage +20%. Set with {{Taekwon Master Stone (Upper)}}: [Solar Explosion] damage +15% more. Set with {{Taekwon Master Stone (Middle)}}: [Falling Stars] damage +15% more. Set with {{Taekwon Master Stone (Lower)}}: 1% chance to restore 1% of physical damage as SP."
+                    "nome": "Star Emperor Stone(Garment)",
+                    "id": 29658,
+                    "pedra": "Star Emperor Stone (Garment)",
+                    "pedraId": 25849,
+                    "efeito": "[Falling Stars], [Solar Explosion] and [Full Moon Kick] damage +20%. Set with {{Taekwon Master Stone(Upper)}}: [Solar Explosion] damage +15% more. Set with {{Taekwon Master Stone(Middle)}}: [Falling Stars] damage +15% more. Set with {{Taekwon Master Stone(Lower)}}: 1% chance to restore 1% of physical damage as SP."
                 },
                 {
                     "nome": "Casting Stone (Garment)",
+                    "id": 25067,
                     "efeito": "Fixed casting time -0.5 seconds."
                 },
                 {
-                    "nome": "Variable Casting Stone (Garment)",
-                    "efeito": "Variable casting -10%. Set with {{Variable Casting Stone (Upper)}} + {{Variable Casting Stone (Middle)}} + {{Variable Casting Stone (Lower)}}: variable casting -5% more."
+                    "nome": "Variable Casting Stone",
+                    "id": 29358,
+                    "pedra": "Variable Casting Stone (Garment)",
+                    "pedraId": 25306,
+                    "efeito": "Variable casting -10%. Set with {{Reduce Variable Casting(Upper)}} + {{Variable Casting Stone (Middle)}} + {{Reduce Variable Casting(Lower)}}: variable casting -5% more."
                 },
                 {
                     "nome": "Critical Stone (Garment)",
-                    "efeito": "Critical damage +20%. Set with {{Critical Stone (Upper)}} + {{Critical Stone (Lower)}}: CRI +10."
+                    "id": 29361,
+                    "pedra": "Critical Stone (Garment)",
+                    "pedraId": 25303,
+                    "efeito": "Critical damage +20%. Set with {{Critical Stone(Upper)}} + {{Critical Stone(Lower)}}: CRI +10."
                 }
             ]
         },
@@ -193,62 +275,107 @@
             "pedras": [
                 {
                     "nome": "Champion Stone (Upper)",
+                    "id": 29423,
+                    "pedra": "Champion Stone (Upper)",
+                    "pedraId": 25409,
                     "efeito": "ATK +2 per level of [Iron Fists] learned."
                 },
                 {
                     "nome": "Sniper Stone (Upper)",
+                    "id": 29428,
+                    "pedra": "Sniper Stone (Upper)",
+                    "pedraId": 25413,
                     "efeito": "ATK +2 per level of [Steel Crow] learned."
                 },
                 {
                     "nome": "Professor Stone (Upper)",
+                    "id": 29432,
+                    "pedra": "Professor Stone (Upper)",
+                    "pedraId": 25417,
                     "efeito": "Reduces attack delay by 1% per level of [Study] learned."
                 },
                 {
                     "nome": "Lord Knight Stone (Upper)",
+                    "id": 29460,
+                    "pedra": "Lord Knight Stone (Upper)",
+                    "pedraId": 25445,
                     "efeito": "ATK +2 per level of [Spear Mastery] learned."
                 },
                 {
-                    "nome": "Biochemist Stone (Upper)",
+                    "nome": "Biochemist Stone(Upper)",
+                    "id": 29464,
+                    "pedra": "Biochemist Stone (Upper)",
+                    "pedraId": 25450,
                     "efeito": "ATK +2 per level of [Potion Research] learned."
                 },
                 {
-                    "nome": "High Wizard Stone (Upper)",
+                    "nome": "High Wizard Stone(Upper)",
+                    "id": 29468,
+                    "pedra": "High Wizard Stone (Upper)",
+                    "pedraId": 25453,
                     "efeito": "MATK +2 per level of [Mystical Amplification] learned."
                 },
                 {
-                    "nome": "Stalker Stone (Upper)",
+                    "nome": "Stalker Stone(Upper)",
+                    "id": 29477,
+                    "pedra": "Stalker Stone (Upper)",
+                    "pedraId": 25490,
                     "efeito": "ATK +2 per level of [Intimidate] learned."
                 },
                 {
-                    "nome": "Mastersmith Stone (Upper)",
+                    "nome": "Mastersmith Stone(Upper)",
+                    "id": 29481,
+                    "pedra": "Mastersmith Stone (Upper)",
+                    "pedraId": 25494,
                     "efeito": "ATK +2 per level of [Weaponry Research] learned."
                 },
                 {
-                    "nome": "Minstrel/Gypsy Stone (Upper)",
+                    "nome": "Minstrel/Gypsy Stone(Upper)",
+                    "id": 29485,
+                    "pedra": "Minstrel/Gypsy Stone (Upper)",
+                    "pedraId": 25498,
                     "efeito": "ATK +2 per level of [Music Lessons] or [Dance Lessons] learned."
                 },
                 {
-                    "nome": "High Priest Stone (Upper)",
+                    "nome": "High Priest Stone(Upper)",
+                    "id": 29513,
+                    "pedra": "High Priest Stone (Upper)",
+                    "pedraId": 25706,
                     "efeito": "Healing +1% per level of [Meditation] learned."
                 },
                 {
-                    "nome": "Paladin Stone (Upper)",
+                    "nome": "Paladin Stone(Upper)",
+                    "id": 29517,
+                    "pedra": "Paladin Stone (Upper)",
+                    "pedraId": 25710,
                     "efeito": "MaxHP +1% per 2 levels of [Faith] learned."
                 },
                 {
-                    "nome": "Assassin Cross Stone (Upper)",
+                    "nome": "Assassin Cross Stone(Upper)",
+                    "id": 29521,
+                    "pedra": "Assassin Cross Stone (Upper)",
+                    "pedraId": 25714,
                     "efeito": "ATK +2 per level of [Katar Mastery] learned."
                 },
                 {
-                    "nome": "Ninja Stone (Upper)",
+                    "nome": "Ninja Stone(Upper)",
+                    "id": 29659,
+                    "pedra": "Ninja Stone (Upper)",
+                    "pedraId": 25850,
                     "efeito": "ATK and MATK +2 per level of [Ninja Mastery] learned."
                 },
                 {
-                    "nome": "Gunslinger Stone (Upper)",
+                    "nome": "Gunslinger Stone(Upper)",
+                    "id": 29664,
+                    "pedra": "Gunslinger Stone (Upper)",
+                    "pedraId": 25855,
                     "efeito": "ATK +2 per level of [Snake Eye] learned."
                 },
                 {
-                    "nome": "Doram Stone (Upper)",
+                    "nome": "Doram Stone(Upper)",
+                    "id": 29668,
+                    "pedra": "Doram Stone (Upper)",
+                    "pedraId": 25859,
                     "efeito": "ATK and MATK +7 per level of [Scratch] learned."
                 }
             ]
@@ -259,59 +386,83 @@
             "subtitulo": "14 stones, including the version I of Soul Linker and Taekwon Master (they have no version II).",
             "pedras": [
                 {
-                    "nome": "Champion Stone II (Upper)",
+                    "nome": "Champion Stone II(Upper)",
+                    "id": 29613,
+                    "pedra": "Champion Stone II (Upper)",
+                    "pedraId": 25800,
                     "efeito": "[Chain Crush Combo] damage +15%."
                 },
                 {
-                    "nome": "Scholar Stone II (Upper)",
+                    "nome": "Scholar Stone II(Upper)",
+                    "id": 29617,
+                    "pedra": "Scholar Stone II (Upper)",
+                    "pedraId": 25804,
                     "efeito": "[Earth Spike] and [Heavens Drive] damage +20%."
                 },
                 {
-                    "nome": "Stalker Stone II (Upper)",
+                    "nome": "Stalker Stone II(Upper)",
+                    "id": 29621,
+                    "pedra": "Stalker Stone II (Upper)",
+                    "pedraId": 25808,
                     "efeito": "ATK +2 per level of [Gank] learned."
                 },
                 {
-                    "nome": "Soul Linker Stone (Upper)",
+                    "nome": "Soul Linker Stone(Upper)",
+                    "id": 29651,
+                    "pedra": "Soul Linker Stone (Upper)",
+                    "pedraId": 25843,
                     "efeito": "MATK +2 per level of [Happy Break] learned."
                 },
                 {
-                    "nome": "Taekwon Master Stone (Upper)",
+                    "nome": "Taekwon Master Stone(Upper)",
+                    "id": 29655,
+                    "pedra": "Taekwon Master Stone (Upper)",
+                    "pedraId": 25846,
                     "efeito": "ATK +2 per level of [Happy Break] learned."
                 },
                 {
                     "nome": "Sniper Stone II (Upper)",
+                    "id": 1000008,
                     "efeito": "ASPD +1% per 2 levels of [Wind Walker] learned."
                 },
                 {
                     "nome": "Mastersmith Stone II (Upper)",
+                    "id": 1000012,
                     "efeito": "[Axe Boomerang] cooldown -0.1 seconds per level of [Maximum Power-Thrust] learned."
                 },
                 {
                     "nome": "High Priest Stone II (Upper)",
+                    "id": 1000016,
                     "efeito": "[Magnus Exorcismus] damage +15%."
                 },
                 {
                     "nome": "High Wizard Stone II (Upper)",
+                    "id": 1000214,
                     "efeito": "[Meteor Storm] damage +20%."
                 },
                 {
                     "nome": "Paladin Stone II (Upper)",
+                    "id": 1000218,
                     "efeito": "Variable casting -1% per level of [Faith] learned."
                 },
                 {
                     "nome": "Assassin Cross Stone II (Upper)",
+                    "id": 1000222,
                     "efeito": "Reduces global cooldown by 1% per level of [Soul Destroyer] learned."
                 },
                 {
                     "nome": "Lord Knight Stone II (Upper)",
+                    "id": 1000297,
                     "efeito": "Ranged physical damage +1% per level of [Clashing Spiral] learned."
                 },
                 {
                     "nome": "Biochemist Stone II (Upper)",
+                    "id": 1000301,
                     "efeito": "Physical damage against all sizes +1% per level of [Summon Flora] learned."
                 },
                 {
                     "nome": "Minstrel/Gypsy Stone II (Upper)",
+                    "id": 1000305,
                     "efeito": "[Arrow Vulcan] damage +15%."
                 }
             ]
@@ -323,62 +474,107 @@
             "pedras": [
                 {
                     "nome": "Champion Stone (Middle)",
+                    "id": 29424,
+                    "pedra": "Champion Stone (Middle)",
+                    "pedraId": 25410,
                     "efeito": "HIT +2 per level of [Flee] learned."
                 },
                 {
                     "nome": "Sniper Stone (Middle)",
+                    "id": 29429,
+                    "pedra": "Sniper Stone (Middle)",
+                    "pedraId": 25414,
                     "efeito": "Fixed casting of [Focused Arrow Strike] -0.5 seconds."
                 },
                 {
                     "nome": "Professor Stone (Middle)",
+                    "id": 29433,
+                    "pedra": "Professor Stone (Middle)",
+                    "pedraId": 25418,
                     "efeito": "Fixed casting of [Double Bolt] -0.4 seconds."
                 },
                 {
                     "nome": "Lord Knight Stone (Middle)",
+                    "id": 29461,
+                    "pedra": "Lord Knight Stone (Middle)",
+                    "pedraId": 25446,
                     "efeito": "[Clashing Spiral] damage +15%."
                 },
                 {
-                    "nome": "Biochemist Stone (Middle)",
+                    "nome": "Biochemist Stone(Middle)",
+                    "id": 29465,
+                    "pedra": "Biochemist Stone (Middle)",
+                    "pedraId": 25451,
                     "efeito": "Healing and potion recovery +2% per level of [Aid Potion] learned."
                 },
                 {
-                    "nome": "High Wizard Stone (Middle)",
+                    "nome": "High Wizard Stone(Middle)",
+                    "id": 29469,
+                    "pedra": "High Wizard Stone (Middle)",
+                    "pedraId": 25454,
                     "efeito": "[Meteor Storm] damage +20%."
                 },
                 {
-                    "nome": "Stalker Stone (Middle)",
+                    "nome": "Stalker Stone(Middle)",
+                    "id": 29478,
+                    "pedra": "Stalker Stone (Middle)",
+                    "pedraId": 25491,
                     "efeito": "HIT +2 per level of [Vulture's Eye] learned."
                 },
                 {
-                    "nome": "Mastersmith Stone (Middle)",
+                    "nome": "Mastersmith Stone(Middle)",
+                    "id": 29482,
+                    "pedra": "Mastersmith Stone (Middle)",
+                    "pedraId": 25495,
                     "efeito": "HIT +3 per level of [Skin Tempering] learned."
                 },
                 {
-                    "nome": "Minstrel/Gypsy Stone (Middle)",
+                    "nome": "Minstrel/Gypsy Stone(Middle)",
+                    "id": 29486,
+                    "pedra": "Minstrel/Gypsy Stone (Middle)",
+                    "pedraId": 25499,
                     "efeito": "[Melody Strike] and [Slinging Arrow] damage +20%."
                 },
                 {
-                    "nome": "High Priest Stone (Middle)",
+                    "nome": "High Priest Stone(Middle)",
+                    "id": 29514,
+                    "pedra": "High Priest Stone (Middle)",
+                    "pedraId": 25707,
                     "efeito": "Critical damage +2% per level of [Mace Mastery] learned."
                 },
                 {
-                    "nome": "Paladin Stone (Middle)",
+                    "nome": "Paladin Stone(Middle)",
+                    "id": 29518,
+                    "pedra": "Paladin Stone (Middle)",
+                    "pedraId": 25711,
                     "efeito": "Ranged physical damage +1% per 2 levels of [Spear Mastery] learned."
                 },
                 {
-                    "nome": "Assassin Cross Stone (Middle)",
+                    "nome": "Assassin Cross Stone(Middle)",
+                    "id": 29522,
+                    "pedra": "Assassin Cross Stone (Middle)",
+                    "pedraId": 25715,
                     "efeito": "HIT +2 per level of [Lefthand Mastery] learned."
                 },
                 {
-                    "nome": "Ninja Stone (Middle)",
+                    "nome": "Ninja Stone(Middle)",
+                    "id": 29660,
+                    "pedra": "Ninja Stone (Middle)",
+                    "pedraId": 25851,
                     "efeito": "[Throw Shuriken] damage +20%."
                 },
                 {
-                    "nome": "Gunslinger Stone (Middle)",
+                    "nome": "Gunslinger Stone(Middle)",
+                    "id": 29665,
+                    "pedra": "Gunslinger Stone (Middle)",
+                    "pedraId": 25856,
                     "efeito": "[Desperado] damage +20%."
                 },
                 {
-                    "nome": "Doram Stone (Middle)",
+                    "nome": "Doram Stone(Middle)",
+                    "id": 29669,
+                    "pedra": "Doram Stone (Middle)",
+                    "pedraId": 25860,
                     "efeito": "[Lunatic Carrot Beat] damage +20%."
                 }
             ]
@@ -389,59 +585,83 @@
             "subtitulo": "14 stones, including the version I of Soul Linker and Taekwon Master (they have no version II).",
             "pedras": [
                 {
-                    "nome": "Champion Stone II (Middle)",
+                    "nome": "Champion Stone II(Middle)",
+                    "id": 29612,
+                    "pedra": "Champion Stone II (Middle)",
+                    "pedraId": 25799,
                     "efeito": "[Raging Thrust] damage +15%."
                 },
                 {
-                    "nome": "Scholar Stone II (Middle)",
+                    "nome": "Scholar Stone II(Middle)",
+                    "id": 29616,
+                    "pedra": "Scholar Stone II (Middle)",
+                    "pedraId": 25803,
                     "efeito": "[Fire Bolt], [Cold Bolt] and [Lightning Bolt] damage +20%."
                 },
                 {
-                    "nome": "Stalker Stone II (Middle)",
+                    "nome": "Stalker Stone II(Middle)",
+                    "id": 29620,
+                    "pedra": "Stalker Stone II (Middle)",
+                    "pedraId": 25807,
                     "efeito": "[Back Stab] damage +15%."
                 },
                 {
-                    "nome": "Soul Linker Stone (Middle)",
+                    "nome": "Soul Linker Stone(Middle)",
+                    "id": 29652,
+                    "pedra": "Soul Linker Stone (Middle)",
+                    "pedraId": 25844,
                     "efeito": "[Esma] damage +20%."
                 },
                 {
-                    "nome": "Taekwon Master Stone (Middle)",
+                    "nome": "Taekwon Master Stone(Middle)",
+                    "id": 29656,
+                    "pedra": "Taekwon Master Stone (Middle)",
+                    "pedraId": 25847,
                     "efeito": "Fixed casting of [Solar, Lunar and Stellar Perception and Opposition] -50%."
                 },
                 {
                     "nome": "Sniper Stone II (Middle)",
+                    "id": 1000009,
                     "efeito": "Ranged physical damage +1% per 2 levels of [Beast Bane] learned."
                 },
                 {
                     "nome": "Mastersmith Stone II (Middle)",
+                    "id": 1000013,
                     "efeito": "[High Speed Cart Ram] damage +15%."
                 },
                 {
                     "nome": "High Priest Stone II (Middle)",
+                    "id": 1000017,
                     "efeito": "Holy magic damage +1% per level of [Assumptio] learned."
                 },
                 {
                     "nome": "High Wizard Stone II (Middle)",
+                    "id": 1000215,
                     "efeito": "Neutral magic damage +2% per level of [Gravitational Field] learned."
                 },
                 {
                     "nome": "Paladin Stone II (Middle)",
+                    "id": 1000219,
                     "efeito": "[Gloria Domini] damage +20%."
                 },
                 {
                     "nome": "Assassin Cross Stone II (Middle)",
+                    "id": 1000223,
                     "efeito": "[Sonic Blow] damage +20%."
                 },
                 {
                     "nome": "Lord Knight Stone II (Middle)",
+                    "id": 1000298,
                     "efeito": "[Bowling Bash] damage +20%."
                 },
                 {
                     "nome": "Biochemist Stone II (Middle)",
+                    "id": 1000302,
                     "efeito": "[Acid Bomb] damage +25%."
                 },
                 {
                     "nome": "Minstrel/Gypsy Stone II (Middle)",
+                    "id": 1000306,
                     "efeito": "Neutral magic damage +1% per level of [Melody Strike] or [Slinging Arrow] learned."
                 }
             ]
@@ -453,62 +673,107 @@
             "pedras": [
                 {
                     "nome": "Champion Stone (Lower)",
+                    "id": 29425,
+                    "pedra": "Champion Stone (Lower)",
+                    "pedraId": 25411,
                     "efeito": "[Raging Quadruple Blow] damage +20%."
                 },
                 {
                     "nome": "Sniper Stone (Lower)",
+                    "id": 29430,
+                    "pedra": "Sniper Stone (Lower)",
+                    "pedraId": 25415,
                     "efeito": "[Arrow Shower] damage +20%."
                 },
                 {
                     "nome": "Professor Stone (Lower)",
+                    "id": 29434,
+                    "pedra": "Professor Stone (Lower)",
+                    "pedraId": 25419,
                     "efeito": "[Fire Bolt], [Cold Bolt] and [Lightning Bolt] damage +20%."
                 },
                 {
                     "nome": "Lord Knight Stone (Lower)",
+                    "id": 29462,
+                    "pedra": "Lord Knight Stone (Lower)",
+                    "pedraId": 25447,
                     "efeito": "ASPD +1% per level of [Cavalier Mastery] learned."
                 },
                 {
-                    "nome": "Biochemist Stone (Lower)",
+                    "nome": "Biochemist Stone(Lower)",
+                    "id": 29466,
+                    "pedra": "Biochemist Stone (Lower)",
+                    "pedraId": 25452,
                     "efeito": "[Acid Terror] damage +20%."
                 },
                 {
-                    "nome": "High Wizard Stone (Lower)",
+                    "nome": "High Wizard Stone(Lower)",
+                    "id": 29470,
+                    "pedra": "High Wizard Stone (Lower)",
+                    "pedraId": 25455,
                     "efeito": "[Fire Pillar] damage +20%."
                 },
                 {
-                    "nome": "Stalker Stone (Lower)",
+                    "nome": "Stalker Stone(Lower)",
+                    "id": 29479,
+                    "pedra": "Stalker Stone (Lower)",
+                    "pedraId": 25492,
                     "efeito": "[Sightless Mind] damage +20%."
                 },
                 {
-                    "nome": "Mastersmith Stone (Lower)",
+                    "nome": "Mastersmith Stone(Lower)",
+                    "id": 29483,
+                    "pedra": "Mastersmith Stone (Lower)",
+                    "pedraId": 25496,
                     "efeito": "[High Speed Cart Ram] damage +20%."
                 },
                 {
-                    "nome": "Minstrel/Gypsy Stone (Lower)",
+                    "nome": "Minstrel/Gypsy Stone(Lower)",
+                    "id": 29487,
+                    "pedra": "Minstrel/Gypsy Stone (Lower)",
+                    "pedraId": 25500,
                     "efeito": "[Arrow Vulcan] damage +20%."
                 },
                 {
-                    "nome": "High Priest Stone (Lower)",
+                    "nome": "High Priest Stone(Lower)",
+                    "id": 29515,
+                    "pedra": "High Priest Stone (Lower)",
+                    "pedraId": 25708,
                     "efeito": "[Magnus Exorcismus] damage +20%."
                 },
                 {
-                    "nome": "Paladin Stone (Lower)",
+                    "nome": "Paladin Stone(Lower)",
+                    "id": 29519,
+                    "pedra": "Paladin Stone (Lower)",
+                    "pedraId": 25712,
                     "efeito": "[Holy Cross] damage +20%."
                 },
                 {
-                    "nome": "Assassin Cross Stone (Lower)",
+                    "nome": "Assassin Cross Stone(Lower)",
+                    "id": 29523,
+                    "pedra": "Assassin Cross Stone (Lower)",
+                    "pedraId": 25716,
                     "efeito": "[Sonic Blow] damage +20%."
                 },
                 {
-                    "nome": "Ninja Stone (Lower)",
+                    "nome": "Ninja Stone(Lower)",
+                    "id": 29661,
+                    "pedra": "Ninja Stone (Lower)",
+                    "pedraId": 25852,
                     "efeito": "[Exploding Dragon], [Snow Flake Draft] and [First Wind] damage +20%."
                 },
                 {
-                    "nome": "Gunslinger Stone (Lower)",
+                    "nome": "Gunslinger Stone(Lower)",
+                    "id": 29666,
+                    "pedra": "Gunslinger Stone (Lower)",
+                    "pedraId": 25857,
                     "efeito": "Ranged physical damage +1% per 2 levels of [Chain Action] learned."
                 },
                 {
-                    "nome": "Doram Stone (Lower)",
+                    "nome": "Doram Stone(Lower)",
+                    "id": 29670,
+                    "pedra": "Doram Stone (Lower)",
+                    "pedraId": 25861,
                     "efeito": "[Silvervine Stem Spear] damage +20%."
                 }
             ]
@@ -519,59 +784,83 @@
             "subtitulo": "14 stones, including the version I of Soul Linker and Taekwon Master (they have no version II).",
             "pedras": [
                 {
-                    "nome": "Champion Stone II (Lower)",
+                    "nome": "Champion Stone II(Lower)",
+                    "id": 29611,
+                    "pedra": "Champion Stone II (Lower)",
+                    "pedraId": 25798,
                     "efeito": "ATK +2 per level of [Divine Protection] learned."
                 },
                 {
-                    "nome": "Scholar Stone II (Lower)",
+                    "nome": "Scholar Stone II(Lower)",
+                    "id": 29615,
+                    "pedra": "Scholar Stone II (Lower)",
+                    "pedraId": 25802,
                     "efeito": "MATK +2 per level of [Hindsight] learned."
                 },
                 {
-                    "nome": "Stalker Stone II (Lower)",
+                    "nome": "Stalker Stone II(Lower)",
+                    "id": 29619,
+                    "pedra": "Stalker Stone II (Lower)",
+                    "pedraId": 25806,
                     "efeito": "HIT +1 per level of [Perfect Dodge] learned."
                 },
                 {
-                    "nome": "Soul Linker Stone (Lower)",
+                    "nome": "Soul Linker Stone(Lower)",
+                    "id": 29653,
+                    "pedra": "Soul Linker Stone (Lower)",
+                    "pedraId": 25845,
                     "efeito": "Variable casting -2% per level of [Kaahi] learned."
                 },
                 {
-                    "nome": "Taekwon Master Stone (Lower)",
+                    "nome": "Taekwon Master Stone(Lower)",
+                    "id": 29657,
+                    "pedra": "Taekwon Master Stone (Lower)",
+                    "pedraId": 25848,
                     "efeito": "Reduces attack delay by 1% per level of [Solar, Lunar and Stellar Courier] learned."
                 },
                 {
                     "nome": "Sniper Stone II (Lower)",
+                    "id": 1000010,
                     "efeito": "ATK +2 per level of [Falcon Eyes] learned."
                 },
                 {
                     "nome": "Mastersmith Stone II (Lower)",
+                    "id": 1000014,
                     "efeito": "Ranged physical damage +1% per level of [Power Maximize] learned."
                 },
                 {
                     "nome": "High Priest Stone II (Lower)",
+                    "id": 1000018,
                     "efeito": "Variable casting -1% per 2 levels of [Kyrie Eleison] learned."
                 },
                 {
                     "nome": "High Wizard Stone II (Lower)",
+                    "id": 1000216,
                     "efeito": "MATK +2 per level of [Soul Drain] learned."
                 },
                 {
                     "nome": "Paladin Stone II (Lower)",
+                    "id": 1000220,
                     "efeito": "Holy magic damage +1% per level of [Grand Cross] learned."
                 },
                 {
                     "nome": "Assassin Cross Stone II (Lower)",
+                    "id": 1000224,
                     "efeito": "Physical damage against all sizes +2% per level of [Advanced Katar Mastery] learned."
                 },
                 {
                     "nome": "Lord Knight Stone II (Lower)",
+                    "id": 1000299,
                     "efeito": "[Clashing Spiral] damage +20%."
                 },
                 {
                     "nome": "Biochemist Stone II (Lower)",
+                    "id": 1000303,
                     "efeito": "Ranged physical damage +1% per 2 levels of [Acid Bomb] learned."
                 },
                 {
                     "nome": "Minstrel/Gypsy Stone II (Lower)",
+                    "id": 1000307,
                     "efeito": "[Melody Strike] and [Slinging Arrow] damage +15%."
                 }
             ]
@@ -582,15 +871,22 @@
             "subtitulo": "kRO family 변동캐스팅 스톤 (CastingStone_*).",
             "pedras": [
                 {
-                    "nome": "Variable Casting Stone (Upper)",
-                    "efeito": "Variable casting -3%. Set with {{Variable Casting Stone (Middle)}} + {{Variable Casting Stone (Lower)}}: variable casting -6% more."
+                    "nome": "Reduce Variable Casting(Upper)",
+                    "id": 29156,
+                    "pedra": "Variable Casting Stone (Upper)",
+                    "pedraId": 25172,
+                    "efeito": "Variable casting -3%. Set with {{Variable Casting Stone (Middle)}} + {{Reduce Variable Casting(Lower)}}: variable casting -6% more."
                 },
                 {
                     "nome": "Variable Casting Stone (Middle)",
+                    "id": 25173,
                     "efeito": "Variable casting -3%."
                 },
                 {
-                    "nome": "Variable Casting Stone (Lower)",
+                    "nome": "Reduce Variable Casting(Lower)",
+                    "id": 29158,
+                    "pedra": "Variable Casting Stone (Lower)",
+                    "pedraId": 25174,
                     "efeito": "Variable casting -3%."
                 }
             ]
@@ -601,16 +897,25 @@
             "subtitulo": "kRO family 크리티컬 스톤 (Critical_Stone_* / Fatal_*).",
             "pedras": [
                 {
-                    "nome": "Critical Stone (Upper)",
-                    "efeito": "Critical damage +3%. Set with Critical Stone (Middle) + {{Critical Stone (Lower)}}: critical damage +6% more."
-                },
-                {
-                    "nome": "Critical Stone (Lower)",
+                    "nome": "Fatal",
+                    "id": 29047,
+                    "pedra": "Critical Stone (Middle)",
+                    "pedraId": 25060,
                     "efeito": "Critical damage +3%."
                 },
                 {
-                    "nome": "Fatal (Upper)",
-                    "efeito": "Critical damage +3%. Set with Critical Stone (Middle) + {{Critical Stone (Lower)}}: critical damage +6% more."
+                    "nome": "Critical Stone(Upper)",
+                    "id": 29359,
+                    "pedra": "Critical Stone (Upper)",
+                    "pedraId": 25304,
+                    "efeito": "Critical damage +3%. Set with {{Fatal}} + {{Critical Stone(Lower)}}: critical damage +6% more."
+                },
+                {
+                    "nome": "Critical Stone(Lower)",
+                    "id": 29360,
+                    "pedra": "Critical Stone (Lower)",
+                    "pedraId": 25305,
+                    "efeito": "Critical damage +3%."
                 }
             ]
         },
@@ -621,14 +926,17 @@
             "pedras": [
                 {
                     "nome": "Magic Power Stone (Upper)",
+                    "id": 310325,
                     "efeito": "Magical damage of all elements +3%. Set with {{Magic Power Stone (Middle)}} + {{Magic Power Stone (Lower)}}: magical damage of all elements +6% more."
                 },
                 {
                     "nome": "Magic Power Stone (Middle)",
+                    "id": 310328,
                     "efeito": "Magical damage of all elements +3%."
                 },
                 {
                     "nome": "Magic Power Stone (Lower)",
+                    "id": 310326,
                     "efeito": "Magical damage of all elements +3%."
                 }
             ]
@@ -640,14 +948,17 @@
             "pedras": [
                 {
                     "nome": "Melee Stone (Upper)",
+                    "id": 310327,
                     "efeito": "Melee physical damage +3%. Set with {{Melee Stone (Middle)}} + {{Melee Stone (Lower)}}: melee physical damage +6% more."
                 },
                 {
                     "nome": "Melee Stone (Middle)",
+                    "id": 310330,
                     "efeito": "Melee physical damage +3%."
                 },
                 {
                     "nome": "Melee Stone (Lower)",
+                    "id": 310329,
                     "efeito": "Melee physical damage +3%."
                 }
             ]
@@ -659,30 +970,18 @@
             "pedras": [
                 {
                     "nome": "Range Stone (Upper)",
+                    "id": 1000528,
                     "efeito": "Long ranged physical damage +3%. Set with {{Range Stone (Middle)}} + {{Range Stone (Lower)}}: long ranged physical damage +6% more."
                 },
                 {
                     "nome": "Range Stone (Middle)",
+                    "id": 1000529,
                     "efeito": "Long ranged physical damage +3%."
                 },
                 {
                     "nome": "Range Stone (Lower)",
+                    "id": 1000530,
                     "efeito": "Long ranged physical damage +3%."
-                }
-            ]
-        },
-        {
-            "id": "outras",
-            "titulo": "Generic — others",
-            "subtitulo": "Garment fixed-casting stone and EXP stone.",
-            "pedras": [
-                {
-                    "nome": "Minor Casting Stone (Garment)",
-                    "efeito": "Fixed casting time -0.3 seconds."
-                },
-                {
-                    "nome": "Exp Stone (Upper)",
-                    "efeito": "EXP from monster kills +2%. Set with Exp Stone (Middle) + Exp Stone (Lower): EXP from monster kills +3% more."
                 }
             ]
         },
@@ -692,42 +991,85 @@
             "subtitulo": "Premium slot of the School Bag and headgears, via the Premium Costume Enchanter (requires the premium ticket). *_Robe_D series (IDs 1000520–1000527).",
             "pedras": [
                 {
-                    "nome": "ASPD Stone (Dual)",
-                    "efeito": "ASPD +1."
-                },
-                {
-                    "nome": "Minor Casting Stone (Dual)",
-                    "efeito": "Fixed casting time -0.1 seconds. Set with {{Minor Casting Stone (Garment)}}: fixed casting time -0.3 seconds more."
-                },
-                {
-                    "nome": "Variable Casting Stone (Dual)",
-                    "efeito": "Variable casting -5%. Set with {{Variable Casting Stone (Garment)}}: fixed casting time -0.5 seconds."
-                },
-                {
                     "nome": "Range Stone (Dual)",
+                    "id": 1000523,
                     "efeito": "Long ranged physical damage +4%. Set with {{Range Stone (Upper)}}: an additional +2%. Set with {{Range Stone (Middle)}}: an additional +2%. Set with {{Range Stone (Lower)}}: an additional +2%."
                 },
                 {
                     "nome": "Melee Stone (Dual)",
+                    "id": 1000524,
                     "efeito": "Melee physical damage +4%. Set with {{Melee Stone (Upper)}}: an additional +2%. Set with {{Melee Stone (Middle)}}: an additional +2%. Set with {{Melee Stone (Lower)}}: an additional +2%."
                 },
                 {
                     "nome": "SP Absorption Stone (Dual)",
+                    "id": 1000525,
                     "efeito": "1% chance to restore 1% of physical damage dealt as SP."
                 },
                 {
                     "nome": "HP Absorption Stone (Dual)",
+                    "id": 1000526,
                     "efeito": "1% chance to restore 1% of physical damage dealt as HP."
                 },
                 {
                     "nome": "Magic Power Stone (Dual)",
+                    "id": 1000527,
                     "efeito": "Magical damage of all elements +4%. Set with {{Magic Power Stone (Upper)}}: an additional +2%. Set with {{Magic Power Stone (Middle)}}: an additional +2%. Set with {{Magic Power Stone (Lower)}}: an additional +2%."
+                }
+            ]
+        },
+        {
+            "id": "armas3",
+            "titulo": "Support Weapons — Slot 3",
+            "subtitulo": "1st enchant of the Support Weapons: 80x {{Booster Coin}} per stone, via the Bell Lenore.",
+            "pedras": [
+                {
+                    "nome": "Expert Fighter 5Lv",
+                    "id": 311388,
+                    "efeito": "Increases melee physical damage by 10%."
+                },
+                {
+                    "nome": "Expert Archer 5",
+                    "id": 4836,
+                    "efeito": "Ranged Attack +10%."
+                },
+                {
+                    "nome": "Expert Magician 5Lv",
+                    "id": 311393,
+                    "efeito": "Increases all property magical damage by 10%."
+                }
+            ]
+        },
+        {
+            "id": "armas4",
+            "titulo": "Support Weapons — Slot 4",
+            "subtitulo": "2nd enchant of the Support Weapons: 180x {{Booster Coin}} per stone, via the Bell Lenore.",
+            "pedras": [
+                {
+                    "nome": "Sharp 5",
+                    "id": 4844,
+                    "efeito": "Critical Rate +15%. HIT +6."
+                },
+                {
+                    "nome": "Hit 5Lv",
+                    "id": 311399,
+                    "efeito": "Hit + 25. Perfect Hit + 15."
+                },
+                {
+                    "nome": "ASPD 5",
+                    "id": 311394,
+                    "efeito": "ASPD +1. Increases attack speed (reduces delay after attack by 10%)."
+                },
+                {
+                    "nome": "Caster 5Lv",
+                    "id": 311404,
+                    "efeito": "Reduces variable casting time by 10%."
                 }
             ]
         }
     ],
     "fontes": [
         "RagnaPlace LATAM (ragnaplace.com/pt/ro/latam) — stone catalogue, names and effects (LATAM, Dec 2026).",
-        "Divine Pride — item IDs and descriptions checked at divine-pride.net."
+        "Divine Pride — item IDs and descriptions checked at divine-pride.net.",
+        "Pools do Enchanter, lojas e efeitos conferidos in-game pelo dono do projeto (dez/2026)."
     ]
 }
