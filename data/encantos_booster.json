@@ -1117,12 +1117,12 @@
                 {
                     "nome": "Souvenir Box",
                     "custo": "150",
-                    "detalhe": "Entrega um destes visuais: {{Booster Mask A-type}}, {{Booster Mask B-type}} ou {{Booster Mask C-type}}."
+                    "detalhe": "Entrega um destes visuais (Meio): {{Booster Mask A-type}}, {{Booster Mask B-type}} ou {{Booster Mask C-type}}."
                 },
                 {
                     "nome": "Premium Souvenir Box",
                     "custo": "300",
-                    "detalhe": "Entrega um destes visuais (Capa): {{Booster Scarf A-type}}, {{Booster Scarf B-type}} ou {{Booster Scarf C-type}}."
+                    "detalhe": "Entrega um destes visuais (Baixo): {{Booster Scarf A-type}}, {{Booster Scarf B-type}} ou {{Booster Scarf C-type}}."
                 }
             ]
         },
