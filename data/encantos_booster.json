@@ -1,11 +1,8 @@
 {
     "notas": [
-        "Catálogo das Pedras Visuais do Booster Costume Enchant, o sistema oficial de encantamento de visuais usado no Evento de Evolução do bRO/LATAM. Nomes de classes e habilidades conforme o RagnaPlace LATAM; a versão em inglês da página usa os nomes oficiais do iRO (Divine Pride) e pode divergir do LATAM.",
-        "Visuais encantáveis: Mochila Estudantil (recebe as pedras de capa no slot 4) e toucas (Topo = slot 1, Meio = slot 2, Baixo = slot 3). As pedras Dual entram no slot premium da Mochila e das toucas, via Encantador de Visual Premium (exige o ticket premium).",
+        "Catálogo das Pedras Visuais do Booster Costume Enchant, o sistema oficial de encantamento de visuais usado no Evento de Evolução do bRO/LATAM.",
         "Cada entrada usa como identificador principal o card que o Enchanter exibe (quando existe); a pedra física correspondente fica anotada na coluna ao lado. As pedras de EXP não estão nos pools do Enchanter do evento e ficam de fora do catálogo.",
-        "As pedras genéricas (Mortal, Variável, Propriedade, Corpo, Alcance, Fixa e as Dual) só encantam visuais na versão PREMIUM; as pedras de classe (I e II) encantam visuais na versão normal.",
-        "Lojas do evento: a loja da {{Moeda de Apoio}} vende o Booster Costume Enchanter (10), o Booster Refiner +13 (15), a Souvenir Box (150 — gera a versão NORMAL do visual) e a Premium Souvenir Box (300 — versão PREMIUM); a loja de missão troca recompensas pela {{[Apoio] Certificado de Missão}}.",
-        "As Armas de Apoio são encantadas à parte, pela Lenore do Sino: o 1º encantamento custa 80x {{Moeda de Apoio}} (slot 2) e o 2º, 180x (slot 3)."
+        "As pedras genéricas (Mortal, Variável, Propriedade, Corpo, Alcance, Fixa e as Dual) só encantam visuais na versão PREMIUM; as pedras de classe (I e II) encantam visuais na versão normal."
     ],
     "secoes": [
         {
@@ -1092,6 +1089,50 @@
                     "efeito": "Conjuração variável -10%."
                 }
             ]
+        }
+    ],
+    "lojas": [
+        {
+            "loja": "Booster Costume Enchanter",
+            "custo": "10x {{Moeda de Apoio}}",
+            "detalhe": "Encanta o visual com as pedras de classe e genéricas."
+        },
+        {
+            "loja": "Booster Refiner +13",
+            "custo": "15x {{Moeda de Apoio}}",
+            "detalhe": "Refina o visual para +13."
+        },
+        {
+            "loja": "Souvenir Box",
+            "custo": "150x {{Moeda de Apoio}}",
+            "detalhe": "Gera a versão NORMAL do visual."
+        },
+        {
+            "loja": "Premium Souvenir Box",
+            "custo": "300x {{Moeda de Apoio}}",
+            "detalhe": "Gera a versão PREMIUM do visual."
+        },
+        {
+            "loja": "Loja de missão",
+            "custo": "—",
+            "detalhe": "Troca recompensas pela {{[Apoio] Certificado de Missão}}."
+        }
+    ],
+    "equipamentos": [
+        {
+            "nome": "Mochila Estudantil",
+            "slots": "Capa (slot 4)",
+            "detalhe": "As pedras Dual entram no slot premium, via Encantador de Visual Premium (exige o ticket premium)."
+        },
+        {
+            "nome": "Toucas",
+            "slots": "Topo (slot 1), Meio (slot 2), Baixo (slot 3)",
+            "detalhe": "As pedras Dual entram no slot premium, via Encantador de Visual Premium (exige o ticket premium)."
+        },
+        {
+            "nome": "Armas de Apoio",
+            "slots": "Slot 2 e Slot 3",
+            "detalhe": "Encantadas pela Lenore do Sino: 80x {{Moeda de Apoio}} no 1º encantamento e 180x no 2º."
         }
     ]
 }

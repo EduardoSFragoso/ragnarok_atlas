@@ -1493,6 +1493,19 @@ input[type="number"]::-webkit-outer-spin-button {
     cursor: pointer;
 }
 
+/* ===== Evento Booster: lojas e equipamentos lado a lado ===== */
+.booster-paineis {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 11px;
+    align-items: start;
+    margin: 16px 0 4px;
+}
+.booster-painel h2 {
+    font-size: 13px;
+    margin: 0 0 8px;
+}
+
 /* ===== Fontes e referências ===== */
 .source-grid {
     display: grid;
@@ -1797,6 +1810,9 @@ small {
         flex-direction: column;
     }
     .source-grid {
+        grid-template-columns: 1fr;
+    }
+    .booster-paineis {
         grid-template-columns: 1fr;
     }
     .table-section-head {

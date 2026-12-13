@@ -60,6 +60,7 @@ async function capturar() {
         "diarias",
         "equipamentos",
         "encantamentos",
+        "booster",
         "custos",
         "reformas",
         "grau",
