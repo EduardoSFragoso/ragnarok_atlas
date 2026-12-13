@@ -282,10 +282,12 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   DP/RagnaPlace da faixa 29000-29790 (cards) e catálogo LATAM (pedras); efeitos conferidos ficha a ficha no DP.
   Os caixotes de pedras da página antiga foram removidos: não constavam no material do dono.
 - Estrutura do JSON (livre, sem schema no `validar_dados.mjs`): `notas[]`,
-  `secoes[] {id,titulo,subtitulo,pedras[] {nome,id,pedra?,pedraId?,efeito}}`, `fontes[]`. `id` é o ID principal
+  `secoes[] {id,titulo,subtitulo,pedras[] {nome,id,pedra?,pedraId?,efeito}}`. `id` é o ID principal
   (card, ou a pedra quando não há card); `pedra`/`pedraId` descrevem a pedra física e só existem quando `id` é
   card. Efeitos são o texto **da pedra** (os cards têm conjuntos próprios no DP que são ruído de import —
-  ignorados) e usam `richText`: `[Skill]` fica em texto plano, `{{Nome}}` vira link do DP.
+  ignorados) e usam `richText`: `[Skill]` fica em texto plano, `{{Nome}}` vira link do DP. **Diretriz do dono:
+  fontes NUNCA na página — só na aba Fontes & referências** (a seção `fontes[]` e o bloco de fontes de
+  `js/livros.js` que ainda existirem devem migrar para a aba).
 - Seções: capa 33, topo1/topo2/meio1/meio2/baixo1/baixo2 (15/14 cada — classe I e II), variavel 3, critico 3,
   propriedade 3, corpo 3, alcance 3, premium 5 (Duals) e armas3/armas4 (armas de apoio, obtidas na Lenore do
   Sino por 80x/180x {{Moeda de Apoio}}). Genéricas só na premium; EXP ficou fora do catálogo.
@@ -294,6 +296,9 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   ("Critical Stone (Upper)") — o catálogo funde os dois no card 29359 e o EN usa o título "Fatal (Upper)";
   25067 ("Casting Stone (Garment)") tem descrição trocada na DP ("increases health") — usa-se o efeito correto
   do sistema (Conjuração fixa -0,5 s); 25060 (Mortal 1) não tem conjunto no DP — efeito é só "Dano crítico +3%.".
+  A Fixa da capa tem card: principal = 29056 ("Fixa 1" / iRO "Fixed Casting Decrease"), pedra 25067 anotada.
+  Pedras "Músicos" 311005-07 e card 310265 (Músicos II Capa): EM STANDBY — o dono disse que são de outro
+  sistema; não adicionar sem pedido.
   PT = nomes LATAM verbatim; EN = iRO verbatim (espaçamentos inconsistentes preservados, ex.
   "Champion Stone (Upper)" vs "Biochemist Stone(Upper)").
 - Notas da capa citam as lojas: {{Moeda de Apoio}} (1000254) e {{[Apoio] Certificado de Missão}} (1000984);
@@ -305,11 +310,12 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   ("Card/Pedra" / "Card/Stone") e `booster.colPedraFisica` ("Pedra física" / "Physical stone").
 - View registrada em `DATA_FILES` (`db.booster`), nav `data-view="booster"` (após Encantamentos), card na visão
   geral e entrada na guarda de carga (`app.js`). Carregada após `guia.js` (usa `richText` de lá).
-- Whitelist: -153 nomes antigos de pedras/caixotes e +149 novos (140 nomes de entrada -> IDs principais,
-  moeda, certificado, 7 armas de apoio; os 8 caixotes saíram junto) em `data/itens_divine_pride.json` /
+- Whitelist: -153 nomes antigos de pedras/caixotes e +150 novos (140 nomes de entrada -> IDs principais,
+  moeda, certificado, 7 armas de apoio, card "Fixa 1"; os 8 caixotes saíram junto) em `data/itens_divine_pride.json` /
   `data/en/itens_divine_pride.json`; 96 ícones novos via `tools/baixar_icones.py` + `25060.png` baixado à mão
-  (fora da whitelist, referenciado só por `itemLinkById`). Removidos do catálogo antigo: 25170, 25171,
-  1000520/21/22, a dup "Mortal 2" (fundida em 25304) e os ícones/nomes dos 8 caixotes (100465, 100495-100501).
+  (fora da whitelist, referenciado só por `itemLinkById`); `29056.png` também baixado à mão. Removidos do
+  catálogo antigo: 25170, 25171, 1000520/21/22, a dup "Mortal 2" (fundida em 25304) e os ícones/nomes dos
+  8 caixotes (100465, 100495-100501).
 - Teste atualizado em `tools/site.test.mjs` cobre a página em pt e EN (título, entrada com card 29518 +
   pedra 25711, ausência de caixotes, EN via card 29423).
 

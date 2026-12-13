@@ -1349,5 +1349,15 @@
                 "90,80,70,60"
             ]
         ]
-    }
+    },
+    "eventos": [
+        [
+            "RagnaPlace LATAM",
+            "https://www.ragnaplace.com/pt/ro/latam"
+        ],
+        [
+            "In-game cross-check",
+            ""
+        ]
+    ]
 }

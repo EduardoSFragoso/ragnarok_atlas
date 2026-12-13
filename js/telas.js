@@ -67,7 +67,7 @@ function sourceView() {
         `<div class="page-head"><div><div class="eyebrow">${esc(t("fontes.eyebrow"))}</div>` +
         `<h1 class="page-title">${esc(t("fontes.titulo"))}</h1><p class="page-subtitle">${esc(t("fontes.subtitulo"))}` +
         `</p>` +
-        `</div><span class="count-pill">${BROWIKI.length + HAZY_EP.length + IROWIKI.length + 4}` +
+        `</div><span class="count-pill">${BROWIKI.length + HAZY_EP.length + IROWIKI.length + EVENTOS.filter(([url]) => url).length + 4}` +
         ` ${esc(t("fontes.links"))}</span>` +
         `</div>${avisoSeFalha("referencias")}<div class="panel-note">${t("fontes.nota")} <br>` +
         `${t("fontes.aviso")}<br>` +
@@ -123,7 +123,19 @@ function sourceView() {
                 `noreferrer">${esc(t("fontes.irowiki.l"))}</a>` +
                 `</article>`
         ).join("")}` +
-        `</div><div class="section-heading"><div><h2>${esc(t("fontes.notas.h"))}</h2><p>${esc(t("fontes.notas.p"))}</p>` +
+        `</div><div class="section-heading"><div><h2>${esc(t("fontes.eventos.h"))}</h2>` +
+        `<p>${esc(t("fontes.eventos.p"))}</p></div></div><div class="source-grid">${EVENTOS.map(
+            ([nome, url]) =>
+                `<article class="card source-card"><h3>${esc(nome)}</h3>` +
+                (url
+                    ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(
+                          t("fontes.eventos.ragna.l")
+                      )}</a>`
+                    : "") +
+                `<p>${esc(t(url ? "fontes.eventos.ragna.d" : "fontes.eventos.ingame.d"))}</p>` +
+                `</article>`
+        ).join("")}</div>` +
+        `<div class="section-heading"><div><h2>${esc(t("fontes.notas.h"))}</h2><p>${esc(t("fontes.notas.p"))}</p>` +
         `</div></div><div class="card source-card"><p>${t("fontes.notas.estruturados")}</p>` +
         `<p>${t("fontes.notas.receitas")}</p>` +
         `<p>${t("fontes.notas.mapas")}</p>` +
