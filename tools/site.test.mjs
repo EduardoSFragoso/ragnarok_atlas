@@ -386,6 +386,13 @@ describe("página Evento Booster (js/booster.js)", () => {
         assert.match(inner, /href="#booster-equipamentos"/);
         /* Detalhe dos itens de loja em bullets (richText). */
         assert.match(doc.querySelector("#booster-lojas").innerHTML, /<ul class="obs-list"><li>/);
+        /* Apóstrofo em {{Item}}: richText decodifica o nome antes de achar o item
+           na whitelist (sem &#39; à vista, com ícone e link pelo ID 23436). */
+        assert.match(texto, /Hollgrehenn's Shadow Refine Hammer/);
+        assert.doesNotMatch(texto, /&#39;/);
+        assert.match(doc.querySelector("#booster-lojas").innerHTML, /assets\/icons\/23436\.png/);
+        /* Ticket padrão encanta só as pedras de classe (genéricas são do premium). */
+        assert.match(texto, /pedras de classe \(as genéricas exigem o ticket premium\)/);
         /* Duas lojas, cada uma como sub-tabela com todos os itens do material do dono. */
         assert.match(texto, /Loja de moeda/);
         assert.match(texto, /Selectable Metallic Weapon/);
