@@ -71,7 +71,7 @@ function boosterLinha(p) {
 
 function boosterSecao(secao) {
     return (
-        `<section data-booster-secao data-slot-grupo="${RE_BOOSTER_GRUPO_SLOT[secao.id] || ""}">` +
+        `<section id="booster-secao-${esc(secao.id)}" data-booster-secao data-slot-grupo="${RE_BOOSTER_GRUPO_SLOT[secao.id] || ""}">` +
         secH(esc(secao.titulo), esc(secao.subtitulo || "")) +
         tbl(
             ths([t("booster.colPedra"), t("booster.colPedraFisica"), t("booster.colEfeito")]),
@@ -108,46 +108,66 @@ function boosterSelect(id, rotulo, opcoes, rotuloTodas) {
     );
 }
 
-/* Painéis lado a lado: lojas do evento (uma sub-tabela por loja) e
-   equipamentos encantáveis (conteúdo que antes era nota corrida). */
+/* Navegação por âncoras: seções de pedras, lojas e equipamentos. */
+function boosterSumario(secoes, dados) {
+    const itens = [
+        ...secoes.map((s) => [`booster-secao-${s.id}`, s.titulo]),
+        ...((dados.lojas || []).length ? [["booster-lojas", t("booster.lojasH")]] : []),
+        ...(((dados.equipamentos || {}).abas || []).length ? [["booster-equipamentos", t("booster.equipH")]] : []),
+    ];
+    return `<nav class="guide-sumario"><b>${esc(t("booster.nestaPagina"))}</b><ul>${itens
+        .map(([href, label]) => `<li><a href="#${href}">${esc(label)}</a></li>`)
+        .join("")}</ul></nav>`;
+}
+
+/* Lojas e equipamentos no fim da página. Custo mostra só o número com o
+   ícone da moeda da loja (moedaId); equipamentos ficam em abas (armas, capa
+   e cabeça) com a lista completa de itens. */
 function boosterPaineis(dados) {
     const lojas = dados.lojas || [];
-    const equipamentos = (dados.equipamentos || []).map((e) => [
-        richText(e.nome),
-        richText(e.slots),
-        richText(e.detalhe),
-    ]);
-    if (!lojas.length && !equipamentos.length) return "";
-    const tabelasLojas = lojas
-        .map(
-            (loja) =>
-                `<h3>${esc(loja.nome)}</h3>` +
-                (loja.moeda ? `<p class="booster-loja-moeda">${richText(loja.moeda)}</p>` : "") +
-                tbl(
-                    ths([t("comum.item"), t("booster.colCusto"), t("booster.colDetalhe")]),
-                    trs(
-                        (loja.itens || []).map((i) => [richText(i.nome), richText(i.custo), richText(i.detalhe ?? "—")])
-                    ),
-                    "grouped-table align-top"
+    const abas = dados.equipamentos?.abas || [];
+    if (!lojas.length && !abas.length) return "";
+    const tabelaLoja = (loja) =>
+        `<h3>${esc(loja.nome)}</h3>` +
+        tbl(
+            ths([t("comum.item"), t("booster.colCusto"), t("booster.colDetalhe")]),
+            (loja.itens || [])
+                .map(
+                    (i) =>
+                        `<tr><td>${i.id ? itemLinkById(i.id, i.nome) : richText(i.nome)}</td>` +
+                        `<td><span class="booster-custo">${esc(i.custo)} ${itemIconById(loja.moedaId)}</span></td>` +
+                        `<td>${richText(i.detalhe ?? "—")}</td></tr>`
                 )
-        )
-        .join("");
-    return (
-        `<div class="booster-paineis">` +
-        (lojas.length
-            ? `<section class="booster-painel"><h2>${esc(t("booster.lojasH"))}</h2>${tabelasLojas}</section>`
-            : "") +
-        (equipamentos.length
-            ? `<section class="booster-painel"><h2>${esc(t("booster.equipH"))}</h2>` +
-              tbl(
-                  ths([t("booster.colEquip"), t("booster.colSlots"), t("booster.colDetalhe")]),
-                  trs(equipamentos),
-                  "grouped-table align-top"
-              ) +
-              `</section>`
-            : "") +
-        `</div>`
-    );
+                .join(""),
+            "grouped-table align-top"
+        );
+    const painelLojas = lojas.length
+        ? `<section class="booster-painel" id="booster-lojas"><h2>${esc(t("booster.lojasH"))}</h2>` +
+          lojas.map(tabelaLoja).join("") +
+          `</section>`
+        : "";
+    const painelEquip = abas.length
+        ? `<section class="booster-painel" id="booster-equipamentos"><h2>${esc(t("booster.equipH"))}</h2>` +
+          `<div class="booster-abas">` +
+          abas
+              .map(
+                  (aba, i) =>
+                      `<button type="button" class="booster-aba${i === 0 ? " ativa" : ""}" data-aba="${esc(aba.id)}"` +
+                      ` aria-pressed="${i === 0}">${esc(t(`booster.aba.${aba.id}`))}</button>`
+              )
+              .join("") +
+          `</div>` +
+          abas
+              .map(
+                  (aba, i) =>
+                      `<ul class="booster-aba-lista" data-aba-lista="${esc(aba.id)}"${i === 0 ? "" : " hidden"}>` +
+                      (aba.itens || []).map((it) => `<li>${itemLinkById(it.id, it.nome)}</li>`).join("") +
+                      `</ul>`
+              )
+              .join("") +
+          `</section>`
+        : "";
+    return `<div class="booster-paineis">${painelLojas}${painelEquip}</div>`;
 }
 
 function boosterView() {
@@ -163,7 +183,7 @@ function boosterView() {
         `<p class="page-subtitle">${esc(t("booster.subtitulo"))}</p>` +
         `</div><span class="count-pill">${tf("booster.countPill", { n: totalPedras })}</span></div>` +
         `<div class="panel-note lg">${notas}</div>` +
-        `${boosterPaineis(dados)}` +
+        boosterSumario(secoes, dados) +
         `${avisoSeFalha("booster")}` +
         `<div class="toolbar">` +
         boosterSelect(
@@ -180,6 +200,7 @@ function boosterView() {
         ) +
         `</div>` +
         secoes.map(boosterSecao).join("") +
+        `${boosterPaineis(dados)}` +
         `<p id="boosterVazio" class="panel-note" hidden>${esc(t("tabelas.vazio"))}</p>`
     );
 }
