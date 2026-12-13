@@ -1,8 +1,7 @@
 {
     "notas": [
         "Catálogo das Pedras Visuais do Booster Costume Enchant, o sistema oficial de encantamento de visuais usado no Evento de Evolução do bRO/LATAM.",
-        "Cada entrada usa como identificador principal o card que o Enchanter exibe (quando existe); a pedra física correspondente fica anotada na coluna ao lado. As pedras de EXP não estão nos pools do Enchanter do evento e ficam de fora do catálogo.",
-        "As pedras genéricas (Mortal, Variável, Propriedade, Corpo, Alcance, Fixa e as Dual) só encantam visuais na versão PREMIUM; as pedras de classe (I e II) encantam visuais na versão normal."
+        "As pedras genéricas (Mortal, Variável, Propriedade, Corpo, Alcance, Fixa e as Dual) só encantam visuais com o ticket premium (Encantador de Visual Premium); as pedras de classe (I e II) encantam com o ticket normal (Encantador de Visual)."
     ],
     "secoes": [
         {
@@ -876,7 +875,7 @@
         {
             "id": "premium",
             "titulo": "Premium — genéricas e Dual",
-            "subtitulo": "Só encantam visuais na versão PREMIUM (Premium Souvenir Box). As Dual entram no slot premium da Mochila Estudantil e das toucas, via Encantador de Visual Premium (exige o ticket premium).",
+            "subtitulo": "Encantam visuais apenas com o ticket premium (Encantador de Visual Premium); as Dual entram no slot premium da Mochila Estudantil e das toucas.",
             "pedras": [
                 {
                     "nome": "Mortal 1",
@@ -1094,78 +1093,298 @@
     "lojas": [
         {
             "nome": "Loja de moeda",
-            "moeda": "Custo em {{Moeda de Apoio}}.",
+            "moedaId": 1000254,
             "itens": [
                 {
                     "nome": "Selectable Metallic Weapon",
+                    "id": 101454,
                     "custo": "5"
                 },
                 {
                     "nome": "Booster Weapon Exchange",
+                    "id": 1000253,
                     "custo": "5"
                 },
                 {
                     "nome": "Booster Refiner +13",
+                    "id": 100340,
                     "custo": "15",
                     "detalhe": "Refina o visual para +13."
                 },
                 {
                     "nome": "Booster Costume Enchanter",
+                    "id": 25924,
                     "custo": "10",
                     "detalhe": "Encanta o visual com as pedras de classe e genéricas."
                 },
                 {
                     "nome": "Souvenir Box",
+                    "id": 101456,
                     "custo": "150",
-                    "detalhe": "Entrega um destes visuais (Meio): {{Booster Mask A-type}}, {{Booster Mask B-type}} ou {{Booster Mask C-type}}."
+                    "detalhe": "Entrega um destes visuais (Meio):\n- {{Booster Mask A-type}}\n- {{Booster Mask B-type}}\n- {{Booster Mask C-type}}"
                 },
                 {
                     "nome": "Premium Souvenir Box",
+                    "id": 101457,
                     "custo": "300",
-                    "detalhe": "Entrega um destes visuais (Baixo): {{Booster Scarf A-type}}, {{Booster Scarf B-type}} ou {{Booster Scarf C-type}}."
+                    "detalhe": "Entrega um destes visuais (Baixo):\n- {{Booster Scarf A-type}}\n- {{Booster Scarf B-type}}\n- {{Booster Scarf C-type}}"
                 }
             ]
         },
         {
             "nome": "Loja de missão",
-            "moeda": "Custo em {{[Apoio] Certificado de Missão}}.",
+            "moedaId": 1000984,
             "itens": [
                 {
                     "nome": "Selectable Resources",
+                    "id": 101453,
                     "custo": "1",
-                    "detalhe": "Box containing Episode Coins. [Choose One]: 3x COR Core + 16x Mysterious Component, 20x Varmeil Ticket, 21x Amethyst Fragment ou 20x Snow Flower Petal. Requer Nv. 200."
+                    "detalhe": "Box containing Episode Coins. [Choose One]:\n- 3x {{Núcleo COR}} + 16x {{Chip Misterioso}}\n- 20x {{Vale Varmida}}\n- 21x {{Fragmento de Ametista}}\n- 20x {{Pétala de Flor Invernal}}\nRequer Nv. 200."
                 },
                 {
                     "nome": "Box of 3 Blacksmith Blessings",
+                    "id": 101047,
                     "custo": "7"
                 },
                 {
                     "nome": "Shadow Hammer Box",
+                    "id": 101048,
                     "custo": "7",
-                    "detalhe": "Contém 3x Shadow Refine Hammer."
+                    "detalhe": "Contém 3x {{Hollgrehenn's Shadow Refine Hammer}}."
                 },
                 {
                     "nome": "Costume | Aura of Light and Darkness",
+                    "id": 420151,
                     "custo": "20"
                 }
             ]
         }
     ],
-    "equipamentos": [
-        {
-            "nome": "Mochila Estudantil",
-            "slots": "Capa (slot 4)",
-            "detalhe": "As pedras Dual entram no slot premium, via Encantador de Visual Premium (exige o ticket premium)."
-        },
-        {
-            "nome": "Toucas",
-            "slots": "Topo (slot 1), Meio (slot 2), Baixo (slot 3)",
-            "detalhe": "As pedras Dual entram no slot premium, via Encantador de Visual Premium (exige o ticket premium)."
-        },
-        {
-            "nome": "Armas de Apoio",
-            "slots": "Slot 2 e Slot 3",
-            "detalhe": "Encantadas pela Lenore do Sino: 80x {{Moeda de Apoio}} no 1º encantamento e 180x no 2º."
-        }
-    ]
+    "equipamentos": {
+        "abas": [
+            {
+                "id": "armas",
+                "itens": [
+                    {
+                        "nome": "Espada de Apoio Crítico",
+                        "id": 600012
+                    },
+                    {
+                        "nome": "Lança de Apoio Draconiano",
+                        "id": 630008
+                    },
+                    {
+                        "nome": "Lança de Apoio Hoplita",
+                        "id": 530005
+                    },
+                    {
+                        "nome": "Espada de Apoio Divino",
+                        "id": 500015
+                    },
+                    {
+                        "nome": "Báculo de Apoio Místico",
+                        "id": 640009
+                    },
+                    {
+                        "nome": "Báculo de Apoio Mágico",
+                        "id": 640010
+                    },
+                    {
+                        "nome": "Livro de Apoio Mágico",
+                        "id": 540009
+                    },
+                    {
+                        "nome": "Cetro de Apoio Elemental",
+                        "id": 550010
+                    },
+                    {
+                        "nome": "Arco de Apoio de Elite",
+                        "id": 700015
+                    },
+                    {
+                        "nome": "Arco de Apoio Certeiro",
+                        "id": 700016
+                    },
+                    {
+                        "nome": "Violino de Apoio Temporal",
+                        "id": 570024
+                    },
+                    {
+                        "nome": "Violino de Apoio Musical",
+                        "id": 570010
+                    },
+                    {
+                        "nome": "Chicote de Apoio Temporal",
+                        "id": 580024
+                    },
+                    {
+                        "nome": "Chicote de Apoio Musical",
+                        "id": 580010
+                    },
+                    {
+                        "nome": "Machado de Apoio Corporal",
+                        "id": 620003
+                    },
+                    {
+                        "nome": "Maça de Apoio Mecânico",
+                        "id": 590008
+                    },
+                    {
+                        "nome": "Clava de Apoio Químico",
+                        "id": 590009
+                    },
+                    {
+                        "nome": "Espada de Apoio Botânico",
+                        "id": 500016
+                    },
+                    {
+                        "nome": "Katar de Apoio Crítico",
+                        "id": 610013
+                    },
+                    {
+                        "nome": "Katar de Apoio Corporal",
+                        "id": 610028
+                    },
+                    {
+                        "nome": "Arco de Apoio Triplo",
+                        "id": 700014
+                    },
+                    {
+                        "nome": "Adaga de Apoio Versátil",
+                        "id": 510018
+                    },
+                    {
+                        "nome": "Cajado de Apoio Exorcista",
+                        "id": 550011
+                    },
+                    {
+                        "nome": "Maça de Apoio Divino",
+                        "id": 590010
+                    },
+                    {
+                        "nome": "Soqueira de Apoio Espiritual",
+                        "id": 560006
+                    },
+                    {
+                        "nome": "Punho de Apoio Corporal",
+                        "id": 560007
+                    },
+                    {
+                        "nome": "Grimório de Apoio Lunar",
+                        "id": 540039
+                    },
+                    {
+                        "nome": "Grimório de Apoio Solar",
+                        "id": 540040
+                    },
+                    {
+                        "nome": "Bastão de Apoio Ceifeiro",
+                        "id": 550052
+                    },
+                    {
+                        "nome": "Bastão de Apoio Necromante",
+                        "id": 550053
+                    },
+                    {
+                        "nome": "Revólver de Apoio",
+                        "id": 800008
+                    },
+                    {
+                        "nome": "Gatling de Apoio",
+                        "id": 830007
+                    },
+                    {
+                        "nome": "Huuma de Apoio Ninpou",
+                        "id": 650017
+                    },
+                    {
+                        "nome": "Huuma de Apoio Togatana",
+                        "id": 650018
+                    },
+                    {
+                        "nome": "Varinha de Apoio",
+                        "id": 550079
+                    },
+                    {
+                        "nome": "Espadim de Apoio",
+                        "id": 510069
+                    },
+                    {
+                        "nome": "Cauda de Gato de Apoio Florestal",
+                        "id": 550051
+                    },
+                    {
+                        "nome": "Cauda de Gato de Apoio Animal",
+                        "id": 550050
+                    }
+                ]
+            },
+            {
+                "id": "capa",
+                "itens": [
+                    {
+                        "nome": "Mochila Estudantil Vermelha",
+                        "id": 20595
+                    },
+                    {
+                        "nome": "Mochila Estudantil Azul",
+                        "id": 20615
+                    },
+                    {
+                        "nome": "Mochila Estudantil Preta",
+                        "id": 20575
+                    },
+                    {
+                        "nome": "Mochila Estudantil Roxa",
+                        "id": 20616
+                    }
+                ]
+            },
+            {
+                "id": "cabeca",
+                "itens": [
+                    {
+                        "nome": "Capuz de Coelhinho Carinhoso",
+                        "id": 440003
+                    },
+                    {
+                        "nome": "Capuz de Esquilo",
+                        "id": 440007
+                    },
+                    {
+                        "nome": "Capuz de Gatinho Preto",
+                        "id": 440009
+                    },
+                    {
+                        "nome": "Touca Felina Preta",
+                        "id": 440006
+                    },
+                    {
+                        "nome": "Booster Mask A-type",
+                        "id": 410018
+                    },
+                    {
+                        "nome": "Booster Mask B-type",
+                        "id": 410019
+                    },
+                    {
+                        "nome": "Booster Mask C-type",
+                        "id": 410020
+                    },
+                    {
+                        "nome": "Booster Scarf A-type",
+                        "id": 420153
+                    },
+                    {
+                        "nome": "Booster Scarf B-type",
+                        "id": 420154
+                    },
+                    {
+                        "nome": "Booster Scarf C-type",
+                        "id": 420155
+                    }
+                ]
+            }
+        ]
+    }
 }
