@@ -12,3 +12,6 @@ node_modules/
 target/
 build/
 dist/
+# Fonte primária local de IDs de itens (fornecida pelo dono; nunca versionada —
+# o Pages publica todo arquivo versionado por URL)
+itens_completos_id_nome.csv

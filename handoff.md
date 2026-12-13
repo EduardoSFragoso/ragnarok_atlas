@@ -400,6 +400,17 @@ O `index.html` referencia cada `.js` e o `styles.css` com `?v=<hash do conteúdo
 `app.js` ou `styles.css`, rode `npm run versao` e inclua o `index.html` no commit.** Sem isso a CI falha, de propósito,
 para ninguém ficar com arquivo velho em cache.
 
+### 3.8 Fontes de itens — hierarquia e arquivo local de IDs
+
+- Diretriz do dono (também em `AGENTS.md`): 1º o **arquivo local de IDs**
+  `itens_completos_id_nome.csv` (na raiz, **gitignored** — o Pages publica todo arquivo versionado por URL,
+  então ele não pode entrar na árvore; colunas: `id,nome,nome_pt,origem,tipo,local,slots,aegisname`);
+  2º **Divine Pride** (API só aceita ID; busca por nome no site pode duplicar); 3º **Browiki**; da 4ª em
+  diante, fontes são só referência (RagnaPlace, iRO wiki, prints).
+- O arquivo é atualizado pelo dono; quando ele mandar uma versão nova, substituir o CSV na raiz. Nenhum
+  dado dele vai direto para `data/` — os IDs entram na whitelist (`data/itens_divine_pride.json`) por
+  ferramenta/PR, com validação de colisão de nome.
+
 ## 4. Comandos
 
 | Comando                                                | O que faz                                                 | Quando rodar                                     |
