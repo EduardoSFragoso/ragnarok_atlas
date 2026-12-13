@@ -305,7 +305,11 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
 - Notas da capa citam as lojas: {{Moeda de Apoio}} (1000254) e {{[Apoio] Certificado de Missão}} (1000984);
   Souvenir = loja normal, Premium = loja premium, Refiner = pedra +13.
 - `js/booster.js` (`boosterSecao`) renderiza 3 colunas: item do ID principal (`itemLink`), pedra física
-  (`itemLinkById(p.pedraId, p.pedra)` ou "—") e efeito (`richText`). `itemIconById`/`itemLinkById` (`js/base.js`)
+  (`itemLinkById(p.pedraId, p.pedra)` ou "—") e efeito em **bullets** (`boosterEfeitoBullets` quebra o texto em
+  frases — "Conjunto/Set" abre item, continuação de conjunto entra no item dele, abreviações máx./nv./Lv. não
+  fecham frase — e cada frase vira `<li>` com `richText`). A página tem **filtro** (`#boosterFiltro`, padrão do
+  `recipeSearch` em `js/telas.js`): esconde linhas por `data-search` (nome + pedra + efeito) e seções sem linhas
+  visíveis, com estado vazio (`#boosterVazio`). `itemIconById`/`itemLinkById` (`js/base.js`)
   criam link/ícone por ID explícito, **bypassando a whitelist**: nomes de pedra colidem com cards no EN
   (ex. "Champion Stone (Upper)" é pedra 25409 e card 29423). Rótulos em `js/i18n.js`: `booster.colPedra`
   ("Card/Pedra" / "Card/Stone") e `booster.colPedraFisica` ("Pedra física" / "Physical stone").

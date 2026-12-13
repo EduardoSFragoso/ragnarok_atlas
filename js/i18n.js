@@ -656,6 +656,8 @@ const UI = {
         "booster.colPedra": "Card/Pedra",
         "booster.colPedraFisica": "Pedra física",
         "booster.colEfeito": "Efeito",
+        "booster.filtro": "Filtrar por pedra, card ou efeito…",
+        "booster.filtroAria": "Filtrar pedras do Booster",
         "booster.secaoFontesH": "Fontes",
     },
     en: {
@@ -1342,6 +1344,8 @@ const UI = {
         "booster.colPedra": "Card/Stone",
         "booster.colPedraFisica": "Physical stone",
         "booster.colEfeito": "Effect",
+        "booster.filtro": "Filter by stone, card or effect…",
+        "booster.filtroAria": "Filter Booster stones",
         "booster.secaoFontesH": "Sources",
     },
 };
