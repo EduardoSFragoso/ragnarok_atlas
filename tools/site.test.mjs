@@ -329,11 +329,12 @@ describe("página Encantamentos do Booster (js/booster.js)", () => {
         await esperar(80);
         const texto = doc.querySelector("#content").textContent;
         /* pt: cabeçalho, seções, card como ID principal com anotação da pedra
-           física, caixote e efeito com richText. */
+           física e efeito com richText (sem caixotes — fora do escopo do
+           material do dono). */
         assert.match(texto, /Encantamentos do Booster/);
         assert.match(texto, /Paladino \(Meio\)/);
         assert.match(texto, /Pedra de Paladino \(Meio\)/);
-        assert.match(texto, /Caixote de Pedras Visuais de Topo I/);
+        assert.doesNotMatch(texto, /Caixote de Pedras Visuais/);
         assert.match(doc.querySelector("#content").innerHTML, /divine-pride\.net\/database\/item\/29518/);
         assert.match(doc.querySelector("#content").innerHTML, /divine-pride\.net\/database\/item\/25711/);
         assert.match(doc.querySelector("#content").innerHTML, /assets\/icons\/29518\.png/);

@@ -35,7 +35,7 @@ O `index.html` carrega estes scripts, com `defer`, **nesta ordem** (eles são sc
 | 7   | `js/refino-grau.js`  | páginas de Refinamento e Grau                                                                                                                                                   |
 | 8   | `js/reforma.js`      | página de Reforma e seções recolhíveis                                                                                                                                          |
 | 8b  | `js/livros.js`       | página Livros Fantásticos (VR-Books): obras, moedas, buffs, cartões, loja e minimis                                                                                             |
-| 8c  | `js/booster.js`      | página Encantamentos do Booster: pedras visuais de classe, genéricas, premium e caixotes                                                                                        |
+| 8c  | `js/booster.js`      | página Encantamentos do Booster: pedras visuais de classe, genéricas e premium                                                                                                  |
 | 9   | `js/guia.js`         | Guia de Episódio, `richText`, botão de copiar `/navi`                                                                                                                           |
 | 10  | `js/telas.js`        | navegação (`setView`), `render()`, eventos do conteúdo                                                                                                                          |
 | 11  | `js/ui.js`           | busca global, menu móvel, tema claro/escuro                                                                                                                                     |
@@ -278,9 +278,10 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
 - Catálogo do **Booster Costume Enchant** (Evento de Evolução bRO/LATAM), design "card como principal": cada
   entrada é o **card** de classe quando ele existe (88), com a **pedra física anotada** ao lado; sem card, o ID
   principal é a própria pedra (53: as 9 clássicas 1000xxx, 25067, 310325-330, 1000528-30 e as 5 Duals 1000523-27).
-  Total de 147 entradas (140 pedras de costume + 7 armas de apoio) + 8 caixotes. Fonte: varredura exaustiva
+  Total de 147 entradas (140 pedras de costume + 7 armas de apoio). Fonte: varredura exaustiva
   DP/RagnaPlace da faixa 29000-29790 (cards) e catálogo LATAM (pedras); efeitos conferidos ficha a ficha no DP.
-- Estrutura do JSON (livre, sem schema no `validar_dados.mjs`): `notas[]`, `caixas[] {nome,id,conteudo}`,
+  Os caixotes de pedras da página antiga foram removidos: não constavam no material do dono.
+- Estrutura do JSON (livre, sem schema no `validar_dados.mjs`): `notas[]`,
   `secoes[] {id,titulo,subtitulo,pedras[] {nome,id,pedra?,pedraId?,efeito}}`, `fontes[]`. `id` é o ID principal
   (card, ou a pedra quando não há card); `pedra`/`pedraId` descrevem a pedra física e só existem quando `id` é
   card. Efeitos são o texto **da pedra** (os cards têm conjuntos próprios no DP que são ruído de import —
@@ -304,13 +305,13 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   ("Card/Pedra" / "Card/Stone") e `booster.colPedraFisica` ("Pedra física" / "Physical stone").
 - View registrada em `DATA_FILES` (`db.booster`), nav `data-view="booster"` (após Encantamentos), card na visão
   geral e entrada na guarda de carga (`app.js`). Carregada após `guia.js` (usa `richText` de lá).
-- Whitelist: -153 nomes antigos de pedras/caixotes e +157 novos (140 nomes de entrada -> IDs principais,
-  8 caixotes, moeda, certificado, 7 armas de apoio) em `data/itens_divine_pride.json` /
+- Whitelist: -153 nomes antigos de pedras/caixotes e +149 novos (140 nomes de entrada -> IDs principais,
+  moeda, certificado, 7 armas de apoio; os 8 caixotes saíram junto) em `data/itens_divine_pride.json` /
   `data/en/itens_divine_pride.json`; 96 ícones novos via `tools/baixar_icones.py` + `25060.png` baixado à mão
   (fora da whitelist, referenciado só por `itemLinkById`). Removidos do catálogo antigo: 25170, 25171,
-  1000520/21/22 e a dup "Mortal 2" (fundida em 25304).
+  1000520/21/22, a dup "Mortal 2" (fundida em 25304) e os ícones/nomes dos 8 caixotes (100465, 100495-100501).
 - Teste atualizado em `tools/site.test.mjs` cobre a página em pt e EN (título, entrada com card 29518 +
-  pedra 25711, caixote, EN via card 29423).
+  pedra 25711, ausência de caixotes, EN via card 29423).
 
 ### 3.6 Injeção de HTML e API de DOM
 

@@ -7,48 +7,6 @@
         "Lojas do evento: a loja da {{Moeda de Apoio}} vende o Booster Costume Enchanter (10), o Booster Refiner +13 (15), a Souvenir Box (150 — gera a versão NORMAL do visual) e a Premium Souvenir Box (300 — versão PREMIUM); a loja de missão troca recompensas pela {{[Apoio] Certificado de Missão}}.",
         "As Armas de Apoio são encantadas à parte, pela Lenore do Sino: o 1º encantamento custa 80x {{Moeda de Apoio}} (slot 3) e o 2º, 180x (slot 4)."
     ],
-    "caixas": [
-        {
-            "nome": "Caixote de Pedras Visuais de Capa I",
-            "id": 100465,
-            "conteudo": "Uma das 16 pedras de classe I (Capa)."
-        },
-        {
-            "nome": "Caixote de Pedras Visuais de Capa II",
-            "id": 100495,
-            "conteudo": "Uma das 12 pedras II (Capa) + 2 especiais: não existem II de Kagerou, Oboro, Insurgente e Invocador."
-        },
-        {
-            "nome": "Caixote de Pedras Visuais de Topo I",
-            "id": 100496,
-            "conteudo": "Uma das 15 pedras de classe (Topo), incluindo Ninja, Justiceiro e Invocador."
-        },
-        {
-            "nome": "Caixote de Pedras Visuais de Topo II",
-            "id": 100497,
-            "conteudo": "Uma das 14 pedras de classe (Topo), incluindo Espiritualista e Mestre Taekwon (versão I)."
-        },
-        {
-            "nome": "Caixote de Pedras Visuais de Meio I",
-            "id": 100498,
-            "conteudo": "Uma das 15 pedras de classe (Meio), incluindo Ninja, Justiceiro e Invocador."
-        },
-        {
-            "nome": "Caixote de Pedras Visuais de Meio II",
-            "id": 100499,
-            "conteudo": "Uma das 14 pedras de classe (Meio), incluindo Espiritualista e Mestre Taekwon (versão I)."
-        },
-        {
-            "nome": "Caixote de Pedras Visuais de Baixo I",
-            "id": 100500,
-            "conteudo": "Uma das 15 pedras de classe (Baixo), incluindo Ninja, Justiceiro e Invocador."
-        },
-        {
-            "nome": "Caixote de Pedras Visuais de Baixo II",
-            "id": 100501,
-            "conteudo": "Uma das 14 pedras de classe (Baixo), incluindo Espiritualista e Mestre Taekwon (versão I)."
-        }
-    ],
     "secoes": [
         {
             "id": "capa",

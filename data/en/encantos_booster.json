@@ -7,48 +7,6 @@
         "Event shops: the {{Booster Coin}} shop sells the Booster Costume Enchanter (10), the Booster Refiner +13 (15), the Souvenir Box (150 — NORMAL costume version) and the Premium Souvenir Box (300 — PREMIUM version); the mission shop exchanges rewards for the {{[Booster] Mission Certificate}}.",
         "Support Weapons are enchanted separately, by the Bell Lenore: the 1st enchant costs 80x {{Booster Coin}} (slot 3) and the 2nd, 180x (slot 4)."
     ],
-    "caixas": [
-        {
-            "nome": "Class Enchant Stone Box I (Garment)",
-            "id": 100465,
-            "conteudo": "One of the 16 class I stones (Garment)."
-        },
-        {
-            "nome": "Class Enchant Stone Box II (Garment)",
-            "id": 100495,
-            "conteudo": "One of the 12 class II stones (Garment) + 2 specials: Kagerou, Oboro, Rebellion and Summoner have no version II."
-        },
-        {
-            "nome": "Class Enchant Stone Box I (Upper)",
-            "id": 100496,
-            "conteudo": "One of the 15 class stones (Upper), including Ninja, Gunslinger and Summoner."
-        },
-        {
-            "nome": "Class Enchant Stone Box II (Upper)",
-            "id": 100497,
-            "conteudo": "One of the 14 class stones (Upper), including Soul Linker and Taekwon Master (version I)."
-        },
-        {
-            "nome": "Class Enchant Stone Box I (Middle)",
-            "id": 100498,
-            "conteudo": "One of the 15 class stones (Middle), including Ninja, Gunslinger and Summoner."
-        },
-        {
-            "nome": "Class Enchant Stone Box II (Middle)",
-            "id": 100499,
-            "conteudo": "One of the 14 class stones (Middle), including Soul Linker and Taekwon Master (version I)."
-        },
-        {
-            "nome": "Class Enchant Stone Box I (Lower)",
-            "id": 100500,
-            "conteudo": "One of the 15 class stones (Lower), including Ninja, Gunslinger and Summoner."
-        },
-        {
-            "nome": "Class Enchant Stone Box II (Lower)",
-            "id": 100501,
-            "conteudo": "One of the 14 class stones (Lower), including Soul Linker and Taekwon Master (version I)."
-        }
-    ],
     "secoes": [
         {
             "id": "capa",
