@@ -324,10 +324,11 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   **duas lojas** do print do dono, cada uma com sub-tabela própria (h3 + linha de moeda + tabela
   Item/Custo/Detalhe, cabeçalho `comum.item`): "Loja de moeda" (custos em {{Moeda de Apoio}}:
   Selectable Metallic Weapon 5, Booster Weapon Exchange 5, Booster Refiner +13 15, Booster Costume
-  Enchanter 10, Souvenir Box 150, Premium Souvenir Box 300) e "Loja de missão" (custos 1/7/7/20 em moeda
-  própria das missões, **nome não confirmado** — só números; Selectable Resources 1 com [Choose One] de
+  Enchanter 10, Souvenir Box 150, Premium Souvenir Box 300) e "Loja de missão" (custos 1/7/7/20 em
+  {{[Apoio] Certificado de Missão}} / EN {{[Booster] Mission Certificate}} (1000984), confirmado pelo dono;
+  Selectable Resources 1 com [Choose One] de
   Episode Coins e Nv. 200, Box of 3 Blacksmith Blessings 7, Shadow Hammer Box 7 com 3x Shadow Refine
-  Hammer, "Costume | Aura of Light and Darkn…" 20 — nome truncado no print do dono). Itens das lojas são
+  Hammer, "Costume | Aura of Light and Darkness" 20). Itens das lojas são
   texto plano (sem link DP: sem IDs confirmados, exceto os visuais citados nos detalhes). As duas caixas
   de visual NÃO são exclusivas premium e entregam visuais
   diferentes (slots diferentes): a Souvenir Box entrega Booster Mask A/B/C-type (410018-20) e a Premium
