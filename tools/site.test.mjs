@@ -338,6 +338,11 @@ describe("página Encantamentos do Booster (js/booster.js)", () => {
         assert.match(doc.querySelector("#content").innerHTML, /divine-pride\.net\/database\/item\/29518/);
         assert.match(doc.querySelector("#content").innerHTML, /divine-pride\.net\/database\/item\/25711/);
         assert.match(doc.querySelector("#content").innerHTML, /assets\/icons\/29518\.png/);
+        /* Lacuna preenchida: card 310187 (Paladino II Topo) com a pedra física 1000218 anotada. */
+        assert.match(texto, /Paladino II \(Topo\)/);
+        assert.match(texto, /Pedra de Paladino II \(Topo\)/);
+        assert.match(doc.querySelector("#content").innerHTML, /divine-pride\.net\/database\/item\/310187/);
+        assert.match(doc.querySelector("#content").innerHTML, /divine-pride\.net\/database\/item\/1000218/);
         /* Efeito em bullets e campo de filtro. */
         assert.match(doc.querySelector("#content").innerHTML, /<ul class="obs-list"><li>/);
         assert.ok(doc.querySelector("#boosterFiltro"));
