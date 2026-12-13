@@ -11,7 +11,7 @@
         {
             "id": "capa",
             "titulo": "Garment (School Bag)",
-            "subtitulo": "Slot 4 of the School Bag: 12 class I stones, 4 extended-class stones, 14 class II and 3 generic.",
+            "subtitulo": "Slot 4 of the School Bag: 12 class I stones, 4 extended-class stones and 14 class II.",
             "pedras": [
                 {
                     "nome": "Sura Stone (Garment)",
@@ -204,27 +204,6 @@
                     "pedra": "Star Emperor Stone (Garment)",
                     "pedraId": 25849,
                     "efeito": "[Falling Stars], [Solar Explosion] and [Full Moon Kick] damage +20%. Set with {{Taekwon Master Stone(Upper)}}: [Solar Explosion] damage +15% more. Set with {{Taekwon Master Stone(Middle)}}: [Falling Stars] damage +15% more. Set with {{Taekwon Master Stone(Lower)}}: 1% chance to restore 1% of physical damage as SP."
-                },
-                {
-                    "nome": "Fixed Casting Decrease",
-                    "id": 29056,
-                    "efeito": "Fixed casting time -0.5 seconds.",
-                    "pedra": "Casting Stone (Garment)",
-                    "pedraId": 25067
-                },
-                {
-                    "nome": "Variable Casting Stone",
-                    "id": 29358,
-                    "pedra": "Variable Casting Stone (Garment)",
-                    "pedraId": 25306,
-                    "efeito": "Variable casting -10%. Set with {{Reduce Variable Casting(Upper)}} + {{Variable Casting Stone (Middle)}} + {{Reduce Variable Casting(Lower)}}: variable casting -5% more."
-                },
-                {
-                    "nome": "Critical Stone (Garment)",
-                    "id": 29361,
-                    "pedra": "Critical Stone (Garment)",
-                    "pedraId": 25303,
-                    "efeito": "Critical damage +20%. Set with {{Critical Stone(Upper)}} + {{Critical Stone(Lower)}}: CRI +10."
                 }
             ]
         },
@@ -826,9 +805,9 @@
             ]
         },
         {
-            "id": "variavel",
-            "titulo": "Generic — Variable casting",
-            "subtitulo": "kRO family 변동캐스팅 스톤 (CastingStone_*).",
+            "id": "premium",
+            "titulo": "Premium — generic and Dual",
+            "subtitulo": "Only enchant PREMIUM-version visuals (Premium Souvenir Box). Dual stones go into the premium slot of the School Bag and headgears, via the Premium Costume Enchanter (requires the premium ticket).",
             "pedras": [
                 {
                     "nome": "Reduce Variable Casting(Upper)",
@@ -848,14 +827,7 @@
                     "pedra": "Variable Casting Stone (Lower)",
                     "pedraId": 25174,
                     "efeito": "Variable casting -3%."
-                }
-            ]
-        },
-        {
-            "id": "critico",
-            "titulo": "Generic — Critical",
-            "subtitulo": "kRO family 크리티컬 스톤 (Critical_Stone_* / Fatal_*).",
-            "pedras": [
+                },
                 {
                     "nome": "Fatal",
                     "id": 29047,
@@ -876,14 +848,7 @@
                     "pedra": "Critical Stone (Lower)",
                     "pedraId": 25305,
                     "efeito": "Critical damage +3%."
-                }
-            ]
-        },
-        {
-            "id": "propriedade",
-            "titulo": "Generic — Elemental",
-            "subtitulo": "kRO family 마법력 스톤 (Magic_Stone_*).",
-            "pedras": [
+                },
                 {
                     "nome": "Magic Power Stone (Upper)",
                     "id": 310325,
@@ -898,14 +863,7 @@
                     "nome": "Magic Power Stone (Lower)",
                     "id": 310326,
                     "efeito": "Magical damage of all elements +3%."
-                }
-            ]
-        },
-        {
-            "id": "corpo",
-            "titulo": "Generic — Melee",
-            "subtitulo": "kRO family 밀리 스톤 (Melee_*).",
-            "pedras": [
+                },
                 {
                     "nome": "Melee Stone (Upper)",
                     "id": 310327,
@@ -920,14 +878,7 @@
                     "nome": "Melee Stone (Lower)",
                     "id": 310329,
                     "efeito": "Melee physical damage +3%."
-                }
-            ]
-        },
-        {
-            "id": "alcance",
-            "titulo": "Generic — Ranged",
-            "subtitulo": "kRO family 레인지 스톤 (Range_*).",
-            "pedras": [
+                },
                 {
                     "nome": "Range Stone (Upper)",
                     "id": 1000528,
@@ -942,14 +893,28 @@
                     "nome": "Range Stone (Lower)",
                     "id": 1000530,
                     "efeito": "Long ranged physical damage +3%."
-                }
-            ]
-        },
-        {
-            "id": "premium",
-            "titulo": "Premium — Dual stones",
-            "subtitulo": "Premium slot of the School Bag and headgears, via the Premium Costume Enchanter (requires the premium ticket). *_Robe_D series (IDs 1000520–1000527).",
-            "pedras": [
+                },
+                {
+                    "nome": "Fixed Casting Decrease",
+                    "id": 29056,
+                    "efeito": "Fixed casting time -0.5 seconds.",
+                    "pedra": "Casting Stone (Garment)",
+                    "pedraId": 25067
+                },
+                {
+                    "nome": "Variable Casting Stone",
+                    "id": 29358,
+                    "pedra": "Variable Casting Stone (Garment)",
+                    "pedraId": 25306,
+                    "efeito": "Variable casting -10%. Set with {{Reduce Variable Casting(Upper)}} + {{Variable Casting Stone (Middle)}} + {{Reduce Variable Casting(Lower)}}: variable casting -5% more."
+                },
+                {
+                    "nome": "Critical Stone (Garment)",
+                    "id": 29361,
+                    "pedra": "Critical Stone (Garment)",
+                    "pedraId": 25303,
+                    "efeito": "Critical damage +20%. Set with {{Critical Stone(Upper)}} + {{Critical Stone(Lower)}}: CRI +10."
+                },
                 {
                     "nome": "Range Stone (Dual)",
                     "id": 1000523,
