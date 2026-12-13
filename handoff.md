@@ -317,19 +317,24 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   PT = nomes LATAM verbatim; EN = iRO verbatim (espaçamentos inconsistentes preservados, ex.
   "Champion Stone (Upper)" vs "Biochemist Stone(Upper)").
 - Notas da capa citam as lojas: {{Moeda de Apoio}} (1000254) e {{[Apoio] Certificado de Missão}} (1000984);
-  Souvenir = loja normal, Premium = loja premium, Refiner = pedra +13. As lojas e os equipamentos encantáveis
-  (Mochila Estudantil, toucas, Armas de Apoio) ficam em **painéis lado a lado** no topo da página
-  (`boosterPaineis`, layout `.booster-paineis` em `styles.css`), substituindo as notas corridas. `lojas[]`
-  mudou de estrutura (flat → uma entrada por loja): `[{nome, moeda?, itens[] {nome,custo,detalhe?}}]` —
-  **duas lojas** do print do dono, cada uma com sub-tabela própria (h3 + linha de moeda + tabela
-  Item/Custo/Detalhe, cabeçalho `comum.item`): "Loja de moeda" (custos em {{Moeda de Apoio}}:
+  Souvenir = loja normal, Premium = loja premium, Refiner = pedra +13. As lojas e os equipamentos
+  (armas de apoio, capas e visuais de cabeça) ficam em **painéis no FIM da página** (`boosterPaineis`,
+  layout `.booster-paineis` em `styles.css`), substituindo as notas corridas. `lojas[]` é uma entrada por
+  loja: `[{nome, moedaId, itens[] {nome,id,custo,detalhe?}}]` — **duas lojas** do print do dono, cada uma
+  com sub-tabela própria (h3 + tabela Item/Custo/Detalhe, cabeçalho `comum.item`; a coluna Custo mostra só
+  o número com o **ícone da moeda** via `itemIconById(loja.moedaId)` — sem link de texto): "Loja de moeda" (custos em {{Moeda de Apoio}}:
   Selectable Metallic Weapon 5, Booster Weapon Exchange 5, Booster Refiner +13 15, Booster Costume
   Enchanter 10, Souvenir Box 150, Premium Souvenir Box 300) e "Loja de missão" (custos 1/7/7/20 em
   {{[Apoio] Certificado de Missão}} / EN {{[Booster] Mission Certificate}} (1000984), confirmado pelo dono;
   Selectable Resources 1 com [Choose One] de
   Episode Coins e Nv. 200, Box of 3 Blacksmith Blessings 7, Shadow Hammer Box 7 com 3x Shadow Refine
-  Hammer, "Costume | Aura of Light and Darkness" 20). Itens das lojas são
-  texto plano (sem link DP: sem IDs confirmados, exceto os visuais citados nos detalhes). As duas caixas
+  Hammer, "Costume | Aura of Light and Darkness" 20). Itens das lojas têm link+ícone por ID
+  (`itemLinkById`, IDs do CSV do dono/Browiki) e os detalhes usam `richText` (bullets nas listas
+  [Choose One]). `equipamentos` virou `{"abas": [{id: "armas"|"capa"|"cabeca", itens[] {nome,id}}]}`,
+  renderizado em **abas** (`booster-aba`/`booster-aba-lista`, listener em `js/telas.js`; rótulos
+  `booster.aba.*` em `js/i18n.js`). A página tem **sumário de âncoras** no topo (`boosterSumario`, mesmo
+  padrão do guia): ids `booster-secao-<id>` nas seções, `booster-lojas` e `booster-equipamentos` nos
+  painéis. As duas caixas
   de visual NÃO são exclusivas premium e entregam visuais
   diferentes (slots confirmados pelo dono: máscara é Meio, cachecol é Baixo): a Souvenir Box entrega
   Booster Mask A/B/C-type (410018-20, Meio) e a Premium

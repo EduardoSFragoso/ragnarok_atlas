@@ -1,8 +1,7 @@
 {
     "notas": [
-        "Catalogue of the Visual Stones from the Booster Costume Enchant, the official costume enchanting system used in the bRO/LATAM Evolution Event.",
-        "Each entry uses the card shown by the Enchanter as its main identifier (when one exists); the corresponding physical stone is noted in the next column. EXP stones are not in the event Enchanter pools and stay out of this catalogue.",
-        "Generic stones (Critical, Variable Casting, Magic Power, Melee, Range, Fixed and the Dual stones) only enchant PREMIUM costumes; class stones (I and II) enchant normal costumes."
+        "Catalog of the Booster Costume Enchant Visual Stones, the official costume enchanting system of the bRO/LATAM Evolution Event.",
+        "The generic stones (Mortal, Variable, Property, Melee, Ranged, Fixed and the Duals) only enchant costumes with the premium ticket (Premium Costume Enchanter); the class stones (I and II) enchant with the normal ticket (Costume Enchanter)."
     ],
     "secoes": [
         {
@@ -876,7 +875,7 @@
         {
             "id": "premium",
             "titulo": "Premium — generic and Dual",
-            "subtitulo": "Only enchant PREMIUM-version visuals (Premium Souvenir Box). Dual stones go into the premium slot of the School Bag and headgears, via the Premium Costume Enchanter (requires the premium ticket).",
+            "subtitulo": "Encantam visuais apenas com o ticket premium (Encantador de Visual Premium); as Dual entram no slot premium da Mochila Estudantil e das toucas.",
             "pedras": [
                 {
                     "nome": "Fatal",
@@ -1094,78 +1093,298 @@
     "lojas": [
         {
             "nome": "Coin shop",
-            "moeda": "Costs in {{Moeda de Apoio}} (Support Coin).",
+            "moedaId": 1000254,
             "itens": [
                 {
                     "nome": "Selectable Metallic Weapon",
+                    "id": 101454,
                     "custo": "5"
                 },
                 {
                     "nome": "Booster Weapon Exchange",
+                    "id": 1000253,
                     "custo": "5"
                 },
                 {
                     "nome": "Booster Refiner +13",
+                    "id": 100340,
                     "custo": "15",
                     "detalhe": "Refines the costume to +13."
                 },
                 {
                     "nome": "Booster Costume Enchanter",
+                    "id": 25924,
                     "custo": "10",
                     "detalhe": "Enchants the costume with the class and generic stones."
                 },
                 {
                     "nome": "Souvenir Box",
+                    "id": 101456,
                     "custo": "150",
-                    "detalhe": "Gives one of these costumes (Middle): {{Booster Mask A-type}}, {{Booster Mask B-type}} or {{Booster Mask C-type}}."
+                    "detalhe": "Gives one of these costumes (Middle):\n- {{Booster Mask A-type}}\n- {{Booster Mask B-type}}\n- {{Booster Mask C-type}}"
                 },
                 {
                     "nome": "Premium Souvenir Box",
+                    "id": 101457,
                     "custo": "300",
-                    "detalhe": "Gives one of these costumes (Lower): {{Booster Scarf A-type}}, {{Booster Scarf B-type}} or {{Booster Scarf C-type}}."
+                    "detalhe": "Gives one of these costumes (Lower):\n- {{Booster Scarf A-type}}\n- {{Booster Scarf B-type}}\n- {{Booster Scarf C-type}}"
                 }
             ]
         },
         {
             "nome": "Mission shop",
-            "moeda": "Costs in {{[Booster] Mission Certificate}}.",
+            "moedaId": 1000984,
             "itens": [
                 {
                     "nome": "Selectable Resources",
+                    "id": 101453,
                     "custo": "1",
-                    "detalhe": "Box containing Episode Coins. [Choose One]: 3x COR Core + 16x Mysterious Component, 20x Varmeil Ticket, 21x Amethyst Fragment or 20x Snow Flower Petal. Requires Lv. 200."
+                    "detalhe": "Box containing Episode Coins. [Choose One]:\n- 3x {{Cor Core}} + 16x {{Mysterious Component}}\n- 20x {{Varmeil Ticket}}\n- 21x {{Amethyst Fragment}}\n- 20x {{Snow Flower Petal}}\nRequires Lv. 200."
                 },
                 {
                     "nome": "Box of 3 Blacksmith Blessings",
+                    "id": 101047,
                     "custo": "7"
                 },
                 {
                     "nome": "Shadow Hammer Box",
+                    "id": 101048,
                     "custo": "7",
-                    "detalhe": "Contains 3x Shadow Refine Hammer."
+                    "detalhe": "Contains 3x {{Hollgrehenn's Shadow Refine Hammer}}."
                 },
                 {
                     "nome": "Costume | Aura of Light and Darkness",
+                    "id": 420151,
                     "custo": "20"
                 }
             ]
         }
     ],
-    "equipamentos": [
-        {
-            "nome": "School Bag",
-            "slots": "Garment (slot 4)",
-            "detalhe": "Dual stones go into the premium slot, via the Premium Costume Enchanter (requires the premium ticket)."
-        },
-        {
-            "nome": "Headgears",
-            "slots": "Upper (slot 1), Middle (slot 2), Lower (slot 3)",
-            "detalhe": "Dual stones go into the premium slot, via the Premium Costume Enchanter (requires the premium ticket)."
-        },
-        {
-            "nome": "Support Weapons",
-            "slots": "Slot 2 and Slot 3",
-            "detalhe": "Enchanted by the Bell Lenore: 80x {{Booster Coin}} for the 1st enchant and 180x for the 2nd."
-        }
-    ]
+    "equipamentos": {
+        "abas": [
+            {
+                "id": "armas",
+                "itens": [
+                    {
+                        "nome": "Ignition Wave Booster Two-Handed Sword",
+                        "id": 600012
+                    },
+                    {
+                        "nome": "Hundred Breath Booster Spear",
+                        "id": 630008
+                    },
+                    {
+                        "nome": "Banishing Cannon Booster Spear",
+                        "id": 530005
+                    },
+                    {
+                        "nome": "Pressure Genesis Booster Sword",
+                        "id": 500015
+                    },
+                    {
+                        "nome": "Crimson Strain Booster Staff",
+                        "id": 640009
+                    },
+                    {
+                        "nome": "Chain Jack Booster Staff",
+                        "id": 640010
+                    },
+                    {
+                        "nome": "Spell Bolt Booster Book",
+                        "id": 540009
+                    },
+                    {
+                        "nome": "Elemental Spell Booster Stick",
+                        "id": 550010
+                    },
+                    {
+                        "nome": "Arrow Booster Bow",
+                        "id": 700015
+                    },
+                    {
+                        "nome": "Sharp Bolt Booster Bow",
+                        "id": 700016
+                    },
+                    {
+                        "nome": "Rainstorm Booster Violin",
+                        "id": 570024
+                    },
+                    {
+                        "nome": "Metallic Reverberation Booster Violin",
+                        "id": 570010
+                    },
+                    {
+                        "nome": "Rainstorm Booster Whip",
+                        "id": 580024
+                    },
+                    {
+                        "nome": "Metallic Reverberation Booster Whip",
+                        "id": 580010
+                    },
+                    {
+                        "nome": "Power Tornado Booster Axe",
+                        "id": 620003
+                    },
+                    {
+                        "nome": "Arms Knuckle Booster Mace",
+                        "id": 590008
+                    },
+                    {
+                        "nome": "Acid Cannon Booster Club",
+                        "id": 590009
+                    },
+                    {
+                        "nome": "Hells Tornado Booster Sword",
+                        "id": 500016
+                    },
+                    {
+                        "nome": "Rolling Cross Booster Katar",
+                        "id": 610013
+                    },
+                    {
+                        "nome": "Counter Assault Booster Katar",
+                        "id": 610028
+                    },
+                    {
+                        "nome": "Triangle Bomb Booster Bow",
+                        "id": 700014
+                    },
+                    {
+                        "nome": "Magic Fatal Booster Dagger",
+                        "id": 510018
+                    },
+                    {
+                        "nome": "Adonus Booster Wand",
+                        "id": 550011
+                    },
+                    {
+                        "nome": "Dupledex Booster Mace",
+                        "id": 590010
+                    },
+                    {
+                        "nome": "Rampage Arrow Booster Knuckle",
+                        "id": 560006
+                    },
+                    {
+                        "nome": "Sky Cannon Booster Knuckle",
+                        "id": 560007
+                    },
+                    {
+                        "nome": "Moon Starlight Booster Book",
+                        "id": 540039
+                    },
+                    {
+                        "nome": "Sunshine Booster Book",
+                        "id": 540040
+                    },
+                    {
+                        "nome": "Es Booster Staff",
+                        "id": 550052
+                    },
+                    {
+                        "nome": "Evil Curse Booster Staff",
+                        "id": 550053
+                    },
+                    {
+                        "nome": "Desperado Fire Booster Revolver",
+                        "id": 800008
+                    },
+                    {
+                        "nome": "Fire Round Booster Gatling Gun",
+                        "id": 830007
+                    },
+                    {
+                        "nome": "Wind Spear Petal Booster Huuma Shuriken",
+                        "id": 650017
+                    },
+                    {
+                        "nome": "Cross Petal Booster Huuma Shuriken",
+                        "id": 650018
+                    },
+                    {
+                        "nome": "Super Novice Booster Wand",
+                        "id": 550079
+                    },
+                    {
+                        "nome": "Super Novice Booster Dagger",
+                        "id": 510069
+                    },
+                    {
+                        "nome": "Catnip Booster Foxtail Model",
+                        "id": 550051
+                    },
+                    {
+                        "nome": "Lunatic Picky Booster Foxtail",
+                        "id": 550050
+                    }
+                ]
+            },
+            {
+                "id": "capa",
+                "itens": [
+                    {
+                        "nome": "Costume Beginner Red Backpack",
+                        "id": 20595
+                    },
+                    {
+                        "nome": "Costume Beginner Blue Backpack",
+                        "id": 20615
+                    },
+                    {
+                        "nome": "Costume Beginner Black Backpack",
+                        "id": 20575
+                    },
+                    {
+                        "nome": "Costume Beginner Purple Backpack",
+                        "id": 20616
+                    }
+                ]
+            },
+            {
+                "id": "cabeca",
+                "itens": [
+                    {
+                        "nome": "Costume Beginner Rabbit Hood",
+                        "id": 440003
+                    },
+                    {
+                        "nome": "Costume Beginner Squirrel Ear Hat",
+                        "id": 440007
+                    },
+                    {
+                        "nome": "Costume Beginner Black Moon Cat",
+                        "id": 440009
+                    },
+                    {
+                        "nome": "Costume Black Cat Hood",
+                        "id": 440006
+                    },
+                    {
+                        "nome": 410018,
+                        "id": 410018
+                    },
+                    {
+                        "nome": 410019,
+                        "id": 410019
+                    },
+                    {
+                        "nome": 410020,
+                        "id": 410020
+                    },
+                    {
+                        "nome": 420153,
+                        "id": 420153
+                    },
+                    {
+                        "nome": 420154,
+                        "id": 420154
+                    },
+                    {
+                        "nome": 420155,
+                        "id": 420155
+                    }
+                ]
+            }
+        ]
+    }
 }

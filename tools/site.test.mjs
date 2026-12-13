@@ -346,12 +346,46 @@ describe("página Evento Booster (js/booster.js)", () => {
         assert.match(doc.querySelector("#content").innerHTML, /divine-pride\.net\/database\/item\/1000218/);
         /* Sem fontes na página (diretriz: só na aba Fontes & referências). */
         assert.doesNotMatch(texto, /RagnaPlace/);
-        /* Painéis lado a lado: lojas do evento e equipamentos encantáveis. */
-        assert.match(doc.querySelector("#content").innerHTML, /booster-paineis/);
+        /* Painéis no fim da página: lojas do evento e equipamentos em abas.
+           O custo mostra só o número com o ícone da moeda (sem link de texto). */
+        const inner = doc.querySelector("#content").innerHTML;
+        assert.match(inner, /booster-paineis/);
         assert.match(texto, /Lojas do evento/);
-        assert.match(texto, /Equipamentos encantáveis/);
+        assert.match(texto, /Equipamentos/);
         assert.match(texto, /Premium Souvenir Box/);
-        assert.match(doc.querySelector("#content").innerHTML, /divine-pride\.net\/database\/item\/1000254/);
+        assert.ok(inner.indexOf("booster-paineis") > inner.lastIndexOf("data-booster-secao"));
+        assert.match(inner, /assets\/icons\/1000254\.png/);
+        assert.doesNotMatch(inner, /Custo em/);
+        /* Abas de equipamentos: armas, capa e cabeça; só a primeira visível. */
+        const abasBotoes = [...doc.querySelectorAll(".booster-aba")];
+        assert.deepEqual(
+            abasBotoes.map((b) => b.dataset.aba),
+            ["armas", "capa", "cabeca"]
+        );
+        assert.deepEqual(
+            abasBotoes.map((b) => b.getAttribute("aria-pressed")),
+            ["true", "false", "false"]
+        );
+        const listas = [...doc.querySelectorAll("[data-aba-lista]")];
+        assert.equal(listas.filter((l) => !l.hidden).length, 1);
+        assert.match(listas[0].innerHTML, /divine-pride\.net\/database\/item\/600012/);
+        /* Troca de aba mostra só a lista correspondente. */
+        abasBotoes[2].click();
+        await esperar(30);
+        assert.deepEqual(
+            [...doc.querySelectorAll("[data-aba-lista]")].map((l) => l.hidden),
+            [true, true, false]
+        );
+        assert.match(
+            doc.querySelector('[data-aba-lista="cabeca"]').innerHTML,
+            /divine-pride\.net\/database\/item\/440003/
+        );
+        /* Sumário com âncoras para seções, lojas e equipamentos. */
+        assert.match(inner, /href="#booster-secao-capa"/);
+        assert.match(inner, /href="#booster-lojas"/);
+        assert.match(inner, /href="#booster-equipamentos"/);
+        /* Detalhe dos itens de loja em bullets (richText). */
+        assert.match(doc.querySelector("#booster-lojas").innerHTML, /<ul class="obs-list"><li>/);
         /* Duas lojas, cada uma como sub-tabela com todos os itens do material do dono. */
         assert.match(texto, /Loja de moeda/);
         assert.match(texto, /Selectable Metallic Weapon/);

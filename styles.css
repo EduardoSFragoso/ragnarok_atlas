@@ -1512,9 +1512,55 @@ input[type="number"]::-webkit-outer-spin-button {
 .booster-painel h3:first-of-type {
     margin-top: 0;
 }
-.booster-loja-moeda {
+/* Alinhamento: colunas com largura fixa, iguais entre as lojas. */
+.booster-paineis .data-table {
+    table-layout: fixed;
+}
+.booster-paineis .data-table th:nth-child(1) {
+    width: 32%;
+}
+.booster-paineis .data-table th:nth-child(2) {
+    width: 14%;
+}
+.booster-lojas-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0 18px;
+    align-items: start;
+}
+.booster-custo {
+    white-space: nowrap;
+}
+.booster-abas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 8px;
+}
+.booster-aba {
+    border: 1px solid var(--fold-border);
+    background: var(--fold-bg);
+    color: var(--text);
+    border-radius: 8px;
+    padding: 5px 12px;
+    font: 700 12px Manrope;
+    cursor: pointer;
+}
+.booster-aba.ativa {
+    border-color: var(--mint);
+    color: var(--mint);
+}
+.booster-aba-lista {
+    margin: 0;
+    padding-left: 18px;
+    columns: 2;
+    column-gap: 24px;
     font-size: 12px;
-    margin: 0 0 6px;
+    line-height: 1.6;
+}
+.booster-aba-lista li {
+    break-inside: avoid;
+    margin-bottom: 2px;
 }
 
 /* ===== Fontes e referências ===== */
@@ -1823,7 +1869,8 @@ small {
     .source-grid {
         grid-template-columns: 1fr;
     }
-    .booster-paineis {
+    .booster-paineis,
+    .booster-lojas-grid {
         grid-template-columns: 1fr;
     }
     .table-section-head {

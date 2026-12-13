@@ -245,5 +245,16 @@ function bindContent() {
     };
     $("#boosterFiltroClasse")?.addEventListener("change", filtrarBooster);
     $("#boosterFiltroSlot")?.addEventListener("change", filtrarBooster);
+    /* Abas dos equipamentos do Booster: só a lista da aba ativa fica visível. */
+    $$("#content .booster-aba").forEach((b) =>
+        b.addEventListener("click", () => {
+            $$("#content .booster-aba").forEach((x) => {
+                const ativa = x === b;
+                x.classList.toggle("ativa", ativa);
+                x.setAttribute("aria-pressed", String(ativa));
+            });
+            $$("#content [data-aba-lista]").forEach((l) => (l.hidden = l.dataset.abaLista !== b.dataset.aba));
+        })
+    );
     bindCalc();
 }
