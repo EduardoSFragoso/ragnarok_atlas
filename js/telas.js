@@ -223,22 +223,27 @@ function bindContent() {
         $$("#recipeRows [data-recipe-row]").forEach((r) => (r.hidden = !r.dataset.search.includes(termo)));
     }, 150);
     $("#recipeSearch")?.addEventListener("input", (e) => filtrarReceitas(e.target.value));
-    /* Filtro da página Encantamentos do Booster: esconde linhas fora do termo
-       e seções que ficaram sem linhas visíveis. */
-    const filtrarBooster = debounce((valor) => {
-        const termo = valor.toLocaleLowerCase(localeAtual());
+    /* Filtros da página Encantamentos do Booster (seleção de classe e slot):
+       esconde linhas fora do recorte e seções que ficaram sem linhas visíveis. */
+    const filtrarBooster = () => {
+        const classe = $("#boosterFiltroClasse")?.value ?? "";
+        const slot = $("#boosterFiltroSlot")?.value ?? "";
         let visiveis = 0;
         $$("#content [data-booster-row]").forEach((r) => {
-            const mostra = !termo || r.dataset.search.includes(termo);
+            const mostra =
+                (!classe || r.dataset.classe === classe) &&
+                (!slot || r.closest("[data-booster-secao]")?.dataset.slotGrupo === slot);
             r.hidden = !mostra;
             if (mostra) visiveis++;
         });
         $$("#content [data-booster-secao]").forEach(
-            (sec) => (sec.hidden = termo !== "" && !sec.querySelector("[data-booster-row]:not([hidden])"))
+            (sec) =>
+                (sec.hidden = (classe !== "" || slot !== "") && !sec.querySelector("[data-booster-row]:not([hidden])"))
         );
         const vazio = $("#boosterVazio");
         if (vazio) vazio.hidden = visiveis > 0;
-    }, 150);
-    $("#boosterFiltro")?.addEventListener("input", (e) => filtrarBooster(e.target.value));
+    };
+    $("#boosterFiltroClasse")?.addEventListener("change", filtrarBooster);
+    $("#boosterFiltroSlot")?.addEventListener("change", filtrarBooster);
     bindCalc();
 }

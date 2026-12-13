@@ -343,9 +343,36 @@ describe("página Encantamentos do Booster (js/booster.js)", () => {
         assert.match(texto, /Pedra de Paladino II \(Topo\)/);
         assert.match(doc.querySelector("#content").innerHTML, /divine-pride\.net\/database\/item\/310187/);
         assert.match(doc.querySelector("#content").innerHTML, /divine-pride\.net\/database\/item\/1000218/);
-        /* Efeito em bullets e campo de filtro. */
+        /* Efeito em bullets e filtros selecionáveis (classe e slot). */
         assert.match(doc.querySelector("#content").innerHTML, /<ul class="obs-list"><li>/);
-        assert.ok(doc.querySelector("#boosterFiltro"));
+        const selClasse = doc.querySelector("#boosterFiltroClasse");
+        const selSlot = doc.querySelector("#boosterFiltroSlot");
+        assert.ok(selClasse && selSlot);
+        const linhas = () => [...doc.querySelectorAll("[data-booster-row]")];
+        const visiveis = () => linhas().filter((r) => !r.hidden).length;
+        assert.equal(visiveis(), linhas().length);
+        /* Filtro por classe: "Paladino" cobre classe I e II e esconde o resto. */
+        s.ev(
+            "document.querySelector('#boosterFiltroClasse').value = 'Paladino';" +
+                "document.querySelector('#boosterFiltroClasse').dispatchEvent(new Event('change'));"
+        );
+        await esperar(50);
+        assert.ok(visiveis() > 0 && visiveis() < linhas().length);
+        assert.ok(linhas().every((r) => r.hidden || r.dataset.classe === "Paladino"));
+        /* Filtro por slot: só linhas da capa visíveis. */
+        s.ev(
+            "document.querySelector('#boosterFiltroClasse').value = '';" +
+                "document.querySelector('#boosterFiltroClasse').dispatchEvent(new Event('change'));" +
+                "document.querySelector('#boosterFiltroSlot').value = 'capa';" +
+                "document.querySelector('#boosterFiltroSlot').dispatchEvent(new Event('change'));"
+        );
+        await esperar(50);
+        assert.ok(visiveis() > 0 && visiveis() < linhas().length);
+        assert.ok(linhas().every((r) => r.hidden || r.closest("[data-booster-secao]").dataset.slotGrupo === "capa"));
+        s.ev(
+            "document.querySelector('#boosterFiltroSlot').value = '';" +
+                "document.querySelector('#boosterFiltroSlot').dispatchEvent(new Event('change'));"
+        );
         /* EN: dados de data/en/encantos_booster.json + rótulos EN. */
         doc.querySelector("#langToggle").click();
         await esperar(80);
