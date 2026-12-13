@@ -109,6 +109,12 @@ const UI = {
         "fontes.irowiki.h": "iRO Wiki (fonte complementar)",
         "fontes.irowiki.p": "Conferência dos passos dos episódios 19, 18, 17.2 e 17.1 e das missões diárias.",
         "fontes.irowiki.l": "Abrir página no iRO Wiki ↗",
+        "fontes.eventos.h": "Eventos",
+        "fontes.eventos.p": "Catálogos e conferências usados nas páginas de eventos.",
+        "fontes.eventos.ragna.l": "Abrir catálogo no RagnaPlace ↗",
+        "fontes.eventos.ragna.d": "Catálogo, nomes e efeitos das pedras do Booster Costume Enchant (LATAM, dez/2026).",
+        "fontes.eventos.ingame.d":
+            "Pools do Enchanter, lojas e efeitos conferidos in-game pelo dono do projeto (dez/2026).",
         "fontes.notas.h": "Notas da base",
         "fontes.notas.p": "Os arquivos de dados em JSON podem ser editados para manter o conteúdo atualizado.",
         "fontes.notas.estruturados":
@@ -745,6 +751,12 @@ const UI = {
         "fontes.irowiki.h": "iRO Wiki (complementary source)",
         "fontes.irowiki.p": "Cross-check of the episode 19, 18, 17.2 and 17.1 steps and the daily quests.",
         "fontes.irowiki.l": "Open iRO Wiki page ↗",
+        "fontes.eventos.h": "Events",
+        "fontes.eventos.p": "Catalogues and cross-checks used by the event pages.",
+        "fontes.eventos.ragna.l": "Open RagnaPlace catalogue ↗",
+        "fontes.eventos.ragna.d": "Booster Costume Enchant stone catalogue, names and effects (LATAM, Dec 2026).",
+        "fontes.eventos.ingame.d":
+            "Enchanter pools, shops and effects verified in-game by the project owner (Dec 2026).",
         "fontes.notas.h": "Dataset notes",
         "fontes.notas.p": "The JSON data files can be edited to keep the content up to date.",
         "fontes.notas.estruturados":

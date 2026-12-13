@@ -206,9 +206,11 @@
                     "efeito": "[Falling Stars], [Solar Explosion] and [Full Moon Kick] damage +20%. Set with {{Taekwon Master Stone(Upper)}}: [Solar Explosion] damage +15% more. Set with {{Taekwon Master Stone(Middle)}}: [Falling Stars] damage +15% more. Set with {{Taekwon Master Stone(Lower)}}: 1% chance to restore 1% of physical damage as SP."
                 },
                 {
-                    "nome": "Casting Stone (Garment)",
-                    "id": 25067,
-                    "efeito": "Fixed casting time -0.5 seconds."
+                    "nome": "Fixed Casting Decrease",
+                    "id": 29056,
+                    "efeito": "Fixed casting time -0.5 seconds.",
+                    "pedra": "Casting Stone (Garment)",
+                    "pedraId": 25067
                 },
                 {
                     "nome": "Variable Casting Stone",
@@ -1024,10 +1026,5 @@
                 }
             ]
         }
-    ],
-    "fontes": [
-        "RagnaPlace LATAM (ragnaplace.com/pt/ro/latam) — stone catalogue, names and effects (LATAM, Dec 2026).",
-        "Divine Pride — item IDs and descriptions checked at divine-pride.net.",
-        "Pools do Enchanter, lojas e efeitos conferidos in-game pelo dono do projeto (dez/2026)."
     ]
 }

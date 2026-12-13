@@ -3,7 +3,8 @@
 
 let BROWIKI = [],
     HAZY_EP = [],
-    IROWIKI = [];
+    IROWIKI = [],
+    EVENTOS = [];
 const ROW_JSON_KEYS = [
     "equips",
     "custo",
@@ -138,6 +139,7 @@ async function loadData() {
     BROWIKI = ref.browiki || [];
     HAZY_EP = ref.hazy || [];
     IROWIKI = ref.irowiki || [];
+    EVENTOS = ref.eventos || [];
     GRAU19 = ref.grau19 || { steps: [], mats: [] };
     RECYCLE19 = ref.reciclagem19 || [];
     ACTIVITY_LINKS = ref.atividades || {};

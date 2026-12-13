@@ -27,7 +27,6 @@ function boosterView() {
     const secoes = dados.secoes || [];
     const totalPedras = secoes.reduce((n, s) => n + (s.pedras || []).length, 0);
     const notas = (dados.notas || []).map((n) => `<p>${richText(n)}</p>`).join("");
-    const fontes = (dados.fontes || []).map((f) => `<li>${esc(f)}</li>`).join("");
     return (
         `<div class="page-head"><div><div class="eyebrow">${esc(t("booster.eyebrow"))}</div>` +
         `<h1 class="page-title">${esc(t("booster.h"))}</h1>` +
@@ -35,8 +34,6 @@ function boosterView() {
         `</div><span class="count-pill">${tf("booster.countPill", { n: totalPedras })}</span></div>` +
         `<div class="panel-note lg">${notas}</div>` +
         `${avisoSeFalha("booster")}` +
-        secoes.map(boosterSecao).join("") +
-        `${secH(esc(t("booster.secaoFontesH")))}` +
-        `<div class="panel-note lg"><ul class="obs-list">${fontes}</ul></div>`
+        secoes.map(boosterSecao).join("")
     );
 }

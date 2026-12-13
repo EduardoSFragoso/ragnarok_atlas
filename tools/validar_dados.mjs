@@ -185,6 +185,8 @@ const referencias = objeto({
     browiki: lista(tupla(texto, texto, texto), { min: 1 }),
     hazy: lista(par),
     irowiki: lista(par),
+    /* Páginas de eventos: [nome, url] — url vazia = card sem link (conferência). */
+    eventos: lista(tupla(texto, texto)),
     itens_conhecidos: dicionario(inteiro),
     ep19_ids: dicionario(inteiro),
     grau19: objeto({ steps: lista(texto), mats: lista(tupla(texto, lista(numero))) }),

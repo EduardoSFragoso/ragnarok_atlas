@@ -206,9 +206,11 @@
                     "efeito": "Dano de [Chuva Estelar], [Explosão Solar] e [Chute Lunar] +20%. Conjunto {{Mestre Taekwon (Topo)}}: [Explosão Solar] +15% adicional. Conjunto {{Mestre Taekwon (Meio)}}: [Chuva Estelar] +15% adicional. Conjunto {{Mestre Taekwon (Baixo)}}: 1% de chance de converter 1% do dano físico em SP."
                 },
                 {
-                    "nome": "Pedra de Fixa -0,5 (Capa)",
-                    "id": 25067,
-                    "efeito": "Conjuração fixa -0,5 segundos."
+                    "nome": "Fixa 1",
+                    "id": 29056,
+                    "efeito": "Conjuração fixa -0,5 segundos.",
+                    "pedra": "Pedra de Fixa -0,5 (Capa)",
+                    "pedraId": 25067
                 },
                 {
                     "nome": "Variável -10% (Capa)",
@@ -1024,10 +1026,5 @@
                 }
             ]
         }
-    ],
-    "fontes": [
-        "RagnaPlace LATAM (ragnaplace.com/pt/ro/latam) — catálogo, nomes e efeitos das pedras (LATAM, dez/2026).",
-        "Divine Pride — IDs e fichas dos itens conferidos em divine-pride.net.",
-        "Pools do Enchanter, lojas e efeitos conferidos in-game pelo dono do projeto (dez/2026)."
     ]
 }
