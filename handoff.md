@@ -276,10 +276,16 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
 ### 3.5c Página Encantamentos do Booster — `data/encantos_booster.json` + `js/booster.js`
 
 - Catálogo do **Booster Costume Enchant** (Evento de Evolução bRO/LATAM), design "card como principal": cada
-  entrada é o **card** de classe quando ele existe (88), com a **pedra física anotada** ao lado; sem card, o ID
-  principal é a própria pedra (53: as 9 clássicas 1000xxx, 25067, 310325-330, 1000528-30 e as 5 Duals 1000523-27).
-  Total de 147 entradas (140 pedras de costume + 7 armas de apoio). Fonte: varredura exaustiva
-  DP/RagnaPlace da faixa 29000-29790 (cards) e catálogo LATAM (pedras); efeitos conferidos ficha a ficha no DP.
+  entrada é o **card** de classe quando ele existe (140), com a **pedra física anotada** ao lado; sem card, o ID
+  principal é a própria pedra (7: só as armas de apoio). Total de 147 entradas (140 pedras de costume + 7 armas
+  de apoio). Fonte: varredura exaustiva DP/RagnaPlace da faixa 29000-29790 (cards) e catálogo LATAM (pedras);
+  efeitos conferidos ficha a ficha no DP. As lacunas de card (36 de classe II e 15 premium) foram preenchidas
+  com o mapeamento card↔pedra do db rAthena fornecido pelo dono (`pedras-visuais-ids.md`): o ID passou a ser o
+  card 310xxx/29157 e a pedra física 1000xxx/100037x/25061/100052x/25173 ficou anotada — nenhuma pedra nova foi
+  adicionada. O cruzamento Propriedade/Corpo/Alcance da premium foi corrigido por esse mapeamento (os ids
+  310325-330 estavam trocados entre as famílias); o arquivo do dono grafa "Arcobispo II" — o catálogo mantém
+  "Arcebispo II" (typo no material). Divergência conhecida: o arquivo do dono registra 180x de Moeda de Apoio no
+  slot 3 das armas de apoio (LATAM), a página mantém 80x/180x conforme verificação in-game anterior do dono.
   Os caixotes de pedras da página antiga foram removidos: não constavam no material do dono.
 - Estrutura do JSON (livre, sem schema no `validar_dados.mjs`): `notas[]`,
   `secoes[] {id,titulo,subtitulo,pedras[] {nome,id,pedra?,pedraId?,efeito}}`. `id` é o ID principal
@@ -298,8 +304,10 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   25067 ("Casting Stone (Garment)") tem descrição trocada na DP ("increases health") — usa-se o efeito correto
   do sistema (Conjuração fixa -0,5 s); 25060 (Mortal 1) não tem conjunto no DP — efeito é só "Dano crítico +3%.".
   A Fixa da capa tem card: principal = 29056 ("Fixa 1" / iRO "Fixed Casting Decrease"), pedra 25067 anotada.
-  Pedras "Músicos" 311005-07 e card 310265 (Músicos II Capa): EM STANDBY — o dono disse que são de outro
-  sistema; não adicionar sem pedido.
+  Pedras "Músicos" 311005-07: EM STANDBY — o dono disse que são de outro
+  sistema; não adicionar sem pedido. O card 310265 (Músicos II Capa) FOI preenchido (era lacuna existente).
+  No EN, os nomes cruzados das lacunas (Biochemist↔Creator, Minstrel/Gypsy↔Clown Gypsy, "Arch Bishop",
+  "Maestro/Wanderer") foram corrigidos para os títulos iRO verbatim do DP.
   PT = nomes LATAM verbatim; EN = iRO verbatim (espaçamentos inconsistentes preservados, ex.
   "Champion Stone (Upper)" vs "Biochemist Stone(Upper)").
 - Notas da capa citam as lojas: {{Moeda de Apoio}} (1000254) e {{[Apoio] Certificado de Missão}} (1000984);
@@ -318,11 +326,15 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
 - Whitelist: -153 nomes antigos de pedras/caixotes e +150 novos (140 nomes de entrada -> IDs principais,
   moeda, certificado, 7 armas de apoio, card "Fixa 1"; os 8 caixotes saíram junto) em `data/itens_divine_pride.json` /
   `data/en/itens_divine_pride.json`; 96 ícones novos via `tools/baixar_icones.py` + `25060.png` baixado à mão
-  (fora da whitelist, referenciado só por `itemLinkById`); `29056.png` também baixado à mão. Removidos do
+  (fora da whitelist, referenciado só por `itemLinkById`); `29056.png` também baixado à mão. Com o
+  preenchimento das lacunas: -51 chaves obsoletas (nomes "Pedra de …", "Corpo (…)", ids cruzados) e +51
+  novas (cards 310xxx/29157/310660-67 e nomes renomeados "Corpo a Corpo (…)"); `Alcance (Topo/Meio/Baixo)`
+  atualizados para os cards 310325/330/326. Ícones novos: 45 cards via `tools/baixar_icones.py` e 6 pedras à
+  mão (`1000375-79.png`, `25061.png`; pedras fora da whitelist). Removidos do
   catálogo antigo: 25170, 25171, 1000520/21/22, a dup "Mortal 2" (fundida em 25304) e os ícones/nomes dos
   8 caixotes (100465, 100495-100501).
 - Teste atualizado em `tools/site.test.mjs` cobre a página em pt e EN (título, entrada com card 29518 +
-  pedra 25711, ausência de caixotes, EN via card 29423).
+  pedra 25711, lacuna preenchida card 310187 + pedra 1000218, ausência de caixotes, EN via card 29423).
 
 ### 3.6 Injeção de HTML e API de DOM
 

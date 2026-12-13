@@ -148,48 +148,66 @@
                 },
                 {
                     "nome": "Ranger Stone II (Garment)",
-                    "id": 1000011,
-                    "efeito": "[Aimed Bolt] damage +15%. Set with {{Sniper Stone II (Upper)}}: an additional +15%. Set with {{Sniper Stone II (Middle)}}: variable casting of [Aimed Bolt] -1 second. Set with {{Sniper Stone II (Lower)}}: [No Limits] cooldown -45 seconds."
+                    "id": 310003,
+                    "efeito": "[Aimed Bolt] damage +15%. Set with {{Sniper Stone II (Upper)}}: an additional +15%. Set with {{Sniper Stone II (Middle)}}: variable casting of [Aimed Bolt] -1 second. Set with {{Sniper Stone II (Lower)}}: [No Limits] cooldown -45 seconds.",
+                    "pedraId": 1000011,
+                    "pedra": "Ranger Stone II (Garment)"
                 },
                 {
                     "nome": "Mechanic Stone II (Garment)",
-                    "id": 1000015,
-                    "efeito": "[Arm Cannon] damage +15%. Set with {{Mastersmith Stone II (Upper)}}: ranged physical damage +10%. Set with {{Mastersmith Stone II (Middle)}}: [Vulcan Arm] damage +20%. Set with {{Mastersmith Stone II (Lower)}}: [Knuckle Boost] damage +20%."
+                    "id": 310007,
+                    "efeito": "[Arm Cannon] damage +15%. Set with {{Mastersmith Stone II (Upper)}}: ranged physical damage +10%. Set with {{Mastersmith Stone II (Middle)}}: [Vulcan Arm] damage +20%. Set with {{Mastersmith Stone II (Lower)}}: [Knuckle Boost] damage +20%.",
+                    "pedraId": 1000015,
+                    "pedra": "Mechanic Stone II (Garment)"
                 },
                 {
-                    "nome": "Arch Bishop Stone II (Garment)",
-                    "id": 1000019,
-                    "efeito": "[Judex] damage +15%. Set with {{High Priest Stone II (Upper)}}: an additional +15%. Set with {{High Priest Stone II (Middle)}}: [Judex] SP cost -10%. Set with {{High Priest Stone II (Lower)}}: Holy magic damage +10%."
+                    "nome": "Archbishop Stone II (Garment)",
+                    "id": 310011,
+                    "efeito": "[Judex] damage +15%. Set with {{High Priest Stone II (Upper)}}: an additional +15%. Set with {{High Priest Stone II (Middle)}}: [Judex] SP cost -10%. Set with {{High Priest Stone II (Lower)}}: Holy magic damage +10%.",
+                    "pedraId": 1000019,
+                    "pedra": "Archbishop Stone II (Garment)"
                 },
                 {
                     "nome": "Warlock Stone II (Garment)",
-                    "id": 1000213,
-                    "efeito": "[Comet] damage +15%. Set with {{High Wizard Stone II (Upper)}}: an additional +15%. Set with {{High Wizard Stone II (Middle)}}: fixed casting -0.1 seconds per 2 levels of [Mystical Amplification] learned. Set with {{High Wizard Stone II (Lower)}}: Neutral magic damage +5%."
+                    "id": 310180,
+                    "efeito": "[Comet] damage +15%. Set with {{High Wizard Stone II (Upper)}}: an additional +15%. Set with {{High Wizard Stone II (Middle)}}: fixed casting -0.1 seconds per 2 levels of [Mystical Amplification] learned. Set with {{High Wizard Stone II (Lower)}}: Neutral magic damage +5%.",
+                    "pedraId": 1000213,
+                    "pedra": "Warlock Stone II (Garment)"
                 },
                 {
                     "nome": "Royal Guard Stone II (Garment)",
-                    "id": 1000217,
-                    "efeito": "[Genesis Ray] damage +15%. Set with {{Paladin Stone II (Upper)}}: fixed casting -0.1 seconds per 2 levels of [Guard] learned. Set with {{Paladin Stone II (Middle)}}: Holy magic damage +5%. Set with {{Paladin Stone II (Lower)}}: [Genesis Ray] damage +15% more."
+                    "id": 310184,
+                    "efeito": "[Genesis Ray] damage +15%. Set with {{Paladin Stone II (Upper)}}: fixed casting -0.1 seconds per 2 levels of [Guard] learned. Set with {{Paladin Stone II (Middle)}}: Holy magic damage +5%. Set with {{Paladin Stone II (Lower)}}: [Genesis Ray] damage +15% more.",
+                    "pedraId": 1000217,
+                    "pedra": "Royal Guard Stone II (Garment)"
                 },
                 {
                     "nome": "Guillotine Cross Stone II (Garment)",
-                    "id": 1000221,
-                    "efeito": "Critical damage +15%; at [Katar Mastery] Lv. 10, enables [Double Attack] Lv. 3 (or the highest level learned). Set with {{Assassin Cross Stone II (Upper)}}: physical damage +5% and critical damage +15% more. Set with {{Assassin Cross Stone II (Middle)}}: [Counter Slash] damage +20%. Set with {{Assassin Cross Stone II (Lower)}}: global cooldown -5%."
+                    "id": 310188,
+                    "efeito": "Critical damage +15%; at [Katar Mastery] Lv. 10, enables [Double Attack] Lv. 3 (or the highest level learned). Set with {{Assassin Cross Stone II (Upper)}}: physical damage +5% and critical damage +15% more. Set with {{Assassin Cross Stone II (Middle)}}: [Counter Slash] damage +20%. Set with {{Assassin Cross Stone II (Lower)}}: global cooldown -5%.",
+                    "pedraId": 1000221,
+                    "pedra": "Guillotine Cross Stone II (Garment)"
                 },
                 {
                     "nome": "Rune Knight Stone II (Garment)",
-                    "id": 1000296,
-                    "efeito": "[Ignition Break] damage +15%. Set with {{Lord Knight Stone II (Upper)}}: [Sonic Wave] damage +20%. Set with {{Lord Knight Stone II (Middle)}}: [Ignition Break] damage +10% more. Set with {{Lord Knight Stone II (Lower)}}: [Hundred Spear] damage +30%."
+                    "id": 310257,
+                    "efeito": "[Ignition Break] damage +15%. Set with {{Lord Knight Stone II (Upper)}}: [Sonic Wave] damage +20%. Set with {{Lord Knight Stone II (Middle)}}: [Ignition Break] damage +10% more. Set with {{Lord Knight Stone II (Lower)}}: [Hundred Spear] damage +30%.",
+                    "pedraId": 1000296,
+                    "pedra": "Rune Knight Stone II (Garment)"
                 },
                 {
                     "nome": "Genetic Stone II (Garment)",
-                    "id": 1000300,
-                    "efeito": "[Crazy Vines] damage +20%. Set with {{Biochemist Stone II (Upper)}}: [Cart Tornado] cooldown -0.7 seconds. Set with {{Biochemist Stone II (Middle)}}: [Spore Explosion] damage +20%. Set with {{Biochemist Stone II (Lower)}}: fixed casting -0.1 seconds per 2 levels of [Acid Bomb] learned."
+                    "id": 310261,
+                    "efeito": "[Crazy Vines] damage +20%. Set with {{Creator Stone II (Upper)}}: [Cart Tornado] cooldown -0.7 seconds. Set with {{Creator Stone II (Middle)}}: [Spore Explosion] damage +20%. Set with {{Creator Stone II (Lower)}}: fixed casting -0.1 seconds per 2 levels of [Acid Bomb] learned.",
+                    "pedraId": 1000300,
+                    "pedra": "Genetic Stone II (Garment)"
                 },
                 {
-                    "nome": "Maestro/Wanderer Stone II (Garment)",
-                    "id": 1000304,
-                    "efeito": "[Reverberation] damage +15%. Set with {{Minstrel/Gypsy Stone II (Upper)}}: an additional +10%. Set with {{Minstrel/Gypsy Stone II (Middle)}}: [Reverberation] and [Metallic Sound] SP cost -20%. Set with {{Minstrel/Gypsy Stone II (Lower)}}: [Metallic Sound] damage +20%."
+                    "nome": "Wanderer Minstrel Stone II (Garment)",
+                    "id": 310265,
+                    "efeito": "[Reverberation] damage +15%. Set with {{Clown Gypsy Stone II (Upper)}}: an additional +10%. Set with {{Clown Gypsy Stone II (Middle)}}: [Reverberation] and [Metallic Sound] SP cost -20%. Set with {{Clown Gypsy Stone II (Lower)}}: [Metallic Sound] damage +20%.",
+                    "pedraId": 1000304,
+                    "pedra": "Wanderer Minstrel Stone II (Garment)"
                 },
                 {
                     "nome": "Soul Reaper Stone(Garment)",
@@ -361,48 +379,66 @@
                 },
                 {
                     "nome": "Sniper Stone II (Upper)",
-                    "id": 1000008,
-                    "efeito": "ASPD +1% per 2 levels of [Wind Walker] learned."
+                    "id": 310000,
+                    "efeito": "ASPD +1% per 2 levels of [Wind Walker] learned.",
+                    "pedraId": 1000008,
+                    "pedra": "Sniper Stone II (Upper)"
                 },
                 {
                     "nome": "Mastersmith Stone II (Upper)",
-                    "id": 1000012,
-                    "efeito": "[Axe Boomerang] cooldown -0.1 seconds per level of [Maximum Power-Thrust] learned."
+                    "id": 310004,
+                    "efeito": "[Axe Boomerang] cooldown -0.1 seconds per level of [Maximum Power-Thrust] learned.",
+                    "pedraId": 1000012,
+                    "pedra": "Mastersmith Stone II (Upper)"
                 },
                 {
                     "nome": "High Priest Stone II (Upper)",
-                    "id": 1000016,
-                    "efeito": "[Magnus Exorcismus] damage +15%."
+                    "id": 310008,
+                    "efeito": "[Magnus Exorcismus] damage +15%.",
+                    "pedraId": 1000016,
+                    "pedra": "High Priest Stone II (Upper)"
                 },
                 {
                     "nome": "High Wizard Stone II (Upper)",
-                    "id": 1000214,
-                    "efeito": "[Meteor Storm] damage +20%."
+                    "id": 310181,
+                    "efeito": "[Meteor Storm] damage +20%.",
+                    "pedraId": 1000214,
+                    "pedra": "High Wizard Stone II (Upper)"
                 },
                 {
                     "nome": "Paladin Stone II (Upper)",
-                    "id": 1000218,
-                    "efeito": "Variable casting -1% per level of [Faith] learned."
+                    "id": 310187,
+                    "efeito": "Variable casting -1% per level of [Faith] learned.",
+                    "pedraId": 1000218,
+                    "pedra": "Paladin Stone II (Upper)"
                 },
                 {
                     "nome": "Assassin Cross Stone II (Upper)",
-                    "id": 1000222,
-                    "efeito": "Reduces global cooldown by 1% per level of [Soul Destroyer] learned."
+                    "id": 310191,
+                    "efeito": "Reduces global cooldown by 1% per level of [Soul Destroyer] learned.",
+                    "pedraId": 1000222,
+                    "pedra": "Assassin Cross Stone II (Upper)"
                 },
                 {
                     "nome": "Lord Knight Stone II (Upper)",
-                    "id": 1000297,
-                    "efeito": "Ranged physical damage +1% per level of [Clashing Spiral] learned."
+                    "id": 310258,
+                    "efeito": "Ranged physical damage +1% per level of [Clashing Spiral] learned.",
+                    "pedraId": 1000297,
+                    "pedra": "Lord Knight Stone II (Upper)"
                 },
                 {
-                    "nome": "Biochemist Stone II (Upper)",
-                    "id": 1000301,
-                    "efeito": "Physical damage against all sizes +1% per level of [Summon Flora] learned."
+                    "nome": "Creator Stone II (Upper)",
+                    "id": 310262,
+                    "efeito": "Physical damage against all sizes +1% per level of [Summon Flora] learned.",
+                    "pedraId": 1000301,
+                    "pedra": "Creator Stone II (Upper)"
                 },
                 {
-                    "nome": "Minstrel/Gypsy Stone II (Upper)",
-                    "id": 1000305,
-                    "efeito": "[Arrow Vulcan] damage +15%."
+                    "nome": "Clown Gypsy Stone II (Upper)",
+                    "id": 310266,
+                    "efeito": "[Arrow Vulcan] damage +15%.",
+                    "pedraId": 1000305,
+                    "pedra": "Clown Gypsy Stone II (Upper)"
                 }
             ]
         },
@@ -560,48 +596,66 @@
                 },
                 {
                     "nome": "Sniper Stone II (Middle)",
-                    "id": 1000009,
-                    "efeito": "Ranged physical damage +1% per 2 levels of [Beast Bane] learned."
+                    "id": 310001,
+                    "efeito": "Ranged physical damage +1% per 2 levels of [Beast Bane] learned.",
+                    "pedraId": 1000009,
+                    "pedra": "Sniper Stone II (Middle)"
                 },
                 {
                     "nome": "Mastersmith Stone II (Middle)",
-                    "id": 1000013,
-                    "efeito": "[High Speed Cart Ram] damage +15%."
+                    "id": 310005,
+                    "efeito": "[High Speed Cart Ram] damage +15%.",
+                    "pedraId": 1000013,
+                    "pedra": "Mastersmith Stone II (Middle)"
                 },
                 {
                     "nome": "High Priest Stone II (Middle)",
-                    "id": 1000017,
-                    "efeito": "Holy magic damage +1% per level of [Assumptio] learned."
+                    "id": 310009,
+                    "efeito": "Holy magic damage +1% per level of [Assumptio] learned.",
+                    "pedraId": 1000017,
+                    "pedra": "High Priest Stone II (Middle)"
                 },
                 {
                     "nome": "High Wizard Stone II (Middle)",
-                    "id": 1000215,
-                    "efeito": "Neutral magic damage +2% per level of [Gravitational Field] learned."
+                    "id": 310182,
+                    "efeito": "Neutral magic damage +2% per level of [Gravitational Field] learned.",
+                    "pedraId": 1000215,
+                    "pedra": "High Wizard Stone II (Middle)"
                 },
                 {
                     "nome": "Paladin Stone II (Middle)",
-                    "id": 1000219,
-                    "efeito": "[Gloria Domini] damage +20%."
+                    "id": 310186,
+                    "efeito": "[Gloria Domini] damage +20%.",
+                    "pedraId": 1000219,
+                    "pedra": "Paladin Stone II (Middle)"
                 },
                 {
                     "nome": "Assassin Cross Stone II (Middle)",
-                    "id": 1000223,
-                    "efeito": "[Sonic Blow] damage +20%."
+                    "id": 310190,
+                    "efeito": "[Sonic Blow] damage +20%.",
+                    "pedraId": 1000223,
+                    "pedra": "Assassin Cross Stone II (Middle)"
                 },
                 {
                     "nome": "Lord Knight Stone II (Middle)",
-                    "id": 1000298,
-                    "efeito": "[Bowling Bash] damage +20%."
+                    "id": 310259,
+                    "efeito": "[Bowling Bash] damage +20%.",
+                    "pedraId": 1000298,
+                    "pedra": "Lord Knight Stone II (Middle)"
                 },
                 {
-                    "nome": "Biochemist Stone II (Middle)",
-                    "id": 1000302,
-                    "efeito": "[Acid Bomb] damage +25%."
+                    "nome": "Creator Stone II (Middle)",
+                    "id": 310263,
+                    "efeito": "[Acid Bomb] damage +25%.",
+                    "pedraId": 1000302,
+                    "pedra": "Creator Stone II (Middle)"
                 },
                 {
-                    "nome": "Minstrel/Gypsy Stone II (Middle)",
-                    "id": 1000306,
-                    "efeito": "Neutral magic damage +1% per level of [Melody Strike] or [Slinging Arrow] learned."
+                    "nome": "Clown Gypsy Stone II (Middle)",
+                    "id": 310267,
+                    "efeito": "Neutral magic damage +1% per level of [Melody Strike] or [Slinging Arrow] learned.",
+                    "pedraId": 1000306,
+                    "pedra": "Clown Gypsy Stone II (Middle)"
                 }
             ]
         },
@@ -759,48 +813,66 @@
                 },
                 {
                     "nome": "Sniper Stone II (Lower)",
-                    "id": 1000010,
-                    "efeito": "ATK +2 per level of [Falcon Eyes] learned."
+                    "id": 310002,
+                    "efeito": "ATK +2 per level of [Falcon Eyes] learned.",
+                    "pedraId": 1000010,
+                    "pedra": "Sniper Stone II (Lower)"
                 },
                 {
                     "nome": "Mastersmith Stone II (Lower)",
-                    "id": 1000014,
-                    "efeito": "Ranged physical damage +1% per level of [Power Maximize] learned."
+                    "id": 310006,
+                    "efeito": "Ranged physical damage +1% per level of [Power Maximize] learned.",
+                    "pedraId": 1000014,
+                    "pedra": "Mastersmith Stone II (Lower)"
                 },
                 {
                     "nome": "High Priest Stone II (Lower)",
-                    "id": 1000018,
-                    "efeito": "Variable casting -1% per 2 levels of [Kyrie Eleison] learned."
+                    "id": 310010,
+                    "efeito": "Variable casting -1% per 2 levels of [Kyrie Eleison] learned.",
+                    "pedraId": 1000018,
+                    "pedra": "High Priest Stone II (Lower)"
                 },
                 {
                     "nome": "High Wizard Stone II (Lower)",
-                    "id": 1000216,
-                    "efeito": "MATK +2 per level of [Soul Drain] learned."
+                    "id": 310183,
+                    "efeito": "MATK +2 per level of [Soul Drain] learned.",
+                    "pedraId": 1000216,
+                    "pedra": "High Wizard Stone II (Lower)"
                 },
                 {
                     "nome": "Paladin Stone II (Lower)",
-                    "id": 1000220,
-                    "efeito": "Holy magic damage +1% per level of [Grand Cross] learned."
+                    "id": 310185,
+                    "efeito": "Holy magic damage +1% per level of [Grand Cross] learned.",
+                    "pedraId": 1000220,
+                    "pedra": "Paladin Stone II (Lower)"
                 },
                 {
                     "nome": "Assassin Cross Stone II (Lower)",
-                    "id": 1000224,
-                    "efeito": "Physical damage against all sizes +2% per level of [Advanced Katar Mastery] learned."
+                    "id": 310189,
+                    "efeito": "Physical damage against all sizes +2% per level of [Advanced Katar Mastery] learned.",
+                    "pedraId": 1000224,
+                    "pedra": "Assassin Cross Stone II (Lower)"
                 },
                 {
                     "nome": "Lord Knight Stone II (Lower)",
-                    "id": 1000299,
-                    "efeito": "[Clashing Spiral] damage +20%."
+                    "id": 310260,
+                    "efeito": "[Clashing Spiral] damage +20%.",
+                    "pedraId": 1000299,
+                    "pedra": "Lord Knight Stone II (Lower)"
                 },
                 {
-                    "nome": "Biochemist Stone II (Lower)",
-                    "id": 1000303,
-                    "efeito": "Ranged physical damage +1% per 2 levels of [Acid Bomb] learned."
+                    "nome": "Creator Stone II (Lower)",
+                    "id": 310264,
+                    "efeito": "Ranged physical damage +1% per 2 levels of [Acid Bomb] learned.",
+                    "pedraId": 1000303,
+                    "pedra": "Creator Stone II (Lower)"
                 },
                 {
-                    "nome": "Minstrel/Gypsy Stone II (Lower)",
-                    "id": 1000307,
-                    "efeito": "[Melody Strike] and [Slinging Arrow] damage +15%."
+                    "nome": "Clown Gypsy Stone II (Lower)",
+                    "id": 310268,
+                    "efeito": "[Melody Strike] and [Slinging Arrow] damage +15%.",
+                    "pedraId": 1000307,
+                    "pedra": "Clown Gypsy Stone II (Lower)"
                 }
             ]
         },
@@ -814,12 +886,14 @@
                     "id": 29156,
                     "pedra": "Variable Casting Stone (Upper)",
                     "pedraId": 25172,
-                    "efeito": "Variable casting -3%. Set with {{Variable Casting Stone (Middle)}} + {{Reduce Variable Casting(Lower)}}: variable casting -6% more."
+                    "efeito": "Variable casting -3%. Set with {{Variable Cast Reduction Middle}} + {{Reduce Variable Casting(Lower)}}: variable casting -6% more."
                 },
                 {
-                    "nome": "Variable Casting Stone (Middle)",
-                    "id": 25173,
-                    "efeito": "Variable casting -3%."
+                    "nome": "Variable Cast Reduction Middle",
+                    "id": 29157,
+                    "efeito": "Variable casting -3%.",
+                    "pedraId": 25173,
+                    "pedra": "Variable Cast Reduction Middle"
                 },
                 {
                     "nome": "Reduce Variable Casting(Lower)",
@@ -851,48 +925,66 @@
                 },
                 {
                     "nome": "Magic Power Stone (Upper)",
-                    "id": 310325,
-                    "efeito": "Magical damage of all elements +3%. Set with {{Magic Power Stone (Middle)}} + {{Magic Power Stone (Lower)}}: magical damage of all elements +6% more."
+                    "id": 310664,
+                    "efeito": "Magical damage of all elements +3%. Set with {{Magic Power Stone (Middle)}} + {{Magic Power Stone (Lower)}}: magical damage of all elements +6% more.",
+                    "pedraId": 1000528,
+                    "pedra": "Magic Power Stone (Upper)"
                 },
                 {
                     "nome": "Magic Power Stone (Middle)",
-                    "id": 310328,
-                    "efeito": "Magical damage of all elements +3%."
+                    "id": 310665,
+                    "efeito": "Magical damage of all elements +3%.",
+                    "pedraId": 1000529,
+                    "pedra": "Magic Power Stone (Middle)"
                 },
                 {
                     "nome": "Magic Power Stone (Lower)",
-                    "id": 310326,
-                    "efeito": "Magical damage of all elements +3%."
+                    "id": 310666,
+                    "efeito": "Magical damage of all elements +3%.",
+                    "pedraId": 1000530,
+                    "pedra": "Magic Power Stone (Lower)"
                 },
                 {
                     "nome": "Melee Stone (Upper)",
                     "id": 310327,
-                    "efeito": "Melee physical damage +3%. Set with {{Melee Stone (Middle)}} + {{Melee Stone (Lower)}}: melee physical damage +6% more."
+                    "efeito": "Melee physical damage +3%. Set with {{Melee Stone (Middle)}} + {{Melee Stone (Lower)}}: melee physical damage +6% more.",
+                    "pedraId": 1000377,
+                    "pedra": "Melee Stone (Upper)"
                 },
                 {
                     "nome": "Melee Stone (Middle)",
-                    "id": 310330,
-                    "efeito": "Melee physical damage +3%."
+                    "id": 310328,
+                    "efeito": "Melee physical damage +3%.",
+                    "pedraId": 1000378,
+                    "pedra": "Melee Stone (Middle)"
                 },
                 {
                     "nome": "Melee Stone (Lower)",
                     "id": 310329,
-                    "efeito": "Melee physical damage +3%."
+                    "efeito": "Melee physical damage +3%.",
+                    "pedraId": 1000379,
+                    "pedra": "Melee Stone (Lower)"
                 },
                 {
                     "nome": "Range Stone (Upper)",
-                    "id": 1000528,
-                    "efeito": "Long ranged physical damage +3%. Set with {{Range Stone (Middle)}} + {{Range Stone (Lower)}}: long ranged physical damage +6% more."
+                    "id": 310325,
+                    "efeito": "Long ranged physical damage +3%. Set with {{Range Stone (Middle)}} + {{Range Stone (Lower)}}: long ranged physical damage +6% more.",
+                    "pedraId": 1000375,
+                    "pedra": "Range Stone (Upper)"
                 },
                 {
                     "nome": "Range Stone (Middle)",
-                    "id": 1000529,
-                    "efeito": "Long ranged physical damage +3%."
+                    "id": 310330,
+                    "efeito": "Long ranged physical damage +3%.",
+                    "pedraId": 25061,
+                    "pedra": "Range Stone (Middle)"
                 },
                 {
                     "nome": "Range Stone (Lower)",
-                    "id": 1000530,
-                    "efeito": "Long ranged physical damage +3%."
+                    "id": 310326,
+                    "efeito": "Long ranged physical damage +3%.",
+                    "pedraId": 1000376,
+                    "pedra": "Range Stone (Lower)"
                 },
                 {
                     "nome": "Fixed Casting Decrease",
@@ -906,7 +998,7 @@
                     "id": 29358,
                     "pedra": "Variable Casting Stone (Garment)",
                     "pedraId": 25306,
-                    "efeito": "Variable casting -10%. Set with {{Reduce Variable Casting(Upper)}} + {{Variable Casting Stone (Middle)}} + {{Reduce Variable Casting(Lower)}}: variable casting -5% more."
+                    "efeito": "Variable casting -10%. Set with {{Reduce Variable Casting(Upper)}} + {{Variable Cast Reduction Middle}} + {{Reduce Variable Casting(Lower)}}: variable casting -5% more."
                 },
                 {
                     "nome": "Critical Stone (Garment)",
@@ -917,28 +1009,38 @@
                 },
                 {
                     "nome": "Range Stone (Dual)",
-                    "id": 1000523,
-                    "efeito": "Long ranged physical damage +4%. Set with {{Range Stone (Upper)}}: an additional +2%. Set with {{Range Stone (Middle)}}: an additional +2%. Set with {{Range Stone (Lower)}}: an additional +2%."
+                    "id": 310660,
+                    "efeito": "Long ranged physical damage +4%. Set with {{Range Stone (Upper)}}: an additional +2%. Set with {{Range Stone (Middle)}}: an additional +2%. Set with {{Range Stone (Lower)}}: an additional +2%.",
+                    "pedraId": 1000523,
+                    "pedra": "Range Stone (Dual)"
                 },
                 {
                     "nome": "Melee Stone (Dual)",
-                    "id": 1000524,
-                    "efeito": "Melee physical damage +4%. Set with {{Melee Stone (Upper)}}: an additional +2%. Set with {{Melee Stone (Middle)}}: an additional +2%. Set with {{Melee Stone (Lower)}}: an additional +2%."
+                    "id": 310661,
+                    "efeito": "Melee physical damage +4%. Set with {{Melee Stone (Upper)}}: an additional +2%. Set with {{Melee Stone (Middle)}}: an additional +2%. Set with {{Melee Stone (Lower)}}: an additional +2%.",
+                    "pedraId": 1000524,
+                    "pedra": "Melee Stone (Dual)"
                 },
                 {
-                    "nome": "SP Absorption Stone (Dual)",
-                    "id": 1000525,
-                    "efeito": "1% chance to restore 1% of physical damage dealt as SP."
+                    "nome": "SP Absorption (Dual)",
+                    "id": 310663,
+                    "efeito": "1% chance to restore 1% of physical damage dealt as SP.",
+                    "pedraId": 1000525,
+                    "pedra": "SP Absorption (Dual)"
                 },
                 {
-                    "nome": "HP Absorption Stone (Dual)",
-                    "id": 1000526,
-                    "efeito": "1% chance to restore 1% of physical damage dealt as HP."
+                    "nome": "HP Absorption (Dual)",
+                    "id": 310662,
+                    "efeito": "1% chance to restore 1% of physical damage dealt as HP.",
+                    "pedraId": 1000526,
+                    "pedra": "HP Absorption (Dual)"
                 },
                 {
                     "nome": "Magic Power Stone (Dual)",
-                    "id": 1000527,
-                    "efeito": "Magical damage of all elements +4%. Set with {{Magic Power Stone (Upper)}}: an additional +2%. Set with {{Magic Power Stone (Middle)}}: an additional +2%. Set with {{Magic Power Stone (Lower)}}: an additional +2%."
+                    "id": 310667,
+                    "efeito": "Magical damage of all elements +4%. Set with {{Magic Power Stone (Upper)}}: an additional +2%. Set with {{Magic Power Stone (Middle)}}: an additional +2%. Set with {{Magic Power Stone (Lower)}}: an additional +2%.",
+                    "pedraId": 1000527,
+                    "pedra": "Magic Power Stone (Dual)"
                 }
             ]
         },
