@@ -108,26 +108,34 @@ function boosterSelect(id, rotulo, opcoes, rotuloTodas) {
     );
 }
 
-/* Painéis lado a lado: lojas do evento e equipamentos encantáveis
-   (conteúdo que antes era nota corrida). */
+/* Painéis lado a lado: lojas do evento (uma sub-tabela por loja) e
+   equipamentos encantáveis (conteúdo que antes era nota corrida). */
 function boosterPaineis(dados) {
-    const lojas = (dados.lojas || []).map((l) => [richText(l.loja), richText(l.custo), richText(l.detalhe)]);
+    const lojas = dados.lojas || [];
     const equipamentos = (dados.equipamentos || []).map((e) => [
         richText(e.nome),
         richText(e.slots),
         richText(e.detalhe),
     ]);
     if (!lojas.length && !equipamentos.length) return "";
+    const tabelasLojas = lojas
+        .map(
+            (loja) =>
+                `<h3>${esc(loja.nome)}</h3>` +
+                (loja.moeda ? `<p class="booster-loja-moeda">${richText(loja.moeda)}</p>` : "") +
+                tbl(
+                    ths([t("comum.item"), t("booster.colCusto"), t("booster.colDetalhe")]),
+                    trs(
+                        (loja.itens || []).map((i) => [richText(i.nome), richText(i.custo), richText(i.detalhe ?? "—")])
+                    ),
+                    "grouped-table align-top"
+                )
+        )
+        .join("");
     return (
         `<div class="booster-paineis">` +
         (lojas.length
-            ? `<section class="booster-painel"><h2>${esc(t("booster.lojasH"))}</h2>` +
-              tbl(
-                  ths([t("booster.colLoja"), t("booster.colCusto"), t("booster.colDetalhe")]),
-                  trs(lojas),
-                  "grouped-table align-top"
-              ) +
-              `</section>`
+            ? `<section class="booster-painel"><h2>${esc(t("booster.lojasH"))}</h2>${tabelasLojas}</section>`
             : "") +
         (equipamentos.length
             ? `<section class="booster-painel"><h2>${esc(t("booster.equipH"))}</h2>` +

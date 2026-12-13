@@ -1505,6 +1505,17 @@ input[type="number"]::-webkit-outer-spin-button {
     font-size: 13px;
     margin: 0 0 8px;
 }
+.booster-painel h3 {
+    font-size: 12px;
+    margin: 12px 0 4px;
+}
+.booster-painel h3:first-of-type {
+    margin-top: 0;
+}
+.booster-loja-moeda {
+    font-size: 12px;
+    margin: 0 0 6px;
+}
 
 /* ===== Fontes e referências ===== */
 .source-grid {

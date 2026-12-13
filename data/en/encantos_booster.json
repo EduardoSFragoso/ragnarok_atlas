@@ -963,6 +963,13 @@
                     "pedra": "Magic Power Stone (Lower)"
                 },
                 {
+                    "nome": "Magic Power Stone (Dual)",
+                    "id": 310667,
+                    "efeito": "Magical damage of all elements +4%. Set with {{Magic Power Stone (Upper)}}: an additional +2%. Set with {{Magic Power Stone (Middle)}}: an additional +2%. Set with {{Magic Power Stone (Lower)}}: an additional +2%.",
+                    "pedraId": 1000527,
+                    "pedra": "Magic Power Stone (Dual)"
+                },
+                {
                     "nome": "Melee Stone (Upper)",
                     "id": 310327,
                     "efeito": "Melee physical damage +3%. Set with {{Melee Stone (Middle)}} + {{Melee Stone (Lower)}}: melee physical damage +6% more.",
@@ -982,6 +989,13 @@
                     "efeito": "Melee physical damage +3%.",
                     "pedraId": 1000379,
                     "pedra": "Melee Stone (Lower)"
+                },
+                {
+                    "nome": "Melee Stone (Dual)",
+                    "id": 310661,
+                    "efeito": "Melee physical damage +4%. Set with {{Melee Stone (Upper)}}: an additional +2%. Set with {{Melee Stone (Middle)}}: an additional +2%. Set with {{Melee Stone (Lower)}}: an additional +2%.",
+                    "pedraId": 1000524,
+                    "pedra": "Melee Stone (Dual)"
                 },
                 {
                     "nome": "Range Stone (Upper)",
@@ -1010,20 +1024,6 @@
                     "efeito": "Long ranged physical damage +4%. Set with {{Range Stone (Upper)}}: an additional +2%. Set with {{Range Stone (Middle)}}: an additional +2%. Set with {{Range Stone (Lower)}}: an additional +2%.",
                     "pedraId": 1000523,
                     "pedra": "Range Stone (Dual)"
-                },
-                {
-                    "nome": "Melee Stone (Dual)",
-                    "id": 310661,
-                    "efeito": "Melee physical damage +4%. Set with {{Melee Stone (Upper)}}: an additional +2%. Set with {{Melee Stone (Middle)}}: an additional +2%. Set with {{Melee Stone (Lower)}}: an additional +2%.",
-                    "pedraId": 1000524,
-                    "pedra": "Melee Stone (Dual)"
-                },
-                {
-                    "nome": "Magic Power Stone (Dual)",
-                    "id": 310667,
-                    "efeito": "Magical damage of all elements +4%. Set with {{Magic Power Stone (Upper)}}: an additional +2%. Set with {{Magic Power Stone (Middle)}}: an additional +2%. Set with {{Magic Power Stone (Lower)}}: an additional +2%.",
-                    "pedraId": 1000527,
-                    "pedra": "Magic Power Stone (Dual)"
                 },
                 {
                     "nome": "HP Absorption (Dual)",
@@ -1093,29 +1093,63 @@
     ],
     "lojas": [
         {
-            "loja": "Booster Costume Enchanter",
-            "custo": "10x {{Booster Coin}}",
-            "detalhe": "Enchants the costume with the class and generic stones."
+            "nome": "Coin shop",
+            "moeda": "Costs in {{Moeda de Apoio}} (Support Coin).",
+            "itens": [
+                {
+                    "nome": "Selectable Metallic Weapon",
+                    "custo": "5"
+                },
+                {
+                    "nome": "Booster Weapon Exchange",
+                    "custo": "5"
+                },
+                {
+                    "nome": "Booster Refiner +13",
+                    "custo": "15",
+                    "detalhe": "Refines the costume to +13."
+                },
+                {
+                    "nome": "Booster Costume Enchanter",
+                    "custo": "10",
+                    "detalhe": "Enchants the costume with the class and generic stones."
+                },
+                {
+                    "nome": "Souvenir Box",
+                    "custo": "150",
+                    "detalhe": "Gives one of these costumes: {{Booster Mask A-type}}, {{Booster Mask B-type}} or {{Booster Mask C-type}}."
+                },
+                {
+                    "nome": "Premium Souvenir Box",
+                    "custo": "300",
+                    "detalhe": "Gives one of these costumes (Garment): {{Booster Scarf A-type}}, {{Booster Scarf B-type}} or {{Booster Scarf C-type}}."
+                }
+            ]
         },
         {
-            "loja": "Booster Refiner +13",
-            "custo": "15x {{Booster Coin}}",
-            "detalhe": "Refines the costume to +13."
-        },
-        {
-            "loja": "Souvenir Box",
-            "custo": "150x {{Booster Coin}}",
-            "detalhe": "Delivers one of these visuals: {{Booster Mask A-type}}, {{Booster Mask B-type}} or {{Booster Mask C-type}}."
-        },
-        {
-            "loja": "Premium Souvenir Box",
-            "custo": "300x {{Booster Coin}}",
-            "detalhe": "Delivers one of these visuals (Garment): {{Booster Scarf A-type}}, {{Booster Scarf B-type}} or {{Booster Scarf C-type}}."
-        },
-        {
-            "loja": "Mission shop",
-            "custo": "—",
-            "detalhe": "Exchanges rewards for the {{[Booster] Mission Certificate}}."
+            "nome": "Mission shop",
+            "moeda": "Costs in the event mission shop coin (different from the Support Coin).",
+            "itens": [
+                {
+                    "nome": "Selectable Resources",
+                    "custo": "1",
+                    "detalhe": "Box containing Episode Coins. [Choose One]: 3x COR Core + 16x Mysterious Component, 20x Varmeil Ticket, 21x Amethyst Fragment or 20x Snow Flower Petal. Requires Lv. 200."
+                },
+                {
+                    "nome": "Box of 3 Blacksmith Blessings",
+                    "custo": "7"
+                },
+                {
+                    "nome": "Shadow Hammer Box",
+                    "custo": "7",
+                    "detalhe": "Contains 3x Shadow Refine Hammer."
+                },
+                {
+                    "nome": "Costume | Aura of Light and Darkn…",
+                    "custo": "20",
+                    "detalhe": "Name truncated in the shop capture."
+                }
+            ]
         }
     ],
     "equipamentos": [

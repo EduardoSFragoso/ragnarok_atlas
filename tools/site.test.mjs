@@ -1,6 +1,7 @@
 /* Testes do site no jsdom: botão de copiar /navi, sanitizador de HTML e guarda de carga.
    Rodam com `npm test` (node:test). Para o jsdom: tools/_site_jsdom.mjs. */
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { after, describe, test } from "node:test";
 import { abrirSite, esperar } from "./_site_jsdom.mjs";
 
@@ -351,6 +352,23 @@ describe("página Evento Booster (js/booster.js)", () => {
         assert.match(texto, /Equipamentos encantáveis/);
         assert.match(texto, /Premium Souvenir Box/);
         assert.match(doc.querySelector("#content").innerHTML, /divine-pride\.net\/database\/item\/1000254/);
+        /* Duas lojas, cada uma como sub-tabela com todos os itens do material do dono. */
+        assert.match(texto, /Loja de moeda/);
+        assert.match(texto, /Selectable Metallic Weapon/);
+        assert.match(texto, /Booster Weapon Exchange/);
+        assert.match(texto, /Shadow Hammer Box/);
+        assert.match(texto, /Box of 3 Blacksmith Blessings/);
+        /* Ordem da premium: cada Dual vem logo após a sua família (são conjunto). */
+        const boosterDados = JSON.parse(
+            readFileSync(new URL("../data/encantos_booster.json", import.meta.url), "utf8")
+        );
+        assert.deepEqual(
+            boosterDados.secoes.find((s) => s.id === "premium").pedras.map((p) => p.id),
+            [
+                29047, 29359, 29360, 29361, 29156, 29157, 29158, 29358, 29056, 310664, 310665, 310666, 310667, 310327,
+                310328, 310329, 310661, 310325, 310330, 310326, 310660, 310662, 310663,
+            ]
+        );
         /* Efeito em bullets e filtros selecionáveis (classe e slot). */
         assert.match(doc.querySelector("#content").innerHTML, /<ul class="obs-list"><li>/);
         const selClasse = doc.querySelector("#boosterFiltroClasse");

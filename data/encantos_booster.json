@@ -963,6 +963,13 @@
                     "pedra": "Pedra de Propriedade (Baixo)"
                 },
                 {
+                    "nome": "Propriedade (Dual)",
+                    "id": 310667,
+                    "efeito": "Dano mágico de todas as propriedades +4%. Conjunto {{Propriedade (Topo)}}: Dano mágico de todas as propriedades +2% adicional. Conjunto {{Propriedade (Meio)}}: +2% adicional. Conjunto {{Propriedade (Baixo)}}: +2% adicional.",
+                    "pedraId": 1000527,
+                    "pedra": "Pedra de Propriedade (Dual)"
+                },
+                {
                     "nome": "Corpo a Corpo (Topo)",
                     "id": 310327,
                     "efeito": "Dano físico Corpo a Corpo +3%. Conjunto {{Corpo a Corpo (Meio)}} + {{Corpo a Corpo (Baixo)}}: Dano físico Corpo a Corpo +6% adicional.",
@@ -982,6 +989,13 @@
                     "efeito": "Dano físico Corpo a Corpo +3%.",
                     "pedraId": 1000379,
                     "pedra": "Pedra de Corpo a Corpo (Baixo)"
+                },
+                {
+                    "nome": "Corpo a Corpo (Dual)",
+                    "id": 310661,
+                    "efeito": "Dano físico corpo a corpo +4%. Conjunto {{Corpo a Corpo (Topo)}}: Dano físico corpo a corpo +2% adicional. Conjunto {{Corpo a Corpo (Meio)}}: +2% adicional. Conjunto {{Corpo a Corpo (Baixo)}}: +2% adicional.",
+                    "pedraId": 1000524,
+                    "pedra": "Pedra de Corpo a Corpo (Dual)"
                 },
                 {
                     "nome": "Alcance (Topo)",
@@ -1010,20 +1024,6 @@
                     "efeito": "Dano físico à distância +4%. Conjunto {{Alcance (Topo)}}: Dano físico à distância +2% adicional. Conjunto {{Alcance (Meio)}}: +2% adicional. Conjunto {{Alcance (Baixo)}}: +2% adicional.",
                     "pedraId": 1000523,
                     "pedra": "Pedra de Alcance (Dual)"
-                },
-                {
-                    "nome": "Corpo a Corpo (Dual)",
-                    "id": 310661,
-                    "efeito": "Dano físico corpo a corpo +4%. Conjunto {{Corpo a Corpo (Topo)}}: Dano físico corpo a corpo +2% adicional. Conjunto {{Corpo a Corpo (Meio)}}: +2% adicional. Conjunto {{Corpo a Corpo (Baixo)}}: +2% adicional.",
-                    "pedraId": 1000524,
-                    "pedra": "Pedra de Corpo a Corpo (Dual)"
-                },
-                {
-                    "nome": "Propriedade (Dual)",
-                    "id": 310667,
-                    "efeito": "Dano mágico de todas as propriedades +4%. Conjunto {{Propriedade (Topo)}}: Dano mágico de todas as propriedades +2% adicional. Conjunto {{Propriedade (Meio)}}: +2% adicional. Conjunto {{Propriedade (Baixo)}}: +2% adicional.",
-                    "pedraId": 1000527,
-                    "pedra": "Pedra de Propriedade (Dual)"
                 },
                 {
                     "nome": "Absorção de HP (Dual)",
@@ -1093,29 +1093,63 @@
     ],
     "lojas": [
         {
-            "loja": "Booster Costume Enchanter",
-            "custo": "10x {{Moeda de Apoio}}",
-            "detalhe": "Encanta o visual com as pedras de classe e genéricas."
+            "nome": "Loja de moeda",
+            "moeda": "Custo em {{Moeda de Apoio}}.",
+            "itens": [
+                {
+                    "nome": "Selectable Metallic Weapon",
+                    "custo": "5"
+                },
+                {
+                    "nome": "Booster Weapon Exchange",
+                    "custo": "5"
+                },
+                {
+                    "nome": "Booster Refiner +13",
+                    "custo": "15",
+                    "detalhe": "Refina o visual para +13."
+                },
+                {
+                    "nome": "Booster Costume Enchanter",
+                    "custo": "10",
+                    "detalhe": "Encanta o visual com as pedras de classe e genéricas."
+                },
+                {
+                    "nome": "Souvenir Box",
+                    "custo": "150",
+                    "detalhe": "Entrega um destes visuais: {{Booster Mask A-type}}, {{Booster Mask B-type}} ou {{Booster Mask C-type}}."
+                },
+                {
+                    "nome": "Premium Souvenir Box",
+                    "custo": "300",
+                    "detalhe": "Entrega um destes visuais (Capa): {{Booster Scarf A-type}}, {{Booster Scarf B-type}} ou {{Booster Scarf C-type}}."
+                }
+            ]
         },
         {
-            "loja": "Booster Refiner +13",
-            "custo": "15x {{Moeda de Apoio}}",
-            "detalhe": "Refina o visual para +13."
-        },
-        {
-            "loja": "Souvenir Box",
-            "custo": "150x {{Moeda de Apoio}}",
-            "detalhe": "Entrega um destes visuais: {{Booster Mask A-type}}, {{Booster Mask B-type}} ou {{Booster Mask C-type}}."
-        },
-        {
-            "loja": "Premium Souvenir Box",
-            "custo": "300x {{Moeda de Apoio}}",
-            "detalhe": "Entrega um destes visuais (Capa): {{Booster Scarf A-type}}, {{Booster Scarf B-type}} ou {{Booster Scarf C-type}}."
-        },
-        {
-            "loja": "Loja de missão",
-            "custo": "—",
-            "detalhe": "Troca recompensas pela {{[Apoio] Certificado de Missão}}."
+            "nome": "Loja de missão",
+            "moeda": "Custo em moeda própria das missões do evento (diferente da Moeda de Apoio).",
+            "itens": [
+                {
+                    "nome": "Selectable Resources",
+                    "custo": "1",
+                    "detalhe": "Box containing Episode Coins. [Choose One]: 3x COR Core + 16x Mysterious Component, 20x Varmeil Ticket, 21x Amethyst Fragment ou 20x Snow Flower Petal. Requer Nv. 200."
+                },
+                {
+                    "nome": "Box of 3 Blacksmith Blessings",
+                    "custo": "7"
+                },
+                {
+                    "nome": "Shadow Hammer Box",
+                    "custo": "7",
+                    "detalhe": "Contém 3x Shadow Refine Hammer."
+                },
+                {
+                    "nome": "Costume | Aura of Light and Darkn…",
+                    "custo": "20",
+                    "detalhe": "Nome truncado na captura da loja."
+                }
+            ]
         }
     ],
     "equipamentos": [
