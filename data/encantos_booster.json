@@ -1128,7 +1128,7 @@
         },
         {
             "nome": "Loja de missão",
-            "moeda": "Custo em moeda própria das missões do evento (diferente da Moeda de Apoio).",
+            "moeda": "Custo em {{[Apoio] Certificado de Missão}}.",
             "itens": [
                 {
                     "nome": "Selectable Resources",
@@ -1145,9 +1145,8 @@
                     "detalhe": "Contém 3x Shadow Refine Hammer."
                 },
                 {
-                    "nome": "Costume | Aura of Light and Darkn…",
-                    "custo": "20",
-                    "detalhe": "Nome truncado na captura da loja."
+                    "nome": "Costume | Aura of Light and Darkness",
+                    "custo": "20"
                 }
             ]
         }

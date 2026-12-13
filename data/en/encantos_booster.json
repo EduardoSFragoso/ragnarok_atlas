@@ -1128,7 +1128,7 @@
         },
         {
             "nome": "Mission shop",
-            "moeda": "Costs in the event mission shop coin (different from the Support Coin).",
+            "moeda": "Costs in {{[Booster] Mission Certificate}}.",
             "itens": [
                 {
                     "nome": "Selectable Resources",
@@ -1145,9 +1145,8 @@
                     "detalhe": "Contains 3x Shadow Refine Hammer."
                 },
                 {
-                    "nome": "Costume | Aura of Light and Darkn…",
-                    "custo": "20",
-                    "detalhe": "Name truncated in the shop capture."
+                    "nome": "Costume | Aura of Light and Darkness",
+                    "custo": "20"
                 }
             ]
         }
