@@ -5,7 +5,7 @@
         "Each entry uses the card shown by the Enchanter as its main identifier (when one exists); the corresponding physical stone is noted in the next column. EXP stones are not in the event Enchanter pools and stay out of this catalogue.",
         "Generic stones (Critical, Variable Casting, Magic Power, Melee, Range, Fixed and the Dual stones) only enchant PREMIUM costumes; class stones (I and II) enchant normal costumes.",
         "Event shops: the {{Booster Coin}} shop sells the Booster Costume Enchanter (10), the Booster Refiner +13 (15), the Souvenir Box (150 — NORMAL costume version) and the Premium Souvenir Box (300 — PREMIUM version); the mission shop exchanges rewards for the {{[Booster] Mission Certificate}}.",
-        "Support Weapons are enchanted separately, by the Bell Lenore: the 1st enchant costs 80x {{Booster Coin}} (slot 3) and the 2nd, 180x (slot 4)."
+        "Support Weapons are enchanted separately, by the Bell Lenore: the 1st enchant costs 80x {{Booster Coin}} (slot 2) and the 2nd, 180x (slot 3)."
     ],
     "secoes": [
         {
@@ -227,8 +227,8 @@
         },
         {
             "id": "topo1",
-            "titulo": "Upper I — transcendent classes",
-            "subtitulo": "15 stones: transcendent classes plus Ninja, Gunslinger and Summoner.",
+            "titulo": "Upper I",
+            "subtitulo": "15 class I stones, including Ninja, Gunslinger and Summoner.",
             "pedras": [
                 {
                     "nome": "Champion Stone (Upper)",
@@ -339,8 +339,8 @@
         },
         {
             "id": "topo2",
-            "titulo": "Upper II — 3rd classes",
-            "subtitulo": "14 stones, including the version I of Soul Linker and Taekwon Master (they have no version II).",
+            "titulo": "Upper II",
+            "subtitulo": "14 class II stones, including Soul Linker and Taekwon Master (only version I exists).",
             "pedras": [
                 {
                     "nome": "Champion Stone II(Upper)",
@@ -444,8 +444,8 @@
         },
         {
             "id": "meio1",
-            "titulo": "Middle I — transcendent classes",
-            "subtitulo": "15 stones: transcendent classes plus Ninja, Gunslinger and Summoner.",
+            "titulo": "Middle I",
+            "subtitulo": "15 class I stones, including Ninja, Gunslinger and Summoner.",
             "pedras": [
                 {
                     "nome": "Champion Stone (Middle)",
@@ -556,8 +556,8 @@
         },
         {
             "id": "meio2",
-            "titulo": "Middle II — 3rd classes",
-            "subtitulo": "14 stones, including the version I of Soul Linker and Taekwon Master (they have no version II).",
+            "titulo": "Middle II",
+            "subtitulo": "14 class II stones, including Soul Linker and Taekwon Master (only version I exists).",
             "pedras": [
                 {
                     "nome": "Champion Stone II(Middle)",
@@ -661,8 +661,8 @@
         },
         {
             "id": "baixo1",
-            "titulo": "Lower I — transcendent classes",
-            "subtitulo": "15 stones: transcendent classes plus Ninja, Gunslinger and Summoner.",
+            "titulo": "Lower I",
+            "subtitulo": "15 class I stones, including Ninja, Gunslinger and Summoner.",
             "pedras": [
                 {
                     "nome": "Champion Stone (Lower)",
@@ -773,8 +773,8 @@
         },
         {
             "id": "baixo2",
-            "titulo": "Lower II — 3rd classes",
-            "subtitulo": "14 stones, including the version I of Soul Linker and Taekwon Master (they have no version II).",
+            "titulo": "Lower II",
+            "subtitulo": "14 class II stones, including Soul Linker and Taekwon Master (only version I exists).",
             "pedras": [
                 {
                     "nome": "Champion Stone II(Lower)",
@@ -882,6 +882,34 @@
             "subtitulo": "Only enchant PREMIUM-version visuals (Premium Souvenir Box). Dual stones go into the premium slot of the School Bag and headgears, via the Premium Costume Enchanter (requires the premium ticket).",
             "pedras": [
                 {
+                    "nome": "Fatal",
+                    "id": 29047,
+                    "pedra": "Critical Stone (Middle)",
+                    "pedraId": 25060,
+                    "efeito": "Critical damage +3%."
+                },
+                {
+                    "nome": "Critical Stone(Upper)",
+                    "id": 29359,
+                    "pedra": "Critical Stone (Upper)",
+                    "pedraId": 25304,
+                    "efeito": "Critical damage +3%. Set with {{Fatal}} + {{Critical Stone(Lower)}}: critical damage +6% more."
+                },
+                {
+                    "nome": "Critical Stone(Lower)",
+                    "id": 29360,
+                    "pedra": "Critical Stone (Lower)",
+                    "pedraId": 25305,
+                    "efeito": "Critical damage +3%."
+                },
+                {
+                    "nome": "Critical Stone (Garment)",
+                    "id": 29361,
+                    "pedra": "Critical Stone (Garment)",
+                    "pedraId": 25303,
+                    "efeito": "Critical damage +20%. Set with {{Critical Stone(Upper)}} + {{Critical Stone(Lower)}}: CRI +10."
+                },
+                {
                     "nome": "Reduce Variable Casting(Upper)",
                     "id": 29156,
                     "pedra": "Variable Casting Stone (Upper)",
@@ -903,25 +931,18 @@
                     "efeito": "Variable casting -3%."
                 },
                 {
-                    "nome": "Fatal",
-                    "id": 29047,
-                    "pedra": "Critical Stone (Middle)",
-                    "pedraId": 25060,
-                    "efeito": "Critical damage +3%."
+                    "nome": "Fixed Casting Decrease",
+                    "id": 29056,
+                    "efeito": "Fixed casting time -0.5 seconds.",
+                    "pedra": "Casting Stone (Garment)",
+                    "pedraId": 25067
                 },
                 {
-                    "nome": "Critical Stone(Upper)",
-                    "id": 29359,
-                    "pedra": "Critical Stone (Upper)",
-                    "pedraId": 25304,
-                    "efeito": "Critical damage +3%. Set with {{Fatal}} + {{Critical Stone(Lower)}}: critical damage +6% more."
-                },
-                {
-                    "nome": "Critical Stone(Lower)",
-                    "id": 29360,
-                    "pedra": "Critical Stone (Lower)",
-                    "pedraId": 25305,
-                    "efeito": "Critical damage +3%."
+                    "nome": "Variable Casting Stone",
+                    "id": 29358,
+                    "pedra": "Variable Casting Stone (Garment)",
+                    "pedraId": 25306,
+                    "efeito": "Variable casting -10%. Set with {{Reduce Variable Casting(Upper)}} + {{Variable Cast Reduction Middle}} + {{Reduce Variable Casting(Lower)}}: variable casting -5% more."
                 },
                 {
                     "nome": "Magic Power Stone (Upper)",
@@ -987,27 +1008,6 @@
                     "pedra": "Range Stone (Lower)"
                 },
                 {
-                    "nome": "Fixed Casting Decrease",
-                    "id": 29056,
-                    "efeito": "Fixed casting time -0.5 seconds.",
-                    "pedra": "Casting Stone (Garment)",
-                    "pedraId": 25067
-                },
-                {
-                    "nome": "Variable Casting Stone",
-                    "id": 29358,
-                    "pedra": "Variable Casting Stone (Garment)",
-                    "pedraId": 25306,
-                    "efeito": "Variable casting -10%. Set with {{Reduce Variable Casting(Upper)}} + {{Variable Cast Reduction Middle}} + {{Reduce Variable Casting(Lower)}}: variable casting -5% more."
-                },
-                {
-                    "nome": "Critical Stone (Garment)",
-                    "id": 29361,
-                    "pedra": "Critical Stone (Garment)",
-                    "pedraId": 25303,
-                    "efeito": "Critical damage +20%. Set with {{Critical Stone(Upper)}} + {{Critical Stone(Lower)}}: CRI +10."
-                },
-                {
                     "nome": "Range Stone (Dual)",
                     "id": 310660,
                     "efeito": "Long ranged physical damage +4%. Set with {{Range Stone (Upper)}}: an additional +2%. Set with {{Range Stone (Middle)}}: an additional +2%. Set with {{Range Stone (Lower)}}: an additional +2%.",
@@ -1022,11 +1022,11 @@
                     "pedra": "Melee Stone (Dual)"
                 },
                 {
-                    "nome": "SP Absorption (Dual)",
-                    "id": 310663,
-                    "efeito": "1% chance to restore 1% of physical damage dealt as SP.",
-                    "pedraId": 1000525,
-                    "pedra": "SP Absorption (Dual)"
+                    "nome": "Magic Power Stone (Dual)",
+                    "id": 310667,
+                    "efeito": "Magical damage of all elements +4%. Set with {{Magic Power Stone (Upper)}}: an additional +2%. Set with {{Magic Power Stone (Middle)}}: an additional +2%. Set with {{Magic Power Stone (Lower)}}: an additional +2%.",
+                    "pedraId": 1000527,
+                    "pedra": "Magic Power Stone (Dual)"
                 },
                 {
                     "nome": "HP Absorption (Dual)",
@@ -1036,17 +1036,17 @@
                     "pedra": "HP Absorption (Dual)"
                 },
                 {
-                    "nome": "Magic Power Stone (Dual)",
-                    "id": 310667,
-                    "efeito": "Magical damage of all elements +4%. Set with {{Magic Power Stone (Upper)}}: an additional +2%. Set with {{Magic Power Stone (Middle)}}: an additional +2%. Set with {{Magic Power Stone (Lower)}}: an additional +2%.",
-                    "pedraId": 1000527,
-                    "pedra": "Magic Power Stone (Dual)"
+                    "nome": "SP Absorption (Dual)",
+                    "id": 310663,
+                    "efeito": "1% chance to restore 1% of physical damage dealt as SP.",
+                    "pedraId": 1000525,
+                    "pedra": "SP Absorption (Dual)"
                 }
             ]
         },
         {
-            "id": "armas3",
-            "titulo": "Support Weapons — Slot 3",
+            "id": "armas2",
+            "titulo": "Support Weapons — Slot 2",
             "subtitulo": "1st enchant of the Support Weapons: 80x {{Booster Coin}} per stone, via the Bell Lenore.",
             "pedras": [
                 {
@@ -1067,8 +1067,8 @@
             ]
         },
         {
-            "id": "armas4",
-            "titulo": "Support Weapons — Slot 4",
+            "id": "armas3",
+            "titulo": "Support Weapons — Slot 3",
             "subtitulo": "2nd enchant of the Support Weapons: 180x {{Booster Coin}} per stone, via the Bell Lenore.",
             "pedras": [
                 {

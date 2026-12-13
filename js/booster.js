@@ -11,6 +11,30 @@
 const RE_BOOSTER_ABREV = /(?:máx|nv|Lv)\.$/i;
 const RE_BOOSTER_CONJUNTO = /^(?:Conjunto|Set with)\b/;
 
+/* Grupo de slot de cada seção (filtro selecionável por slot). */
+const RE_BOOSTER_GRUPO_SLOT = {
+    capa: "capa",
+    topo1: "topo",
+    topo2: "topo",
+    meio1: "meio",
+    meio2: "meio",
+    baixo1: "baixo",
+    baixo2: "baixo",
+    premium: "premium",
+    armas2: "armas",
+    armas3: "armas",
+};
+
+/* Família da pedra para o filtro por classe: tira o slot entre parênteses
+   (pt e EN) e a versão ("II", número) — "Paladino II (Meio)" e
+   "Paladino (Meio)" filtram juntas como "Paladino". */
+function boosterFamilia(nome) {
+    return String(nome || "")
+        .replace(/\s*\((?:Capa|Topo|Meio|Baixo|Dual|Upper|Middle|Lower|Garment)\)$/i, "")
+        .replace(/\s+(?:II|\d+)$/, "")
+        .trim();
+}
+
 function boosterEfeitoBullets(efeito) {
     const frases = [];
     for (const f of efeito.split(/(?<=[.!?])\s+/)) {
@@ -36,7 +60,7 @@ function boosterEfeitoBullets(efeito) {
 function boosterLinha(p) {
     const busca = `${p.nome} ${p.pedra || ""} ${p.efeito}`.replace(/[{}\[\]]/g, "").toLocaleLowerCase();
     return (
-        `<tr data-booster-row data-search="${esc(busca)}">` +
+        `<tr data-booster-row data-classe="${esc(boosterFamilia(p.nome))}" data-search="${esc(busca)}">` +
         `<td>${itemLink(p.nome)}</td>` +
         `<td>${p.pedra ? itemLinkById(p.pedraId, p.pedra) : "—"}</td>` +
         `<td><ul class="obs-list">${boosterEfeitoBullets(p.efeito)
@@ -47,7 +71,7 @@ function boosterLinha(p) {
 
 function boosterSecao(secao) {
     return (
-        `<section data-booster-secao>` +
+        `<section data-booster-secao data-slot-grupo="${RE_BOOSTER_GRUPO_SLOT[secao.id] || ""}">` +
         secH(esc(secao.titulo), esc(secao.subtitulo || "")) +
         tbl(
             ths([t("booster.colPedra"), t("booster.colPedraFisica"), t("booster.colEfeito")]),
@@ -58,11 +82,34 @@ function boosterSecao(secao) {
     );
 }
 
+/* Opções dos selects de filtro: classes derivadas das pedras do catálogo e
+   slots presentes nas seções. */
+function boosterOpcoesClasse(secoes) {
+    const familias = new Set(secoes.flatMap((s) => (s.pedras || []).map((p) => boosterFamilia(p.nome))));
+    return [...familias].sort((a, b) => a.localeCompare(b, localeAtual()));
+}
+
+function boosterOpcoesSlot(secoes) {
+    return [...new Set(secoes.map((s) => RE_BOOSTER_GRUPO_SLOT[s.id]).filter(Boolean))];
+}
+
+function boosterSelect(id, rotulo, opcoes, rotuloTodas) {
+    /* opcoes: pares [valor, rótulo] — o valor é a chave usada pelo filtro. */
+    return (
+        `<select id="${id}" aria-label="${esc(rotulo)}">` +
+        `<option value="">${esc(rotuloTodas)}</option>` +
+        opcoes.map(([v, rotuloOpcao]) => `<option value="${esc(v)}">${esc(rotuloOpcao)}</option>`).join("") +
+        `</select>`
+    );
+}
+
 function boosterView() {
     const dados = db.booster || {};
     const secoes = dados.secoes || [];
     const totalPedras = secoes.reduce((n, s) => n + (s.pedras || []).length, 0);
     const notas = (dados.notas || []).map((n) => `<p>${richText(n)}</p>`).join("");
+    const rotuloClasse = t("booster.filtroClasse"),
+        rotuloSlot = t("booster.filtroSlot");
     return (
         `<div class="page-head"><div><div class="eyebrow">${esc(t("booster.eyebrow"))}</div>` +
         `<h1 class="page-title">${esc(t("booster.h"))}</h1>` +
@@ -70,7 +117,20 @@ function boosterView() {
         `</div><span class="count-pill">${tf("booster.countPill", { n: totalPedras })}</span></div>` +
         `<div class="panel-note lg">${notas}</div>` +
         `${avisoSeFalha("booster")}` +
-        `<div class="toolbar"><input id="boosterFiltro" type="search" placeholder="${esc(t("booster.filtro"))}" aria-label="${esc(t("booster.filtroAria"))}"></div>` +
+        `<div class="toolbar">` +
+        boosterSelect(
+            "boosterFiltroClasse",
+            rotuloClasse,
+            boosterOpcoesClasse(secoes).map((c) => [c, c]),
+            t("booster.filtroTodasClasse")
+        ) +
+        boosterSelect(
+            "boosterFiltroSlot",
+            rotuloSlot,
+            boosterOpcoesSlot(secoes).map((g) => [g, t(`booster.slot.${g}`)]),
+            t("booster.filtroTodosSlot")
+        ) +
+        `</div>` +
         secoes.map(boosterSecao).join("") +
         `<p id="boosterVazio" class="panel-note" hidden>${esc(t("tabelas.vazio"))}</p>`
     );

@@ -284,8 +284,9 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   card 310xxx/29157 e a pedra física 1000xxx/100037x/25061/100052x/25173 ficou anotada — nenhuma pedra nova foi
   adicionada. O cruzamento Propriedade/Corpo/Alcance da premium foi corrigido por esse mapeamento (os ids
   310325-330 estavam trocados entre as famílias); o arquivo do dono grafa "Arcobispo II" — o catálogo mantém
-  "Arcebispo II" (typo no material). Divergência conhecida: o arquivo do dono registra 180x de Moeda de Apoio no
-  slot 3 das armas de apoio (LATAM), a página mantém 80x/180x conforme verificação in-game anterior do dono.
+  "Arcebispo II" (typo no material). Divergência conhecida: o arquivo do dono registra 180x de Moeda de Apoio
+  para os DOIS slots das armas de apoio (LATAM), a página mantém 80x/180x conforme verificação in-game anterior
+  do dono.
   Os caixotes de pedras da página antiga foram removidos: não constavam no material do dono.
 - Estrutura do JSON (livre, sem schema no `validar_dados.mjs`): `notas[]`,
   `secoes[] {id,titulo,subtitulo,pedras[] {nome,id,pedra?,pedraId?,efeito}}`. `id` é o ID principal
@@ -294,10 +295,12 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   ignorados) e usam `richText`: `[Skill]` fica em texto plano, `{{Nome}}` vira link do DP. **Diretriz do dono:
   fontes NUNCA na página — só na aba Fontes & referências** (a seção `fontes[]` e o bloco de fontes de
   `js/livros.js` que ainda existirem devem migrar para a aba).
-- Seções: capa 30, topo1/topo2/meio1/meio2/baixo1/baixo2 (15/14 cada — classe I e II), premium 23 (todas as
-  genéricas — variável, fixa, Mortal 1-4, propriedade, corpo, alcance — mais as 5 Duals, sem legendas de
-  família kRO, que o dono não pediu) e armas3/armas4 (armas de apoio, obtidas na Lenore do Sino por
-  80x/180x {{Moeda de Apoio}}). Genéricas só na premium; EXP ficou fora do catálogo.
+- Seções: capa 30, topo1/topo2/meio1/meio2/baixo1/baixo2 (15/14 cada — título só "Topo I"/"Topo II" etc.,
+  sem "classes 3rd"/"transcendentais"; classe I/II fica nos subtítulos), premium 23 (genéricas agrupadas por
+  família na ordem Mortal 1-4, Variável -3%, Fixa 1, Variável -10%, Propriedade, Corpo a Corpo, Alcance e as
+  5 Duals por fim, sem legendas de família kRO, que o dono não pediu) e armas2/armas3 (armas de apoio, obtidas
+  na Lenore do Sino por 80x/180x {{Moeda de Apoio}} — os slots são 2 e 3, não 3 e 4, conforme o dono).
+  Genéricas só na premium; EXP ficou fora do catálogo.
 - Particularidades confirmadas no DP: 29156/29158 ("Variável -3%" Topo/Baixo) descobertos na faixa 29000-29169
   pelos conjuntos com a touca #300713 (29157/Meio não existe); 29359 tem nome iRO duplicado do 25304
   ("Critical Stone (Upper)") — o catálogo funde os dois no card 29359 e o EN usa o título "Fatal (Upper)";
@@ -315,9 +318,12 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
 - `js/booster.js` (`boosterSecao`) renderiza 3 colunas: item do ID principal (`itemLink`), pedra física
   (`itemLinkById(p.pedraId, p.pedra)` ou "—") e efeito em **bullets** (`boosterEfeitoBullets` quebra o texto em
   frases — "Conjunto/Set" abre item, continuação de conjunto entra no item dele, abreviações máx./nv./Lv. não
-  fecham frase — e cada frase vira `<li>` com `richText`). A página tem **filtro** (`#boosterFiltro`, padrão do
-  `recipeSearch` em `js/telas.js`): esconde linhas por `data-search` (nome + pedra + efeito) e seções sem linhas
-  visíveis, com estado vazio (`#boosterVazio`). `itemIconById`/`itemLinkById` (`js/base.js`)
+  fecham frase — e cada frase vira `<li>` com `richText`). A página tem **dois filtros selecionáveis**
+  (`#boosterFiltroClasse` e `#boosterFiltroSlot` em `.toolbar`): classe deriva das famílias das pedras
+  (`boosterFamilia` tira o slot entre parênteses e a versão "II"/número — "Paladino II (Meio)" e
+  "Paladino (Meio)" filtram juntas) via `data-classe` na linha; slot usa grupos de seção
+  (`data-slot-grupo`: capa/topo/meio/baixo/premium/armas) comparado em `filtrarBooster` (`js/telas.js`),
+  que esconde linhas fora do recorte e seções sem linhas visíveis, com estado vazio (`#boosterVazio`). `itemIconById`/`itemLinkById` (`js/base.js`)
   criam link/ícone por ID explícito, **bypassando a whitelist**: nomes de pedra colidem com cards no EN
   (ex. "Champion Stone (Upper)" é pedra 25409 e card 29423). Rótulos em `js/i18n.js`: `booster.colPedra`
   ("Card/Pedra" / "Card/Stone") e `booster.colPedraFisica` ("Pedra física" / "Physical stone").

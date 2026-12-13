@@ -5,7 +5,7 @@
         "Cada entrada usa como identificador principal o card que o Enchanter exibe (quando existe); a pedra física correspondente fica anotada na coluna ao lado. As pedras de EXP não estão nos pools do Enchanter do evento e ficam de fora do catálogo.",
         "As pedras genéricas (Mortal, Variável, Propriedade, Corpo, Alcance, Fixa e as Dual) só encantam visuais na versão PREMIUM; as pedras de classe (I e II) encantam visuais na versão normal.",
         "Lojas do evento: a loja da {{Moeda de Apoio}} vende o Booster Costume Enchanter (10), o Booster Refiner +13 (15), a Souvenir Box (150 — gera a versão NORMAL do visual) e a Premium Souvenir Box (300 — versão PREMIUM); a loja de missão troca recompensas pela {{[Apoio] Certificado de Missão}}.",
-        "As Armas de Apoio são encantadas à parte, pela Lenore do Sino: o 1º encantamento custa 80x {{Moeda de Apoio}} (slot 3) e o 2º, 180x (slot 4)."
+        "As Armas de Apoio são encantadas à parte, pela Lenore do Sino: o 1º encantamento custa 80x {{Moeda de Apoio}} (slot 2) e o 2º, 180x (slot 3)."
     ],
     "secoes": [
         {
@@ -227,8 +227,8 @@
         },
         {
             "id": "topo1",
-            "titulo": "Topo I — classes transcendentais",
-            "subtitulo": "15 pedras: classes transcendentais + Ninja, Justiceiro e Invocador.",
+            "titulo": "Topo I",
+            "subtitulo": "15 pedras de classe I, incluindo Ninja, Justiceiro e Invocador.",
             "pedras": [
                 {
                     "nome": "Mestre (Topo)",
@@ -339,8 +339,8 @@
         },
         {
             "id": "topo2",
-            "titulo": "Topo II — classes 3rd",
-            "subtitulo": "14 pedras, incluindo as de versão I de Espiritualista e Mestre Taekwon (não existem II delas).",
+            "titulo": "Topo II",
+            "subtitulo": "14 pedras de classe II, incluindo Espiritualista e Mestre Taekwon (só existe a versão I delas).",
             "pedras": [
                 {
                     "nome": "Mestre II (Topo)",
@@ -444,8 +444,8 @@
         },
         {
             "id": "meio1",
-            "titulo": "Meio I — classes transcendentais",
-            "subtitulo": "15 pedras: classes transcendentais + Ninja, Justiceiro e Invocador.",
+            "titulo": "Meio I",
+            "subtitulo": "15 pedras de classe I, incluindo Ninja, Justiceiro e Invocador.",
             "pedras": [
                 {
                     "nome": "Mestre (Meio)",
@@ -556,8 +556,8 @@
         },
         {
             "id": "meio2",
-            "titulo": "Meio II — classes 3rd",
-            "subtitulo": "14 pedras, incluindo as de versão I de Espiritualista e Mestre Taekwon (não existem II delas).",
+            "titulo": "Meio II",
+            "subtitulo": "14 pedras de classe II, incluindo Espiritualista e Mestre Taekwon (só existe a versão I delas).",
             "pedras": [
                 {
                     "nome": "Mestre II (Meio)",
@@ -661,8 +661,8 @@
         },
         {
             "id": "baixo1",
-            "titulo": "Baixo I — classes transcendentais",
-            "subtitulo": "15 pedras: classes transcendentais + Ninja, Justiceiro e Invocador.",
+            "titulo": "Baixo I",
+            "subtitulo": "15 pedras de classe I, incluindo Ninja, Justiceiro e Invocador.",
             "pedras": [
                 {
                     "nome": "Mestre (Baixo)",
@@ -773,8 +773,8 @@
         },
         {
             "id": "baixo2",
-            "titulo": "Baixo II — classes 3rd",
-            "subtitulo": "14 pedras, incluindo as de versão I de Espiritualista e Mestre Taekwon (não existem II delas).",
+            "titulo": "Baixo II",
+            "subtitulo": "14 pedras de classe II, incluindo Espiritualista e Mestre Taekwon (só existe a versão I delas).",
             "pedras": [
                 {
                     "nome": "Mestre II (Baixo)",
@@ -882,6 +882,34 @@
             "subtitulo": "Só encantam visuais na versão PREMIUM (Premium Souvenir Box). As Dual entram no slot premium da Mochila Estudantil e das toucas, via Encantador de Visual Premium (exige o ticket premium).",
             "pedras": [
                 {
+                    "nome": "Mortal 1",
+                    "id": 29047,
+                    "pedra": "Pedra de Mortal 1 (Meio)",
+                    "pedraId": 25060,
+                    "efeito": "Dano crítico +3%."
+                },
+                {
+                    "nome": "Mortal 2",
+                    "id": 29359,
+                    "pedra": "Pedra de Mortal 2 (Topo)",
+                    "pedraId": 25304,
+                    "efeito": "Dano crítico +3%. Conjunto {{Mortal 3}} + {{Mortal 4}}: Dano crítico +6% adicional."
+                },
+                {
+                    "nome": "Mortal 3",
+                    "id": 29360,
+                    "pedra": "Pedra de Mortal 3 (Baixo)",
+                    "pedraId": 25305,
+                    "efeito": "Dano crítico +3%."
+                },
+                {
+                    "nome": "Mortal 4",
+                    "id": 29361,
+                    "pedra": "Pedra de Mortal 4 (Capa)",
+                    "pedraId": 25303,
+                    "efeito": "Dano crítico +20%. Conjunto {{Mortal 1}} + {{Mortal 2}} + {{Mortal 3}}: CRÍT +10."
+                },
+                {
                     "nome": "Variável -3% (Topo)",
                     "id": 29156,
                     "pedra": "Pedra de Variável -3% (Topo)",
@@ -903,25 +931,18 @@
                     "efeito": "Conjuração variável -3%."
                 },
                 {
-                    "nome": "Mortal 1",
-                    "id": 29047,
-                    "pedra": "Pedra de Mortal 1 (Meio)",
-                    "pedraId": 25060,
-                    "efeito": "Dano crítico +3%."
+                    "nome": "Fixa 1",
+                    "id": 29056,
+                    "efeito": "Conjuração fixa -0,5 segundos.",
+                    "pedra": "Pedra de Fixa -0,5 (Capa)",
+                    "pedraId": 25067
                 },
                 {
-                    "nome": "Mortal 2",
-                    "id": 29359,
-                    "pedra": "Pedra de Mortal 2 (Topo)",
-                    "pedraId": 25304,
-                    "efeito": "Dano crítico +3%. Conjunto {{Mortal 3}} + {{Mortal 4}}: Dano crítico +6% adicional."
-                },
-                {
-                    "nome": "Mortal 3",
-                    "id": 29360,
-                    "pedra": "Pedra de Mortal 3 (Baixo)",
-                    "pedraId": 25305,
-                    "efeito": "Dano crítico +3%."
+                    "nome": "Variável -10% (Capa)",
+                    "id": 29358,
+                    "pedra": "Pedra de Variável -10% (Capa)",
+                    "pedraId": 25306,
+                    "efeito": "Conjuração variável -10%. Conjunto {{Variável -3% (Topo)}} + {{Variável -3% (Meio)}} + {{Variável -3% (Baixo)}}: Conjuração variável -5% adicional."
                 },
                 {
                     "nome": "Propriedade (Topo)",
@@ -987,27 +1008,6 @@
                     "pedra": "Pedra de Alcance (Baixo)"
                 },
                 {
-                    "nome": "Fixa 1",
-                    "id": 29056,
-                    "efeito": "Conjuração fixa -0,5 segundos.",
-                    "pedra": "Pedra de Fixa -0,5 (Capa)",
-                    "pedraId": 25067
-                },
-                {
-                    "nome": "Variável -10% (Capa)",
-                    "id": 29358,
-                    "pedra": "Pedra de Variável -10% (Capa)",
-                    "pedraId": 25306,
-                    "efeito": "Conjuração variável -10%. Conjunto {{Variável -3% (Topo)}} + {{Variável -3% (Meio)}} + {{Variável -3% (Baixo)}}: Conjuração variável -5% adicional."
-                },
-                {
-                    "nome": "Mortal 4",
-                    "id": 29361,
-                    "pedra": "Pedra de Mortal 4 (Capa)",
-                    "pedraId": 25303,
-                    "efeito": "Dano crítico +20%. Conjunto {{Mortal 1}} + {{Mortal 2}} + {{Mortal 3}}: CRÍT +10."
-                },
-                {
                     "nome": "Alcance (Dual)",
                     "id": 310660,
                     "efeito": "Dano físico à distância +4%. Conjunto {{Alcance (Topo)}}: Dano físico à distância +2% adicional. Conjunto {{Alcance (Meio)}}: +2% adicional. Conjunto {{Alcance (Baixo)}}: +2% adicional.",
@@ -1022,11 +1022,11 @@
                     "pedra": "Pedra de Corpo a Corpo (Dual)"
                 },
                 {
-                    "nome": "Absorção de SP (Dual)",
-                    "id": 310663,
-                    "efeito": "1% de chance de converter 1% do dano físico causado em SP.",
-                    "pedraId": 1000525,
-                    "pedra": "Pedra de Absorção de SP (Dual)"
+                    "nome": "Propriedade (Dual)",
+                    "id": 310667,
+                    "efeito": "Dano mágico de todas as propriedades +4%. Conjunto {{Propriedade (Topo)}}: Dano mágico de todas as propriedades +2% adicional. Conjunto {{Propriedade (Meio)}}: +2% adicional. Conjunto {{Propriedade (Baixo)}}: +2% adicional.",
+                    "pedraId": 1000527,
+                    "pedra": "Pedra de Propriedade (Dual)"
                 },
                 {
                     "nome": "Absorção de HP (Dual)",
@@ -1036,17 +1036,17 @@
                     "pedra": "Pedra de Absorção de HP (Dual)"
                 },
                 {
-                    "nome": "Propriedade (Dual)",
-                    "id": 310667,
-                    "efeito": "Dano mágico de todas as propriedades +4%. Conjunto {{Propriedade (Topo)}}: Dano mágico de todas as propriedades +2% adicional. Conjunto {{Propriedade (Meio)}}: +2% adicional. Conjunto {{Propriedade (Baixo)}}: +2% adicional.",
-                    "pedraId": 1000527,
-                    "pedra": "Pedra de Propriedade (Dual)"
+                    "nome": "Absorção de SP (Dual)",
+                    "id": 310663,
+                    "efeito": "1% de chance de converter 1% do dano físico causado em SP.",
+                    "pedraId": 1000525,
+                    "pedra": "Pedra de Absorção de SP (Dual)"
                 }
             ]
         },
         {
-            "id": "armas3",
-            "titulo": "Armas de Apoio — Slot 3",
+            "id": "armas2",
+            "titulo": "Armas de Apoio — Slot 2",
             "subtitulo": "1º encantamento das Armas de Apoio: 80x {{Moeda de Apoio}} por pedra, com a Lenore do Sino.",
             "pedras": [
                 {
@@ -1067,8 +1067,8 @@
             ]
         },
         {
-            "id": "armas4",
-            "titulo": "Armas de Apoio — Slot 4",
+            "id": "armas3",
+            "titulo": "Armas de Apoio — Slot 3",
             "subtitulo": "2º encantamento das Armas de Apoio: 180x {{Moeda de Apoio}} por pedra, com a Lenore do Sino.",
             "pedras": [
                 {
