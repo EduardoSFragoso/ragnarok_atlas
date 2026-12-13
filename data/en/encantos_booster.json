@@ -1117,12 +1117,12 @@
                 {
                     "nome": "Souvenir Box",
                     "custo": "150",
-                    "detalhe": "Gives one of these costumes: {{Booster Mask A-type}}, {{Booster Mask B-type}} or {{Booster Mask C-type}}."
+                    "detalhe": "Gives one of these costumes (Middle): {{Booster Mask A-type}}, {{Booster Mask B-type}} or {{Booster Mask C-type}}."
                 },
                 {
                     "nome": "Premium Souvenir Box",
                     "custo": "300",
-                    "detalhe": "Gives one of these costumes (Garment): {{Booster Scarf A-type}}, {{Booster Scarf B-type}} or {{Booster Scarf C-type}}."
+                    "detalhe": "Gives one of these costumes (Lower): {{Booster Scarf A-type}}, {{Booster Scarf B-type}} or {{Booster Scarf C-type}}."
                 }
             ]
         },

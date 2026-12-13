@@ -331,8 +331,9 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   Hammer, "Costume | Aura of Light and Darkness" 20). Itens das lojas são
   texto plano (sem link DP: sem IDs confirmados, exceto os visuais citados nos detalhes). As duas caixas
   de visual NÃO são exclusivas premium e entregam visuais
-  diferentes (slots diferentes): a Souvenir Box entrega Booster Mask A/B/C-type (410018-20) e a Premium
-  Souvenir Box (P. Memento Box, 101457) entrega Booster Scarf A/B/C-type (420153-55, Capa) — conforme prints
+  diferentes (slots confirmados pelo dono: máscara é Meio, cachecol é Baixo): a Souvenir Box entrega
+  Booster Mask A/B/C-type (410018-20, Meio) e a Premium
+  Souvenir Box (P. Memento Box, 101457) entrega Booster Scarf A/B/C-type (420153-55, Baixo) — conforme prints
   do dono. A página se chama **Evento Booster** (nav, migalha, card do início e h1;
   EN "Booster Event") e a nota inicial não cita mais fontes — a atribuição (RagnaPlace LATAM, iRO/DP,
   verificação in-game) fica só na aba Fontes & referências (`fontes.eventos.*` em `js/i18n.js`).
