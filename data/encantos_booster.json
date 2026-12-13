@@ -928,18 +928,18 @@
                     "efeito": "Conjuração variável -3%."
                 },
                 {
-                    "nome": "Fixa 1",
-                    "id": 29056,
-                    "efeito": "Conjuração fixa -0,5 segundos.",
-                    "pedra": "Pedra de Fixa -0,5 (Capa)",
-                    "pedraId": 25067
-                },
-                {
                     "nome": "Variável -10% (Capa)",
                     "id": 29358,
                     "pedra": "Pedra de Variável -10% (Capa)",
                     "pedraId": 25306,
                     "efeito": "Conjuração variável -10%. Conjunto {{Variável -3% (Topo)}} + {{Variável -3% (Meio)}} + {{Variável -3% (Baixo)}}: Conjuração variável -5% adicional."
+                },
+                {
+                    "nome": "Fixa 1",
+                    "id": 29056,
+                    "efeito": "Conjuração fixa -0,5 segundos.",
+                    "pedra": "Pedra de Fixa -0,5 (Capa)",
+                    "pedraId": 25067
                 },
                 {
                     "nome": "Propriedade (Topo)",
@@ -1105,12 +1105,12 @@
         {
             "loja": "Souvenir Box",
             "custo": "150x {{Moeda de Apoio}}",
-            "detalhe": "Gera a versão NORMAL do visual."
+            "detalhe": "Entrega um destes visuais: {{Booster Mask A-type}}, {{Booster Mask B-type}} ou {{Booster Mask C-type}}."
         },
         {
             "loja": "Premium Souvenir Box",
             "custo": "300x {{Moeda de Apoio}}",
-            "detalhe": "Gera a versão PREMIUM do visual."
+            "detalhe": "Entrega um destes visuais (Capa): {{Booster Scarf A-type}}, {{Booster Scarf B-type}} ou {{Booster Scarf C-type}}."
         },
         {
             "loja": "Loja de missão",

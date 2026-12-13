@@ -82,10 +82,15 @@ function boosterSecao(secao) {
     );
 }
 
-/* Opções dos selects de filtro: classes derivadas das pedras do catálogo e
-   slots presentes nas seções. */
+/* Opções dos selects de filtro: classes derivadas APENAS das pedras de
+   classe (capa/topo/meio/baixo — uma opção por classe, juntando as versões
+   I/II); slots presentes nas seções. */
 function boosterOpcoesClasse(secoes) {
-    const familias = new Set(secoes.flatMap((s) => (s.pedras || []).map((p) => boosterFamilia(p.nome))));
+    const familias = new Set(
+        secoes
+            .filter((s) => ["capa", "topo", "meio", "baixo"].includes(RE_BOOSTER_GRUPO_SLOT[s.id]))
+            .flatMap((s) => (s.pedras || []).map((p) => boosterFamilia(p.nome)))
+    );
     return [...familias].sort((a, b) => a.localeCompare(b, localeAtual()));
 }
 

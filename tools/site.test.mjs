@@ -356,6 +356,12 @@ describe("página Evento Booster (js/booster.js)", () => {
         const selClasse = doc.querySelector("#boosterFiltroClasse");
         const selSlot = doc.querySelector("#boosterFiltroSlot");
         assert.ok(selClasse && selSlot);
+        /* O filtro de classe lista só classes de personagem (uma por classe,
+           sem pedras genéricas nem armas de apoio). */
+        const opcoesClasse = [...selClasse.options].map((o) => o.value);
+        assert.ok(opcoesClasse.includes("Paladino"));
+        assert.ok(!opcoesClasse.includes("Mortal"));
+        assert.ok(!opcoesClasse.includes("Pedra do Guerreiro"));
         const linhas = () => [...doc.querySelectorAll("[data-booster-row]")];
         const visiveis = () => linhas().filter((r) => !r.hidden).length;
         assert.equal(visiveis(), linhas().length);

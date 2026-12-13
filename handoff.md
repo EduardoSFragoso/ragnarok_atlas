@@ -317,7 +317,10 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   Souvenir = loja normal, Premium = loja premium, Refiner = pedra +13. As lojas e os equipamentos encantáveis
   (Mochila Estudantil, toucas, Armas de Apoio) ficam em **tabelas lado a lado** no topo da página
   (`boosterPaineis`, dados em `lojas[]` e `equipamentos[]`, layout `.booster-paineis` em `styles.css`),
-  substituindo as notas corridas. A página se chama **Evento Booster** (nav, migalha, card do início e h1;
+  substituindo as notas corridas. As duas caixas de visual NÃO são exclusivas premium e entregam visuais
+  diferentes (slots diferentes): a Souvenir Box entrega Booster Mask A/B/C-type (410018-20) e a Premium
+  Souvenir Box (P. Memento Box, 101457) entrega Booster Scarf A/B/C-type (420153-55, Capa) — conforme prints
+  do dono. A página se chama **Evento Booster** (nav, migalha, card do início e h1;
   EN "Booster Event") e a nota inicial não cita mais fontes — a atribuição (RagnaPlace LATAM, iRO/DP,
   verificação in-game) fica só na aba Fontes & referências (`fontes.eventos.*` em `js/i18n.js`).
 - `js/booster.js` (`boosterSecao`) renderiza 3 colunas: item do ID principal (`itemLink`), pedra física
@@ -326,7 +329,8 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   fecham frase — e cada frase vira `<li>` com `richText`). A página tem **dois filtros selecionáveis**
   (`#boosterFiltroClasse` e `#boosterFiltroSlot` em `.toolbar`): classe deriva das famílias das pedras
   (`boosterFamilia` tira o slot entre parênteses e a versão "II"/número — "Paladino II (Meio)" e
-  "Paladino (Meio)" filtram juntas) via `data-classe` na linha; slot usa grupos de seção
+  "Paladino (Meio)" filtram juntas) via `data-classe` na linha; o dropdown lista SÓ classes de personagem
+  (derivadas das seções capa/topo/meio/baixo — uma opção por classe, sem pedras genéricas nem armas de apoio); slot usa grupos de seção
   (`data-slot-grupo`: capa/topo/meio/baixo/premium/armas) comparado em `filtrarBooster` (`js/telas.js`),
   que esconde linhas fora do recorte e seções sem linhas visíveis, com estado vazio (`#boosterVazio`). `itemIconById`/`itemLinkById` (`js/base.js`)
   criam link/ícone por ID explícito, **bypassando a whitelist**: nomes de pedra colidem com cards no EN
