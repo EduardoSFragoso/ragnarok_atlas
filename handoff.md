@@ -297,8 +297,11 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   `js/livros.js` que ainda existirem devem migrar para a aba).
 - Seções: capa 30, topo1/topo2/meio1/meio2/baixo1/baixo2 (15/14 cada — título só "Topo I"/"Topo II" etc.,
   sem "classes 3rd"/"transcendentais"; classe I/II fica nos subtítulos), premium 23 (genéricas agrupadas por
-  família na ordem Mortal 1-4, Variável -3%, Fixa 1, Variável -10%, Propriedade, Corpo a Corpo, Alcance e as
-  5 Duals por fim, sem legendas de família kRO, que o dono não pediu) e armas2/armas3 (armas de apoio, obtidas
+  família na ordem Mortal 1-4, Variável -3% Topo/Meio/Baixo, Variável -10% Capa, Fixa 1, Propriedade
+  T/M/B + Propriedade (Dual), Corpo a Corpo T/M/B + Corpo a Corpo (Dual), Alcance T/M/B + Alcance (Dual) e
+  Absorção de HP/SP (Dual) — **cada Dual vem logo depois da sua família, porque são conjunto**, ordem
+  garantida por teste em `tools/site.test.mjs`, sem legendas de família kRO, que o dono não pediu) e
+  armas2/armas3 (armas de apoio, obtidas
   na Lenore do Sino por 80x/180x {{Moeda de Apoio}} — os slots são 2 e 3, não 3 e 4, conforme o dono).
   Genéricas só na premium; EXP ficou fora do catálogo.
 - Particularidades confirmadas no DP: 29156/29158 ("Variável -3%" Topo/Baixo) descobertos na faixa 29000-29169
@@ -315,9 +318,18 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   "Champion Stone (Upper)" vs "Biochemist Stone(Upper)").
 - Notas da capa citam as lojas: {{Moeda de Apoio}} (1000254) e {{[Apoio] Certificado de Missão}} (1000984);
   Souvenir = loja normal, Premium = loja premium, Refiner = pedra +13. As lojas e os equipamentos encantáveis
-  (Mochila Estudantil, toucas, Armas de Apoio) ficam em **tabelas lado a lado** no topo da página
-  (`boosterPaineis`, dados em `lojas[]` e `equipamentos[]`, layout `.booster-paineis` em `styles.css`),
-  substituindo as notas corridas. As duas caixas de visual NÃO são exclusivas premium e entregam visuais
+  (Mochila Estudantil, toucas, Armas de Apoio) ficam em **painéis lado a lado** no topo da página
+  (`boosterPaineis`, layout `.booster-paineis` em `styles.css`), substituindo as notas corridas. `lojas[]`
+  mudou de estrutura (flat → uma entrada por loja): `[{nome, moeda?, itens[] {nome,custo,detalhe?}}]` —
+  **duas lojas** do print do dono, cada uma com sub-tabela própria (h3 + linha de moeda + tabela
+  Item/Custo/Detalhe, cabeçalho `comum.item`): "Loja de moeda" (custos em {{Moeda de Apoio}}:
+  Selectable Metallic Weapon 5, Booster Weapon Exchange 5, Booster Refiner +13 15, Booster Costume
+  Enchanter 10, Souvenir Box 150, Premium Souvenir Box 300) e "Loja de missão" (custos 1/7/7/20 em moeda
+  própria das missões, **nome não confirmado** — só números; Selectable Resources 1 com [Choose One] de
+  Episode Coins e Nv. 200, Box of 3 Blacksmith Blessings 7, Shadow Hammer Box 7 com 3x Shadow Refine
+  Hammer, "Costume | Aura of Light and Darkn…" 20 — nome truncado no print do dono). Itens das lojas são
+  texto plano (sem link DP: sem IDs confirmados, exceto os visuais citados nos detalhes). As duas caixas
+  de visual NÃO são exclusivas premium e entregam visuais
   diferentes (slots diferentes): a Souvenir Box entrega Booster Mask A/B/C-type (410018-20) e a Premium
   Souvenir Box (P. Memento Box, 101457) entrega Booster Scarf A/B/C-type (420153-55, Capa) — conforme prints
   do dono. A página se chama **Evento Booster** (nav, migalha, card do início e h1;
