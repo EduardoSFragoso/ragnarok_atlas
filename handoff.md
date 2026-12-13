@@ -288,9 +288,10 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   ignorados) e usam `richText`: `[Skill]` fica em texto plano, `{{Nome}}` vira link do DP. **Diretriz do dono:
   fontes NUNCA na página — só na aba Fontes & referências** (a seção `fontes[]` e o bloco de fontes de
   `js/livros.js` que ainda existirem devem migrar para a aba).
-- Seções: capa 33, topo1/topo2/meio1/meio2/baixo1/baixo2 (15/14 cada — classe I e II), variavel 3, critico 3,
-  propriedade 3, corpo 3, alcance 3, premium 5 (Duals) e armas3/armas4 (armas de apoio, obtidas na Lenore do
-  Sino por 80x/180x {{Moeda de Apoio}}). Genéricas só na premium; EXP ficou fora do catálogo.
+- Seções: capa 30, topo1/topo2/meio1/meio2/baixo1/baixo2 (15/14 cada — classe I e II), premium 23 (todas as
+  genéricas — variável, fixa, Mortal 1-4, propriedade, corpo, alcance — mais as 5 Duals, sem legendas de
+  família kRO, que o dono não pediu) e armas3/armas4 (armas de apoio, obtidas na Lenore do Sino por
+  80x/180x {{Moeda de Apoio}}). Genéricas só na premium; EXP ficou fora do catálogo.
 - Particularidades confirmadas no DP: 29156/29158 ("Variável -3%" Topo/Baixo) descobertos na faixa 29000-29169
   pelos conjuntos com a touca #300713 (29157/Meio não existe); 29359 tem nome iRO duplicado do 25304
   ("Critical Stone (Upper)") — o catálogo funde os dois no card 29359 e o EN usa o título "Fatal (Upper)";

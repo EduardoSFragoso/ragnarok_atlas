@@ -11,7 +11,7 @@
         {
             "id": "capa",
             "titulo": "Capa (Mochila Estudantil)",
-            "subtitulo": "Slot 4 da Mochila Estudantil: 12 pedras de classe I, 4 de classes estendidas, 14 de classe II e 3 genéricas.",
+            "subtitulo": "Slot 4 da Mochila Estudantil: 12 pedras de classe I, 4 de classes estendidas e 14 de classe II.",
             "pedras": [
                 {
                     "nome": "Shura (Capa)",
@@ -204,27 +204,6 @@
                     "pedra": "Pedra de Mestre Estelar (Capa)",
                     "pedraId": 25849,
                     "efeito": "Dano de [Chuva Estelar], [Explosão Solar] e [Chute Lunar] +20%. Conjunto {{Mestre Taekwon (Topo)}}: [Explosão Solar] +15% adicional. Conjunto {{Mestre Taekwon (Meio)}}: [Chuva Estelar] +15% adicional. Conjunto {{Mestre Taekwon (Baixo)}}: 1% de chance de converter 1% do dano físico em SP."
-                },
-                {
-                    "nome": "Fixa 1",
-                    "id": 29056,
-                    "efeito": "Conjuração fixa -0,5 segundos.",
-                    "pedra": "Pedra de Fixa -0,5 (Capa)",
-                    "pedraId": 25067
-                },
-                {
-                    "nome": "Variável -10% (Capa)",
-                    "id": 29358,
-                    "pedra": "Pedra de Variável -10% (Capa)",
-                    "pedraId": 25306,
-                    "efeito": "Conjuração variável -10%. Conjunto {{Variável -3% (Topo)}} + {{Pedra de Variável -3% (Meio)}} + {{Variável -3% (Baixo)}}: Conjuração variável -5% adicional."
-                },
-                {
-                    "nome": "Mortal 4",
-                    "id": 29361,
-                    "pedra": "Pedra de Mortal 4 (Capa)",
-                    "pedraId": 25303,
-                    "efeito": "Dano crítico +20%. Conjunto {{Mortal 1}} + {{Mortal 2}} + {{Mortal 3}}: CRÍT +10."
                 }
             ]
         },
@@ -826,9 +805,9 @@
             ]
         },
         {
-            "id": "variavel",
-            "titulo": "Genéricas — Conjuração variável",
-            "subtitulo": "Família kRO 변동캐스팅 스톤 (CastingStone_*).",
+            "id": "premium",
+            "titulo": "Premium — genéricas e Dual",
+            "subtitulo": "Só encantam visuais na versão PREMIUM (Premium Souvenir Box). As Dual entram no slot premium da Mochila Estudantil e das toucas, via Encantador de Visual Premium (exige o ticket premium).",
             "pedras": [
                 {
                     "nome": "Variável -3% (Topo)",
@@ -848,14 +827,7 @@
                     "pedra": "Pedra de Variável -3% (Baixo)",
                     "pedraId": 25174,
                     "efeito": "Conjuração variável -3%."
-                }
-            ]
-        },
-        {
-            "id": "critico",
-            "titulo": "Genéricas — Crítico",
-            "subtitulo": "Família kRO 크리티컬 스톤 (Critical_Stone_* / Fatal_*).",
-            "pedras": [
+                },
                 {
                     "nome": "Mortal 1",
                     "id": 29047,
@@ -876,14 +848,7 @@
                     "pedra": "Pedra de Mortal 3 (Baixo)",
                     "pedraId": 25305,
                     "efeito": "Dano crítico +3%."
-                }
-            ]
-        },
-        {
-            "id": "propriedade",
-            "titulo": "Genéricas — Propriedade",
-            "subtitulo": "Família kRO 마법력 스톤 (Magic_Stone_*); no LATAM, \"Propriedade\".",
-            "pedras": [
+                },
                 {
                     "nome": "Pedra de Propriedade (Topo)",
                     "id": 310325,
@@ -898,14 +863,7 @@
                     "nome": "Pedra de Propriedade (Baixo)",
                     "id": 310326,
                     "efeito": "Dano mágico de todas as propriedades +3%."
-                }
-            ]
-        },
-        {
-            "id": "corpo",
-            "titulo": "Genéricas — Corpo a corpo",
-            "subtitulo": "Família kRO 밀리 스톤 (Melee_*).",
-            "pedras": [
+                },
                 {
                     "nome": "Corpo (Topo)",
                     "id": 310327,
@@ -920,14 +878,7 @@
                     "nome": "Corpo (Baixo)",
                     "id": 310329,
                     "efeito": "Dano físico Corpo a Corpo +3%."
-                }
-            ]
-        },
-        {
-            "id": "alcance",
-            "titulo": "Genéricas — Longo alcance",
-            "subtitulo": "Família kRO 레인지 스톤 (Range_*).",
-            "pedras": [
+                },
                 {
                     "nome": "Alcance (Topo)",
                     "id": 1000528,
@@ -942,14 +893,28 @@
                     "nome": "Alcance (Baixo)",
                     "id": 1000530,
                     "efeito": "Dano físico à distância +3%."
-                }
-            ]
-        },
-        {
-            "id": "premium",
-            "titulo": "Premium — Pedras Dual",
-            "subtitulo": "Slot premium da Mochila Estudantil e das toucas, via Encantador de Visual Premium (exige o ticket premium). Série *_Robe_D (IDs 1000520–1000527).",
-            "pedras": [
+                },
+                {
+                    "nome": "Fixa 1",
+                    "id": 29056,
+                    "efeito": "Conjuração fixa -0,5 segundos.",
+                    "pedra": "Pedra de Fixa -0,5 (Capa)",
+                    "pedraId": 25067
+                },
+                {
+                    "nome": "Variável -10% (Capa)",
+                    "id": 29358,
+                    "pedra": "Pedra de Variável -10% (Capa)",
+                    "pedraId": 25306,
+                    "efeito": "Conjuração variável -10%. Conjunto {{Variável -3% (Topo)}} + {{Pedra de Variável -3% (Meio)}} + {{Variável -3% (Baixo)}}: Conjuração variável -5% adicional."
+                },
+                {
+                    "nome": "Mortal 4",
+                    "id": 29361,
+                    "pedra": "Pedra de Mortal 4 (Capa)",
+                    "pedraId": 25303,
+                    "efeito": "Dano crítico +20%. Conjunto {{Mortal 1}} + {{Mortal 2}} + {{Mortal 3}}: CRÍT +10."
+                },
                 {
                     "nome": "Pedra de Alcance (Dual)",
                     "id": 1000523,
