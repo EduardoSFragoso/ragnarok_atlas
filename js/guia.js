@@ -19,8 +19,20 @@ function naviBtn(cmd) {
     );
 }
 
-/** Texto rico de UMA linha (sem “- ” no começo): escapa, converte \n em <br>,
-    /navi … em botão, !!aviso!! em destaque vermelho sublinhado e {{Item}} em link. */
+/** Texto rico de UMA linha: escapa, converte 
+ em <br>, /navi em botão,
+    !!aviso!! em destaque e {{Item}} em link. O nome capturado de {{...}} já
+    passou por escapeEntities (&#39; etc.), então desescaparNome decodifica as
+    entidades para achar o item na whitelist; o itemLink reescapa o rótulo
+    com segurança. &amp; por último (era & no original). */
+const desescaparNome = (n) =>
+    n
+        .replace(
+            /&(?:lt|gt|quot|#39|apos);/g,
+            (m) => ({ "&lt;": "<", "&gt;": ">", "&quot;": '"', "&#39;": "'", "&apos;": "'" })[m]
+        )
+        .replace(/&amp;/g, "&");
+
 const richUmaLinha = (s) =>
     escapeEntities(s)
         .replace(/\n/g, "<br>")
@@ -28,9 +40,9 @@ const richUmaLinha = (s) =>
         .replace(/!!([^!]+)!!/g, (_, t) => `<span class="aviso-critico">${t}</span>`)
         .replace(
             /(\d+)(\s*×\s*)\{\{([^}]+)\}\}/g,
-            (_, q, sep, n) => `<span class="qty-item">${q} ×${itemLink(n)}</span>`
+            (_, q, sep, n) => `<span class="qty-item">${q} ×${itemLink(desescaparNome(n))}</span>`
         )
-        .replace(/\{\{([^}]+)\}\}/g, (_, n) => itemLink(n));
+        .replace(/\{\{([^}]+)\}\}/g, (_, n) => itemLink(desescaparNome(n)));
 
 /** Texto rico dos JSONs: linhas iniciadas por “- ” (separadas por \n) viram bullet
     points em <ul class="obs-list">; sem essas linhas, renderiza como texto corrido. */
