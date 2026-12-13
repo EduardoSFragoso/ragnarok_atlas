@@ -100,6 +100,11 @@
 - Sem back-end, sem banco, sem deploy de servidor: tudo que existe é dado público de jogo em `data/` e código próprio.
 - O Pages publica a raiz do repositório, então **todo arquivo versionado é baixável por URL** — nada sensível na árvore.
 - A única integração externa é leitura da API Divine Pride por HTTPS; o conteúdo dela entra em `data/`/`tools/cache/` por PR, nunca por push direto.
+- Consulta ao Divine Pride: a **API só aceita ID do item** (não há busca por nome). A busca por nome no **site** funciona, mas pode retornar itens duplicados — confirme o item certo pelo ID antes de usar.
+- Hierarquia de fontes para itens (IDs, nomes e ícones): 1º o **arquivo local de IDs**
+  (`itens_completos_id_nome.csv`, na raiz, **gitignored** — nunca versionado); 2º o **Divine Pride**
+  (API/site); 3º a **Browiki**; da 4ª fonte em diante, todas são basicamente **referências** (confirmação
+  indireta, não prova).
 - O aviso de fan project (README e página "Fontes & referências") não pode ser removido.
 
 ## Uso de assistentes de IA
