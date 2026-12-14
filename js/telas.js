@@ -226,7 +226,7 @@ function bindContent() {
     /* Filtros da página Evento Booster (seleção de classe e slot):
        esconde linhas fora do recorte e seções que ficaram sem linhas visíveis. */
     const filtrarBooster = () => {
-        const classe = $("#boosterFiltroClasse")?.value ?? "";
+        const classe = $('#content .booster-chip[aria-pressed="true"]')?.dataset.classe ?? "";
         let visiveis = 0;
         $$("#content [data-booster-row]").forEach((r) => {
             const mostra = !classe || r.dataset.classe === classe;
@@ -239,10 +239,19 @@ function bindContent() {
         const vazio = $("#boosterVazio");
         if (vazio) vazio.hidden = visiveis > 0;
     };
-    $("#boosterFiltroClasse")?.addEventListener("change", filtrarBooster);
-    /* Abas da página Booster (encantamentos, slots dos visuais, equipamentos):
-       cada grupo (data-aba-grupo) é independente — só o painel da aba ativa
-       do grupo fica visível (data-aba-painel="<grupo>-<aba>"). */
+    /* Chips de classe do Booster: clicar num chip o seleciona (e desativa
+       os outros); clicar no chip ativo des-seleciona e mostra todas. */
+    $$("#content .booster-chip").forEach((b) =>
+        b.addEventListener("click", () => {
+            const ativa = b.getAttribute("aria-pressed") === "true";
+            $$("#content .booster-chip").forEach((c) => c.setAttribute("aria-pressed", "false"));
+            if (!ativa) b.setAttribute("aria-pressed", "true");
+            filtrarBooster();
+        })
+    );
+    /* Abas da página Booster (encantamentos e slots dos visuais): cada grupo
+       (data-aba-grupo) é independente — só o painel da aba ativa do grupo
+       fica visível (data-aba-painel="<grupo>-<aba>"). */
     $$("#content .booster-aba").forEach((b) =>
         b.addEventListener("click", () => {
             const grupo = b.closest("[data-aba-grupo]")?.dataset.abaGrupo;

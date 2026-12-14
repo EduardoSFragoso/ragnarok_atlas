@@ -330,15 +330,24 @@ describe("página Evento Booster (js/booster.js)", () => {
         await esperar(80);
         const texto = doc.querySelector("#content").textContent;
         const inner = doc.querySelector("#content").innerHTML;
-        /* pt: cabeçalho e notas do evento (data/evento_evolucao.json). */
+        /* pt: cabeçalho; notas introdutórias repetitivas ficaram de fora. */
         assert.match(texto, /Evento Booster/);
-        assert.match(texto, /Evento temporário/);
-        assert.match(texto, /Peça seu Personagem/);
-        /* Seções do evento, na ordem: Sino → Centro → Missões → Encantamento
-           → Lojas → Equipamentos (lojas/equips no fim). */
+        assert.doesNotMatch(texto, /Evento temporário/);
+        assert.doesNotMatch(texto, /Peça seu Personagem/);
+        assert.doesNotMatch(inner, /count-pill/);
+        /* Seções, na ordem: Encantamento → Sino → Centro → Missões →
+           Equipamentos → Lojas (lojas no fim). */
         assert.match(texto, /Sino de Apoio/);
         assert.match(texto, /Pacote Mega Evolução/);
-        assert.match(inner, /divine-pride\.net\/database\/item\/100036/);
+        /* Caixas Evolutivas completas, do nv.1 ao nv.200. */
+        for (const nv of [1, 15, 30, 45, 60, 75, 90, 100, 115, 130, 145, 160, 175, 190, 200]) {
+            assert.ok(texto.includes(`Caixa Evolutiva (nv.${nv})`), `caixa nv.${nv}`);
+        }
+        assert.match(inner, /divine-pride\.net\/database\/item\/100030/);
+        assert.match(inner, /divine-pride\.net\/database\/item\/100336/);
+        /* Tickets de Reset: 5 de cada. */
+        assert.match(texto, /5 Ticket de Reset \(Atributos\)/);
+        assert.doesNotMatch(texto, /10 Ticket de Reset/);
         assert.match(texto, /Centro de Serviços/);
         assert.match(texto, /Agente de Classe/);
         assert.match(texto, /Espadachins T\./);
@@ -348,10 +357,18 @@ describe("página Evento Booster (js/booster.js)", () => {
         assert.match(texto, /80 a 150/);
         assert.match(texto, /Completar EP 17\.1/);
         assert.match(inner, /divine-pride\.net\/database\/item\/100347/);
-        assert.ok(inner.indexOf("booster-sino") < inner.indexOf("booster-centro"));
-        assert.ok(inner.indexOf("booster-centro") < inner.indexOf("booster-missoes"));
-        assert.ok(inner.indexOf("booster-missoes") < inner.indexOf("booster-encantamento"));
-        assert.ok(inner.indexOf("booster-encantamento") < inner.indexOf("booster-paineis"));
+        /* O sumário vem antes da tabela de encantamentos e lista as faixas
+           do desafio como subseções. */
+        assert.ok(inner.indexOf('href="#booster-encantamento"') < inner.indexOf('id="booster-encantamento"'));
+        assert.match(inner, /href="#booster-desafio-0"/);
+        assert.match(inner, /href="#booster-desafio-1"/);
+        const posSecao = (id) => inner.indexOf(`id="${id}"`);
+        assert.ok(posSecao("booster-encantamento") > 0);
+        assert.ok(posSecao("booster-encantamento") < posSecao("booster-sino"));
+        assert.ok(posSecao("booster-sino") < posSecao("booster-centro"));
+        assert.ok(posSecao("booster-centro") < posSecao("booster-missoes"));
+        assert.ok(posSecao("booster-missoes") < posSecao("booster-equipamentos"));
+        assert.ok(posSecao("booster-equipamentos") < posSecao("booster-lojas"));
         /* Sumário com âncoras para todas as seções. */
         assert.match(inner, /href="#booster-sino"/);
         assert.match(inner, /href="#booster-centro"/);
@@ -405,55 +422,51 @@ describe("página Evento Booster (js/booster.js)", () => {
         assert.match(painel("booster-slots-topo").innerHTML, /assets\/icons\/1000218\.png/);
         abasSlot[0].click();
         await esperar(30);
-        const selClasse = doc.querySelector("#boosterFiltroClasse");
-        assert.ok(selClasse);
-        assert.equal(doc.querySelector("#boosterFiltroSlot"), null);
+        const chips = [...doc.querySelectorAll(".booster-chip")];
+        assert.ok(chips.length > 1);
+        assert.equal(doc.querySelector("#boosterFiltroClasse"), null);
         const linhas = () => [...doc.querySelectorAll("[data-booster-row]")];
         const visiveis = () => linhas().filter((r) => !r.hidden).length;
         assert.equal(visiveis(), linhas().length);
-        s.ev(
-            "document.querySelector('#boosterFiltroClasse').value = 'Paladino';" +
-                "document.querySelector('#boosterFiltroClasse').dispatchEvent(new Event('change'));"
-        );
+        const chipPaladino = doc.querySelector('.booster-chip[data-classe="Paladino"]');
+        chipPaladino.click();
         await esperar(50);
         assert.ok(visiveis() > 0 && visiveis() < linhas().length);
         assert.ok(linhas().every((r) => r.hidden || r.dataset.classe === "Paladino"));
-        s.ev(
-            "document.querySelector('#boosterFiltroClasse').value = '';" +
-                "document.querySelector('#boosterFiltroClasse').dispatchEvent(new Event('change'));"
-        );
+        /* Clicar de novo no chip ativo des-seleciona: mostra todas. */
+        chipPaladino.click();
         await esperar(50);
-        /* Painéis no fim: lojas (com Serviço de Troca) e equipamentos em abas. */
+        assert.equal(visiveis(), linhas().length);
+        /* Painéis no fim: equipamentos em grade paralela, lojas abaixo.
+           O Serviço de Troca foi removido junto com os cupons de nível. */
         assert.match(inner, /booster-paineis/);
+        assert.ok(inner.indexOf("booster-paineis") > inner.lastIndexOf("data-booster-secao"));
         assert.match(texto, /Lojas do evento/);
-        assert.match(texto, /Serviço de Troca/);
-        assert.match(texto, /episódio Issgard/);
-        assert.match(inner, /divine-pride\.net\/database\/item\/1002046/);
+        assert.doesNotMatch(texto, /Serviço de Troca/);
+        assert.doesNotMatch(texto, /episódio Issgard/);
+        assert.doesNotMatch(inner, /1002046/);
         assert.match(texto, /Exclusivo para o Premium\./);
         assert.match(inner, /divine-pride\.net\/database\/item\/101458/);
         assert.match(inner, /divine-pride\.net\/database\/item\/1000995/);
-        assert.ok(inner.indexOf("booster-paineis") > inner.lastIndexOf("data-booster-secao"));
         assert.match(inner, /assets\/icons\/1000254\.png/);
         /* Apóstrofo em {{Item}}: richText decodifica antes de achar o item. */
         assert.match(texto, /Hollgrehenn's Shadow Refine Hammer/);
         assert.doesNotMatch(texto, /&#39;/);
         assert.match(doc.querySelector("#booster-lojas").innerHTML, /assets\/icons\/23436\.png/);
-        /* Equipamentos: abas antigas + manoplas + peças Ilusión/Automatron. */
-        const abasEquip = [...doc.querySelectorAll('[data-aba-grupo="booster-equip"] .booster-aba')];
-        assert.deepEqual(
-            abasEquip.map((b) => b.dataset.aba),
-            ["armas", "capa", "cabeca", "manoplas", "ilusion", "automatron"]
-        );
-        assert.equal(painel("booster-equip-armas").hidden, false);
-        abasEquip[3].click();
-        await esperar(30);
-        assert.match(painel("booster-equip-manoplas").innerHTML, /divine-pride\.net\/database\/item\/24589/);
-        abasEquip[4].click();
-        await esperar(30);
-        assert.match(painel("booster-equip-ilusion").innerHTML, /divine-pride\.net\/database\/item\/450147/);
-        abasEquip[5].click();
-        await esperar(30);
-        assert.match(painel("booster-equip-automatron").innerHTML, /divine-pride\.net\/database\/item\/450127/);
+        /* Equipamentos: grade com todas as colunas visíveis ao mesmo tempo
+           (armas, capa, cabeça, manoplas e peças Ilusión/Automatron). */
+        const colunasEquip = [...doc.querySelectorAll("#booster-equipamentos .booster-grade-col")];
+        assert.equal(colunasEquip.length, 6);
+        assert.ok(colunasEquip.every((c) => !c.hidden));
+        const equipHtml = doc.querySelector("#booster-equipamentos").innerHTML;
+        assert.match(equipHtml, /divine-pride\.net\/database\/item\/24589/);
+        assert.match(equipHtml, /divine-pride\.net\/database\/item\/450147/);
+        assert.match(equipHtml, /divine-pride\.net\/database\/item\/450127/);
+        /* Missões do evento: a seção inteira recolhe (details aberto por padrão). */
+        const missoesFold = doc.querySelector("#booster-missoes details.fold");
+        assert.ok(missoesFold);
+        assert.ok(missoesFold.open);
+        assert.match(missoesFold.innerHTML, /Caça aos monstros/);
         /* EN: dados de data/en/evento_evolucao.json + rótulos EN. */
         doc.querySelector("#langToggle").click();
         await esperar(80);
@@ -463,7 +476,8 @@ describe("página Evento Booster (js/booster.js)", () => {
         assert.match(textoEn, /Booster Event/);
         assert.match(textoEn, /Support Bell/);
         assert.match(textoEn, /Monster hunting/);
-        assert.match(textoEn, /Exchange Service/);
+        assert.doesNotMatch(textoEn, /Exchange Service/);
+        assert.match(textoEn, /Booster Pack \(Lv\.200\)/);
         assert.match(textoEn, /Champion Stone \(Upper\)/);
         assert.match(doc.querySelector("#content").innerHTML, /divine-pride\.net\/database\/item\/29423/);
         doc.querySelector("#langToggle").click(); // deixa o estado pt para os testes seguintes
