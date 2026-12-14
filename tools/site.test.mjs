@@ -428,6 +428,13 @@ describe("página Evento Booster (js/booster.js)", () => {
         assert.match(painel("booster-slots-topo").innerHTML, /assets\/icons\/1000218\.png/);
         abasSlot[0].click();
         await esperar(30);
+        /* Clicar de novo na aba ativa de slot des-seleciona e mostra todos. */
+        abasSlot[0].click();
+        await esperar(30);
+        assert.equal(abasSlot[0].classList.contains("ativa"), false);
+        assert.equal(painel("booster-slots-capa").hidden, false);
+        assert.equal(painel("booster-slots-topo").hidden, false);
+        assert.equal(painel("booster-slots-premium").hidden, false);
         const selClasse = doc.querySelector("#boosterFiltroClasse");
         assert.ok(selClasse);
         assert.equal(doc.querySelector(".booster-chip"), null);

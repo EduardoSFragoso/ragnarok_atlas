@@ -242,22 +242,27 @@ function bindContent() {
     $("#boosterFiltroClasse")?.addEventListener("change", filtrarBooster);
     /* Abas da página Booster (encantamentos e slots dos visuais): cada grupo
        (data-aba-grupo) é independente — só o painel da aba ativa do grupo
-       fica visível (data-aba-painel="<grupo>-<aba>"). */
+       fica visível (data-aba-painel="<grupo>-<aba>"). Exceção: no grupo de
+       slots dos visuais (booster-slots), clicar na aba ativa des-seleciona
+       e mostra todos os slots de uma vez. */
     $$("#content .booster-aba").forEach((b) =>
         b.addEventListener("click", () => {
             const grupo = b.closest("[data-aba-grupo]")?.dataset.abaGrupo;
             if (!grupo) return;
+            const jaAtiva = b.classList.contains("ativa");
+            const desselecionar = jaAtiva && grupo === "booster-slots";
             $$("#content [data-aba-grupo]").forEach((g) => {
                 if (g.dataset.abaGrupo !== grupo) return;
                 [...g.querySelectorAll(".booster-aba")].forEach((x) => {
-                    const ativa = x === b;
+                    const ativa = !desselecionar && x === b;
                     x.classList.toggle("ativa", ativa);
                     x.setAttribute("aria-pressed", String(ativa));
                 });
             });
             const chave = `${grupo}-${b.dataset.aba}`;
             $$("#content [data-aba-painel]").forEach((p) => {
-                if (p.dataset.abaPainel.startsWith(`${grupo}-`)) p.hidden = p.dataset.abaPainel !== chave;
+                if (p.dataset.abaPainel.startsWith(`${grupo}-`))
+                    p.hidden = !desselecionar && p.dataset.abaPainel !== chave;
             });
         })
     );
