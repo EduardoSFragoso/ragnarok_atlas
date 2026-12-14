@@ -194,10 +194,18 @@ function bindContent() {
         refiltrarTabela();
     });
     $("#episodeFilter")?.addEventListener("change", () => renderDataTable(currentView));
+    /* Filtros de slot/classe das guias (Categoria em Equipamentos;
+       Equipamento-alvo e Tipo de efeito em Encantamentos). */
+    ["catFilter", "alvoFilter", "efeitoFilter"].forEach((id) =>
+        $(`#${id}`)?.addEventListener("change", () => renderDataTable(currentView))
+    );
     $("#clearFilters")?.addEventListener("click", () => {
         if ($("#tableSearch")) $("#tableSearch").value = "";
         if ($("#globalSearch")) $("#globalSearch").value = "";
         if ($("#episodeFilter")) $("#episodeFilter").value = "";
+        ["catFilter", "alvoFilter", "efeitoFilter"].forEach((id) => {
+            if ($(`#${id}`)) $(`#${id}`).value = "";
+        });
         globalTerm = "";
         renderDataTable(currentView);
     });

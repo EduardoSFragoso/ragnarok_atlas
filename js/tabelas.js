@@ -56,12 +56,53 @@ const TABLES = {
         filters: ["ep", "alvo", "slot"],
     },
 };
+/* Dropdown de filtro por coluna (slot/classe das guias): a 1ª opção
+   (value="") limpa o recorte. Binding em telas.js (bindContent). */
+function filtroColuna(id, ariaKey, todasKey, valores) {
+    return (
+        `<select id="${id}" aria-label="${esc(t(ariaKey))}"><option value="">${esc(t(todasKey))}</option>` +
+        valores.map((v) => `<option>${esc(v)}</option>`).join("") +
+        `</select>`
+    );
+}
+
 function tableView(view) {
     const config = TABLES[view],
         rows = (db[config.key] || []).slice(1).filter((r) => r.some(Boolean));
     const eps = [...new Set(rows.map((r) => r[COL[config.key].ep]).filter(Boolean))].sort(
         (a, b) => episodeRank(b) - episodeRank(a)
     );
+    /* Filtros de slot/classe por guia: Equipamentos filtra por Categoria;
+       Encantamentos por Equipamento-alvo (slot) e Tipo de efeito (classe). */
+    let filtrosColuna = "";
+    if (view === "equipamentos") {
+        filtrosColuna = filtroColuna(
+            "catFilter",
+            "tabelas.col.cat",
+            "tabelas.todasCat",
+            [...new Set(rows.map((r) => r[COL.equips.cat]).filter(Boolean))].sort((a, b) =>
+                a.localeCompare(b, localeAtual())
+            )
+        );
+    } else if (view === "encantamentos") {
+        filtrosColuna =
+            filtroColuna(
+                "alvoFilter",
+                "tabelas.col.alvo",
+                "tabelas.todosAlvo",
+                [...new Set(rows.map((r) => r[COL.encantos.alvo]).filter(Boolean))].sort((a, b) =>
+                    a.localeCompare(b, localeAtual())
+                )
+            ) +
+            filtroColuna(
+                "efeitoFilter",
+                "tabelas.col.efeito",
+                "tabelas.todosEfeito",
+                [...new Set(rows.map((r) => r[COL.encantos.efeito]).filter(Boolean))].sort((a, b) =>
+                    a.localeCompare(b, localeAtual())
+                )
+            );
+    }
     return (
         `<div class="page-head"><div><div class="eyebrow">${esc(t("tabelas.eyebrow"))}</div><h1 class="page-title">` +
         `${esc(t(config.title))}</h1><p class="page-subtitle">${esc(t(config.desc))}</p></div><span class="count-pill">` +
@@ -72,7 +113,7 @@ function tableView(view) {
         `<select id="episodeFilter" aria-label="${esc(t("tabelas.filtrarEpAria"))}"><option value="">${esc(
             t("tabelas.todosEp")
         )}</option>` +
-        `${eps.map((e) => `<option>${esc(e)}</option>`).join("")}</select><button class="button" id="clearFilters">${esc(
+        `${eps.map((e) => `<option>${esc(e)}</option>`).join("")}</select>${filtrosColuna}<button class="button" id="clearFilters">${esc(
             t("tabelas.limpar")
         )}</button>` +
         `</div><div id="tableMount"></div>`
@@ -83,8 +124,18 @@ function filteredRows(view) {
     const cfg = TABLES[view],
         rows = (db[cfg.key] || []).slice(1).filter((r) => r.some(Boolean));
     const term = globalTerm.trim().toLocaleLowerCase(localeAtual()),
-        ep = $("#episodeFilter")?.value || "";
-    return rows.filter((r) => (!term || rowText(r).includes(term)) && (!ep || r[COL[cfg.key].ep] === ep));
+        ep = $("#episodeFilter")?.value || "",
+        cat = $("#catFilter")?.value || "",
+        alvo = $("#alvoFilter")?.value || "",
+        efeito = $("#efeitoFilter")?.value || "";
+    return rows.filter(
+        (r) =>
+            (!term || rowText(r).includes(term)) &&
+            (!ep || r[COL[cfg.key].ep] === ep) &&
+            (!cat || r[COL.equips.cat] === cat) &&
+            (!alvo || r[COL.encantos.alvo] === alvo) &&
+            (!efeito || r[COL.encantos.efeito] === efeito)
+    );
 }
 
 function tableFrame(headers, body, extra = "") {
@@ -179,8 +230,15 @@ function renderEquipmentTable(rows) {
         })
         .join("");
     const episode = $("#episodeFilter")?.value || "",
+        cat = $("#catFilter")?.value || "",
         term = globalTerm,
-        showRefiner = (!episode || /Automatron/i.test(episode)) && (!term || /Automatron|refinador/i.test(term));
+        /* Seção estática do Refinador de Automatron: segue o recorte do
+           episódio e só aparece sem filtro de categoria ou na categoria
+           Automatron (não é um grupo de "Categoria" dos dados). */
+        showRefiner =
+            (!episode || /Automatron/i.test(episode)) &&
+            (!cat || cat === "Equipamento Automatron") &&
+            (!term || /Automatron|refinador/i.test(term));
     return (
         equipment +
             (showRefiner

@@ -628,3 +628,72 @@ describe("url por guia (hash)", () => {
         assert.equal(s.w.location.hash, "#livros");
     });
 });
+
+describe("filtros de slot/classe das guias (js/tabelas.js)", () => {
+    test("Equipamentos: dropdown de Categoria filtra as seções; Limpar reseta", async () => {
+        const s = await abrir({ acelerarTempo: 20 });
+        await esperar(50);
+        const doc = s.w.document;
+        s.ev("setView('equipamentos')");
+        await esperar(80);
+        const catFilter = doc.querySelector("#catFilter");
+        assert.ok(catFilter, "dropdown de Categoria deve existir");
+        assert.equal(doc.querySelector("#alvoFilter"), null);
+        const catValor = [...catFilter.options].find((o) => o.value && o.value !== "").value;
+        const secoes = () => [...doc.querySelectorAll("#tableMount .table-section")];
+        const total = secoes().length;
+        s.ev(
+            `document.querySelector('#catFilter').value = ${JSON.stringify(catValor)};` +
+                "document.querySelector('#catFilter').dispatchEvent(new Event('change'));"
+        );
+        await esperar(50);
+        assert.ok(secoes().length < total, "filtro de categoria deve reduzir as seções");
+        assert.ok(
+            secoes().every((sec) => sec.querySelector("h2").textContent.includes(catValor)),
+            "só devem ficar seções da categoria escolhida"
+        );
+        doc.querySelector("#clearFilters").click();
+        await esperar(50);
+        assert.equal(catFilter.value, "");
+        assert.equal(secoes().length, total);
+    });
+
+    test("Encantamentos: dropdowns de alvo e de tipo de efeito filtram em conjunto", async () => {
+        const s = await abrir({ acelerarTempo: 20 });
+        await esperar(50);
+        const doc = s.w.document;
+        s.ev("setView('encantamentos')");
+        await esperar(80);
+        const alvoFilter = doc.querySelector("#alvoFilter");
+        const efeitoFilter = doc.querySelector("#efeitoFilter");
+        assert.ok(alvoFilter && efeitoFilter, "dropdowns de alvo e efeito devem existir");
+        assert.equal(doc.querySelector("#catFilter"), null);
+        const secoes = () => [...doc.querySelectorAll("#tableMount .table-section")];
+        const linhasAlvo = () =>
+            secoes()
+                .filter((sec) => !sec.hidden)
+                .map((sec) => sec.querySelector("h2").textContent);
+        const alvoValor = [...alvoFilter.options][1].value;
+        const efeitoValor = [...efeitoFilter.options][1].value;
+        s.ev(
+            `document.querySelector('#alvoFilter').value = ${JSON.stringify(alvoValor)};` +
+                "document.querySelector('#alvoFilter').dispatchEvent(new Event('change'));"
+        );
+        await esperar(50);
+        assert.ok(secoes().length > 0);
+        assert.ok(
+            linhasAlvo().every((h) => h.includes(alvoValor)),
+            "só devem ficar seções do alvo escolhido"
+        );
+        s.ev(
+            `document.querySelector('#efeitoFilter').value = ${JSON.stringify(efeitoValor)};` +
+                "document.querySelector('#efeitoFilter').dispatchEvent(new Event('change'));"
+        );
+        await esperar(50);
+        assert.ok(linhasAlvo().every((h) => h.includes(alvoValor)));
+        doc.querySelector("#clearFilters").click();
+        await esperar(50);
+        assert.equal(alvoFilter.value, "");
+        assert.equal(efeitoFilter.value, "");
+    });
+});
