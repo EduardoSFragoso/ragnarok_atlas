@@ -1176,43 +1176,6 @@
                     "custo": "20"
                 }
             ]
-        },
-        {
-            "nome": "Exchange Service",
-            "moedaId": 101453,
-            "itens": [
-                {
-                    "nome": "Level Up Ticket (80~89)",
-                    "id": 1002046,
-                    "custo": "1"
-                },
-                {
-                    "nome": "Level Up Ticket (90~98)",
-                    "id": 1002047,
-                    "custo": "1"
-                },
-                {
-                    "nome": "Level Skipper (150~169)",
-                    "id": 1000991,
-                    "custo": "1"
-                },
-                {
-                    "nome": "Level Skipper (170~189)",
-                    "id": 1000992,
-                    "custo": "1"
-                },
-                {
-                    "nome": "Level Skipper (230~239)",
-                    "id": 1000993,
-                    "custo": "1"
-                },
-                {
-                    "nome": "Support Coin",
-                    "id": 1000254,
-                    "custo": "50"
-                }
-            ],
-            "nota": "Only available for characters who completed the Issgard episode."
         }
     ],
     "equipamentos": {
