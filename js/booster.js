@@ -98,20 +98,16 @@ function boosterOpcoesClasse(secoes) {
     return [...familias].sort((a, b) => a.localeCompare(b, localeAtual()));
 }
 
-/* Filtro de classe em chips: clicar num chip o seleciona; clicar de novo
-   (ou noutro chip ativo) des-seleciona e mostra todas as pedras. O binding
-   está em telas.js (bindContent). */
-function boosterChipsClasse(secoes) {
+/* Filtro de classe em dropdown: "Todas as classes" limpa o recorte. O
+   binding está em telas.js (bindContent). */
+function boosterSelectClasse(secoes) {
     return (
-        `<div class="booster-chips" role="group" aria-label="${esc(t("booster.filtroClasse"))}">` +
+        `<select id="boosterFiltroClasse" aria-label="${esc(t("booster.filtroClasse"))}">` +
+        `<option value="">${esc(t("booster.filtroTodasClasse"))}</option>` +
         boosterOpcoesClasse(secoes)
-            .map(
-                (c) =>
-                    `<button type="button" class="booster-chip" data-classe="${esc(c)}"` +
-                    ` aria-pressed="false">${esc(c)}</button>`
-            )
+            .map((c) => `<option value="${esc(c)}">${esc(c)}</option>`)
             .join("") +
-        `</div>`
+        `</select>`
     );
 }
 
@@ -310,7 +306,7 @@ function boosterPainelVisuais(ev, secoes) {
     const abasSlot = BOOSTER_ABAS_SLOT.filter((g) => secoes.some((s) => RE_BOOSTER_GRUPO_SLOT[s.id] === g));
     const painel =
         `<div class="toolbar">` +
-        boosterChipsClasse(secoes) +
+        boosterSelectClasse(secoes) +
         `</div>` +
         boosterAbaBotoes(
             "booster-slots",

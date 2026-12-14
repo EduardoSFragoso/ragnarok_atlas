@@ -1566,25 +1566,6 @@ input[type="number"]::-webkit-outer-spin-button {
 .booster-aba-painel[hidden] {
     display: none;
 }
-/* Chips do filtro de classe: clicar de novo des-seleciona. */
-.booster-chips {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
-}
-.booster-chip {
-    border: 1px solid var(--fold-border);
-    background: var(--fold-bg);
-    color: var(--text);
-    border-radius: 8px;
-    padding: 5px 12px;
-    font: 700 12px Manrope;
-    cursor: pointer;
-}
-.booster-chip[aria-pressed="true"] {
-    border-color: var(--mint);
-    color: var(--mint);
-}
 /* Equipamentos em grade paralela (todas as listas visíveis). */
 .booster-grade {
     display: grid;

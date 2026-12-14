@@ -352,11 +352,11 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   frases — "Conjunto/Set" abre item, continuação de conjunto entra no item dele, abreviações máx./nv./Lv. não
   fecham frase — e cada frase vira `<li>` com `richText`). O filtro por **slot foi substituído pelas abas de
   slot dentro da aba "Visuais" dos encantamentos** (§3.5d) — só resta o **filtro por classe**, em
-  **chips clicáveis** (`.booster-chip`, dentro do painel Visuais): classe deriva das famílias das pedras
-  (`boosterFamilia` tira o slot entre parênteses e a versão "II"/número — "Paladino II (Meio)" e
-  "Paladino (Meio)" filtram juntas) via `data-classe` na linha; os chips listam SÓ classes de personagem
-  (derivadas das seções capa/topo/meio/baixo — uma opção por classe, sem pedras genéricas nem armas de apoio);
-  clicar num chip o seleciona (e desativa os outros), clicar de novo des-seleciona e mostra todas;
+  **dropdown** (`#boosterFiltroClasse`, dentro do painel Visuais; "Todas as classes" limpa o recorte):
+  classe deriva das famílias das pedras (`boosterFamilia` tira o slot entre parênteses e a versão
+  "II"/número — "Paladino II (Meio)" e "Paladino (Meio)" filtram juntas) via `data-classe` na linha; o
+  dropdown lista SÓ classes de personagem (derivadas das seções capa/topo/meio/baixo — uma opção por
+  classe, sem pedras genéricas nem armas de apoio);
   `filtrarBooster` (`js/telas.js`) esconde linhas fora do recorte e seções sem linhas visíveis, com estado
   vazio (`#boosterVazio`). `itemIconById`/`itemLinkById` (`js/base.js`)
   criam link/ícone por ID explícito, **bypassando a whitelist**: nomes de pedra colidem com cards no EN
@@ -431,7 +431,7 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   cliente antes de confiar 100%**. Guildas "T." = "G." (transcendent).
 - Testes (`tools/site.test.mjs`): o teste da página cobre a nova ordem (encantamentos primeiro, sumário
   acima), as 15 caixas nv.1-200 e tickets 5x, sumário com subseções do desafio, 4 abas de encantamento +
-  pools, abas de slot + filtro por chips com des-seleção, fold das missões, grade de equipamentos
+  pools, abas de slot + dropdown de classe (filtrar e limpar), fold das missões, grade de equipamentos
   (manoplas/Ilusión/Automatron sem abas), ausência de Serviço de Troca e a troca pt→EN.
 
 ### 3.6 Injeção de HTML e API de DOM

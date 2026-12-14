@@ -422,19 +422,26 @@ describe("página Evento Booster (js/booster.js)", () => {
         assert.match(painel("booster-slots-topo").innerHTML, /assets\/icons\/1000218\.png/);
         abasSlot[0].click();
         await esperar(30);
-        const chips = [...doc.querySelectorAll(".booster-chip")];
-        assert.ok(chips.length > 1);
-        assert.equal(doc.querySelector("#boosterFiltroClasse"), null);
+        const selClasse = doc.querySelector("#boosterFiltroClasse");
+        assert.ok(selClasse);
+        assert.equal(doc.querySelector(".booster-chip"), null);
+        assert.equal(selClasse.options[0].value, "");
+        assert.ok(selClasse.options.length > 10);
         const linhas = () => [...doc.querySelectorAll("[data-booster-row]")];
         const visiveis = () => linhas().filter((r) => !r.hidden).length;
         assert.equal(visiveis(), linhas().length);
-        const chipPaladino = doc.querySelector('.booster-chip[data-classe="Paladino"]');
-        chipPaladino.click();
+        s.ev(
+            "document.querySelector('#boosterFiltroClasse').value = 'Paladino';" +
+                "document.querySelector('#boosterFiltroClasse').dispatchEvent(new Event('change'));"
+        );
         await esperar(50);
         assert.ok(visiveis() > 0 && visiveis() < linhas().length);
         assert.ok(linhas().every((r) => r.hidden || r.dataset.classe === "Paladino"));
-        /* Clicar de novo no chip ativo des-seleciona: mostra todas. */
-        chipPaladino.click();
+        /* Voltar para "Todas as classes" mostra todas. */
+        s.ev(
+            "document.querySelector('#boosterFiltroClasse').value = '';" +
+                "document.querySelector('#boosterFiltroClasse').dispatchEvent(new Event('change'));"
+        );
         await esperar(50);
         assert.equal(visiveis(), linhas().length);
         /* Painéis no fim: equipamentos em grade paralela, lojas abaixo.
