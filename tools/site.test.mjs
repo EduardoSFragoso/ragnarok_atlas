@@ -362,6 +362,12 @@ describe("página Evento Booster (js/booster.js)", () => {
         assert.ok(inner.indexOf('href="#booster-encantamento"') < inner.indexOf('id="booster-encantamento"'));
         assert.match(inner, /href="#booster-desafio-0"/);
         assert.match(inner, /href="#booster-desafio-1"/);
+        /* As subseções ficam DENTRO do <li> das Missões (ul aninhada). */
+        const liMissoes = [...doc.querySelectorAll(".guide-sumario li")].find((li) =>
+            li.querySelector('a[href="#booster-missoes"]')
+        );
+        assert.ok(liMissoes.querySelector("ul"));
+        assert.equal(liMissoes.querySelectorAll("li a").length, 3);
         const posSecao = (id) => inner.indexOf(`id="${id}"`);
         assert.ok(posSecao("booster-encantamento") > 0);
         assert.ok(posSecao("booster-encantamento") < posSecao("booster-sino"));
@@ -469,11 +475,11 @@ describe("página Evento Booster (js/booster.js)", () => {
         assert.match(equipHtml, /divine-pride\.net\/database\/item\/24589/);
         assert.match(equipHtml, /divine-pride\.net\/database\/item\/450147/);
         assert.match(equipHtml, /divine-pride\.net\/database\/item\/450127/);
-        /* Missões do evento: a seção inteira recolhe (details aberto por padrão). */
-        const missoesFold = doc.querySelector("#booster-missoes details.fold");
-        assert.ok(missoesFold);
-        assert.ok(missoesFold.open);
-        assert.match(missoesFold.innerHTML, /Caça aos monstros/);
+        /* Missões: folds abertos por padrão na caça e nas 2 faixas do desafio. */
+        const foldsMissoes = [...doc.querySelectorAll("#booster-missoes details.fold")];
+        assert.equal(foldsMissoes.length, 3);
+        assert.ok(foldsMissoes.every((f) => f.open));
+        assert.match(foldsMissoes[0].textContent, /Caça aos monstros/);
         /* EN: dados de data/en/evento_evolucao.json + rótulos EN. */
         doc.querySelector("#langToggle").click();
         await esperar(80);

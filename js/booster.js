@@ -200,10 +200,9 @@ function boosterMissoes(ev) {
                 .join(""),
             "grouped-table align-top"
         );
-    const corpo =
-        `<div class="panel-note">${boosterNotas(missoes.notas)}</div>` +
-        ((missoes.caca || []).length
-            ? `<h3>${esc(t("booster.cacaH"))}</h3>` +
+    const foldCaca = (missoes.caca || []).length
+        ? fold(
+              esc(t("booster.cacaH")),
               tbl(
                   ths([
                       t("booster.colNv"),
@@ -214,27 +213,35 @@ function boosterMissoes(ev) {
                   (missoes.caca || [])
                       .map(
                           (c) =>
-                              `<tr><td>${esc(c.nv)}</td><td>${esc(c.monstros)}</td><td>${esc(c.expBase)}</td><td>${esc(
-                                  c.expClasse
-                              )}</td></tr>`
+                              `<tr><td>${esc(c.nv)}</td><td>${esc(c.monstros)}</td><td>${esc(
+                                  c.expBase
+                              )}</td><td>${esc(c.expClasse)}</td></tr>`
                       )
                       .join(""),
                   "grouped-table"
-              )
-            : "") +
-        (missoes.desafio || [])
-            .map((faixa, i) => `<div id="booster-desafio-${i}">${tabelaDesafio(faixa)}</div>`)
-            .join("") +
-        ((missoes.marcos || []).length
-            ? `<h3>${esc(t("booster.marcosH"))}</h3>` +
-              `<div class="panel-note">${boosterNotas(missoes.marcos_notas)}</div>` +
-              tabelaMarcos()
-            : "") +
-        ``;
-    /* Seção inteira recolhível: o título é o sumário do <details>. */
+              ),
+              { open: true }
+          )
+        : "";
+    const foldFaixas = (missoes.desafio || [])
+        .map(
+            (faixa, i) =>
+                `<div id="booster-desafio-${i}">${fold(esc(faixa.faixa), tabelaDesafio(faixa), { open: true })}</div>`
+        )
+        .join("");
+    const marcos = (missoes.marcos || []).length
+        ? `<h3>${esc(t("booster.marcosH"))}</h3>` +
+          `<div class="panel-note">${boosterNotas(missoes.marcos_notas)}</div>` +
+          tabelaMarcos()
+        : "";
+    /* Caça e cada faixa do desafio são folds abertos por padrão; a seção
+       em si fica solta (o sumário lista as faixas como subseções). */
     return (
-        `<section id="booster-missoes">` +
-        fold(`<h2>${esc(t("booster.missoesH"))}</h2>`, corpo, { open: true, cls: "fold-top" }) +
+        `<section id="booster-missoes"><h2>${esc(t("booster.missoesH"))}</h2>` +
+        `<div class="panel-note">${boosterNotas(missoes.notas)}</div>` +
+        foldCaca +
+        foldFaixas +
+        marcos +
         `</section>`
     );
 }
@@ -388,11 +395,12 @@ function boosterSumario(ev, temSecoes) {
         ...((ev.lojas || (db.booster || {}).lojas || []).length ? [["booster-lojas", t("booster.lojasH"), []]] : []),
     ];
     return `<nav class="guide-sumario"><b>${esc(t("booster.nestaPagina"))}</b><ul>${itens
-        .map(
-            ([href, label, sub]) =>
-                `<li><a href="#${href}">${esc(label)}</a></li>` +
-                (sub.length ? `<ul>${sub.map(([h, l]) => `<li><a href="#${h}">${esc(l)}</a></li>`).join("")}</ul>` : "")
-        )
+        .map(([href, label, sub]) => {
+            const subLista = sub.length
+                ? `<ul>${sub.map(([h, l]) => `<li><a href="#${h}">${esc(l)}</a></li>`).join("")}</ul>`
+                : "";
+            return `<li><a href="#${href}">${esc(label)}</a>${subLista}</li>`;
+        })
         .join("")}</ul></nav>`;
 }
 

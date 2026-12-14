@@ -334,7 +334,8 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   (1002046/47, 1000991-93 + ícones). Itens das lojas têm link+ícone por ID
   (`itemLinkById`, IDs do CSV do dono/Browiki) e os detalhes usam `richText` (bullets nas listas
   [Choose One]). `equipamentos` virou `{"abas": [{id: "armas"|"capa"|"cabeca", itens[] {nome,id}}]}`,
-  renderizado em **grade paralela** (`.booster-grade`, todas as colunas visíveis ao mesmo tempo; rótulos
+  renderizado em **grade paralela** (`.booster-grade`, colunas `auto-fit` conforme a largura — todas
+  visíveis ao mesmo tempo; rótulos
   `booster.aba.*` em `js/i18n.js`); `boosterPaineis` acrescenta à grade as colunas de **manoplas** e peças
   **Ilusión/Automatron** vindas de `db.evento` (`equipamentos_extra`). No fim da página os
   **equipamentos vêm primeiro** (grade) e as **lojas abaixo**. A página tem **sumário de âncoras** no topo (`boosterSumario`, mesmo
@@ -407,9 +408,9 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   `js/telas.js` só mexe nos botões e painéis do MESMO grupo (chave `<grupo>-<aba>`); grupos usados hoje:
   `booster-enc` e `booster-slots` (o `booster-equip` saiu — equipamentos em grade). O antigo
   `data-aba-lista` saiu.
-- **Missões recolhíveis**: a seção inteira é um `<details class="fold fold-top">` (componente `fold` de
-  `js/reforma.js`) cujo summary é o próprio h2 — aberta por padrão, clicar no título esconde/mostra. Cada
-  faixa do desafio tem âncora própria (`booster-desafio-0/1`), listada como **subseção no sumário**.
+- **Missões**: a seção fica solta (h2 normal); **folds abertos por padrão** (componente `fold` de
+  `js/reforma.js`) na **caça aos monstros** e em **cada faixa do desafio** (`booster-desafio-0/1`,
+  âncoras listadas como **subseção no sumário**); os marcos ficam direto na seção.
 - **Lojas** (`data/encantos_booster.json`): a "Loja de moeda" ganhou os 3 itens premium (Visual de Apoio
   Selecionável 30, Mochila de Apoio Selecionável 50, [Apoio] Encantador de Visual Premium 20 — detalhe
   "Exclusivo para o Premium."). A loja **"Serviço de Troca"** (moeda 101453; cupons de nível e Moeda de
