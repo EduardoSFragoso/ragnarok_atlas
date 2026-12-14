@@ -412,29 +412,53 @@ describe("página Evento Booster (js/booster.js)", () => {
         abasEnc[0].click();
         await esperar(30);
         assert.equal(painel("booster-enc-automatron").hidden, true);
-        /* Visuais: abas por slot (I e II juntas), filtro por classe, sem filtro de slot. */
-        const abasSlot = [...doc.querySelectorAll('[data-aba-grupo="booster-slots"] .booster-aba')];
+        /* Visuais: dropdowns de slot e de classe no lugar das abas. */
+        const selSlot = doc.querySelector("#boosterFiltroSlot");
+        assert.ok(selSlot);
         assert.deepEqual(
-            abasSlot.map((b) => b.dataset.aba),
-            ["capa", "topo", "meio", "baixo", "premium", "armas"]
+            [...selSlot.options].map((o) => o.value),
+            ["", "capa", "topo", "meio", "baixo", "premium", "armas"]
         );
-        assert.equal(painel("booster-slots-capa").hidden, false);
-        abasSlot[1].click();
-        await esperar(30);
-        assert.equal(painel("booster-slots-capa").hidden, true);
-        assert.equal(painel("booster-slots-topo").hidden, false);
-        assert.match(painel("booster-slots-topo").innerHTML, /Paladino II \(Topo\)/);
-        assert.match(painel("booster-slots-topo").innerHTML, /divine-pride\.net\/database\/item\/310187/);
-        assert.match(painel("booster-slots-topo").innerHTML, /assets\/icons\/1000218\.png/);
-        abasSlot[0].click();
-        await esperar(30);
-        /* Clicar de novo na aba ativa de slot des-seleciona e mostra todos. */
-        abasSlot[0].click();
-        await esperar(30);
-        assert.equal(abasSlot[0].classList.contains("ativa"), false);
-        assert.equal(painel("booster-slots-capa").hidden, false);
-        assert.equal(painel("booster-slots-topo").hidden, false);
-        assert.equal(painel("booster-slots-premium").hidden, false);
+        const secoes = () => [...doc.querySelectorAll("[data-booster-secao]")];
+        assert.ok(secoes().every((sec) => !sec.hidden));
+        s.ev(
+            "document.querySelector('#boosterFiltroSlot').value = 'topo';" +
+                "document.querySelector('#boosterFiltroSlot').dispatchEvent(new Event('change'));"
+        );
+        await esperar(50);
+        assert.ok(
+            secoes()
+                .filter((sec) => !sec.hidden)
+                .every((sec) => sec.dataset.slotGrupo === "topo")
+        );
+        assert.ok(secoes().some((sec) => sec.dataset.slotGrupo === "topo" && !sec.hidden));
+        /* Conteúdo do slot Topo: pedra de classe II, link e ícone. */
+        assert.match(doc.body.innerHTML, /Paladino II \(Topo\)/);
+        assert.match(doc.body.innerHTML, /divine-pride\.net\/database\/item\/310187/);
+        assert.match(doc.body.innerHTML, /assets\/icons\/1000218\.png/);
+        /* Slot + classe combinados. */
+        s.ev(
+            "document.querySelector('#boosterFiltroClasse').value = 'Paladino';" +
+                "document.querySelector('#boosterFiltroClasse').dispatchEvent(new Event('change'));"
+        );
+        await esperar(50);
+        assert.ok(
+            secoes()
+                .filter((sec) => !sec.hidden)
+                .every((sec) => sec.dataset.slotGrupo === "topo")
+        );
+        /* Voltar para "Todos os slots" e "Todas as classes". */
+        s.ev(
+            "document.querySelector('#boosterFiltroSlot').value = '';" +
+                "document.querySelector('#boosterFiltroSlot').dispatchEvent(new Event('change'));"
+        );
+        await esperar(50);
+        s.ev(
+            "document.querySelector('#boosterFiltroClasse').value = '';" +
+                "document.querySelector('#boosterFiltroClasse').dispatchEvent(new Event('change'));"
+        );
+        await esperar(50);
+        assert.ok(secoes().every((sec) => !sec.hidden));
         const selClasse = doc.querySelector("#boosterFiltroClasse");
         assert.ok(selClasse);
         assert.equal(doc.querySelector(".booster-chip"), null);
@@ -468,6 +492,50 @@ describe("página Evento Booster (js/booster.js)", () => {
         assert.match(texto, /Exclusivo para o Premium\./);
         assert.match(inner, /divine-pride\.net\/database\/item\/101458/);
         assert.match(inner, /divine-pride\.net\/database\/item\/1000995/);
+        /* Equipamentos: dropdowns de slot e de classe (classe só nas manoplas). */
+        const colEquip = () => [...doc.querySelectorAll("[data-equip-slot]")];
+        assert.deepEqual(
+            colEquip().map((c) => c.dataset.equipSlot),
+            ["armas", "capa", "cabeca", "manoplas", "ilusion", "automatron"]
+        );
+        const manoplaItem = doc.querySelector("[data-equip-slot='manoplas'] li[data-classe]");
+        assert.ok(manoplaItem, "manoplas devem ter data-classe");
+        s.ev(
+            "document.querySelector('#boosterFiltroSlotEquip').value = 'manoplas';" +
+                "document.querySelector('#boosterFiltroSlotEquip').dispatchEvent(new Event('change'));"
+        );
+        await esperar(50);
+        assert.ok(
+            colEquip()
+                .filter((c) => !c.hidden)
+                .every((c) => c.dataset.equipSlot === "manoplas")
+        );
+        s.ev(
+            "document.querySelector('#boosterFiltroSlotEquip').value = '';" +
+                "document.querySelector('#boosterFiltroSlotEquip').dispatchEvent(new Event('change'));"
+        );
+        await esperar(50);
+        assert.ok(colEquip().every((c) => !c.hidden));
+        s.ev(
+            "document.querySelector('#boosterFiltroClasseEquip').value = '" +
+                manoplaItem.dataset.classe +
+                "';" +
+                "document.querySelector('#boosterFiltroClasseEquip').dispatchEvent(new Event('change'));"
+        );
+        await esperar(50);
+        const manoplasVisiveis = [...doc.querySelectorAll("[data-equip-slot='manoplas'] li[data-classe]")].filter(
+            (li) => !li.hidden
+        );
+        assert.ok(manoplasVisiveis.length > 0);
+        assert.ok(manoplasVisiveis.every((li) => li.dataset.classe === manoplaItem.dataset.classe));
+        /* Itens sem classe ficam visíveis com o filtro de classe ativo. */
+        const armaVisivel = [...doc.querySelectorAll("[data-equip-slot='armas'] li")].some((li) => !li.hidden);
+        assert.ok(armaVisivel);
+        s.ev(
+            "document.querySelector('#boosterFiltroClasseEquip').value = '';" +
+                "document.querySelector('#boosterFiltroClasseEquip').dispatchEvent(new Event('change'));"
+        );
+        await esperar(50);
         assert.match(inner, /assets\/icons\/1000254\.png/);
         /* Apóstrofo em {{Item}}: richText decodifica antes de achar o item. */
         assert.match(texto, /Hollgrehenn's Shadow Refine Hammer/);
