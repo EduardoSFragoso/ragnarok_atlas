@@ -98,16 +98,36 @@ function boosterOpcoesClasse(secoes) {
     return [...familias].sort((a, b) => a.localeCompare(b, localeAtual()));
 }
 
-/* Filtro de classe em dropdown: "Todas as classes" limpa o recorte. O
-   binding está em telas.js (bindContent). */
-function boosterSelectClasse(secoes) {
+/* Dropdown genérico de filtro: a 1ª opção (value="") limpa o recorte.
+   O binding está em telas.js (bindContent). */
+function boosterSelectFiltro(id, ariaKey, todasKey, opcoes) {
     return (
-        `<select id="boosterFiltroClasse" aria-label="${esc(t("booster.filtroClasse"))}">` +
-        `<option value="">${esc(t("booster.filtroTodasClasse"))}</option>` +
-        boosterOpcoesClasse(secoes)
-            .map((c) => `<option value="${esc(c)}">${esc(c)}</option>`)
-            .join("") +
+        `<select id="${esc(id)}" aria-label="${esc(t(ariaKey))}">` +
+        `<option value="">${esc(t(todasKey))}</option>` +
+        opcoes.map((o) => `<option value="${esc(o.valor)}">${esc(o.rotulo)}</option>`).join("") +
         `</select>`
+    );
+}
+
+/* Filtro de classe em dropdown: "Todas as classes" limpa o recorte. */
+function boosterSelectClasse(secoes) {
+    return boosterSelectFiltro(
+        "boosterFiltroClasse",
+        "booster.filtroClasse",
+        "booster.filtroTodasClasse",
+        boosterOpcoesClasse(secoes).map((c) => ({ valor: c, rotulo: c }))
+    );
+}
+
+/* Filtro de slot em dropdown (substitui as abas de slot): "Todos os slots"
+   limpa o recorte. */
+function boosterSelectSlot(secoes) {
+    const grupos = BOOSTER_ABAS_SLOT.filter((g) => secoes.some((s) => RE_BOOSTER_GRUPO_SLOT[s.id] === g));
+    return boosterSelectFiltro(
+        "boosterFiltroSlot",
+        "booster.filtroSlot",
+        "booster.filtroTodosSlots",
+        grupos.map((g) => ({ valor: g, rotulo: t(`booster.slot.${g}`) }))
     );
 }
 
@@ -306,33 +326,18 @@ function boosterAbaPainel(grupo, id, conteudo, oculto) {
 }
 
 /* ===== Encantamentos =====
-   Quatro abas: Visuais (pedras, com abas por slot), Ilusión, Automatron e
-   Armas de Apoio. O filtro por classe só afeta as pedras da aba Visuais. */
+   Quatro abas: Visuais (pedras, com filtros de slot e de classe), Ilusión,
+   Automatron e Armas de Apoio. Os filtros só afetam as pedras da aba
+   Visuais. */
 
 function boosterPainelVisuais(ev, secoes) {
-    const abasSlot = BOOSTER_ABAS_SLOT.filter((g) => secoes.some((s) => RE_BOOSTER_GRUPO_SLOT[s.id] === g));
-    const painel =
+    return (
         `<div class="toolbar">` +
+        boosterSelectSlot(secoes) +
         boosterSelectClasse(secoes) +
         `</div>` +
-        boosterAbaBotoes(
-            "booster-slots",
-            abasSlot.map((g) => ({ id: g, rotulo: t(`booster.slot.${g}`) }))
-        ) +
-        abasSlot
-            .map((g, i) =>
-                boosterAbaPainel(
-                    "booster-slots",
-                    g,
-                    secoes
-                        .filter((s) => RE_BOOSTER_GRUPO_SLOT[s.id] === g)
-                        .map(boosterSecao)
-                        .join(""),
-                    i !== 0
-                )
-            )
-            .join("");
-    return painel;
+        secoes.map(boosterSecao).join("")
+    );
 }
 
 function boosterPainelArmas(enc) {
@@ -406,16 +411,18 @@ function boosterSumario(ev, temSecoes) {
 
 /* Lojas e equipamentos no fim da página: equipamentos primeiro, em grade
    paralela (todas as listas visíveis: armas, capa, cabeça, manoplas e peças
-   Ilusión/Automatron), lojas abaixo. Custo mostra só o número com o ícone
-   da moeda da loja (moedaId). */
+   Ilusión/Automatron) com filtros de slot e de classe (a classe só existe
+   nas manoplas: itens sem classe ficam sempre visíveis), lojas abaixo.
+   Custo mostra só o número com o ícone da moeda da loja (moedaId). */
 function boosterPaineis(dados) {
     const ev = db.evento || {};
     const extras = ev.equipamentos_extra || {};
     const lojas = dados.lojas || [];
+    const manoplas = extras.manoplas || [];
     const abas = [
         ...(dados.equipamentos?.abas || []),
-        ...((extras.manoplas || []).length
-            ? [{ id: "manoplas", itens: extras.manoplas.map((m) => ({ nome: m.nome, id: m.id })) }]
+        ...(manoplas.length
+            ? [{ id: "manoplas", itens: manoplas.map((m) => ({ nome: m.nome, id: m.id, classe: m.classe })) }]
             : []),
         ...["ilusion", "automatron"]
             .filter((sis) => (extras.pecas || []).some((p) => p.sistema === sis))
@@ -447,13 +454,32 @@ function boosterPaineis(dados) {
         : "";
     const painelEquip = abas.length
         ? `<section class="booster-painel" id="booster-equipamentos"><h2>${esc(t("booster.equipH"))}</h2>` +
+          `<div class="toolbar">` +
+          boosterSelectFiltro(
+              "boosterFiltroSlotEquip",
+              "booster.filtroSlot",
+              "booster.filtroTodosSlots",
+              abas.map((aba) => ({ valor: aba.id, rotulo: t(`booster.aba.${aba.id}`) }))
+          ) +
+          boosterSelectFiltro(
+              "boosterFiltroClasseEquip",
+              "booster.filtroClasse",
+              "booster.filtroTodasClasse",
+              [...new Set(manoplas.map((m) => m.classe).filter(Boolean))]
+                  .sort((a, b) => a.localeCompare(b, localeAtual()))
+                  .map((c) => ({ valor: c, rotulo: c }))
+          ) +
+          `</div>` +
           `<div class="booster-grade">` +
           abas
               .map(
                   (aba) =>
-                      `<div class="booster-grade-col"><h3>${esc(t(`booster.aba.${aba.id}`))}</h3>` +
+                      `<div class="booster-grade-col" data-equip-slot="${esc(aba.id)}"><h3>${esc(t(`booster.aba.${aba.id}`))}</h3>` +
                       `<ul class="obs-list">${(aba.itens || [])
-                          .map((it) => `<li>${itemLinkById(it.id, it.nome)}</li>`)
+                          .map(
+                              (it) =>
+                                  `<li${it.classe ? ` data-classe="${esc(it.classe)}"` : ""}>${itemLinkById(it.id, it.nome)}</li>`
+                          )
                           .join("")}</ul></div>`
               )
               .join("") +

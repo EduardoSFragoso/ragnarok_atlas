@@ -223,46 +223,61 @@ function bindContent() {
         $$("#recipeRows [data-recipe-row]").forEach((r) => (r.hidden = !r.dataset.search.includes(termo)));
     }, 150);
     $("#recipeSearch")?.addEventListener("input", (e) => filtrarReceitas(e.target.value));
-    /* Filtros da página Evento Booster (seleção de classe e slot):
-       esconde linhas fora do recorte e seções que ficaram sem linhas visíveis. */
+    /* Filtros da página Evento Booster:
+       - Visuais (pedras): slot + classe escondem linhas fora do recorte e
+         seções fora do slot ou que ficaram sem linhas visíveis.
+       - Equipamentos: slot esconde colunas inteiras; classe esconde itens
+         com classe conhecida fora do recorte (itens sem classe ficam). */
     const filtrarBooster = () => {
         const classe = $("#boosterFiltroClasse")?.value ?? "";
+        const slot = $("#boosterFiltroSlot")?.value ?? "";
         let visiveis = 0;
-        $$("#content [data-booster-row]").forEach((r) => {
-            const mostra = !classe || r.dataset.classe === classe;
-            r.hidden = !mostra;
-            if (mostra) visiveis++;
+        $$("#content [data-booster-secao]").forEach((sec) => {
+            const slotFora = slot !== "" && sec.dataset.slotGrupo !== slot;
+            sec.querySelectorAll("[data-booster-row]").forEach((r) => {
+                const mostra = !slotFora && (!classe || r.dataset.classe === classe);
+                r.hidden = !mostra;
+                if (mostra) visiveis++;
+            });
+            sec.hidden = slotFora || (classe !== "" && !sec.querySelector("[data-booster-row]:not([hidden])"));
         });
-        $$("#content [data-booster-secao]").forEach(
-            (sec) => (sec.hidden = classe !== "" && !sec.querySelector("[data-booster-row]:not([hidden])"))
-        );
         const vazio = $("#boosterVazio");
         if (vazio) vazio.hidden = visiveis > 0;
     };
     $("#boosterFiltroClasse")?.addEventListener("change", filtrarBooster);
-    /* Abas da página Booster (encantamentos e slots dos visuais): cada grupo
-       (data-aba-grupo) é independente — só o painel da aba ativa do grupo
-       fica visível (data-aba-painel="<grupo>-<aba>"). Exceção: no grupo de
-       slots dos visuais (booster-slots), clicar na aba ativa des-seleciona
-       e mostra todos os slots de uma vez. */
+    $("#boosterFiltroSlot")?.addEventListener("change", filtrarBooster);
+    const filtrarEquip = () => {
+        const slot = $("#boosterFiltroSlotEquip")?.value ?? "";
+        const classe = $("#boosterFiltroClasseEquip")?.value ?? "";
+        $$("#content [data-equip-slot]").forEach((col) => {
+            col.querySelectorAll("li[data-classe]").forEach((li) => {
+                li.hidden = classe !== "" && li.dataset.classe !== classe;
+            });
+            col.hidden =
+                (slot !== "" && col.dataset.equipSlot !== slot) ||
+                (classe !== "" && !col.querySelector("li:not([hidden])"));
+        });
+    };
+    $("#boosterFiltroSlotEquip")?.addEventListener("change", filtrarEquip);
+    $("#boosterFiltroClasseEquip")?.addEventListener("change", filtrarEquip);
+    /* Abas da página Booster (encantamentos): cada grupo (data-aba-grupo) é
+       independente — só o painel da aba ativa do grupo fica visível
+       (data-aba-painel="<grupo>-<aba>"). */
     $$("#content .booster-aba").forEach((b) =>
         b.addEventListener("click", () => {
             const grupo = b.closest("[data-aba-grupo]")?.dataset.abaGrupo;
             if (!grupo) return;
-            const jaAtiva = b.classList.contains("ativa");
-            const desselecionar = jaAtiva && grupo === "booster-slots";
             $$("#content [data-aba-grupo]").forEach((g) => {
                 if (g.dataset.abaGrupo !== grupo) return;
                 [...g.querySelectorAll(".booster-aba")].forEach((x) => {
-                    const ativa = !desselecionar && x === b;
+                    const ativa = x === b;
                     x.classList.toggle("ativa", ativa);
                     x.setAttribute("aria-pressed", String(ativa));
                 });
             });
             const chave = `${grupo}-${b.dataset.aba}`;
             $$("#content [data-aba-painel]").forEach((p) => {
-                if (p.dataset.abaPainel.startsWith(`${grupo}-`))
-                    p.hidden = !desselecionar && p.dataset.abaPainel !== chave;
+                if (p.dataset.abaPainel.startsWith(`${grupo}-`)) p.hidden = p.dataset.abaPainel !== chave;
             });
         })
     );
