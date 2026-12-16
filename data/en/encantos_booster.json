@@ -1100,13 +1100,13 @@
                     "nome": "Souvenir Box",
                     "id": 101456,
                     "custo": "150",
-                    "detalhe": "Gives one of these costumes (Middle):\n- {{Booster Mask A-type}}\n- {{Booster Mask B-type}}\n- {{Booster Mask C-type}}"
+                    "detalhe": "Gives one of these costumes (Middle):\n- {{Booster Mask A-type [1]}}\n- {{Booster Mask B-type [1]}}\n- {{Booster Mask C-type [1]}}"
                 },
                 {
                     "nome": "Premium Souvenir Box",
                     "id": 101457,
                     "custo": "300",
-                    "detalhe": "Gives one of these costumes (Lower):\n- {{Booster Scarf A-type}}\n- {{Booster Scarf B-type}}\n- {{Booster Scarf C-type}}"
+                    "detalhe": "Gives one of these costumes (Lower):\n- {{Booster Scarf A-type [1]}}\n- {{Booster Scarf B-type [1]}}\n- {{Booster Scarf C-type [1]}}"
                 },
                 {
                     "nome": "Selectable Support Visual",
@@ -1357,27 +1357,27 @@
                         "id": 440006
                     },
                     {
-                        "nome": "Booster Mask A-type",
+                        "nome": "Booster Mask A-type [1]",
                         "id": 410018
                     },
                     {
-                        "nome": "Booster Mask B-type",
+                        "nome": "Booster Mask B-type [1]",
                         "id": 410019
                     },
                     {
-                        "nome": "Booster Mask C-type",
+                        "nome": "Booster Mask C-type [1]",
                         "id": 410020
                     },
                     {
-                        "nome": "Booster Scarf A-type",
+                        "nome": "Booster Scarf A-type [1]",
                         "id": 420153
                     },
                     {
-                        "nome": "Booster Scarf B-type",
+                        "nome": "Booster Scarf B-type [1]",
                         "id": 420154
                     },
                     {
-                        "nome": "Booster Scarf C-type",
+                        "nome": "Booster Scarf C-type [1]",
                         "id": 420155
                     }
                 ]
