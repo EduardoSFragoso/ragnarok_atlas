@@ -1100,13 +1100,13 @@
                     "nome": "Souvenir Box",
                     "id": 101456,
                     "custo": "150",
-                    "detalhe": "Entrega um destes visuais (Meio):\n- {{Booster Mask A-type}}\n- {{Booster Mask B-type}}\n- {{Booster Mask C-type}}"
+                    "detalhe": "Entrega um destes visuais (Meio):\n- {{Máscara Dínamo A}}\n- {{Máscara Dínamo B}}\n- {{Máscara Dínamo C}}"
                 },
                 {
                     "nome": "Premium Souvenir Box",
                     "id": 101457,
                     "custo": "300",
-                    "detalhe": "Entrega um destes visuais (Baixo):\n- {{Booster Scarf A-type}}\n- {{Booster Scarf B-type}}\n- {{Booster Scarf C-type}}"
+                    "detalhe": "Entrega um destes visuais (Baixo):\n- {{Cachecol Dínamo A}}\n- {{Cachecol Dínamo B}}\n- {{Cachecol Dínamo C}}"
                 },
                 {
                     "nome": "Visual de Apoio Selecionável",
@@ -1357,27 +1357,27 @@
                         "id": 440006
                     },
                     {
-                        "nome": "Booster Mask A-type",
+                        "nome": "Máscara Dínamo A",
                         "id": 410018
                     },
                     {
-                        "nome": "Booster Mask B-type",
+                        "nome": "Máscara Dínamo B",
                         "id": 410019
                     },
                     {
-                        "nome": "Booster Mask C-type",
+                        "nome": "Máscara Dínamo C",
                         "id": 410020
                     },
                     {
-                        "nome": "Booster Scarf A-type",
+                        "nome": "Cachecol Dínamo A",
                         "id": 420153
                     },
                     {
-                        "nome": "Booster Scarf B-type",
+                        "nome": "Cachecol Dínamo B",
                         "id": 420154
                     },
                     {
-                        "nome": "Booster Scarf C-type",
+                        "nome": "Cachecol Dínamo C",
                         "id": 420155
                     }
                 ]
