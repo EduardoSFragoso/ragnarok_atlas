@@ -222,9 +222,9 @@
             ]
         },
         {
-            "id": "topo1",
-            "titulo": "Upper I",
-            "subtitulo": "15 class I stones, including Ninja, Gunslinger and Summoner.",
+            "id": "topo",
+            "titulo": "Upper",
+            "subtitulo": "29 stones: 15 class I (including Ninja, Gunslinger and Summoner) and 14 class II (Soul Linker and Taekwon Master only exist as version I).",
             "pedras": [
                 {
                     "nome": "Champion Stone (Upper)",
@@ -330,14 +330,7 @@
                     "pedra": "Doram Stone (Upper)",
                     "pedraId": 25859,
                     "efeito": "ATK and MATK +7 per level of [Scratch] learned."
-                }
-            ]
-        },
-        {
-            "id": "topo2",
-            "titulo": "Upper II",
-            "subtitulo": "14 class II stones, including Soul Linker and Taekwon Master (only version I exists).",
-            "pedras": [
+                },
                 {
                     "nome": "Champion Stone II(Upper)",
                     "id": 29613,
@@ -439,9 +432,9 @@
             ]
         },
         {
-            "id": "meio1",
-            "titulo": "Middle I",
-            "subtitulo": "15 class I stones, including Ninja, Gunslinger and Summoner.",
+            "id": "meio",
+            "titulo": "Middle",
+            "subtitulo": "29 stones: 15 class I (including Ninja, Gunslinger and Summoner) and 14 class II (Soul Linker and Taekwon Master only exist as version I).",
             "pedras": [
                 {
                     "nome": "Champion Stone (Middle)",
@@ -547,14 +540,7 @@
                     "pedra": "Doram Stone (Middle)",
                     "pedraId": 25860,
                     "efeito": "[Lunatic Carrot Beat] damage +20%."
-                }
-            ]
-        },
-        {
-            "id": "meio2",
-            "titulo": "Middle II",
-            "subtitulo": "14 class II stones, including Soul Linker and Taekwon Master (only version I exists).",
-            "pedras": [
+                },
                 {
                     "nome": "Champion Stone II(Middle)",
                     "id": 29612,
@@ -656,9 +642,9 @@
             ]
         },
         {
-            "id": "baixo1",
-            "titulo": "Lower I",
-            "subtitulo": "15 class I stones, including Ninja, Gunslinger and Summoner.",
+            "id": "baixo",
+            "titulo": "Lower",
+            "subtitulo": "29 stones: 15 class I (including Ninja, Gunslinger and Summoner) and 14 class II (Soul Linker and Taekwon Master only exist as version I).",
             "pedras": [
                 {
                     "nome": "Champion Stone (Lower)",
@@ -764,14 +750,7 @@
                     "pedra": "Doram Stone (Lower)",
                     "pedraId": 25861,
                     "efeito": "[Silvervine Stem Spear] damage +20%."
-                }
-            ]
-        },
-        {
-            "id": "baixo2",
-            "titulo": "Lower II",
-            "subtitulo": "14 class II stones, including Soul Linker and Taekwon Master (only version I exists).",
-            "pedras": [
+                },
                 {
                     "nome": "Champion Stone II(Lower)",
                     "id": 29611,
