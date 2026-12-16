@@ -37,7 +37,73 @@ function boosterFamilia(nome) {
     return String(nome || "")
         .replace(/\s*\((?:Capa|Topo|Meio|Baixo|Dual|Upper|Middle|Lower|Garment)\)$/i, "")
         .replace(/\s+(?:II|\d+)$/, "")
+        .replace(/\s*stone$/i, "")
         .trim();
+}
+
+/* Linhas de evolução: a 2ª classe (pedras de classe I do Topo/Meio/Baixo) e
+   a 3ª (pedras da Capa) são a mesma linha — o filtro de classe junta as duas
+   ("Algoz" e "Sicário" filtram juntos). A chave da linha é o nome da 3ª
+   classe; o rótulo da opção mostra as duas ("2ª / 3ª"). Pares na ordem das
+   pedras da wiki (pt e EN). */
+const RE_BOOSTER_LINHAS = {
+    pt: [
+        ["Lorde", "Cavaleiro Rúnico"],
+        ["Paladino", "Guardião Real"],
+        ["Algoz", "Sicário"],
+        ["Mestre-Ferreiro", "Mecânico"],
+        ["Criador", "Bioquímico"],
+        ["Atirador de Elite", "Sentinela"],
+        ["Arquimago", "Arcano"],
+        ["Sumo Sacerdote", "Arcebispo"],
+        ["Professor", "Feiticeiro"],
+        ["Desordeiro", "Renegado"],
+        ["Mestre", "Shura"],
+        ["Artistas", "Músicos"],
+        ["Mestre Taekwon", "Mestre Estelar"],
+        ["Espiritualista", "Ceifador de Alma"],
+    ],
+    en: [
+        ["Lord Knight", "Rune Knight"],
+        ["Paladin", "Royal Guard"],
+        ["Assassin Cross", "Guillotine Cross"],
+        ["Mastersmith", "Mechanic"],
+        ["Biochemist", "Genetic"],
+        ["Sniper", "Ranger"],
+        ["High Wizard", "Warlock"],
+        ["High Priest", "Arch Bishop"],
+        ["Professor", "Sorcerer"],
+        ["Stalker", "Shadowchaser"],
+        ["Champion", "Sura"],
+        ["Minstrel/Gypsy", "Maestro/Wanderer"],
+        ["Taekwon Master", "Star Emperor"],
+        ["Soul Linker", "Soul Reaper"],
+    ],
+};
+
+/* Apelidos das pedras de classe II que usam outro nome da mesma linha, e
+   grafias duplicadas na própria wiki EN (Arch Bishop/Archbishop,
+   Shadowchaser/Shadow Chaser). */
+const RE_BOOSTER_LINHA_APELIDO = {
+    en: {
+        Scholar: "Sorcerer",
+        Creator: "Genetic",
+        "Clown Gypsy": "Maestro/Wanderer",
+        "Wanderer Minstrel": "Maestro/Wanderer",
+        Archbishop: "Arch Bishop",
+        "Shadow Chaser": "Shadowchaser",
+    },
+};
+
+/* Linha de evolução da família da pedra: nome da 3ª classe da linha, ou a
+   própria família quando ela não faz par (classes estendidas). */
+function boosterLinhaClasse(familia) {
+    const linhas = RE_BOOSTER_LINHAS[localeAtual().startsWith("en") ? "en" : "pt"] || [];
+    for (const [segunda, terceira] of linhas) {
+        if (familia === segunda || familia === terceira) return terceira;
+    }
+    const apelidos = RE_BOOSTER_LINHA_APELIDO[localeAtual().startsWith("en") ? "en" : "pt"] || {};
+    return apelidos[familia] || familia;
 }
 
 function boosterEfeitoBullets(efeito) {
@@ -65,7 +131,7 @@ function boosterEfeitoBullets(efeito) {
 function boosterLinha(p) {
     const busca = `${p.nome} ${p.pedra || ""} ${p.efeito}`.replace(/[{}\[\]]/g, "").toLocaleLowerCase();
     return (
-        `<tr data-booster-row data-classe="${esc(boosterFamilia(p.nome))}" data-search="${esc(busca)}">` +
+        `<tr data-booster-row data-classe="${esc(boosterLinhaClasse(boosterFamilia(p.nome)))}" data-search="${esc(busca)}">` +
         `<td>${itemLink(p.nome)}</td>` +
         `<td>${p.pedra ? itemLinkById(p.pedraId, p.pedra) : "—"}</td>` +
         `<td><ul class="obs-list">${boosterEfeitoBullets(p.efeito)
@@ -87,15 +153,24 @@ function boosterSecao(secao) {
     );
 }
 
-/* Opções do filtro de classe: classes derivadas APENAS das pedras de classe
-   (capa/topo/meio/baixo — uma opção por classe, juntando as versões I/II). */
+/* Opções do filtro de classe: linhas de evolução derivadas APENAS das pedras
+   de classe (capa/topo/meio/baixo) — uma opção por linha, juntando 2ª/3ª
+   classe e as versões I/II; o rótulo mostra as duas classes da linha. */
 function boosterOpcoesClasse(secoes) {
-    const familias = new Set(
+    const linhas = new Set(
         secoes
             .filter((s) => ["capa", "topo", "meio", "baixo"].includes(RE_BOOSTER_GRUPO_SLOT[s.id]))
-            .flatMap((s) => (s.pedras || []).map((p) => boosterFamilia(p.nome)))
+            .flatMap((s) => (s.pedras || []).map((p) => boosterLinhaClasse(boosterFamilia(p.nome))))
     );
-    return [...familias].sort((a, b) => a.localeCompare(b, localeAtual()));
+    const rotulos = new Map(
+        (RE_BOOSTER_LINHAS[localeAtual().startsWith("en") ? "en" : "pt"] || []).map(([segunda, terceira]) => [
+            terceira,
+            `${segunda} / ${terceira}`,
+        ])
+    );
+    return [...linhas]
+        .sort((a, b) => a.localeCompare(b, localeAtual()))
+        .map((linha) => ({ valor: linha, rotulo: rotulos.get(linha) || linha }));
 }
 
 /* Dropdown genérico de filtro: a 1ª opção (value="") limpa o recorte.
@@ -115,7 +190,7 @@ function boosterSelectClasse(secoes) {
         "boosterFiltroClasse",
         "booster.filtroClasse",
         "booster.filtroTodasClasse",
-        boosterOpcoesClasse(secoes).map((c) => ({ valor: c, rotulo: c }))
+        boosterOpcoesClasse(secoes)
     );
 }
 
