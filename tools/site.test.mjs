@@ -467,13 +467,19 @@ describe("página Evento Booster (js/booster.js)", () => {
         const linhas = () => [...doc.querySelectorAll("[data-booster-row]")];
         const visiveis = () => linhas().filter((r) => !r.hidden).length;
         assert.equal(visiveis(), linhas().length);
+        /* Linhas de evolução: "Paladino / Guardião Real" mostra as duas
+           classes juntas (option value = nome da 3ª classe). */
+        const opcaoPaladino = [...selClasse.options].find((o) => /Paladino \/ Guardião Real/.test(o.textContent));
+        assert.ok(opcaoPaladino, "opção da linha Paladino/Guardião Real deve existir");
         s.ev(
-            "document.querySelector('#boosterFiltroClasse').value = 'Paladino';" +
+            "document.querySelector('#boosterFiltroClasse').value = 'Guardião Real';" +
                 "document.querySelector('#boosterFiltroClasse').dispatchEvent(new Event('change'));"
         );
         await esperar(50);
         assert.ok(visiveis() > 0 && visiveis() < linhas().length);
-        assert.ok(linhas().every((r) => r.hidden || r.dataset.classe === "Paladino"));
+        assert.ok(linhas().every((r) => r.hidden || r.dataset.classe === "Guardião Real"));
+        assert.ok(linhas().some((r) => !r.hidden && /Paladino \(/.test(r.textContent)));
+        assert.ok(linhas().some((r) => !r.hidden && /Guardião Real \(/.test(r.textContent)));
         /* Voltar para "Todas as classes" mostra todas. */
         s.ev(
             "document.querySelector('#boosterFiltroClasse').value = '';" +
