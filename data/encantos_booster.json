@@ -1100,13 +1100,13 @@
                     "nome": "Souvenir Box",
                     "id": 101456,
                     "custo": "150",
-                    "detalhe": "Entrega um destes visuais (Meio):\n- {{Máscara Dínamo A}}\n- {{Máscara Dínamo B}}\n- {{Máscara Dínamo C}}"
+                    "detalhe": "Entrega um destes visuais (Meio):\n- {{Máscara Dínamo A [1]}}\n- {{Máscara Dínamo B [1]}}\n- {{Máscara Dínamo C [1]}}"
                 },
                 {
                     "nome": "Premium Souvenir Box",
                     "id": 101457,
                     "custo": "300",
-                    "detalhe": "Entrega um destes visuais (Baixo):\n- {{Cachecol Dínamo A}}\n- {{Cachecol Dínamo B}}\n- {{Cachecol Dínamo C}}"
+                    "detalhe": "Entrega um destes visuais (Baixo):\n- {{Cachecol Dínamo A [1]}}\n- {{Cachecol Dínamo B [1]}}\n- {{Cachecol Dínamo C [1]}}"
                 },
                 {
                     "nome": "Visual de Apoio Selecionável",
@@ -1357,27 +1357,27 @@
                         "id": 440006
                     },
                     {
-                        "nome": "Máscara Dínamo A",
+                        "nome": "Máscara Dínamo A [1]",
                         "id": 410018
                     },
                     {
-                        "nome": "Máscara Dínamo B",
+                        "nome": "Máscara Dínamo B [1]",
                         "id": 410019
                     },
                     {
-                        "nome": "Máscara Dínamo C",
+                        "nome": "Máscara Dínamo C [1]",
                         "id": 410020
                     },
                     {
-                        "nome": "Cachecol Dínamo A",
+                        "nome": "Cachecol Dínamo A [1]",
                         "id": 420153
                     },
                     {
-                        "nome": "Cachecol Dínamo B",
+                        "nome": "Cachecol Dínamo B [1]",
                         "id": 420154
                     },
                     {
-                        "nome": "Cachecol Dínamo C",
+                        "nome": "Cachecol Dínamo C [1]",
                         "id": 420155
                     }
                 ]
