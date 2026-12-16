@@ -295,8 +295,9 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   ignorados) e usam `richText`: `[Skill]` fica em texto plano, `{{Nome}}` vira link do DP. **Diretriz do dono:
   fontes NUNCA na página — só na aba Fontes & referências** (a seção `fontes[]` e o bloco de fontes de
   `js/livros.js` que ainda existirem devem migrar para a aba).
-- Seções: capa 30, topo1/topo2/meio1/meio2/baixo1/baixo2 (15/14 cada — título só "Topo I"/"Topo II" etc.,
-  sem "classes 3rd"/"transcendentais"; classe I/II fica nos subtítulos), premium 23 (genéricas agrupadas por
+- Seções: capa 30, topo/meio/baixo 29 cada (mescladas: as pedras de classe I e II numa tabela única por
+  slot — título só "Topo"/"Meio"/"Baixo", sem "classes 3rd"/"transcendentais"; classe I/II fica no
+  subtítulo), premium 23 (genéricas agrupadas por
   família na ordem Mortal 1-4, Variável -3% Topo/Meio/Baixo, Variável -10% Capa, Fixa 1, Propriedade
   T/M/B + Propriedade (Dual), Corpo a Corpo T/M/B + Corpo a Corpo (Dual), Alcance T/M/B + Alcance (Dual) e
   Absorção de HP/SP (Dual) — **cada Dual vem logo depois da sua família, porque são conjunto**, ordem
@@ -392,10 +393,10 @@ executa no topo de um arquivo não podem depender de arquivos posteriores.
   nv.200** (100029-100041, 100335/336; whitelist pt "Caixa Evolutiva (nv.X)" e EN "Booster Pack (Lv.X)"),
   com **5** de cada Ticket de Reset (corrigido de 10), em **colunas paralelas** (`.booster-lista-colunas`).
 - **Encantamentos em 4 abas** (grupo `booster-enc`): Visuais | Ilusión | Automatron | Armas de Apoio.
-    - Visuais: as seções de pedras do §3.5c vivem aqui, em **6 abas por slot** (grupo `booster-slots`:
-      capa | topo | meio | baixo | premium | armas; as seções topo1/topo2 — e meio/baixo I/II — ficam juntas
-      na mesma aba; o filtro por slot foi removido, a aba faz esse papel; o filtro por CLASSE ficou e mora no
-      painel Visuais).
+    - Visuais: as seções de pedras do §3.5c vivem aqui, todas visíveis, com **dois dropdowns** na toolbar:
+      slot (`#boosterFiltroSlot`: capa | topo | meio | baixo | premium | armas; "Todos os slots" limpa) e
+      classe (`#boosterFiltroClasse`, linhas de evolução 2ª/3ª juntas — ver §3.5c; "Todas as classes" limpa).
+      Os filtros combinam entre si (slot esconde seções, classe esconde linhas).
     - Ilusión/Automatron: notas, NPC (`sp_cor 98, 136` / `ba_maison 136, 103`) e tabela de pools por peça com
       colunas Slot 4/3/2 (células em `<ul class="booster-pool">`). Os módulos (N-DEF, H-_, B-_, P-_, F-_,
       Automatic Orb…) são TEXTO PLANO (módulos de encanto, não itens); os poucos que são itens usam `{{...}}`

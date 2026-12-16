@@ -13,15 +13,12 @@
 const RE_BOOSTER_ABREV = /(?:máx|nv|Lv)\.$/i;
 const RE_BOOSTER_CONJUNTO = /^(?:Conjunto|Set with)\b/;
 
-/* Grupo de slot de cada seção de pedras (abas da aba "Visuais"). */
+/* Grupo de slot de cada seção de pedras (opções do filtro de slot). */
 const RE_BOOSTER_GRUPO_SLOT = {
     capa: "capa",
-    topo1: "topo",
-    topo2: "topo",
-    meio1: "meio",
-    meio2: "meio",
-    baixo1: "baixo",
-    baixo2: "baixo",
+    topo: "topo",
+    meio: "meio",
+    baixo: "baixo",
     premium: "premium",
     armas2: "armas",
     armas3: "armas",

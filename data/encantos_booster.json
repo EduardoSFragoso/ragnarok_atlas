@@ -222,9 +222,9 @@
             ]
         },
         {
-            "id": "topo1",
-            "titulo": "Topo I",
-            "subtitulo": "15 pedras de classe I, incluindo Ninja, Justiceiro e Invocador.",
+            "id": "topo",
+            "titulo": "Topo",
+            "subtitulo": "29 pedras: 15 de classe I (incluindo Ninja, Justiceiro e Invocador) e 14 de classe II (Espiritualista e Mestre Taekwon só existem na versão I).",
             "pedras": [
                 {
                     "nome": "Mestre (Topo)",
@@ -330,14 +330,7 @@
                     "pedra": "Pedra de Invocador (Topo)",
                     "pedraId": 25859,
                     "efeito": "A cada nível de [Arranhar]: ATQ e ATQM +7."
-                }
-            ]
-        },
-        {
-            "id": "topo2",
-            "titulo": "Topo II",
-            "subtitulo": "14 pedras de classe II, incluindo Espiritualista e Mestre Taekwon (só existe a versão I delas).",
-            "pedras": [
+                },
                 {
                     "nome": "Mestre II (Topo)",
                     "id": 29613,
@@ -439,9 +432,9 @@
             ]
         },
         {
-            "id": "meio1",
-            "titulo": "Meio I",
-            "subtitulo": "15 pedras de classe I, incluindo Ninja, Justiceiro e Invocador.",
+            "id": "meio",
+            "titulo": "Meio",
+            "subtitulo": "29 pedras: 15 de classe I (incluindo Ninja, Justiceiro e Invocador) e 14 de classe II (Espiritualista e Mestre Taekwon só existem na versão I).",
             "pedras": [
                 {
                     "nome": "Mestre (Meio)",
@@ -547,14 +540,7 @@
                     "pedra": "Pedra de Invocador (Meio)",
                     "pedraId": 25860,
                     "efeito": "Dano de [Cometas Lunáticos] +20%."
-                }
-            ]
-        },
-        {
-            "id": "meio2",
-            "titulo": "Meio II",
-            "subtitulo": "14 pedras de classe II, incluindo Espiritualista e Mestre Taekwon (só existe a versão I delas).",
-            "pedras": [
+                },
                 {
                     "nome": "Mestre II (Meio)",
                     "id": 29612,
@@ -656,9 +642,9 @@
             ]
         },
         {
-            "id": "baixo1",
-            "titulo": "Baixo I",
-            "subtitulo": "15 pedras de classe I, incluindo Ninja, Justiceiro e Invocador.",
+            "id": "baixo",
+            "titulo": "Baixo",
+            "subtitulo": "29 pedras: 15 de classe I (incluindo Ninja, Justiceiro e Invocador) e 14 de classe II (Espiritualista e Mestre Taekwon só existem na versão I).",
             "pedras": [
                 {
                     "nome": "Mestre (Baixo)",
@@ -764,14 +750,7 @@
                     "pedra": "Pedra de Invocador (Baixo)",
                     "pedraId": 25861,
                     "efeito": "Dano de [Lança Gateira] +20%."
-                }
-            ]
-        },
-        {
-            "id": "baixo2",
-            "titulo": "Baixo II",
-            "subtitulo": "14 pedras de classe II, incluindo Espiritualista e Mestre Taekwon (só existe a versão I delas).",
-            "pedras": [
+                },
                 {
                     "nome": "Mestre II (Baixo)",
                     "id": 29611,
