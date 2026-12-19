@@ -28,7 +28,7 @@ const ARQUIVOS_DA_CARGA = [
     ["livros", () => [booksView]],
     ["guia", () => [guideView, richText, naviBtn]],
     ["booster", () => [boosterView]],
-    ["telas", () => [setView, render, bindContent, viewDoHash]],
+    ["telas", () => [setView, render, bindContent, viewDoHash, boosterAtivo, aplicarVisibilidadeBooster]],
 ];
 
 function cargaFaltando() {
@@ -73,6 +73,9 @@ if (faltando.length) {
     );
 } else {
     loadData()
-        .then(() => setView(viewDoHash() || "inicio"))
+        .then(() => {
+            aplicarVisibilidadeBooster();
+            setView(viewDoHash() || "inicio");
+        })
         .catch((err) => mostrarErroDeCarga(err.message));
 }

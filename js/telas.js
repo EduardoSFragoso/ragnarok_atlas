@@ -2,6 +2,9 @@
    Navegação e telas: início, fontes, render() e eventos do conteúdo. */
 
 function setView(view) {
+    /* Guia do Booster encerrada (escondida por aplicarVisibilidadeBooster):
+       a página continua no código, mas não abre. */
+    if (view === "booster" && $(".nav-link[data-view='booster']")?.hidden) view = "inicio";
     currentView = view;
     $$(".nav-link").forEach((b) => {
         const on = b.dataset.view === view;
@@ -18,10 +21,28 @@ function setView(view) {
 }
 
 /* Guia correspondente ao hash da URL, validado contra o menu; "" se o hash
-   estiver ausente ou não for uma guia conhecida (hash estranho é ignorado). */
+   estiver ausente ou não for uma guia conhecida (hash estranho é ignorado).
+   Guias escondidas (ex.: Booster após o evento) não counts como conhecidas. */
 function viewDoHash() {
     const hash = window.location.hash.slice(1);
-    return $$(".nav-link").some((b) => b.dataset.view === hash) ? hash : "";
+    return $$(".nav-link").some((b) => b.dataset.view === hash && !b.hidden) ? hash : "";
+}
+
+/* Evento Booster termina em 04/01/2027 (horário de Brasília): depois disso a
+   guia some do menu e dos cards da início, sem apagar a página. Para
+   reativar, adianta a data abaixo. */
+const EVENTO_BOOSTER_FIM = "2027-01-05T03:00:00Z"; // 05/01/2027 00:00 -03:00
+
+/** true enquanto o evento está ativo (`agora` é injetável para os testes). */
+function boosterAtivo(agora = Date.now()) {
+    return agora < new Date(EVENTO_BOOSTER_FIM).getTime();
+}
+
+/* Esconde a guia do Booster (menu + card da início) quando o evento acabar;
+   a guarda em setView/viewDoHash impede abrir pela URL. */
+function aplicarVisibilidadeBooster(agora = Date.now()) {
+    if (boosterAtivo(agora)) return;
+    $$('[data-view="booster"], [data-go="booster"]').forEach((el) => (el.hidden = true));
 }
 
 /* Voltar/avançar do navegador navegam entre as guias. Hash desconhecido: fica
