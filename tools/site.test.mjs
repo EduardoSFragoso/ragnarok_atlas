@@ -635,6 +635,30 @@ describe("url por guia (hash)", () => {
     });
 });
 
+describe("guia do Booster após o fim do evento (04/01/2027)", () => {
+    test("a guia some do menu e não abre pelo hash quando o evento acaba", async () => {
+        const s = await abrir({ acelerarTempo: 20 });
+        await esperar(50);
+        const doc = s.w.document;
+        const btn = () => doc.querySelector('.nav-link[data-view="booster"]');
+        assert.ok(btn(), "guia existe enquanto o evento está ativo");
+        assert.equal(doc.querySelector('[data-go="booster"]').hidden, false);
+        /* Virada de data: ativa até 04/01, inativa a partir de 05/01 00:00 -03:00. */
+        assert.equal(s.ev("boosterAtivo(new Date('2027-01-04T12:00:00Z').getTime())"), true);
+        assert.equal(s.ev("boosterAtivo(new Date('2027-01-05T03:00:00Z').getTime())"), false);
+        s.ev("aplicarVisibilidadeBooster(new Date('2027-01-06T00:00:00Z').getTime())");
+        await esperar(30);
+        assert.equal(btn().hidden, true);
+        assert.equal(doc.querySelector('[data-go="booster"]').hidden, true);
+        /* A URL com #booster não abre a página encerrada. */
+        s.w.location.hash = "#booster";
+        assert.equal(s.ev("viewDoHash()"), "");
+        s.ev("setView('booster')");
+        await esperar(30);
+        assert.equal(s.ev("currentView"), "inicio");
+    });
+});
+
 describe("filtros de slot/classe das guias (js/tabelas.js)", () => {
     test("Equipamentos: dropdown de Categoria filtra as seções; Limpar reseta", async () => {
         const s = await abrir({ acelerarTempo: 20 });
