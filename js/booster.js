@@ -59,6 +59,7 @@ const RE_BOOSTER_LINHAS = {
         ["Artistas", "Músicos"],
         ["Mestre Taekwon", "Mestre Estelar"],
         ["Espiritualista", "Ceifador de Alma"],
+        ["Justiceiro", "Insurgente"],
     ],
     en: [
         ["Lord Knight", "Rune Knight"],
@@ -75,6 +76,7 @@ const RE_BOOSTER_LINHAS = {
         ["Minstrel/Gypsy", "Maestro/Wanderer"],
         ["Taekwon Master", "Star Emperor"],
         ["Soul Linker", "Soul Reaper"],
+        ["Gunslinger", "Rebellion"],
     ],
 };
 
