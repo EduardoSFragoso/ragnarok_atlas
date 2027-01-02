@@ -480,6 +480,19 @@ describe("página Evento Booster (js/booster.js)", () => {
         assert.ok(linhas().every((r) => r.hidden || r.dataset.classe === "Guardião Real"));
         assert.ok(linhas().some((r) => !r.hidden && /Paladino \(/.test(r.textContent)));
         assert.ok(linhas().some((r) => !r.hidden && /Guardião Real \(/.test(r.textContent)));
+        /* Gunslinger (Justiceiro) evolui para Rebellion (Insurgente): mesma linha. */
+        assert.ok(
+            [...selClasse.options].some((o) => o.textContent.includes("Justiceiro / Insurgente")),
+            "opção da linha Justiceiro/Insurgente deve existir"
+        );
+        s.ev(
+            "document.querySelector('#boosterFiltroClasse').value = 'Insurgente';" +
+                "document.querySelector('#boosterFiltroClasse').dispatchEvent(new Event('change'));"
+        );
+        await esperar(50);
+        assert.ok(linhas().some((r) => !r.hidden && /Justiceiro \(/.test(r.textContent)));
+        assert.ok(linhas().some((r) => !r.hidden && /Insurgente \(/.test(r.textContent)));
+        assert.ok(linhas().every((r) => r.hidden || r.dataset.classe === "Insurgente"));
         /* Voltar para "Todas as classes" mostra todas. */
         s.ev(
             "document.querySelector('#boosterFiltroClasse').value = '';" +
