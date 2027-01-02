@@ -493,6 +493,23 @@ describe("página Evento Booster (js/booster.js)", () => {
         assert.ok(linhas().some((r) => !r.hidden && /Justiceiro \(/.test(r.textContent)));
         assert.ok(linhas().some((r) => !r.hidden && /Insurgente \(/.test(r.textContent)));
         assert.ok(linhas().every((r) => r.hidden || r.dataset.classe === "Insurgente"));
+        /* Ninja/Kagerou/Oboro são a mesma árvore de classe (3 nomes). */
+        assert.ok(
+            [...selClasse.options].some((o) => o.textContent.includes("Ninja / Kagerou / Oboro")),
+            "opção da árvore Ninja/Kagerou/Oboro deve existir"
+        );
+        s.ev(
+            "document.querySelector('#boosterFiltroClasse').value = 'Oboro';" +
+                "document.querySelector('#boosterFiltroClasse').dispatchEvent(new Event('change'));"
+        );
+        await esperar(50);
+        for (const nome of ["Ninja", "Kagerou", "Oboro"]) {
+            assert.ok(
+                linhas().some((r) => !r.hidden && r.textContent.includes(`${nome} (`)),
+                `filtro da árvore deve mostrar ${nome}`
+            );
+        }
+        assert.ok(linhas().every((r) => r.hidden || r.dataset.classe === "Oboro"));
         /* Voltar para "Todas as classes" mostra todas. */
         s.ev(
             "document.querySelector('#boosterFiltroClasse').value = '';" +
