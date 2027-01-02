@@ -38,11 +38,9 @@ function boosterFamilia(nome) {
         .trim();
 }
 
-/* Linhas de evolução: a 2ª classe (pedras de classe I do Topo/Meio/Baixo) e
-   a 3ª (pedras da Capa) são a mesma linha — o filtro de classe junta as duas
-   ("Algoz" e "Sicário" filtram juntos). A chave da linha é o nome da 3ª
-   classe; o rótulo da opção mostra as duas ("2ª / 3ª"). Pares na ordem das
-   pedras da wiki (pt e EN). */
+/* Linhas de evolução: cada entrada lista os nomes da árvore de classe (da
+   1ª/2ª classe até a 3ª); a chave da linha é o último nome e o rótulo da
+   opção junta todos (" / "). Pares na ordem das pedras da wiki (pt e EN). */
 const RE_BOOSTER_LINHAS = {
     pt: [
         ["Lorde", "Cavaleiro Rúnico"],
@@ -60,6 +58,7 @@ const RE_BOOSTER_LINHAS = {
         ["Mestre Taekwon", "Mestre Estelar"],
         ["Espiritualista", "Ceifador de Alma"],
         ["Justiceiro", "Insurgente"],
+        ["Ninja", "Kagerou", "Oboro"],
     ],
     en: [
         ["Lord Knight", "Rune Knight"],
@@ -77,6 +76,7 @@ const RE_BOOSTER_LINHAS = {
         ["Taekwon Master", "Star Emperor"],
         ["Soul Linker", "Soul Reaper"],
         ["Gunslinger", "Rebellion"],
+        ["Ninja", "Kagerou", "Oboro"],
     ],
 };
 
@@ -94,12 +94,12 @@ const RE_BOOSTER_LINHA_APELIDO = {
     },
 };
 
-/* Linha de evolução da família da pedra: nome da 3ª classe da linha, ou a
-   própria família quando ela não faz par (classes estendidas). */
+/* Linha de evolução da família da pedra: último nome da árvore, ou a
+   própria família quando ela não faz parte de nenhuma linha. */
 function boosterLinhaClasse(familia) {
     const linhas = RE_BOOSTER_LINHAS[localeAtual().startsWith("en") ? "en" : "pt"] || [];
-    for (const [segunda, terceira] of linhas) {
-        if (familia === segunda || familia === terceira) return terceira;
+    for (const nomes of linhas) {
+        if (nomes.includes(familia)) return nomes[nomes.length - 1];
     }
     const apelidos = RE_BOOSTER_LINHA_APELIDO[localeAtual().startsWith("en") ? "en" : "pt"] || {};
     return apelidos[familia] || familia;
@@ -162,9 +162,9 @@ function boosterOpcoesClasse(secoes) {
             .flatMap((s) => (s.pedras || []).map((p) => boosterLinhaClasse(boosterFamilia(p.nome))))
     );
     const rotulos = new Map(
-        (RE_BOOSTER_LINHAS[localeAtual().startsWith("en") ? "en" : "pt"] || []).map(([segunda, terceira]) => [
-            terceira,
-            `${segunda} / ${terceira}`,
+        (RE_BOOSTER_LINHAS[localeAtual().startsWith("en") ? "en" : "pt"] || []).map((nomes) => [
+            nomes[nomes.length - 1],
+            nomes.join(" / "),
         ])
     );
     return [...linhas]
